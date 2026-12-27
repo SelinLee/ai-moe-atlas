@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NcuUzJESu/",
+  "publisher": "花水r_Official",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T09:55:33.749Z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NcuUzJESu",
+  "sourceSha256": "1e7757d55d30373d59c11b9db911db93c4b8e8de7b0bd2a6453909ab115aea5e",
+  "metadata": {
+    "bvid": "BV1NcuUzJESu",
+    "title": "南京夜无电波讯号 【洛天依原创/告别作】",
+    "owner": {
+      "name": "花水r_Official",
+      "mid": 3537108226541988
+    },
+    "pubdate": 1752850420
+  },
+  "credits": [
+    "制作：花水r",
+    "演唱：洛天依@洛天依   Xs ver."
+  ],
+  "terms": [
+    "翻唱和翻改作品未经授权禁止上传音乐流媒体平台"
+  ],
+  "artwork": {
+    "url": "https://i2.hdslb.com/bfs/archive/3b6eb7de44df0d671634bcb5984709e84e9effe0.jpg",
+    "sha256": "c8a40ba176a8f56fb208323347cdd0fac59ede2ac9f29c25584960ac9f289ade",
+    "width": 1800,
+    "height": 1012,
+    "bytes": 219144,
+    "observedAt": "2026-12-01T09:13:25.977Z"
+  },
+  "scope": "Uploader metadata, existing cover evidence and the creator’s restriction on uploading covers and adaptations to music streaming platforms."
+}

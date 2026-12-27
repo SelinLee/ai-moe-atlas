@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Recording notices, release covers and original-upload credits
+
+Added the release-specific ℗ notice for 32 existing songs, including Only Have Feelings for You, Shin Takara Jima and I Can’t Wait. Each entry identifies the release and track IDs. 18 songs link to the same edition in the mainland storefront, with 18 release covers checked by SHA-256. The other 14 songs link to the official catalog for their editions. The song directory now has 166 recording notices. [Song directory](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Recording and artwork evidence](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)
+
+No Radio Signal on a Nanjing Night now links its original cover and records the creator’s restrictions on uploading covers or adaptations to streaming platforms. Deep Thought of You records the author’s CC BY-NC-SA 4.0 statement for their fan work. At Last I See You has the lyric, arrangement and production credits. Humans Are Cats links the creator’s companion site. No like counts were due for review. [No Radio Signal on a Nanjing Night](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#nanjing-night-no-radio-signal-original-source) · [Deep Thought of You](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1jajo6jeqh) · [Humans Are Cats original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#humans-are-cats-source)
+
 ### 2026-12-27 · Article illustrations for existing character design entries
 
 Reviewed 54 existing note posts and added 500 illustration links to 50 entries. Checked the dimensions and SHA-256 of 600 image responses. The links follow the order of the articles and preserve previously labeled character sheets. Dividers and duplicates were omitted. [R.Nori’s five AI designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#rnori-note-five-ai-designs) · [Links’s four-character guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-axis-four-character-guide) · [My Standard editorial team chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-editorial-team-character-chart) · [Illustration verification log](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)

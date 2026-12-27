@@ -1,0 +1,60 @@
+{
+  "url": "https://www.bilibili.com/video/BV1JaJo6jEqH/",
+  "publisher": "失心",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JaJo6jEqH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-07T16:36:41.656Z",
+  "scope": "Official video metadata and uploader description checked. No video downloaded or frame-by-frame review.",
+  "metadata": {
+    "bvid": "BV1JaJo6jEqH",
+    "title": "偷看DeepSeek娘的深度思考，写了又删的全是“想你”｜原创歌曲《已深度想你》大肥鱼 4K Hi-Res【AI MV大赛】",
+    "owner": {
+      "name": "失心",
+      "mid": 7599814
+    },
+    "pubdate": 1792501500
+  },
+  "credits": [
+    {
+      "role": "character-original",
+      "title": "上善无形 · 鲸鱼娘原作",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "chibi-reference",
+      "title": "这个刀子真甜 · Q 版鲸鱼娘投稿",
+      "url": "https://www.bilibili.com/video/BV1SBMH6NEJo/"
+    }
+  ],
+  "priorEvidence": {
+    "path": "content/research/2026-11-08/bv1jajo6jeqh.json",
+    "sha256": "0e3abc6d1c6938ae3704e94eb42808f3d42e306c3ff2b229f503ee70447c1eab",
+    "kind": "browser-metadata-extract"
+  },
+  "creatorRecheck": {
+    "songId": "deep-thought-of-you",
+    "publication": "https://www.bilibili.com/video/BV1JaJo6jEqH/",
+    "bvid": "BV1JaJo6jEqH",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JaJo6jEqH",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-12-27T09:55:33.350Z",
+    "responseSha256": "a543fa39861acb98fe530e32cad302b9dc3bebb380f09a3e6ebb6f96d0b1c79b",
+    "title": "偷看DeepSeek娘的深度思考，写了又删的全是“想你”｜原创歌曲《已深度想你》大肥鱼 4K Hi-Res【AI MV大赛】",
+    "publisher": "失心",
+    "publisherId": 7599814,
+    "publishedAt": "2026-10-20T13:05:00.000Z",
+    "cover": "http://i2.hdslb.com/bfs/archive/3780ab8936941126f7855316ce157426c66fc015.jpg",
+    "credits": [],
+    "rights": [
+      "按 CC BY-NC-SA 4.0 协议 同人二创作品 与DeepSeek官方无关 非合作 非商用。"
+    ],
+    "scope": "Public author metadata and scope-specific terms. No music or video files were retrieved."
+  }
+}

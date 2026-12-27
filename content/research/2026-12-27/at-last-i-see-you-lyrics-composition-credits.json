@@ -1,0 +1,74 @@
+{
+  "url": "https://www.bilibili.com/video/BV1NXer6mEtA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NXer6mEtA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-29T17:03:08.260Z",
+  "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits.",
+  "metadata": {
+    "bvid": "BV1NXer6mEtA",
+    "title": "最泪目的一集！《At Last I See You》（我想见到你）",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1789689662,
+    "duration": 287
+  },
+  "descriptionSha256": "02891db5110a142d0087478449db12d15c864354ae035ad5c6655431c325d2bc",
+  "relations": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "creator-playlist",
+      "title": "作者合集「大肥鱼完整的一生 · 星落落」",
+      "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+    }
+  ],
+  "playlist": {
+    "id": 8943838,
+    "position": 11,
+    "listedTitle": "大肥鱼专辑第二支单曲《At Last I See You》",
+    "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p6au6UEBH"
+  },
+  "track": {
+    "id": "at-last-i-see-you",
+    "type": "original-mv",
+    "source": {
+      "url": "https://www.bilibili.com/video/BV1NXer6mEtA/",
+      "metadataProof": {
+        "firstPartyUpload": "BV1NXer6mEtA"
+      }
+    }
+  },
+  "priorEvidence": {
+    "path": "content/research/2026-11-30/bv1nxer6meta.json",
+    "sha256": "78a5fef343559c1904f4089856663d9bfee66f8b11e519c877ef309c2e3372dd",
+    "kind": "browser-metadata-extract"
+  },
+  "creatorRecheck": {
+    "songId": "at-last-i-see-you",
+    "publication": "https://www.bilibili.com/video/BV1NXer6mEtA/",
+    "bvid": "BV1NXer6mEtA",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NXer6mEtA",
+    "httpStatus": 200,
+    "code": 0,
+    "observedAt": "2026-12-27T09:55:33.496Z",
+    "responseSha256": "37d1690f7aff19b6015b172adb619b8c66b9784902abda1df809ee12ed1ca45f",
+    "title": "最泪目的一集！《At Last I See You》（我想见到你）",
+    "publisher": "星落落_oi",
+    "publisherId": 30584746,
+    "publishedAt": "2026-09-18T00:01:02.000Z",
+    "cover": "http://i0.hdslb.com/bfs/archive/2606b2b851faf799070cd619217d6483f730de32.jpg",
+    "credits": [
+      "作词:deepseek 星落落_oi",
+      "编曲:谱乐ai",
+      "制作:星落落_oi"
+    ],
+    "rights": [],
+    "scope": "Public author metadata and scope-specific terms. No music or video files were retrieved."
+  }
+}

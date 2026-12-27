@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 原盤権表示、配信ジャケットと作者の投稿情報を補記
+
+「只對你有感覺」「新宝島」「I Can’t Wait」など、収録済みの 32 曲に配信版の ℗ 表示を追加。配信版と収録曲の ID を照合した。18 曲には中国本土で同じ配信版を確認し、18 点の配信ジャケットの SHA-256 を記録。残り 14 曲は該当地域の公式配信カタログに案内する。原盤権表示付きの曲は計 166 曲。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [配信版とカバーの確認記録](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)
+
+「南京夜無電波訊号」の原投稿カバーと、カバーや改変版の配信に関する作者の条件を掲載。「已深度想你」は作者自身の二次創作に対する CC BY-NC-SA 4.0 の表示を記録した。「At Last I See You」には作詞・編曲・制作のクレジットを追加し、「人是猫」には作者の関連サイトを案内した。今回はいいね数の再確認期限に達した投稿なし。 [南京夜無電波訊号](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#nanjing-night-no-radio-signal-original-source) · [已深度想你](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1jajo6jeqh) · [人是猫の原曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#humans-are-cats-source)
+
 ### 2026-12-27 · 収録済みのキャラクター設定記事に本文画像の出典を追加
 
 収録済みの note 記事 54 件を調べ、50 件に本文画像のリンク 500 点を追加した。画像応答 600 点の寸法と SHA-256 を確認。掲載順と既存のキャラクターシートへの案内を残し、区切り線と重複画像は除いた。 [R.Nori の AI 5人の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#rnori-note-five-ai-designs) · [りんくすの四天王の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-axis-four-character-guide) · [マイスタ編集部の人物相関図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-editorial-team-character-chart) · [画像の確認記録](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 上线录音声明、发行封面和作者原帖补记
+
+为《只对你有感觉》《新宝岛》《I Can’t Wait》等 32 首已收录歌曲补齐对应发行版的 ℗ 声明，逐条核对发行和音轨编号。18 首提供大陆区同版入口及已核对 SHA-256 的 18 张发行封面，另 14 首提供对应地区的官方发行目录。歌曲目录已有 166 首附录音声明。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [录音与封面证据](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)
+
+《南京夜无电波讯号》补上原投稿封面入口，并记录作者对翻唱和翻改作品上传音乐平台的限制。《已深度想你》补记作者同人作品的 CC BY-NC-SA 4.0 声明。《At Last I See You》补上歌词、编曲和制作署名，《人是猫》关联原作者的配套网站。本轮点赞榜无到期项。 [南京夜无电波讯号](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#nanjing-night-no-radio-signal-original-source) · [已深度想你](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1jajo6jeqh) · [人是猫原曲](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#humans-are-cats-source)
+
 ### 2026-12-27 · 既收录角色设定文章的正文配图
 
 核对 54 篇已收录的 note 作者文章，为 50 篇补上 500 个正文配图入口。已核对 600 个图片响应的尺寸和 SHA-256，保留原文顺序及已有的角色卡链接，去掉正文分隔线和重复图件。 [R.Nori 的五位 AI 立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#rnori-note-five-ai-designs) · [りんくす的四人设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-axis-four-character-guide) · [マイスタ编辑部关系图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#my-standard-editorial-team-character-chart) · [配图核验记录](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)

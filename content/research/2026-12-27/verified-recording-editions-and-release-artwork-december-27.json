@@ -1,0 +1,2420 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "usage": "external-link-only",
+  "scope": "The issuing catalog identifies the named edition, credited track and its phonogram notice. A local edition link requires the same release and track identifiers plus the notice in the mainland Apple Music page. Where that page is unavailable, use the verified catalog response in the edition’s storefront. Release artwork comes from the selected album page and is linked externally. These notices describe only the cited edition. No audio data were requested or compared.",
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=1860009663%2C1733110034%2C1534979454&country=us&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:46.124Z",
+      "responseSha256": "abf560f038477e3fe65632c564f40f13ad7a1bfa8daa77f94e2fc3a0d07b77ab",
+      "releaseIds": [
+        1860009663,
+        1733110034,
+        1534979454
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:47.925Z",
+      "responseSha256": "6d41da032441e8768cde1c05f0caeb263a262fd4655d562d1183830939633a26",
+      "releaseIds": [
+        594136305,
+        1546062804,
+        1606688981,
+        1862233848,
+        1788255148,
+        1634558228
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1691672162%2C157607101&country=tw&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:48.300Z",
+      "responseSha256": "58208089141f2809896988aa2b8c03b9ec856ad684448f997b58ce41448989e7",
+      "releaseIds": [
+        1691672162,
+        157607101
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:50.190Z",
+      "responseSha256": "7cd872e4916df7e91fb3cd38c508da8d4739bb6ef9dd13417be80fefd156fc7b",
+      "releaseIds": [
+        1039793113,
+        1791907934,
+        456036941,
+        1456070748,
+        1537335064,
+        319643409
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:51.006Z",
+      "responseSha256": "b9bf1695def8c8fa1318e09f8653d5b4efde9f8eb54fddfe3d01f885ff4149df",
+      "releaseIds": [
+        319643409,
+        1840359461,
+        1534697666,
+        1535798702,
+        1591437245,
+        1858846505
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:51.702Z",
+      "responseSha256": "63e1306afc0c2819042ac3a3c4de7e70120e3e9173184049dd180edd7cb6c2b2",
+      "releaseIds": [
+        1657318546,
+        1568980595,
+        6784416474,
+        6784410000,
+        1523588630
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1538109472%2C1856742886&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:52.027Z",
+      "responseSha256": "0afa00794ccddb76db53126ac3ccf3629d1820923e4aa129b649246f98510f2e",
+      "releaseIds": [
+        1538109472,
+        1856742886
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=450365557&country=hk&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T09:56:53.708Z",
+      "responseSha256": "1f5d21a3debe1191147c4037b5e8d6a977ff002c36f4ebafdcbcdfcc22504f81",
+      "releaseIds": [
+        450365557
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "i-cant-wait-gumi",
+      "originalSource": "https://www.bilibili.com/video/BV15GmhBaEZF/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1860009663%2C1733110034%2C1534979454&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=us&entity=song&limit=10&term=I+Can%27t+Wait+d0tc0mmie",
+        "observedAt": "2026-12-27T09:54:57.665Z",
+        "httpStatus": 200,
+        "sha256": "0bb0f09b4878734a7d8a584b9c3424374ba7cff82185220b7718b5896ba986a3"
+      },
+      "release": {
+        "id": 1860009663,
+        "title": "I Can't Wait (feat. GUMI) - Single",
+        "artist": "d0tc0mmie",
+        "url": "https://music.apple.com/us/album/i-cant-wait-feat-gumi-single/1860009663",
+        "releasedAt": "2025-12-12T08:00:00Z",
+        "copyright": "℗ 2025 d0tc0mmie"
+      },
+      "track": {
+        "id": 1860009664,
+        "releaseId": 1860009663,
+        "position": 1,
+        "title": "I Can't Wait (feat. GUMI)",
+        "artist": "d0tc0mmie",
+        "url": "https://music.apple.com/us/album/i-cant-wait-feat-gumi/1860009663?i=1860009664"
+      },
+      "notice": "℗ 2025 d0tc0mmie",
+      "webAvailability": {
+        "local": {
+          "songId": "i-cant-wait-gumi",
+          "url": "https://music.apple.com/cn/album/i-cant-wait-feat-gumi-single/1860009663",
+          "releaseId": 1860009663,
+          "trackId": 1860009664,
+          "trackTitle": "I Can't Wait (feat. GUMI)",
+          "notice": "℗ 2025 d0tc0mmie",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/i-cant-wait-feat-gumi-single/1860009663",
+          "observedAt": "2026-12-27T09:58:23.661Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "i-cant-wait-gumi",
+          "url": "https://music.apple.com/us/album/i-cant-wait-feat-gumi-single/1860009663",
+          "releaseId": 1860009663,
+          "trackId": 1860009664,
+          "trackURL": "https://music.apple.com/us/album/i-cant-wait-feat-gumi/1860009663?i=1860009664",
+          "trackTitle": "I Can't Wait (feat. GUMI)",
+          "notice": "℗ 2025 d0tc0mmie",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:19.399Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "time-machine-mj-apanay",
+      "originalSource": "https://www.youtube.com/watch?v=7ugSL_omvYQ",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1860009663%2C1733110034%2C1534979454&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=us&entity=song&limit=10&term=time+machine+mj+apanay",
+        "observedAt": "2026-12-27T09:55:01.191Z",
+        "httpStatus": 200,
+        "sha256": "08fc929ebcc15a30c373e5a76057a604a0a90f6926984225472216114e64dcba"
+      },
+      "release": {
+        "id": 1733110034,
+        "title": "Seen 11:23 Pm - EP",
+        "artist": "mj apanay",
+        "url": "https://music.apple.com/us/album/seen-11-23-pm-ep/1733110034",
+        "releasedAt": "2019-06-27T07:00:00Z",
+        "copyright": "℗ 2019 mj apanay"
+      },
+      "track": {
+        "id": 1733110516,
+        "releaseId": 1733110034,
+        "position": 5,
+        "title": "Time Machine (feat. Aren Park)",
+        "artist": "mj apanay",
+        "url": "https://music.apple.com/us/album/time-machine-feat-aren-park/1733110034?i=1733110516"
+      },
+      "notice": "℗ 2019 mj apanay",
+      "webAvailability": {
+        "local": {
+          "songId": "time-machine-mj-apanay",
+          "url": "https://music.apple.com/cn/album/seen-11-23-pm-ep/1733110034",
+          "releaseId": 1733110034,
+          "trackId": 1733110516,
+          "trackTitle": "Time Machine (feat. Aren Park)",
+          "notice": "℗ 2019 mj apanay",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/seen-11-23-pm-ep/1733110034",
+          "observedAt": "2026-12-27T09:58:23.215Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "time-machine-mj-apanay",
+          "url": "https://music.apple.com/us/album/seen-11-23-pm-ep/1733110034",
+          "releaseId": 1733110034,
+          "trackId": 1733110516,
+          "trackURL": "https://music.apple.com/us/album/time-machine-feat-aren-park/1733110034?i=1733110516",
+          "trackTitle": "Time Machine (feat. Aren Park)",
+          "notice": "℗ 2019 mj apanay",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:19.163Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "take-me-anywhere-to-the-moon",
+      "originalSource": "https://freebirdgames.bandcamp.com/album/to-the-moon-ost",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1860009663%2C1733110034%2C1534979454&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=us&entity=song&limit=10&term=Take+Me+Anywhere+Kan+Gao",
+        "observedAt": "2026-12-27T09:55:11.656Z",
+        "httpStatus": 200,
+        "sha256": "b2a409253817c11015afa6216d39e422481313d552892235a0e86320305e4d5e"
+      },
+      "release": {
+        "id": 1534979454,
+        "title": "To the Moon (Original Game Soundtrack)",
+        "artist": "Kan Gao",
+        "url": "https://music.apple.com/cn/album/to-the-moon-original-game-soundtrack/1534979454",
+        "releasedAt": "2011-01-01T00:00:00Z",
+        "copyright": "℗ 2011 Kan Gao"
+      },
+      "track": {
+        "id": 1534979650,
+        "releaseId": 1534979454,
+        "position": 16,
+        "title": "Take Me Anywhere",
+        "artist": "Kan Gao",
+        "url": "https://music.apple.com/us/album/take-me-anywhere/1534979454?i=1534979650"
+      },
+      "notice": "℗ 2011 Kan Gao",
+      "catalogRelease": {
+        "id": 1534979454,
+        "title": "To the Moon (Original Game Soundtrack)",
+        "artist": "Kan Gao",
+        "url": "https://music.apple.com/us/album/to-the-moon-original-game-soundtrack/1534979454",
+        "releasedAt": "2011-01-01T00:00:00Z",
+        "copyright": "℗ 2011 Kan Gao"
+      },
+      "checkedPage": {
+        "songId": "take-me-anywhere-to-the-moon",
+        "url": "https://music.apple.com/cn/album/to-the-moon-original-game-soundtrack/1534979454",
+        "releaseId": 1534979454,
+        "trackId": 1534979650,
+        "trackTitle": "Take Me Anywhere",
+        "notice": "℗ 2011 Kan Gao",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/to-the-moon-original-game-soundtrack/1534979454",
+        "observedAt": "2026-12-27T09:58:23.708Z",
+        "htmlSha256": "ad9f739f2e40eab7ae0e0261c72b602a3328c50343eb2915f5951ca7162bfa08",
+        "canonical": "https://music.apple.com/cn/album/to-the-moon-original-game-soundtrack/1534979454",
+        "heading": "To the Moon (Original Game Soundtrack)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/fb/2d/63fb2d38-456f-84c5-9a50-0841c4663d21/194152627366.png/1200x630wp-60.jpg",
+        "title": "‎《To the Moon (Original Game Soundtrack)》- Kan Gao的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "take-me-anywhere-to-the-moon",
+        "albumId": 1534979454,
+        "publication": "https://music.apple.com/cn/album/to-the-moon-original-game-soundtrack/1534979454",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/fb/2d/63fb2d38-456f-84c5-9a50-0841c4663d21/194152627366.png/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/fb/2d/63fb2d38-456f-84c5-9a50-0841c4663d21/194152627366.png/1200x630wp-60.jpg",
+        "htmlSha256": "ad9f739f2e40eab7ae0e0261c72b602a3328c50343eb2915f5951ca7162bfa08",
+        "pageObservedAt": "2026-12-27T09:59:14.901Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/fb/2d/63fb2d38-456f-84c5-9a50-0841c4663d21/194152627366.png/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.365Z",
+        "sha256": "9c4a698c9c9f0d60f45594e7329271269ac21abc0b7e26bc449ef0813ff85684",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 25978
+      }
+    },
+    {
+      "songId": "only-have-feelings-for-you",
+      "originalSource": "https://www.him.com.tw/albumcon.php?cid=143",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E5%8F%AA%E5%B0%8D%E4%BD%A0%E6%9C%89%E6%84%9F%E8%A6%BA+%E9%A3%9B%E8%BC%AA%E6%B5%B7",
+        "observedAt": "2026-12-27T09:54:59.899Z",
+        "httpStatus": 200,
+        "sha256": "00550358c1a363f5be9cb50b37bc3c8ccae708b3233a61caa82f850ab935a9b3"
+      },
+      "release": {
+        "id": 594136305,
+        "title": "飞轮海 (首张同名专辑)",
+        "artist": "飛輪海",
+        "url": "https://music.apple.com/cn/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "releasedAt": "2006-09-15T07:00:00Z",
+        "copyright": "℗ 2006 HIM International Music Inc."
+      },
+      "track": {
+        "id": 594140287,
+        "releaseId": 594136305,
+        "position": 3,
+        "title": "只對你有感覺",
+        "artist": "飛輪海 & 田馥甄",
+        "url": "https://music.apple.com/tw/album/%E5%8F%AA%E5%B0%8D%E4%BD%A0%E6%9C%89%E6%84%9F%E8%A6%BA/594136305?i=594140287"
+      },
+      "notice": "℗ 2006 HIM International Music Inc.",
+      "catalogRelease": {
+        "id": 594136305,
+        "title": "飛輪海 (首張同名專輯)",
+        "artist": "飛輪海",
+        "url": "https://music.apple.com/tw/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "releasedAt": "2006-09-15T07:00:00Z",
+        "copyright": "℗ 2006 HIM International Music Inc."
+      },
+      "checkedPage": {
+        "songId": "only-have-feelings-for-you",
+        "url": "https://music.apple.com/cn/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "releaseId": 594136305,
+        "trackId": 594140287,
+        "trackTitle": "只對你有感覺",
+        "notice": "℗ 2006 HIM International Music Inc.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "observedAt": "2026-12-27T09:58:25.107Z",
+        "htmlSha256": "09ee2eab875532ec60e5eeb80f51a40eeecc9f70b6f4af7bfb927f494ea1c3f6",
+        "canonical": "https://music.apple.com/cn/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "heading": "飞轮海 (首张同名专辑)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/7a/dd/b27add53-ffe2-7e47-65e8-2abc01b75c39/asset.jpg/1200x630wp-60.jpg",
+        "title": "‎《飞轮海 (首张同名专辑)》- 飞轮海的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "only-have-feelings-for-you",
+        "albumId": 594136305,
+        "publication": "https://music.apple.com/cn/album/%E9%A3%9B%E8%BC%AA%E6%B5%B7-%E9%A6%96%E5%BC%B5%E5%90%8C%E5%90%8D%E5%B0%88%E8%BC%AF/594136305",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/7a/dd/b27add53-ffe2-7e47-65e8-2abc01b75c39/asset.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/7a/dd/b27add53-ffe2-7e47-65e8-2abc01b75c39/asset.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "09ee2eab875532ec60e5eeb80f51a40eeecc9f70b6f4af7bfb927f494ea1c3f6",
+        "pageObservedAt": "2026-12-27T09:59:14.951Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/7a/dd/b27add53-ffe2-7e47-65e8-2abc01b75c39/asset.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.157Z",
+        "sha256": "b8abbe4741e1504b4ccc5d6b594fe2bcf3c72034b535c94ffefa1c0e5c0e4c4a",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 43198
+      }
+    },
+    {
+      "songId": "somewhere-in-time-accusefive",
+      "originalSource": "https://streetvoice.com/accusefive/songs/398341/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E6%84%9B%E4%BA%BA%E9%8C%AF%E9%81%8E+%E5%91%8A%E4%BA%94%E4%BA%BA",
+        "observedAt": "2026-12-27T09:55:03.349Z",
+        "httpStatus": 200,
+        "sha256": "0c723f154fe43a85309413eb7de13c55eca87cad1ccffc703fdc480381319e31"
+      },
+      "release": {
+        "id": 1546062804,
+        "title": "我肯定在几百年前就说过爱你",
+        "artist": "告五人",
+        "url": "https://music.apple.com/cn/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "releasedAt": "2019-06-14T07:00:00Z",
+        "copyright": "℗ 2019 Bin Music International Limited"
+      },
+      "track": {
+        "id": 1546062805,
+        "releaseId": 1546062804,
+        "position": 1,
+        "title": "愛人錯過",
+        "artist": "告五人",
+        "url": "https://music.apple.com/tw/album/%E6%84%9B%E4%BA%BA%E9%8C%AF%E9%81%8E/1546062804?i=1546062805"
+      },
+      "notice": "℗ 2019 Bin Music International Limited",
+      "catalogRelease": {
+        "id": 1546062804,
+        "title": "我肯定在幾百年前就說過愛你",
+        "artist": "告五人",
+        "url": "https://music.apple.com/tw/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "releasedAt": "2019-06-14T07:00:00Z",
+        "copyright": "℗ 2019 Bin Music International Limited"
+      },
+      "checkedPage": {
+        "songId": "somewhere-in-time-accusefive",
+        "url": "https://music.apple.com/cn/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "releaseId": 1546062804,
+        "trackId": 1546062805,
+        "trackTitle": "愛人錯過",
+        "notice": "℗ 2019 Bin Music International Limited",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "observedAt": "2026-12-27T09:58:25.432Z",
+        "htmlSha256": "2087febf84381dca99cd12e69c7cfdca33562fa615026e110b1c482c2261104a",
+        "canonical": "https://music.apple.com/cn/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "heading": "我肯定在几百年前就说过爱你",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/ba/77/10ba77f4-47ae-8cb6-2913-cf49b78452b5/1..jpg/1200x630wp-60.jpg",
+        "title": "‎《我肯定在几百年前就说过爱你》- 告五人的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "somewhere-in-time-accusefive",
+        "albumId": 1546062804,
+        "publication": "https://music.apple.com/cn/album/%E6%88%91%E8%82%AF%E5%AE%9A%E5%9C%A8%E5%B9%BE%E7%99%BE%E5%B9%B4%E5%89%8D%E5%B0%B1%E8%AA%AA%E9%81%8E%E6%84%9B%E4%BD%A0/1546062804",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/ba/77/10ba77f4-47ae-8cb6-2913-cf49b78452b5/1..jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/ba/77/10ba77f4-47ae-8cb6-2913-cf49b78452b5/1..jpg/1200x630wp-60.jpg",
+        "htmlSha256": "2087febf84381dca99cd12e69c7cfdca33562fa615026e110b1c482c2261104a",
+        "pageObservedAt": "2026-12-27T09:59:14.949Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/ba/77/10ba77f4-47ae-8cb6-2913-cf49b78452b5/1..jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.396Z",
+        "sha256": "7d3a19a83a1c69d4fb64bea1fa65b8dbbb681045974815f5afc9cf1f386b407e",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 10054
+      }
+    },
+    {
+      "songId": "learn-to-meow",
+      "originalSource": "https://www.qobuz.com/us-en/album/-/h1b9f19uzjloa",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E5%AD%B8%E8%B2%93%E5%8F%AB+%E5%B0%8F%E6%BD%98%E6%BD%98+%E5%B0%8F%E5%B3%B0%E5%B3%B0",
+        "observedAt": "2026-12-27T09:55:04.359Z",
+        "httpStatus": 200,
+        "sha256": "34f559735e8c0ea892ae8f4600c86a9c07732ad958353087ba741d9378790296"
+      },
+      "release": {
+        "id": 1606688981,
+        "title": "学猫叫 - Single",
+        "artist": "小潘潘 & 小峯峯(陳峯)",
+        "url": "https://music.apple.com/cn/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "releasedAt": "2021-12-31T08:00:00Z",
+        "copyright": "℗ 2021 百纳娱乐"
+      },
+      "track": {
+        "id": 1606689096,
+        "releaseId": 1606688981,
+        "position": 1,
+        "title": "學貓叫",
+        "artist": "小潘潘 & 小峯峯(陳峯)",
+        "url": "https://music.apple.com/tw/album/%E5%AD%B8%E8%B2%93%E5%8F%AB/1606688981?i=1606689096"
+      },
+      "notice": "℗ 2021 百纳娱乐",
+      "catalogRelease": {
+        "id": 1606688981,
+        "title": "學貓叫 - Single",
+        "artist": "小潘潘 & 小峯峯(陳峯)",
+        "url": "https://music.apple.com/tw/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "releasedAt": "2021-12-31T08:00:00Z",
+        "copyright": "℗ 2021 百纳娱乐"
+      },
+      "checkedPage": {
+        "songId": "learn-to-meow",
+        "url": "https://music.apple.com/cn/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "releaseId": 1606688981,
+        "trackId": 1606689096,
+        "trackTitle": "學貓叫",
+        "notice": "℗ 2021 百纳娱乐",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "observedAt": "2026-12-27T09:58:24.883Z",
+        "htmlSha256": "5be2011a3d492d6cc8e76653ab8a93a23ecd47b609661cf0cc70a2f93d2582c0",
+        "canonical": "https://music.apple.com/cn/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "heading": "学猫叫 - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/1200x630wp-60.jpg",
+        "title": "‎《学猫叫 - Single》- 小潘潘 & 小峰峰的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "learn-to-meow",
+        "albumId": 1606688981,
+        "publication": "https://music.apple.com/cn/album/%E5%AD%B8%E8%B2%93%E5%8F%AB-single/1606688981",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "5be2011a3d492d6cc8e76653ab8a93a23ecd47b609661cf0cc70a2f93d2582c0",
+        "pageObservedAt": "2026-12-27T09:59:14.864Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/cc/0e/f4cc0ec0-19b8-b3a3-cb6e-6b94bbf532dd/697794440879.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.370Z",
+        "sha256": "b283c559b4f03597f6be83a4df1230bbb84fa7133c13e55da08983a091d5cdcc",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 31040
+      }
+    },
+    {
+      "songId": "dangerous-party",
+      "originalSource": "https://www.youtube.com/watch?v=75pGDyo3Z5g",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E5%8D%B1%E9%9A%AA%E6%B4%BE%E5%B0%8D+%E7%8E%8B%E4%BB%A5%E5%A4%AA",
+        "observedAt": "2026-12-27T09:55:05.353Z",
+        "httpStatus": 200,
+        "sha256": "460a758f1b1ff84510099d6e9b7f1fdd96d9a382cf6b14545538727d08de5977"
+      },
+      "release": {
+        "id": 1862233848,
+        "title": "危险派对 - Single",
+        "artist": "王以太 & 劉至佳",
+        "url": "https://music.apple.com/tw/album/%E5%8D%B1%E9%99%A9%E6%B4%BE%E5%AF%B9-single/1862233848",
+        "releasedAt": "2021-11-12T08:00:00Z",
+        "copyright": "℗ 2021 杭州雪球音乐有限公司"
+      },
+      "track": {
+        "id": 1862233849,
+        "releaseId": 1862233848,
+        "position": 1,
+        "title": "危險派對",
+        "artist": "王以太 & 劉至佳",
+        "url": "https://music.apple.com/tw/album/%E5%8D%B1%E9%9A%AA%E6%B4%BE%E5%B0%8D/1862233848?i=1862233849"
+      },
+      "notice": "℗ 2021 杭州雪球音乐有限公司",
+      "webAvailability": {
+        "local": {
+          "songId": "dangerous-party",
+          "url": "https://music.apple.com/cn/album/%E5%8D%B1%E9%99%A9%E6%B4%BE%E5%AF%B9-single/1862233848",
+          "releaseId": 1862233848,
+          "trackId": 1862233849,
+          "trackTitle": "危險派對",
+          "notice": "℗ 2021 杭州雪球音乐有限公司",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E5%8D%B1%E9%99%A9%E6%B4%BE%E5%AF%B9-single/1862233848",
+          "observedAt": "2026-12-27T09:58:26.332Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "dangerous-party",
+          "url": "https://music.apple.com/tw/album/%E5%8D%B1%E9%99%A9%E6%B4%BE%E5%AF%B9-single/1862233848",
+          "releaseId": 1862233848,
+          "trackId": 1862233849,
+          "trackURL": "https://music.apple.com/tw/album/%E5%8D%B1%E9%9A%AA%E6%B4%BE%E5%B0%8D/1862233848?i=1862233849",
+          "trackTitle": "危險派對",
+          "notice": "℗ 2021 杭州雪球音乐有限公司",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:23.039Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "what-do-you-want-from-me",
+      "originalSource": "https://music-tw.line.me/track/7597055003",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E4%BD%A0%E9%82%84%E8%A6%81%E6%88%91%E6%80%8E%E6%A8%A3+%E8%96%9B%E4%B9%8B%E8%AC%99",
+        "observedAt": "2026-12-27T09:55:06.475Z",
+        "httpStatus": 200,
+        "sha256": "e2550b1b5da67fce2f1aa66ebcdaf5185cbf1489cc5a893f892203e1bbc79128"
+      },
+      "release": {
+        "id": 1788255148,
+        "title": "意外",
+        "artist": "薛之謙",
+        "url": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148",
+        "releasedAt": "2013-11-11T08:00:00Z",
+        "copyright": "℗ 2013 潮石音乐"
+      },
+      "track": {
+        "id": 1788255151,
+        "releaseId": 1788255148,
+        "position": 3,
+        "title": "你還要我怎樣",
+        "artist": "薛之謙",
+        "url": "https://music.apple.com/tw/album/%E4%BD%A0%E9%82%84%E8%A6%81%E6%88%91%E6%80%8E%E6%A8%A3/1788255148?i=1788255151"
+      },
+      "notice": "℗ 2013 潮石音乐",
+      "catalogRelease": {
+        "id": 1788255148,
+        "title": "意外",
+        "artist": "薛之謙",
+        "url": "https://music.apple.com/tw/album/%E6%84%8F%E5%A4%96/1788255148",
+        "releasedAt": "2013-11-11T08:00:00Z",
+        "copyright": "℗ 2013 潮石音乐"
+      },
+      "checkedPage": {
+        "songId": "what-do-you-want-from-me",
+        "url": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148",
+        "releaseId": 1788255148,
+        "trackId": 1788255151,
+        "trackTitle": "你還要我怎樣",
+        "notice": "℗ 2013 潮石音乐",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148",
+        "observedAt": "2026-12-27T09:58:26.813Z",
+        "htmlSha256": "2dbc3f08d45393f40a72c1f936b67811f105687acce1af05b709c42e643e23d2",
+        "canonical": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148",
+        "heading": "意外",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/1200x630wp-60.jpg",
+        "title": "‎《意外》- 薛之谦的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "what-do-you-want-from-me",
+        "albumId": 1788255148,
+        "publication": "https://music.apple.com/cn/album/%E6%84%8F%E5%A4%96/1788255148",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "2dbc3f08d45393f40a72c1f936b67811f105687acce1af05b709c42e643e23d2",
+        "pageObservedAt": "2026-12-27T09:59:15.486Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/2c/54/402c5424-5c68-a0b7-d56f-90b5d810c1f9/9787798504262.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.675Z",
+        "sha256": "e16965b0e5ce7b98ba1324d5247164b33cb47153918f237ba4f5de700bec74f8",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 22038
+      }
+    },
+    {
+      "songId": "want-to-love-this-world",
+      "originalSource": "https://www.youtube.com/watch?v=eSvnAyHFoyo",
+      "metadataSource": "https://itunes.apple.com/lookup?id=594136305%2C1546062804%2C1606688981%2C1862233848%2C1788255148%2C1634558228&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E5%A5%BD%E6%83%B3%E6%84%9B%E9%80%99%E5%80%8B%E4%B8%96%E7%95%8C%E5%95%8A+%E8%8F%AF%E6%99%A8%E5%AE%87",
+        "observedAt": "2026-12-27T09:55:08.201Z",
+        "httpStatus": 200,
+        "sha256": "1d5b4b3f196acab1fd173f53ff76f5f7b61a6f551910c3e7572879a0a7400f3c"
+      },
+      "release": {
+        "id": 1634558228,
+        "title": "新世界",
+        "artist": "華晨宇",
+        "url": "https://music.apple.com/tw/album/%E6%96%B0%E4%B8%96%E7%95%8C/1634558228",
+        "releasedAt": "2020-04-08T07:00:00Z",
+        "copyright": "℗ 2020 天娱传媒"
+      },
+      "track": {
+        "id": 1634558230,
+        "releaseId": 1634558228,
+        "position": 2,
+        "title": "好想愛這個世界啊",
+        "artist": "華晨宇",
+        "url": "https://music.apple.com/tw/album/%E5%A5%BD%E6%83%B3%E6%84%9B%E9%80%99%E5%80%8B%E4%B8%96%E7%95%8C%E5%95%8A/1634558228?i=1634558230"
+      },
+      "notice": "℗ 2020 天娱传媒",
+      "webAvailability": {
+        "local": {
+          "songId": "want-to-love-this-world",
+          "url": "https://music.apple.com/cn/album/%E6%96%B0%E4%B8%96%E7%95%8C/1634558228",
+          "releaseId": 1634558228,
+          "trackId": 1634558230,
+          "trackTitle": "好想愛這個世界啊",
+          "notice": "℗ 2020 天娱传媒",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E6%96%B0%E4%B8%96%E7%95%8C/1634558228",
+          "observedAt": "2026-12-27T09:58:26.197Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "want-to-love-this-world",
+          "url": "https://music.apple.com/tw/album/%E6%96%B0%E4%B8%96%E7%95%8C/1634558228",
+          "releaseId": 1634558228,
+          "trackId": 1634558230,
+          "trackURL": "https://music.apple.com/tw/album/%E5%A5%BD%E6%83%B3%E6%84%9B%E9%80%99%E5%80%8B%E4%B8%96%E7%95%8C%E5%95%8A/1634558228?i=1634558230",
+          "trackTitle": "好想愛這個世界啊",
+          "notice": "℗ 2020 天娱传媒",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:23.541Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "puppet-strings",
+      "originalSource": "https://www.youtube.com/watch?v=i3vLmjz9ZLc",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1691672162%2C157607101&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E7%89%BD%E7%B5%B2%E6%88%B2+%E9%8A%80%E8%87%A8+Aki%E9%98%BF%E6%9D%B0",
+        "observedAt": "2026-12-27T09:55:09.411Z",
+        "httpStatus": 200,
+        "sha256": "4cbcf4db24f8dd9298941e3a90ed75fcd8b012ff9be82c93e66f7235e93d1616"
+      },
+      "release": {
+        "id": 1691672162,
+        "title": "牵丝戏 - Single",
+        "artist": "銀臨 & Aki阿傑",
+        "url": "https://music.apple.com/cn/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "releasedAt": "2015-01-01T08:00:00Z",
+        "copyright": "℗ 独立发行"
+      },
+      "track": {
+        "id": 1691672163,
+        "releaseId": 1691672162,
+        "position": 1,
+        "title": "牽絲戲",
+        "artist": "銀臨 & Aki阿傑",
+        "url": "https://music.apple.com/tw/album/%E7%89%BD%E7%B5%B2%E6%88%B2/1691672162?i=1691672163"
+      },
+      "notice": "℗ 独立发行",
+      "catalogRelease": {
+        "id": 1691672162,
+        "title": "牵丝戏 - Single",
+        "artist": "銀臨 & Aki阿傑",
+        "url": "https://music.apple.com/tw/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "releasedAt": "2015-01-01T08:00:00Z",
+        "copyright": "℗ 独立发行"
+      },
+      "checkedPage": {
+        "songId": "puppet-strings",
+        "url": "https://music.apple.com/cn/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "releaseId": 1691672162,
+        "trackId": 1691672163,
+        "trackTitle": "牽絲戲",
+        "notice": "℗ 独立发行",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "observedAt": "2026-12-27T09:58:27.830Z",
+        "htmlSha256": "8f5040977c543b775f773ef168a33ac370b4ec2e3cf50bfe77f059075e62ec7f",
+        "canonical": "https://music.apple.com/cn/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "heading": "牵丝戏 - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/63/98/85639821-dfbd-dac2-eb6d-9788c9e59b97/dj.obaagrhq.jpg/1200x630wp-60.jpg",
+        "title": "‎《牵丝戏 - Single》- 银临 & Aki阿杰的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "puppet-strings",
+        "albumId": 1691672162,
+        "publication": "https://music.apple.com/cn/album/%E7%89%B5%E4%B8%9D%E6%88%8F-single/1691672162",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/63/98/85639821-dfbd-dac2-eb6d-9788c9e59b97/dj.obaagrhq.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/63/98/85639821-dfbd-dac2-eb6d-9788c9e59b97/dj.obaagrhq.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "8f5040977c543b775f773ef168a33ac370b4ec2e3cf50bfe77f059075e62ec7f",
+        "pageObservedAt": "2026-12-27T09:59:15.455Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/63/98/85639821-dfbd-dac2-eb6d-9788c9e59b97/dj.obaagrhq.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.584Z",
+        "sha256": "03033c744b90cb352a600e564aa2df3e0e33acbaf080fae63225c902e8f5c3b4",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 17370
+      }
+    },
+    {
+      "songId": "childhood",
+      "originalSource": "https://shop.rockmall.com.tw/product_view.php?id=54285",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1691672162%2C157607101&country=tw&entity=song",
+      "storefront": "tw",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=tw&entity=song&limit=10&term=%E7%AB%A5%E5%B9%B4+%E5%BC%B5%E8%89%BE%E5%98%89",
+        "observedAt": "2026-12-27T09:55:10.699Z",
+        "httpStatus": 200,
+        "sha256": "cc3cc0c9fe68e8c814eb90e2446eaf52a394ea39941d409100390847aeefc661"
+      },
+      "release": {
+        "id": 157607101,
+        "title": "童年",
+        "artist": "張艾嘉",
+        "url": "https://music.apple.com/cn/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "releasedAt": "1981-09-19T07:00:00Z",
+        "copyright": "℗ 1981 Rock Records Co., Ltd."
+      },
+      "track": {
+        "id": 157607161,
+        "releaseId": 157607101,
+        "position": 3,
+        "title": "童年",
+        "artist": "張艾嘉",
+        "url": "https://music.apple.com/tw/album/%E7%AB%A5%E5%B9%B4/157607101?i=157607161"
+      },
+      "notice": "℗ 1981 Rock Records Co., Ltd.",
+      "catalogRelease": {
+        "id": 157607101,
+        "title": "童年",
+        "artist": "張艾嘉",
+        "url": "https://music.apple.com/tw/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "releasedAt": "1981-09-19T07:00:00Z",
+        "copyright": "℗ 1981 Rock Records Co., Ltd."
+      },
+      "checkedPage": {
+        "songId": "childhood",
+        "url": "https://music.apple.com/cn/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "releaseId": 157607101,
+        "trackId": 157607161,
+        "trackTitle": "童年",
+        "notice": "℗ 1981 Rock Records Co., Ltd.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "observedAt": "2026-12-27T09:58:27.846Z",
+        "htmlSha256": "cd5c2a9730658c9b9a415c97874cea27594ad75409b32f05828e907d50e9a29f",
+        "canonical": "https://music.apple.com/cn/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "heading": "童年",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e2/44/19/e2441957-fdbd-260b-caf3-591f8081a5eb/dj.khzcawdj.jpg/1200x630wp-60.jpg",
+        "title": "‎《童年》- 张艾嘉的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "childhood",
+        "albumId": 157607101,
+        "publication": "https://music.apple.com/cn/album/%E7%AB%A5%E5%B9%B4/157607101",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e2/44/19/e2441957-fdbd-260b-caf3-591f8081a5eb/dj.khzcawdj.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e2/44/19/e2441957-fdbd-260b-caf3-591f8081a5eb/dj.khzcawdj.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "cd5c2a9730658c9b9a415c97874cea27594ad75409b32f05828e907d50e9a29f",
+        "pageObservedAt": "2026-12-27T09:59:15.541Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/e2/44/19/e2441957-fdbd-260b-caf3-591f8081a5eb/dj.khzcawdj.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:15.948Z",
+        "sha256": "5cfc113060cf1e837c5292f1593fe217d3a68d14bb675e87e0884e3e6137a1f0",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 58254
+      }
+    },
+    {
+      "songId": "shin-takarajima-sakanaction",
+      "originalSource": "https://sakanaction.jp/news/detail.php?id=619",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E6%96%B0%E5%AE%9D%E5%B3%B6+%E3%82%B5%E3%82%AB%E3%83%8A%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+        "observedAt": "2026-12-27T09:54:59.793Z",
+        "httpStatus": 200,
+        "sha256": "55e7c05bfbbb41c582cd83d587adf56b29c3920695f6cd7ba7a9e7874ceccd28"
+      },
+      "release": {
+        "id": 1039793113,
+        "title": "Shin Takara Jima - EP",
+        "artist": "サカナクション",
+        "url": "https://music.apple.com/cn/album/shin-takara-jima-ep/1039793113",
+        "releasedAt": "2015-09-30T07:00:00Z",
+        "copyright": "℗ 2015 Victor Entertainment"
+      },
+      "track": {
+        "id": 1039793121,
+        "releaseId": 1039793113,
+        "position": 1,
+        "title": "新宝島",
+        "artist": "サカナクション",
+        "url": "https://music.apple.com/jp/album/%E6%96%B0%E5%AE%9D%E5%B3%B6/1039793113?i=1039793121"
+      },
+      "notice": "℗ 2015 Victor Entertainment",
+      "catalogRelease": {
+        "id": 1039793113,
+        "title": "Shin Takara Jima - EP",
+        "artist": "サカナクション",
+        "url": "https://music.apple.com/jp/album/shin-takara-jima-ep/1039793113",
+        "releasedAt": "2015-09-30T07:00:00Z",
+        "copyright": "℗ 2015 Victor Entertainment"
+      },
+      "checkedPage": {
+        "songId": "shin-takarajima-sakanaction",
+        "url": "https://music.apple.com/cn/album/shin-takara-jima-ep/1039793113",
+        "releaseId": 1039793113,
+        "trackId": 1039793121,
+        "trackTitle": "新宝島",
+        "notice": "℗ 2015 Victor Entertainment",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/shin-takara-jima-ep/1039793113",
+        "observedAt": "2026-12-27T09:58:27.965Z",
+        "htmlSha256": "14f9c8b1edaef705e3166b83d16b70cf67124bdc0a0406bc0254294b389f2575",
+        "canonical": "https://music.apple.com/cn/album/shin-takara-jima-ep/1039793113",
+        "heading": "Shin Takara Jima - EP",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/05/c2/69/05c269d6-377b-7a00-965a-215a8e51b831/VEATP-32901.jpg/1200x630wp-60.jpg",
+        "title": "‎《Shin Takara Jima - EP》- 鱼韵的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "shin-takarajima-sakanaction",
+        "albumId": 1039793113,
+        "publication": "https://music.apple.com/cn/album/shin-takara-jima-ep/1039793113",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/05/c2/69/05c269d6-377b-7a00-965a-215a8e51b831/VEATP-32901.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/05/c2/69/05c269d6-377b-7a00-965a-215a8e51b831/VEATP-32901.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "14f9c8b1edaef705e3166b83d16b70cf67124bdc0a0406bc0254294b389f2575",
+        "pageObservedAt": "2026-12-27T09:59:15.516Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/05/c2/69/05c269d6-377b-7a00-965a-215a8e51b831/VEATP-32901.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:16.402Z",
+        "sha256": "a69d85e7336b0a2cb3de3a236119dd2a09501d46b254118529265d762155b890",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 46154
+      }
+    },
+    {
+      "songId": "ten-ten-tengoku-jigokukoku",
+      "originalSource": "https://www.youtube.com/watch?v=eTplxWaAD8o",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD+Aiobahn",
+        "observedAt": "2026-12-27T09:55:01.217Z",
+        "httpStatus": 200,
+        "sha256": "15c5c05db465edfe2196b6b84be8e7e159258583eb2b8f46d32546b0a6f8a00a"
+      },
+      "release": {
+        "id": 1791907934,
+        "title": "天天天国地獄国 - Single",
+        "artist": "Aiobahn +81, ななひら & P丸様。",
+        "url": "https://music.apple.com/cn/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "releasedAt": "2025-02-05T08:00:00Z",
+        "copyright": "℗ 2025 AVEX MUSIC CREATIVE INC."
+      },
+      "track": {
+        "id": 1791907935,
+        "releaseId": 1791907934,
+        "position": 1,
+        "title": "天天天国地獄国",
+        "artist": "Aiobahn +81, ななひら & P丸様。",
+        "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD/1791907934?i=1791907935"
+      },
+      "notice": "℗ 2025 AVEX MUSIC CREATIVE INC.",
+      "catalogRelease": {
+        "id": 1791907934,
+        "title": "天天天国地獄国 - Single",
+        "artist": "Aiobahn +81, ななひら & P丸様。",
+        "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "releasedAt": "2025-02-05T08:00:00Z",
+        "copyright": "℗ 2025 AVEX MUSIC CREATIVE INC."
+      },
+      "checkedPage": {
+        "songId": "ten-ten-tengoku-jigokukoku",
+        "url": "https://music.apple.com/cn/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "releaseId": 1791907934,
+        "trackId": 1791907935,
+        "trackTitle": "天天天国地獄国",
+        "notice": "℗ 2025 AVEX MUSIC CREATIVE INC.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "observedAt": "2026-12-27T09:58:28.687Z",
+        "htmlSha256": "840ae096e0f06cfb132d5b18b952f7c88ae0a3f1546999c6eae2c98a00cec5d3",
+        "canonical": "https://music.apple.com/cn/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "heading": "天天天国地獄国 - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/eb/81/2aeb815c-afac-28e5-3325-acb9f0dd075e/ANTCD-A0000015807.jpg/1200x630wp-60.jpg",
+        "title": "‎《天天天国地獄国 - Single》- Aiobahn +81, ななひら & Pmarusama的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "ten-ten-tengoku-jigokukoku",
+        "albumId": 1791907934,
+        "publication": "https://music.apple.com/cn/album/%E5%A4%A9%E5%A4%A9%E5%A4%A9%E5%9B%BD%E5%9C%B0%E7%8D%84%E5%9B%BD-single/1791907934",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/eb/81/2aeb815c-afac-28e5-3325-acb9f0dd075e/ANTCD-A0000015807.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/eb/81/2aeb815c-afac-28e5-3325-acb9f0dd075e/ANTCD-A0000015807.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "840ae096e0f06cfb132d5b18b952f7c88ae0a3f1546999c6eae2c98a00cec5d3",
+        "pageObservedAt": "2026-12-27T09:59:16.552Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/eb/81/2aeb815c-afac-28e5-3325-acb9f0dd075e/ANTCD-A0000015807.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:16.983Z",
+        "sha256": "7609559ee4fd3a01a5dd230ae96aef8cac3ef151ae0c034039609097c96f78d7",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 43912
+      }
+    },
+    {
+      "songId": "two-faced-lovers",
+      "originalSource": "https://piapro.jp/t/NXYR",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E8%A3%8F%E8%A1%A8%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA+wowaka",
+        "observedAt": "2026-12-27T09:55:00.890Z",
+        "httpStatus": 200,
+        "sha256": "25ecb11c93b186588571db09907901c7685d4a466da616affa7bb8e56f5e72f2"
+      },
+      "release": {
+        "id": 456036941,
+        "title": "アンハッピーリフレイン",
+        "artist": "wowaka",
+        "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3/456036941",
+        "releasedAt": "2011-05-18T07:00:00Z",
+        "copyright": "℗ Dwango Music entertainment,Inc."
+      },
+      "track": {
+        "id": 456036982,
+        "releaseId": 456036941,
+        "position": 9,
+        "title": "裏表ラバーズ",
+        "artist": "wowaka",
+        "url": "https://music.apple.com/jp/album/%E8%A3%8F%E8%A1%A8%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA/456036941?i=456036982"
+      },
+      "notice": "℗ Dwango Music entertainment,Inc.",
+      "webAvailability": {
+        "local": {
+          "songId": "two-faced-lovers",
+          "url": "https://music.apple.com/cn/album/%E3%82%A2%E3%83%B3%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3/456036941",
+          "releaseId": 456036941,
+          "trackId": 456036982,
+          "trackTitle": "裏表ラバーズ",
+          "notice": "℗ Dwango Music entertainment,Inc.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E3%82%A2%E3%83%B3%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3/456036941",
+          "observedAt": "2026-12-27T09:58:28.856Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "two-faced-lovers",
+          "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3/456036941",
+          "releaseId": 456036941,
+          "trackId": 456036982,
+          "trackURL": "https://music.apple.com/jp/album/%E8%A3%8F%E8%A1%A8%E3%83%A9%E3%83%90%E3%83%BC%E3%82%BA/456036941?i=456036982",
+          "trackTitle": "裏表ラバーズ",
+          "notice": "℗ Dwango Music entertainment,Inc.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:28.650Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "iro-wa-nioedo",
+      "originalSource": "https://www.yuuhei-satellite.jp/wp/364",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E8%89%B2%E3%81%AF%E5%8C%82%E3%81%B8%E3%81%A9+%E6%95%A3%E3%82%8A%E3%81%AC%E3%82%8B%E3%82%92+%E5%B9%BD%E9%96%89%E3%82%B5%E3%83%86%E3%83%A9%E3%82%A4%E3%83%88",
+        "observedAt": "2026-12-27T09:55:02.291Z",
+        "httpStatus": 200,
+        "sha256": "afe0ef8b03650db154a5b7f7402ed23e368afce60801e97fca3e47c331fcb90d"
+      },
+      "release": {
+        "id": 1456070748,
+        "title": "Iiro ha Niohedo Chirinuruwo (Gensoumangekyou syunsetsu ihen no syou OP \"Io ha niohedo Chirinuru wo\" and No.1 ED \"Opposite World\" Syuuroku)",
+        "artist": "幽閉サテライト",
+        "url": "https://music.apple.com/jp/album/iiro-ha-niohedo-chirinuruwo-gensoumangekyou-syunsetsu/1456070748",
+        "releasedAt": "2015-11-01T07:00:00Z",
+        "copyright": "℗ 2015 幽閉サテライト"
+      },
+      "track": {
+        "id": 1456070749,
+        "releaseId": 1456070748,
+        "position": 1,
+        "title": "色は匂へど散りぬるを(with senya) <幻想万華鏡 春雪異変の章 OP主題歌>",
+        "artist": "幽閉サテライト",
+        "url": "https://music.apple.com/jp/album/%E8%89%B2%E3%81%AF%E5%8C%82%E3%81%B8%E3%81%A9%E6%95%A3%E3%82%8A%E3%81%AC%E3%82%8B%E3%82%92-with-senya-%E5%B9%BB%E6%83%B3%E4%B8%87%E8%8F%AF%E9%8F%A1-%E6%98%A5%E9%9B%AA%E7%95%B0%E5%A4%89%E3%81%AE%E7%AB%A0-op%E4%B8%BB%E9%A1%8C%E6%AD%8C/1456070748?i=1456070749"
+      },
+      "notice": "℗ 2015 幽閉サテライト",
+      "webAvailability": {
+        "local": {
+          "songId": "iro-wa-nioedo",
+          "url": "https://music.apple.com/cn/album/iiro-ha-niohedo-chirinuruwo-gensoumangekyou-syunsetsu/1456070748",
+          "releaseId": 1456070748,
+          "trackId": 1456070749,
+          "trackTitle": "色は匂へど散りぬるを(with senya) <幻想万華鏡 春雪異変の章 OP主題歌>",
+          "notice": "℗ 2015 幽閉サテライト",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/iiro-ha-niohedo-chirinuruwo-gensoumangekyou-syunsetsu/1456070748",
+          "observedAt": "2026-12-27T09:58:28.793Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "iro-wa-nioedo",
+          "url": "https://music.apple.com/jp/album/iiro-ha-niohedo-chirinuruwo-gensoumangekyou-syunsetsu/1456070748",
+          "releaseId": 1456070748,
+          "trackId": 1456070749,
+          "trackURL": "https://music.apple.com/jp/album/%E8%89%B2%E3%81%AF%E5%8C%82%E3%81%B8%E3%81%A9%E6%95%A3%E3%82%8A%E3%81%AC%E3%82%8B%E3%82%92-with-senya-%E5%B9%BB%E6%83%B3%E4%B8%87%E8%8F%AF%E9%8F%A1-%E6%98%A5%E9%9B%AA%E7%95%B0%E5%A4%89%E3%81%AE%E7%AB%A0-op%E4%B8%BB%E9%A1%8C%E6%AD%8C/1456070748?i=1456070749",
+          "trackTitle": "色は匂へど散りぬるを(with senya) <幻想万華鏡 春雪異変の章 OP主題歌>",
+          "notice": "℗ 2015 幽閉サテライト",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:28.840Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "kawaiku-naritai",
+      "originalSource": "https://honeyworks.jp/special/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84+HoneyWorks",
+        "observedAt": "2026-12-27T09:55:02.261Z",
+        "httpStatus": 200,
+        "sha256": "5d006d42b5dca01310603f8c463d8923a2829091a03a2889b7a1384e7f719583"
+      },
+      "release": {
+        "id": 1537335064,
+        "title": "何度だって、好き。〜告白実行委員会〜",
+        "artist": "HoneyWorks",
+        "url": "https://music.apple.com/cn/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "releasedAt": "2017-02-22T08:00:00Z",
+        "copyright": "℗ 2017 MusicRay'n Inc."
+      },
+      "track": {
+        "id": 1537335247,
+        "releaseId": 1537335064,
+        "position": 3,
+        "title": "可愛くなりたい (feat. Sena Narumi(CV:Amamiya Sora))",
+        "artist": "HoneyWorks",
+        "url": "https://music.apple.com/jp/album/%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84-feat-sena-narumi-cv-amamiya-sora/1537335064?i=1537335247"
+      },
+      "notice": "℗ 2017 MusicRay'n Inc.",
+      "catalogRelease": {
+        "id": 1537335064,
+        "title": "何度だって、好き。〜告白実行委員会〜",
+        "artist": "HoneyWorks",
+        "url": "https://music.apple.com/jp/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "releasedAt": "2017-02-22T08:00:00Z",
+        "copyright": "℗ 2017 MusicRay'n Inc."
+      },
+      "checkedPage": {
+        "songId": "kawaiku-naritai",
+        "url": "https://music.apple.com/cn/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "releaseId": 1537335064,
+        "trackId": 1537335247,
+        "trackTitle": "可愛くなりたい (feat. Sena Narumi(CV:Amamiya Sora))",
+        "notice": "℗ 2017 MusicRay'n Inc.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "observedAt": "2026-12-27T09:58:30.425Z",
+        "htmlSha256": "46b2c765e5d6b6828dd969f008b2881173d89d8e49c70e1ea8556fab0aa2da7d",
+        "canonical": "https://music.apple.com/cn/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "heading": "何度だって、好き。〜告白実行委員会〜",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/e3/eb/d6e3ebd8-bb6e-bc19-7da1-e8499725c7cd/jacket_SMXX00240B00Z_550.jpg/1200x630wp-60.jpg",
+        "title": "‎《何度だって、好き。〜告白実行委員会〜》- HoneyWorks的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "kawaiku-naritai",
+        "albumId": 1537335064,
+        "publication": "https://music.apple.com/cn/album/%E4%BD%95%E5%BA%A6%E3%81%A0%E3%81%A3%E3%81%A6-%E5%A5%BD%E3%81%8D-%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A/1537335064",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/e3/eb/d6e3ebd8-bb6e-bc19-7da1-e8499725c7cd/jacket_SMXX00240B00Z_550.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/e3/eb/d6e3ebd8-bb6e-bc19-7da1-e8499725c7cd/jacket_SMXX00240B00Z_550.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "46b2c765e5d6b6828dd969f008b2881173d89d8e49c70e1ea8556fab0aa2da7d",
+        "pageObservedAt": "2026-12-27T09:59:16.577Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/e3/eb/d6e3ebd8-bb6e-bc19-7da1-e8499725c7cd/jacket_SMXX00240B00Z_550.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:16.950Z",
+        "sha256": "9108cb46aeb70b9a68367d76af364d4f94e8ec7fe709f82076c108dcdd677217",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 60540
+      }
+    },
+    {
+      "songId": "daughter-of-evil",
+      "originalSource": "https://www.nicovideo.jp/watch/sm2916956",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1039793113%2C1791907934%2C456036941%2C1456070748%2C1537335064%2C319643409&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E6%82%AA%E3%83%8E%E5%A8%98+mothy",
+        "observedAt": "2026-12-27T09:55:01.887Z",
+        "httpStatus": 200,
+        "sha256": "c2111a5224091f639a4c26e09491efd3ba8ad340f5f57180960a90238391be39"
+      },
+      "release": {
+        "id": 319643409,
+        "title": "Evils Theater",
+        "artist": "mothy",
+        "url": "https://music.apple.com/jp/album/evils-theater/319643409",
+        "releasedAt": "2009-05-17T07:00:00Z",
+        "copyright": "℗ 2009 mothy / CFM inc."
+      },
+      "track": {
+        "id": 319643424,
+        "releaseId": 319643409,
+        "position": 1,
+        "title": "悪ノ娘 (feat. 鏡音リン)",
+        "artist": "mothy",
+        "url": "https://music.apple.com/jp/album/%E6%82%AA%E3%83%8E%E5%A8%98-feat-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/319643409?i=319643424"
+      },
+      "notice": "℗ 2009 mothy / CFM inc.",
+      "webAvailability": {
+        "local": {
+          "songId": "daughter-of-evil",
+          "url": "https://music.apple.com/cn/album/evils-theater/319643409",
+          "releaseId": 319643409,
+          "trackId": 319643424,
+          "trackTitle": "悪ノ娘 (feat. 鏡音リン)",
+          "notice": "℗ 2009 mothy / CFM inc.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/evils-theater/319643409",
+          "observedAt": "2026-12-27T09:58:29.441Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "daughter-of-evil",
+          "url": "https://music.apple.com/jp/album/evils-theater/319643409",
+          "releaseId": 319643409,
+          "trackId": 319643424,
+          "trackURL": "https://music.apple.com/jp/album/%E6%82%AA%E3%83%8E%E5%A8%98-feat-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/319643409?i=319643424",
+          "trackTitle": "悪ノ娘 (feat. 鏡音リン)",
+          "notice": "℗ 2009 mothy / CFM inc.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:31.390Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "evil-food-eater-conchita",
+      "originalSource": "https://www.nicovideo.jp/watch/sm6328922",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E6%82%AA%E9%A3%9F%E5%A8%98%E3%82%B3%E3%83%B3%E3%83%81%E3%83%BC%E3%82%BF+mothy",
+        "observedAt": "2026-12-27T09:55:03.291Z",
+        "httpStatus": 200,
+        "sha256": "5ebf0876023af04c2ceda3eb23bfe64f20b1b8f04dd10136b1918071c5d11cbb"
+      },
+      "release": {
+        "id": 319643409,
+        "title": "Evils Theater",
+        "artist": "mothy",
+        "url": "https://music.apple.com/jp/album/evils-theater/319643409",
+        "releasedAt": "2009-05-17T07:00:00Z",
+        "copyright": "℗ 2009 mothy / CFM inc."
+      },
+      "track": {
+        "id": 319643437,
+        "releaseId": 319643409,
+        "position": 7,
+        "title": "悪食娘コンチータ (feat. MEIKO)",
+        "artist": "mothy",
+        "url": "https://music.apple.com/jp/album/%E6%82%AA%E9%A3%9F%E5%A8%98%E3%82%B3%E3%83%B3%E3%83%81%E3%83%BC%E3%82%BF-feat-meiko/319643409?i=319643437"
+      },
+      "notice": "℗ 2009 mothy / CFM inc.",
+      "webAvailability": {
+        "local": {
+          "songId": "evil-food-eater-conchita",
+          "url": "https://music.apple.com/cn/album/evils-theater/319643409",
+          "releaseId": 319643409,
+          "trackId": 319643437,
+          "trackTitle": "悪食娘コンチータ (feat. MEIKO)",
+          "notice": "℗ 2009 mothy / CFM inc.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/evils-theater/319643409",
+          "observedAt": "2026-12-27T09:58:29.612Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "evil-food-eater-conchita",
+          "url": "https://music.apple.com/jp/album/evils-theater/319643409",
+          "releaseId": 319643409,
+          "trackId": 319643437,
+          "trackURL": "https://music.apple.com/jp/album/%E6%82%AA%E9%A3%9F%E5%A8%98%E3%82%B3%E3%83%B3%E3%83%81%E3%83%BC%E3%82%BF-feat-meiko/319643409?i=319643437",
+          "trackTitle": "悪食娘コンチータ (feat. MEIKO)",
+          "notice": "℗ 2009 mothy / CFM inc.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:30.862Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "akeboshi",
+      "originalSource": "https://s.awa.fm/album/b209ed939cbb0d335652",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E6%98%8E%E3%81%91%E6%98%9F+%E3%83%AC%E3%83%A2%E3%83%8D%E3%83%BC%E3%83%89%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC",
+        "observedAt": "2026-12-27T09:55:03.371Z",
+        "httpStatus": 200,
+        "sha256": "41ea5415d2b9e46ed9c8c20021caf34edee6ab7676cf515312a667540df83938"
+      },
+      "release": {
+        "id": 1840359461,
+        "title": "Lemonade Jam",
+        "artist": "レモネードファクトリー",
+        "url": "https://music.apple.com/cn/album/lemonade-jam/1840359461",
+        "releasedAt": "2025-09-26T07:00:00Z",
+        "copyright": "℗ 2025 YUZUSOFT/JUNOS INC."
+      },
+      "track": {
+        "id": 1840359462,
+        "releaseId": 1840359461,
+        "position": 1,
+        "title": "明け星",
+        "artist": "レモネードファクトリー",
+        "url": "https://music.apple.com/jp/album/%E6%98%8E%E3%81%91%E6%98%9F/1840359461?i=1840359462"
+      },
+      "notice": "℗ 2025 YUZUSOFT/JUNOS INC.",
+      "catalogRelease": {
+        "id": 1840359461,
+        "title": "Lemonade Jam",
+        "artist": "レモネードファクトリー",
+        "url": "https://music.apple.com/jp/album/lemonade-jam/1840359461",
+        "releasedAt": "2025-09-26T07:00:00Z",
+        "copyright": "℗ 2025 YUZUSOFT/JUNOS INC."
+      },
+      "checkedPage": {
+        "songId": "akeboshi",
+        "url": "https://music.apple.com/cn/album/lemonade-jam/1840359461",
+        "releaseId": 1840359461,
+        "trackId": 1840359462,
+        "trackTitle": "明け星",
+        "notice": "℗ 2025 YUZUSOFT/JUNOS INC.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/lemonade-jam/1840359461",
+        "observedAt": "2026-12-27T09:58:31.492Z",
+        "htmlSha256": "5806fd5b4c8daa610fe65c7252feca6ec4369885254a3ce5ad66bfb7febb1e98",
+        "canonical": "https://music.apple.com/cn/album/lemonade-jam/1840359461",
+        "heading": "Lemonade Jam",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/89/28778946-11d1-1bee-9646-c2f059e273b8/PA00201738_0_247418_jacket.jpg/1200x630wp-60.jpg",
+        "title": "‎《Lemonade Jam》- レモネードファクトリー的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "akeboshi",
+        "albumId": 1840359461,
+        "publication": "https://music.apple.com/cn/album/lemonade-jam/1840359461",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/89/28778946-11d1-1bee-9646-c2f059e273b8/PA00201738_0_247418_jacket.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/89/28778946-11d1-1bee-9646-c2f059e273b8/PA00201738_0_247418_jacket.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "5806fd5b4c8daa610fe65c7252feca6ec4369885254a3ce5ad66bfb7febb1e98",
+        "pageObservedAt": "2026-12-27T09:59:16.483Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/77/89/28778946-11d1-1bee-9646-c2f059e273b8/PA00201738_0_247418_jacket.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:16.905Z",
+        "sha256": "a7cb957a2f881c4484345fb87dab9dfc0c44d1d141a2dde432a76319b5c14cd5",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 48078
+      }
+    },
+    {
+      "songId": "literature-reina-ueda",
+      "originalSource": "https://www.youtube.com/watch?v=ufLKDNlLrAQ",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2+%E4%B8%8A%E7%94%B0%E9%BA%97%E5%A5%88",
+        "observedAt": "2026-12-27T09:55:04.448Z",
+        "httpStatus": 200,
+        "sha256": "941d5200930891e658f07daa338c48487e5f238d44dbcf3d67712c1d4e549eeb"
+      },
+      "release": {
+        "id": 1534697666,
+        "title": "リテラチュア - Single",
+        "artist": "上田麗奈",
+        "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2-single/1534697666",
+        "releasedAt": "2020-10-21T07:00:00Z",
+        "copyright": "℗ Lantis"
+      },
+      "track": {
+        "id": 1534697667,
+        "releaseId": 1534697666,
+        "position": 1,
+        "title": "リテラチュア",
+        "artist": "上田麗奈",
+        "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2/1534697666?i=1534697667"
+      },
+      "notice": "℗ Lantis",
+      "webAvailability": {
+        "local": {
+          "songId": "literature-reina-ueda",
+          "url": "https://music.apple.com/cn/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2-single/1534697666",
+          "releaseId": 1534697666,
+          "trackId": 1534697667,
+          "trackTitle": "リテラチュア",
+          "notice": "℗ Lantis",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2-single/1534697666",
+          "observedAt": "2026-12-27T09:58:31.147Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "literature-reina-ueda",
+          "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2-single/1534697666",
+          "releaseId": 1534697666,
+          "trackId": 1534697667,
+          "trackURL": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%86%E3%83%A9%E3%83%81%E3%83%A5%E3%82%A2/1534697666?i=1534697667",
+          "trackTitle": "リテラチュア",
+          "notice": "℗ Lantis",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:32.834Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "renai-circulation",
+      "originalSource": "https://www.aniplex.co.jp/lineup/bakemonogatari/products/detail/?id=1145",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E6%81%8B%E6%84%9B%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3+%E8%8A%B1%E6%BE%A4%E9%A6%99%E8%8F%9C",
+        "observedAt": "2026-12-27T09:55:06.392Z",
+        "httpStatus": 200,
+        "sha256": "163eb5bb361b5795b74fd260ef82cafd3c8129bc9b92ef2be2285db4f8006925"
+      },
+      "release": {
+        "id": 1535798702,
+        "title": "化物語 劇伴音楽集",
+        "artist": "物語シリーズ",
+        "url": "https://music.apple.com/jp/album/%E5%8C%96%E7%89%A9%E8%AA%9E-%E5%8A%87%E4%BC%B4%E9%9F%B3%E6%A5%BD%E9%9B%86/1535798702",
+        "releasedAt": "2018-11-02T07:00:00Z",
+        "copyright": "℗ 2018 Aniplex Inc."
+      },
+      "track": {
+        "id": 1535798828,
+        "releaseId": 1535798702,
+        "position": 5,
+        "title": "恋愛サーキュレーション",
+        "artist": "物語シリーズ",
+        "url": "https://music.apple.com/jp/album/%E6%81%8B%E6%84%9B%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/1535798702?i=1535798828"
+      },
+      "notice": "℗ 2018 Aniplex Inc.",
+      "webAvailability": {
+        "local": {
+          "songId": "renai-circulation",
+          "url": "https://music.apple.com/cn/album/%E5%8C%96%E7%89%A9%E8%AA%9E-%E5%8A%87%E4%BC%B4%E9%9F%B3%E6%A5%BD%E9%9B%86/1535798702",
+          "releaseId": 1535798702,
+          "trackId": 1535798828,
+          "trackTitle": "恋愛サーキュレーション",
+          "notice": "℗ 2018 Aniplex Inc.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E5%8C%96%E7%89%A9%E8%AA%9E-%E5%8A%87%E4%BC%B4%E9%9F%B3%E6%A5%BD%E9%9B%86/1535798702",
+          "observedAt": "2026-12-27T09:58:31.111Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "renai-circulation",
+          "url": "https://music.apple.com/jp/album/%E5%8C%96%E7%89%A9%E8%AA%9E-%E5%8A%87%E4%BC%B4%E9%9F%B3%E6%A5%BD%E9%9B%86/1535798702",
+          "releaseId": 1535798702,
+          "trackId": 1535798828,
+          "trackURL": "https://music.apple.com/jp/album/%E6%81%8B%E6%84%9B%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/1535798702?i=1535798828",
+          "trackTitle": "恋愛サーキュレーション",
+          "notice": "℗ 2018 Aniplex Inc.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:33.314Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "plastic-love",
+      "originalSource": "https://www.youtube.com/watch?v=T_lC2O1oIew",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%83%97%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%A9%E3%83%96+VARIETY+%E7%AB%B9%E5%86%85%E3%81%BE%E3%82%8A%E3%82%84",
+        "observedAt": "2026-12-27T09:55:07.488Z",
+        "httpStatus": 200,
+        "sha256": "31350fa17f25b96ed261d1487d3972d5e1d16d8a3ec5b6474c077c6ea95cb504"
+      },
+      "release": {
+        "id": 1591437245,
+        "title": "VARIETY - 30th Anniversary Edition",
+        "artist": "竹内まりや",
+        "url": "https://music.apple.com/cn/album/variety-30th-anniversary-edition/1591437245",
+        "releasedAt": "2014-11-19T08:00:00Z",
+        "copyright": "℗ 1984(Tr.1-11), 2014(Tr.12-18) TENDERBERRY & HARVEST INC. UNDER EXCLUSIVE LICENSE TO WARNER MUSIC JAPAN INC."
+      },
+      "track": {
+        "id": 1591437487,
+        "releaseId": 1591437245,
+        "position": 2,
+        "title": "プラスティック・ラブ",
+        "artist": "竹内まりや",
+        "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF-%E3%83%A9%E3%83%96/1591437245?i=1591437487"
+      },
+      "notice": "℗ 1984(Tr.1-11), 2014(Tr.12-18) TENDERBERRY & HARVEST INC. UNDER EXCLUSIVE LICENSE TO WARNER MUSIC JAPAN INC.",
+      "catalogRelease": {
+        "id": 1591437245,
+        "title": "VARIETY - 30th Anniversary Edition",
+        "artist": "竹内まりや",
+        "url": "https://music.apple.com/jp/album/variety-30th-anniversary-edition/1591437245",
+        "releasedAt": "2014-11-19T08:00:00Z",
+        "copyright": "℗ 1984(Tr.1-11), 2014(Tr.12-18) TENDERBERRY & HARVEST INC. UNDER EXCLUSIVE LICENSE TO WARNER MUSIC JAPAN INC."
+      },
+      "checkedPage": {
+        "songId": "plastic-love",
+        "url": "https://music.apple.com/cn/album/variety-30th-anniversary-edition/1591437245",
+        "releaseId": 1591437245,
+        "trackId": 1591437487,
+        "trackTitle": "プラスティック・ラブ",
+        "notice": "℗ 1984(Tr.1-11), 2014(Tr.12-18) TENDERBERRY & HARVEST INC. UNDER EXCLUSIVE LICENSE TO WARNER MUSIC JAPAN INC.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/variety-30th-anniversary-edition/1591437245",
+        "observedAt": "2026-12-27T09:58:32.567Z",
+        "htmlSha256": "0373b9435fa869ebaf329c0631d686faa4c39de05f9f5997d4d116e4fe875040",
+        "canonical": "https://music.apple.com/cn/album/variety-30th-anniversary-edition/1591437245",
+        "heading": "VARIETY - 30th Anniversary Edition",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/1200x630wp-60.jpg",
+        "title": "‎《VARIETY - 30th Anniversary Edition》- 竹内玛莉亚的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "plastic-love",
+        "albumId": 1591437245,
+        "publication": "https://music.apple.com/cn/album/variety-30th-anniversary-edition/1591437245",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "0373b9435fa869ebaf329c0631d686faa4c39de05f9f5997d4d116e4fe875040",
+        "pageObservedAt": "2026-12-27T09:59:16.483Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/8c/a6/c98ca691-2006-6116-81f6-52ec22f5e25c/825646183807.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:16.770Z",
+        "sha256": "00adf20bd98ead8df5406cb91ee7426c5da6c6fa41a1627dbe0b955a8dba8a77",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 14788
+      }
+    },
+    {
+      "songId": "stay-with-me",
+      "originalSource": "https://www.youtube.com/watch?v=nuU2YHtxMik",
+      "metadataSource": "https://itunes.apple.com/lookup?id=319643409%2C1840359461%2C1534697666%2C1535798702%2C1591437245%2C1858846505&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E3%83%89%E3%82%A2+%E6%9D%BE%E5%8E%9F%E3%81%BF%E3%81%8D",
+        "observedAt": "2026-12-27T09:55:07.511Z",
+        "httpStatus": 200,
+        "sha256": "0144eb2e688f69f658b322b5de29df5b47f60d07da493d670dedc12bbf08b4e6"
+      },
+      "release": {
+        "id": 1858846505,
+        "title": "Pocket Park (2008 Remastered)",
+        "artist": "松原みき",
+        "url": "https://music.apple.com/cn/album/pocket-park-2008-remastered/1858846505",
+        "releasedAt": "2009-01-21T08:00:00Z",
+        "copyright": "℗ 2009 PONY CANYON INC."
+      },
+      "track": {
+        "id": 1858846510,
+        "releaseId": 1858846505,
+        "position": 1,
+        "title": "真夜中のドア〜stay with me (2008 Remastered)",
+        "artist": "松原みき",
+        "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E3%83%89%E3%82%A2-stay-with-me-2008-remastered/1858846505?i=1858846510"
+      },
+      "notice": "℗ 2009 PONY CANYON INC.",
+      "catalogRelease": {
+        "id": 1858846505,
+        "title": "Pocket Park (2008 Remastered)",
+        "artist": "松原みき",
+        "url": "https://music.apple.com/jp/album/pocket-park-2008-remastered/1858846505",
+        "releasedAt": "2009-01-21T08:00:00Z",
+        "copyright": "℗ 2009 PONY CANYON INC."
+      },
+      "checkedPage": {
+        "songId": "stay-with-me",
+        "url": "https://music.apple.com/cn/album/pocket-park-2008-remastered/1858846505",
+        "releaseId": 1858846505,
+        "trackId": 1858846510,
+        "trackTitle": "真夜中のドア〜stay with me (2008 Remastered)",
+        "notice": "℗ 2009 PONY CANYON INC.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/pocket-park-2008-remastered/1858846505",
+        "observedAt": "2026-12-27T09:58:32.736Z",
+        "htmlSha256": "5b11405e578ad5cc3a113b12c37c6dbf5a4f1c5e115f35a1b67ba8aeac4a6ea5",
+        "canonical": "https://music.apple.com/cn/album/pocket-park-2008-remastered/1858846505",
+        "heading": "Pocket Park (2008 Remastered)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/eb/b1/06ebb16a-7e31-5818-4be9-684cb57622dc/PA00204086_0_234544_jacket.jpg/1200x630wp-60.jpg",
+        "title": "‎《Pocket Park (2008 Remastered)》- Miki Matsubara的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "stay-with-me",
+        "albumId": 1858846505,
+        "publication": "https://music.apple.com/cn/album/pocket-park-2008-remastered/1858846505",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/eb/b1/06ebb16a-7e31-5818-4be9-684cb57622dc/PA00204086_0_234544_jacket.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/eb/b1/06ebb16a-7e31-5818-4be9-684cb57622dc/PA00204086_0_234544_jacket.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "5b11405e578ad5cc3a113b12c37c6dbf5a4f1c5e115f35a1b67ba8aeac4a6ea5",
+        "pageObservedAt": "2026-12-27T09:59:17.055Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/eb/b1/06ebb16a-7e31-5818-4be9-684cb57622dc/PA00204086_0_234544_jacket.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:17.393Z",
+        "sha256": "60f12f5a24bcb77b4f10bcbdaa5ff434c3d72dc5f25dee4a4760ed3c75fd162b",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 7048
+      }
+    },
+    {
+      "songId": "wasurete-yaranai-kessoku-band",
+      "originalSource": "https://www.aniplex.co.jp/lineup/bocchi_rere/news/detail/?id=62218",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%BF%98%E3%82%8C%E3%81%A6%E3%82%84%E3%82%89%E3%81%AA%E3%81%84+%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89",
+        "observedAt": "2026-12-27T09:55:07.352Z",
+        "httpStatus": 200,
+        "sha256": "0f633a8524117215dc7faf9243e6701ebaceb8d3b90c8ab5e5886e76565bd232"
+      },
+      "release": {
+        "id": 1657318546,
+        "title": "結束バンド",
+        "artist": "結束バンド",
+        "url": "https://music.apple.com/cn/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "releasedAt": "2022-12-25T08:00:00Z",
+        "copyright": "℗ 2022 Aniplex Inc."
+      },
+      "track": {
+        "id": 1657318882,
+        "releaseId": 1657318546,
+        "position": 11,
+        "title": "忘れてやらない",
+        "artist": "結束バンド",
+        "url": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%A6%E3%82%84%E3%82%89%E3%81%AA%E3%81%84/1657318546?i=1657318882"
+      },
+      "notice": "℗ 2022 Aniplex Inc.",
+      "catalogRelease": {
+        "id": 1657318546,
+        "title": "結束バンド",
+        "artist": "結束バンド",
+        "url": "https://music.apple.com/jp/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "releasedAt": "2022-12-25T08:00:00Z",
+        "copyright": "℗ 2022 Aniplex Inc."
+      },
+      "checkedPage": {
+        "songId": "wasurete-yaranai-kessoku-band",
+        "url": "https://music.apple.com/cn/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "releaseId": 1657318546,
+        "trackId": 1657318882,
+        "trackTitle": "忘れてやらない",
+        "notice": "℗ 2022 Aniplex Inc.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "observedAt": "2026-12-27T09:58:32.440Z",
+        "htmlSha256": "43f9234254ff42ce902356e2e0666deddc3842cc7b63e5dbc338ccb88aca0d4b",
+        "canonical": "https://music.apple.com/cn/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "heading": "結束バンド",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/3b/00/513b003d-5583-4533-168b-f213c245b53f/4534530141828.jpg/1200x630wp-60.jpg",
+        "title": "‎《結束バンド》- kessoku band的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "wasurete-yaranai-kessoku-band",
+        "albumId": 1657318546,
+        "publication": "https://music.apple.com/cn/album/%E7%B5%90%E6%9D%9F%E3%83%90%E3%83%B3%E3%83%89/1657318546",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/3b/00/513b003d-5583-4533-168b-f213c245b53f/4534530141828.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/3b/00/513b003d-5583-4533-168b-f213c245b53f/4534530141828.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "43f9234254ff42ce902356e2e0666deddc3842cc7b63e5dbc338ccb88aca0d4b",
+        "pageObservedAt": "2026-12-27T09:59:17.113Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/3b/00/513b003d-5583-4533-168b-f213c245b53f/4534530141828.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:17.477Z",
+        "sha256": "69707b85bc7ce6705ac67dc08bcd285ae19eb0510043f4e88ee76315d884daa7",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 42186
+      }
+    },
+    {
+      "songId": "matasaburou-yorushika",
+      "originalSource": "https://yorushika.com/discography/detail/20/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%8F%88%E4%B8%89%E9%83%8E+%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB",
+        "observedAt": "2026-12-27T09:55:08.535Z",
+        "httpStatus": 200,
+        "sha256": "3bfd15b1a3d35e07dfb7075d037c1cc2129a20d201acc017c7be623ab4435930"
+      },
+      "release": {
+        "id": 1568980595,
+        "title": "Matasaburo - Single",
+        "artist": "ヨルシカ",
+        "url": "https://music.apple.com/cn/album/matasaburo-single/1568980595",
+        "releasedAt": "2021-06-07T07:00:00Z",
+        "copyright": "A UNIVERSAL J release; ℗ 2021 UNIVERSAL MUSIC LLC"
+      },
+      "track": {
+        "id": 1568980896,
+        "releaseId": 1568980595,
+        "position": 1,
+        "title": "又三郎",
+        "artist": "ヨルシカ",
+        "url": "https://music.apple.com/jp/album/%E5%8F%88%E4%B8%89%E9%83%8E/1568980595?i=1568980896"
+      },
+      "notice": "℗ 2021 UNIVERSAL MUSIC LLC",
+      "catalogRelease": {
+        "id": 1568980595,
+        "title": "Matasaburo - Single",
+        "artist": "ヨルシカ",
+        "url": "https://music.apple.com/jp/album/matasaburo-single/1568980595",
+        "releasedAt": "2021-06-07T07:00:00Z",
+        "copyright": "A UNIVERSAL J release; ℗ 2021 UNIVERSAL MUSIC LLC"
+      },
+      "checkedPage": {
+        "songId": "matasaburou-yorushika",
+        "url": "https://music.apple.com/cn/album/matasaburo-single/1568980595",
+        "releaseId": 1568980595,
+        "trackId": 1568980896,
+        "trackTitle": "又三郎",
+        "notice": "℗ 2021 UNIVERSAL MUSIC LLC",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/matasaburo-single/1568980595",
+        "observedAt": "2026-12-27T09:58:34.673Z",
+        "htmlSha256": "f25747a713609aab3f38c3a97a14e14ff787693bac4d710d388887de431436ef",
+        "canonical": "https://music.apple.com/cn/album/matasaburo-single/1568980595",
+        "heading": "Matasaburo - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/9e/88/149e8844-dc4f-af90-062a-2a6903b00e2f/21UMGIM41371.rgb.jpg/1200x630wp-60.jpg",
+        "title": "‎《Matasaburo - Single》- Yorushika的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "matasaburou-yorushika",
+        "albumId": 1568980595,
+        "publication": "https://music.apple.com/cn/album/matasaburo-single/1568980595",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/9e/88/149e8844-dc4f-af90-062a-2a6903b00e2f/21UMGIM41371.rgb.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/9e/88/149e8844-dc4f-af90-062a-2a6903b00e2f/21UMGIM41371.rgb.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "f25747a713609aab3f38c3a97a14e14ff787693bac4d710d388887de431436ef",
+        "pageObservedAt": "2026-12-27T09:59:17.094Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/9e/88/149e8844-dc4f-af90-062a-2a6903b00e2f/21UMGIM41371.rgb.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:17.492Z",
+        "sha256": "39ff5be14d72680ab90f7cbaa16152953cf08320c4a1b465675bff6ed651196d",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 42746
+      }
+    },
+    {
+      "songId": "lavi-bavellabion",
+      "originalSource": "https://www.fwinc.co.jp/manosaba_CD/haishin",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=LaVI-Bavellabion",
+        "observedAt": "2026-12-27T09:55:08.475Z",
+        "httpStatus": 200,
+        "sha256": "f11cd8a68dbae852ff7f72821606cc24fc6f500cb41b7f581b722b0022278568"
+      },
+      "release": {
+        "id": 6784416474,
+        "title": "Magical Girl Witch Trials Original Soundtrack1",
+        "artist": "Acacia",
+        "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+        "releasedAt": "2025-06-25T07:00:00Z",
+        "copyright": "℗ 2025 Acacia"
+      },
+      "track": {
+        "id": 6784416478,
+        "releaseId": 6784416474,
+        "position": 1,
+        "title": "LaVI-Bavellabion",
+        "artist": "三木谷奈々",
+        "url": "https://music.apple.com/jp/album/lavi-bavellabion/6784416474?i=6784416478"
+      },
+      "notice": "℗ 2025 Acacia",
+      "webAvailability": {
+        "local": {
+          "songId": "lavi-bavellabion",
+          "url": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "releaseId": 6784416474,
+          "trackId": 6784416478,
+          "trackTitle": "LaVI-Bavellabion",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "observedAt": "2026-12-27T09:58:34.083Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "lavi-bavellabion",
+          "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "releaseId": 6784416474,
+          "trackId": 6784416478,
+          "trackURL": "https://music.apple.com/jp/album/lavi-bavellabion/6784416474?i=6784416478",
+          "trackTitle": "LaVI-Bavellabion",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:37.469Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "bloom-manosaba",
+      "originalSource": "https://www.fwinc.co.jp/manosaba_CD/haishin",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=bloom+%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E3%83%8E%E9%AD%94%E5%A5%B3%E8%A3%81%E5%88%A4",
+        "observedAt": "2026-12-27T09:55:08.526Z",
+        "httpStatus": 200,
+        "sha256": "d34e2e3c23fd95387c31aa77f9abc24aa14cf891a97011896528b4cc8eb8aa62"
+      },
+      "release": {
+        "id": 6784416474,
+        "title": "Magical Girl Witch Trials Original Soundtrack1",
+        "artist": "Acacia",
+        "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+        "releasedAt": "2025-06-25T07:00:00Z",
+        "copyright": "℗ 2025 Acacia"
+      },
+      "track": {
+        "id": 6784418229,
+        "releaseId": 6784416474,
+        "position": 22,
+        "title": "bloom",
+        "artist": "三木谷奈々",
+        "url": "https://music.apple.com/jp/album/bloom/6784416474?i=6784418229"
+      },
+      "notice": "℗ 2025 Acacia",
+      "webAvailability": {
+        "local": {
+          "songId": "bloom-manosaba",
+          "url": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "releaseId": 6784416474,
+          "trackId": 6784418229,
+          "trackTitle": "bloom",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "observedAt": "2026-12-27T09:58:34.065Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "bloom-manosaba",
+          "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack1/6784416474",
+          "releaseId": 6784416474,
+          "trackId": 6784418229,
+          "trackURL": "https://music.apple.com/jp/album/bloom/6784416474?i=6784418229",
+          "trackTitle": "bloom",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:37.372Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "madear-madear",
+      "originalSource": "https://www.fwinc.co.jp/manosaba_CD/haishin",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=MAdEaR+MAdEaR",
+        "observedAt": "2026-12-27T09:55:09.652Z",
+        "httpStatus": 200,
+        "sha256": "72ea67a14e214ff844889466dfc099bf18d270565173509fc999836b3f43e71e"
+      },
+      "release": {
+        "id": 6784410000,
+        "title": "Magical Girl Witch Trials Original Soundtrack2",
+        "artist": "Acacia",
+        "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack2/6784410000",
+        "releasedAt": "2025-07-18T07:00:00Z",
+        "copyright": "℗ 2025 Acacia"
+      },
+      "track": {
+        "id": 6784410001,
+        "releaseId": 6784410000,
+        "position": 1,
+        "title": "MAdEaR MAdEaR",
+        "artist": "Acacia",
+        "url": "https://music.apple.com/jp/album/madear-madear/6784410000?i=6784410001"
+      },
+      "notice": "℗ 2025 Acacia",
+      "webAvailability": {
+        "local": {
+          "songId": "madear-madear",
+          "url": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack2/6784410000",
+          "releaseId": 6784410000,
+          "trackId": 6784410001,
+          "trackTitle": "MAdEaR MAdEaR",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/magical-girl-witch-trials-original-soundtrack2/6784410000",
+          "observedAt": "2026-12-27T09:58:35.469Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "madear-madear",
+          "url": "https://music.apple.com/jp/album/magical-girl-witch-trials-original-soundtrack2/6784410000",
+          "releaseId": 6784410000,
+          "trackId": 6784410001,
+          "trackURL": "https://music.apple.com/jp/album/madear-madear/6784410000?i=6784410001",
+          "trackTitle": "MAdEaR MAdEaR",
+          "notice": "℗ 2025 Acacia",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:39.220Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "aozora-no-rhapsody",
+      "originalSource": "https://www.youtube.com/watch?v=maKok2RItxM",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1657318546%2C1568980595%2C6784416474%2C6784410000%2C1523588630&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3+fh%C3%A1na",
+        "observedAt": "2026-12-27T05:57:16.013Z",
+        "httpStatus": 200,
+        "sha256": "18ce699be2c1b566d6ddc8f635716800207a7a14ac2e6454d55f8134c5b059ed"
+      },
+      "release": {
+        "id": 1523588630,
+        "title": "青空のラプソディ 【アニメ盤】 - EP",
+        "artist": "fhána",
+        "url": "https://music.apple.com/jp/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1523588630",
+        "releasedAt": "2017-01-25T08:00:00Z",
+        "copyright": "℗ 2017 Lantis/U/M/A/A"
+      },
+      "track": {
+        "id": 1523588639,
+        "releaseId": 1523588630,
+        "position": 1,
+        "title": "青空のラプソディ",
+        "artist": "fhána",
+        "url": "https://music.apple.com/jp/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3/1523588630?i=1523588639"
+      },
+      "notice": "℗ 2017 Lantis/U/M/A/A",
+      "webAvailability": {
+        "local": {
+          "songId": "aozora-no-rhapsody",
+          "url": "https://music.apple.com/cn/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1523588630",
+          "releaseId": 1523588630,
+          "trackId": 1523588639,
+          "trackTitle": "青空のラプソディ",
+          "notice": "℗ 2017 Lantis/U/M/A/A",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1523588630",
+          "observedAt": "2026-12-27T09:58:35.447Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "aozora-no-rhapsody",
+          "url": "https://music.apple.com/jp/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1523588630",
+          "releaseId": 1523588630,
+          "trackId": 1523588639,
+          "trackURL": "https://music.apple.com/jp/album/%E9%9D%92%E7%A9%BA%E3%81%AE%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3/1523588630?i=1523588639",
+          "trackTitle": "青空のラプソディ",
+          "notice": "℗ 2017 Lantis/U/M/A/A",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T09:57:39.331Z",
+          "htmlSha256": "b16b5ce7b2172a0178f74697a9c2c676b0847f056bffb3a464180df405f8b875",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "turing-love",
+      "originalSource": "https://www.bilibili.com/video/BV1CRZNBPE8L/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1538109472%2C1856742886&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96+%E3%83%8A%E3%83%8A%E3%83%B2%E3%82%A2%E3%82%AB%E3%83%AA",
+        "observedAt": "2026-12-27T09:55:13.786Z",
+        "httpStatus": 200,
+        "sha256": "49a942e740a8b6fcfa889b3148c94d9984c86e13484b8471edd7c189f9796c55"
+      },
+      "release": {
+        "id": 1538109472,
+        "title": "チューリングラブ / ピヨ (feat. Sou) - EP",
+        "artist": "ナナヲアカリ",
+        "url": "https://music.apple.com/cn/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "releasedAt": "2020-02-04T08:00:00Z",
+        "copyright": "℗ 2020 Sony Music Labels Inc."
+      },
+      "track": {
+        "id": 1538109473,
+        "releaseId": 1538109472,
+        "position": 1,
+        "title": "チューリングラブ (feat. Sou)",
+        "artist": "ナナヲアカリ",
+        "url": "https://music.apple.com/jp/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-feat-sou/1538109472?i=1538109473"
+      },
+      "notice": "℗ 2020 Sony Music Labels Inc.",
+      "catalogRelease": {
+        "id": 1538109472,
+        "title": "チューリングラブ / ピヨ (feat. Sou) - EP",
+        "artist": "ナナヲアカリ",
+        "url": "https://music.apple.com/jp/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "releasedAt": "2020-02-04T08:00:00Z",
+        "copyright": "℗ 2020 Sony Music Labels Inc."
+      },
+      "checkedPage": {
+        "songId": "turing-love",
+        "url": "https://music.apple.com/cn/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "releaseId": 1538109472,
+        "trackId": 1538109473,
+        "trackTitle": "チューリングラブ (feat. Sou)",
+        "notice": "℗ 2020 Sony Music Labels Inc.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "observedAt": "2026-12-27T09:58:36.534Z",
+        "htmlSha256": "126c5708711dc007f9c7c7b942e89e033b0f6039369abb681ac8847c1e486b4f",
+        "canonical": "https://music.apple.com/cn/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "heading": "チューリングラブ / ピヨ (feat. Sou) - EP",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/01/02/38010214-1a11-54b8-0795-717c1dba4606/4547366442618.jpg/1200x630wp-60.jpg",
+        "title": "‎《チューリングラブ / ピヨ (feat. Sou) - EP》- NANAOAKARI的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "turing-love",
+        "albumId": 1538109472,
+        "publication": "https://music.apple.com/cn/album/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%96-%E3%83%94%E3%83%A8-feat-sou-ep/1538109472",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/01/02/38010214-1a11-54b8-0795-717c1dba4606/4547366442618.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/01/02/38010214-1a11-54b8-0795-717c1dba4606/4547366442618.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "126c5708711dc007f9c7c7b942e89e033b0f6039369abb681ac8847c1e486b4f",
+        "pageObservedAt": "2026-12-27T09:59:17.055Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/01/02/38010214-1a11-54b8-0795-717c1dba4606/4547366442618.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:17.586Z",
+        "sha256": "dad248c5df3f82b4530aedf11ccfabf7c02f7c2a470eaf2d7fa608ac47b565c1",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 53862
+      }
+    },
+    {
+      "songId": "time-is-mine",
+      "originalSource": "https://www.bilibili.com/video/BV1xZqmBzECT/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1538109472%2C1856742886&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=Time+is+Mine+%E7%9C%9F%E5%B3%B6%E3%82%86%E3%82%8D",
+        "observedAt": "2026-12-27T09:55:14.787Z",
+        "httpStatus": 200,
+        "sha256": "ec84a2a1f2b1e3b8d5cd71d67d2c145e47fbd13382b45150ece6c3bc193c520f"
+      },
+      "release": {
+        "id": 1856742886,
+        "title": "Time is mine - Single",
+        "artist": "真島ゆろ & 重音テト",
+        "url": "https://music.apple.com/cn/album/time-is-mine-single/1856742886",
+        "releasedAt": "2025-12-10T08:00:00Z",
+        "copyright": "℗ 2025 真島ゆろ"
+      },
+      "track": {
+        "id": 1856742887,
+        "releaseId": 1856742886,
+        "position": 1,
+        "title": "タイムイズマイン",
+        "artist": "真島ゆろ & 重音テト",
+        "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A4%E3%82%BA%E3%83%9E%E3%82%A4%E3%83%B3/1856742886?i=1856742887"
+      },
+      "notice": "℗ 2025 真島ゆろ",
+      "catalogRelease": {
+        "id": 1856742886,
+        "title": "Time is mine - Single",
+        "artist": "真島ゆろ & 重音テト",
+        "url": "https://music.apple.com/jp/album/time-is-mine-single/1856742886",
+        "releasedAt": "2025-12-10T08:00:00Z",
+        "copyright": "℗ 2025 真島ゆろ"
+      },
+      "checkedPage": {
+        "songId": "time-is-mine",
+        "url": "https://music.apple.com/cn/album/time-is-mine-single/1856742886",
+        "releaseId": 1856742886,
+        "trackId": 1856742887,
+        "trackTitle": "タイムイズマイン",
+        "notice": "℗ 2025 真島ゆろ",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/time-is-mine-single/1856742886",
+        "observedAt": "2026-12-27T09:58:37.877Z",
+        "htmlSha256": "0c8dad6fa1d9dd4035dc0ca3a57bc84c5de767b0f7b42f052116fdfd3385fcd9",
+        "canonical": "https://music.apple.com/cn/album/time-is-mine-single/1856742886",
+        "heading": "Time is mine - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/1d/c7/c51dc715-5652-7d47-8a0c-0d982745a473/4511820-61323.jpg/1200x630wp-60.jpg",
+        "title": "‎《Time is mine - Single》- 真島ゆろ & 重音テト的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "time-is-mine",
+        "albumId": 1856742886,
+        "publication": "https://music.apple.com/cn/album/time-is-mine-single/1856742886",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/1d/c7/c51dc715-5652-7d47-8a0c-0d982745a473/4511820-61323.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/1d/c7/c51dc715-5652-7d47-8a0c-0d982745a473/4511820-61323.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "0c8dad6fa1d9dd4035dc0ca3a57bc84c5de767b0f7b42f052116fdfd3385fcd9",
+        "pageObservedAt": "2026-12-27T09:59:17.636Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/1d/c7/c51dc715-5652-7d47-8a0c-0d982745a473/4511820-61323.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:59:18.308Z",
+        "sha256": "43d050fd7d5462cc6434d2025519597f03b3857309340aa68baa21e876084827",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 12246
+      }
+    },
+    {
+      "songId": "fireflies",
+      "originalSource": "https://www.youtube.com/watch?v=QB-1uHuuuEA",
+      "metadataSource": "https://itunes.apple.com/lookup?id=450365557&country=hk&entity=song",
+      "storefront": "hk",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=hk&entity=song&limit=10&term=%E8%9F%B2%E5%85%92%E9%A3%9B+%E9%84%AD%E4%BC%8A%E5%81%A5",
+        "observedAt": "2026-12-27T09:55:09.655Z",
+        "httpStatus": 200,
+        "sha256": "eaeb4654d5eb4cb3ef316addef9d689cec01c73d2b32a3caa60af58baf2b0185"
+      },
+      "release": {
+        "id": 450365557,
+        "title": "Storm Riders (Soundtrack)",
+        "artist": "Storm Riders (Original Soundtrack)",
+        "url": "https://music.apple.com/cn/album/storm-riders-soundtrack/450365557",
+        "releasedAt": "1998-01-01T00:00:00Z",
+        "copyright": "℗ 1998 BMG Hong Kong Ltd."
+      },
+      "track": {
+        "id": 450365680,
+        "releaseId": 450365557,
+        "position": 20,
+        "title": "蟲兒飛 (聶風版)",
+        "artist": "鄭伊健",
+        "url": "https://music.apple.com/hk/album/%E8%9F%B2%E5%85%92%E9%A3%9B-%E8%81%B6%E9%A2%A8%E7%89%88/450365557?i=450365680"
+      },
+      "notice": "℗ 1998 BMG Hong Kong Ltd.",
+      "catalogRelease": {
+        "id": 450365557,
+        "title": "Storm Riders (Soundtrack)",
+        "artist": "Storm Riders (Original Soundtrack)",
+        "url": "https://music.apple.com/hk/album/storm-riders-soundtrack/450365557",
+        "releasedAt": "1998-01-01T00:00:00Z",
+        "copyright": "℗ 1998 BMG Hong Kong Ltd."
+      },
+      "checkedPage": {
+        "songId": "fireflies",
+        "url": "https://music.apple.com/cn/album/storm-riders-soundtrack/450365557",
+        "releaseId": 450365557,
+        "trackId": 450365680,
+        "trackTitle": "蟲兒飛 (聶風版)",
+        "notice": "℗ 1998 BMG Hong Kong Ltd.",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/storm-riders-soundtrack/450365557",
+        "observedAt": "2026-12-27T09:58:37.500Z",
+        "htmlSha256": "5c8b3bd7170112c41851413ff780b7595659b83ff433389343edc171d054d9cf",
+        "canonical": "https://music.apple.com/cn/album/storm-riders-soundtrack/450365557",
+        "heading": "Storm Riders (Soundtrack)",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8d/97/d0/8d97d0b1-f7b7-6ce8-b047-5ac1201bafcc/886443109124.jpg/1200x630wp-60.jpg",
+        "title": "‎《Storm Riders (Soundtrack)》- Storm Riders (Original Soundtrack)的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "fireflies",
+        "albumId": 450365557,
+        "publication": "https://music.apple.com/cn/album/storm-riders-soundtrack/450365557",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8d/97/d0/8d97d0b1-f7b7-6ce8-b047-5ac1201bafcc/886443109124.jpg/592x592bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8d/97/d0/8d97d0b1-f7b7-6ce8-b047-5ac1201bafcc/886443109124.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "5c8b3bd7170112c41851413ff780b7595659b83ff433389343edc171d054d9cf",
+        "pageObservedAt": "2026-12-27T10:00:53.000Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8d/97/d0/8d97d0b1-f7b7-6ce8-b047-5ac1201bafcc/886443109124.jpg/592x592bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:00:53.061Z",
+        "sha256": "effe42f337bef4626a27e07c03783419553b62e7e1a2c4045c00bfc3557ba0fb",
+        "width": 592,
+        "height": 587,
+        "format": "webp",
+        "bytes": 23800
+      }
+    }
+  ]
+}

@@ -13895,9 +13895,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "只收录原投稿和署名。角色、配乐及视频的使用条件分别核对。",
-        "en": "Original post and credits only. Review the character, music and video terms separately.",
-        "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
+        "zh": "发布者为其同人二创注明 CC BY-NC-SA 4.0，要求署名、非商业使用和相同方式共享。原设、美术和其他第三方素材仍须遵守各自条款。",
+        "en": "The uploader marks their fan work CC BY-NC-SA 4.0. Attribution, noncommercial use and ShareAlike apply. The original character design, artwork and other third-party elements retain their own terms.",
+        "ja": "投稿者は自らの二次創作に CC BY-NC-SA 4.0 を表示。表示・非営利・継承が条件。原案、画像、その他の第三者素材にはそれぞれの利用条件が適用される。"
       },
       "relations": [
         {
@@ -13914,6 +13914,11 @@
           "role": "chibi-reference",
           "title": "这个刀子真甜 · Q 版鲸鱼娘投稿",
           "url": "https://www.bilibili.com/video/BV1SBMH6NEJo/"
+        },
+        {
+          "role": "usage-terms",
+          "title": "Creative Commons BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
         }
       ],
       "verification": {
@@ -13924,8 +13929,8 @@
         "scope": "Official video metadata and uploader description checked. No video downloaded or frame-by-frame review."
       },
       "evidence": {
-        "path": "content/research/2026-11-08/bv1jajo6jeqh.json",
-        "sha256": "0e3abc6d1c6938ae3704e94eb42808f3d42e306c3ff2b229f503ee70447c1eab",
+        "path": "content/research/2026-12-27/deep-thought-of-you-author-noncommercial-terms.json",
+        "sha256": "d7bcff7af1d10545ee7a3d4b0b6284dd26881abb6b5bed36e3c8db529b6acf35",
         "kind": "browser-metadata-extract"
       },
       "bvid": "BV1JaJo6jEqH",
@@ -172536,9 +172541,9 @@
       },
       "url": "https://www.bilibili.com/video/BV1NXer6mEtA/",
       "summary": {
-        "zh": "作者合集第 11 项。歌曲目录已按原曲归并这个版本。",
-        "en": "Entry 11 in the creator’s playlist. This version has a track entry in the song directory.",
-        "ja": "投稿者シリーズの掲載順で11番目。楽曲ページで同じ曲の版をまとめて掲載。"
+        "zh": "星落落_oi 在原帖将歌词署名为 DeepSeek 与星落落_oi，编曲为谱乐 AI，制作由星落落_oi 完成。作者合集中排第 11。",
+        "en": "The post credits DeepSeek and 星落落_oi for lyrics, 谱乐 AI for arrangement and 星落落_oi as producer. It is item 11 in the author’s playlist.",
+        "ja": "原投稿のクレジットは作詞が DeepSeek と星落落_oi、編曲が譜楽 AI、制作が星落落_oi。作者の合集では11番目。"
       },
       "rights": {
         "zh": "提供原发布和可核对署名。视频、音乐与图像按各权利方的条件使用。",
@@ -172563,8 +172568,8 @@
       "publicationDate": "2026-09-18",
       "publicationDateBasis": "bilibili-pubdate",
       "evidence": {
-        "path": "content/research/2026-11-30/bv1nxer6meta.json",
-        "sha256": "78a5fef343559c1904f4089856663d9bfee66f8b11e519c877ef309c2e3372dd",
+        "path": "content/research/2026-12-27/at-last-i-see-you-lyrics-composition-credits.json",
+        "sha256": "36d197aa3ffb1b6b990044b85eb1caba9d72499ea7f49df6178cdfe50556a72e",
         "kind": "browser-metadata-extract"
       },
       "verification": {
@@ -282652,6 +282657,11 @@
           "url": "https://space.bilibili.com/1080170095"
         },
         {
+          "role": "creator-companion-site",
+          "title": "Humans are Cats: Investigation",
+          "url": "https://humans-are-cats.com/"
+        },
+        {
           "role": "citing-fan-work",
           "title": "星落落_oi · deepseek 翻唱《人是猫》真完整版，大肥鱼觉得人和猫一样可爱,所以人是猫",
           "url": "https://www.bilibili.com/video/BV1fYpn6SEk9/"
@@ -282715,8 +282725,8 @@
         "scope": "Public source metadata, source-declared cover and cataloged references verified."
       },
       "evidence": {
-        "path": "content/research/2026-12-27/humans-are-cats-source-cited-publication.json",
-        "sha256": "646dcf0e6cb219511d486a606bcd79b0aba3de66e6b9eb05a48595de4d431f88",
+        "path": "content/research/2026-12-27/humans-are-cats-original-and-companion-website.json",
+        "sha256": "2feeda77fabb05f1d7802eebc4826114b77506e0076dc3260e1bc09329fd53b5",
         "kind": "browser-metadata-extract"
       }
     },
@@ -284101,6 +284111,53 @@
         "path": "content/research/2026-12-27/deanzhang-claude-v020-layered-artwork.json",
         "sha256": "e53857ded3e527bceb36ad83d75b300f37c6555473ed75ac9d7458c088579808",
         "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "nanjing-night-no-radio-signal-original-source",
+      "category": "sources",
+      "title": {
+        "zh": "南京夜无电波讯号 · 洛天依原曲",
+        "en": "No Radio Signal on a Nanjing Night · Luo Tianyi Original",
+        "ja": "南京夜無電波訊号 · 洛天依の原曲"
+      },
+      "sourceTitle": "南京夜无电波讯号 【洛天依原创/告别作】",
+      "publisher": "花水r_Official",
+      "url": "https://www.bilibili.com/video/BV1NcuUzJESu/",
+      "summary": {
+        "zh": "花水r制作的洛天依原曲，作者注明使用洛天依 Xs 音源。",
+        "en": "An original Luo Tianyi song by 花水r, who credits the Luo Tianyi Xs voicebank.",
+        "ja": "花水r による洛天依のオリジナル曲。洛天依 Xs 音源の使用が明記されている。"
+      },
+      "rights": {
+        "zh": "作者注明，翻唱和翻改作品未经授权禁止上传音乐流媒体平台。封面和原曲的其他使用条件仍以作者说明为准。",
+        "en": "The creator prohibits uploading covers and adaptations to music streaming platforms without permission. Consult the creator for other uses of the original recording and cover artwork.",
+        "ja": "作者はカバーや改変版を無断で音楽ストリーミングサービスに配信することを禁じている。原曲とカバー画像のその他の利用条件は作者に確認すること。"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "花水r_Official",
+          "url": "https://space.bilibili.com/3537108226541988"
+        }
+      ],
+      "addedAt": "2026-12-27",
+      "publicationDate": "2025-07-18",
+      "publicationDateBasis": "official-video-pubdate",
+      "usage": "source-only",
+      "downloadable": false,
+      "evidence": {
+        "path": "content/research/2026-12-27/nanjing-night-no-radio-signal-original-and-upload-terms.json",
+        "sha256": "39c303bb580590c5ee42028a42e8fb9089f993ae30a44213a174711f20c774c8",
+        "kind": "browser-metadata-extract"
+      },
+      "bvid": "BV1NcuUzJESu",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T09:55:33.749Z",
+        "httpStatus": 200,
+        "scope": "The publisher, upload date, author’s distributor restriction and source cover were verified."
       }
     }
   ],

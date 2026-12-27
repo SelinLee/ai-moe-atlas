@@ -2347,6 +2347,8 @@ for(const song of songs){
  const rights=song.original.rights;
  if(rights && (!rights.notice?.trim()||!publicLink(rights.source)))
    throw new Error(`Invalid recording rights source: ${song.id}`);
+ if((rights?.catalogSource || rights?.releaseCover) && !rights.evidence)
+   throw new Error(`Additional recording sources require retained evidence: ${song.id}`);
  if(rights?.evidence) {
    const snapshot=await readEvidence(rights.evidence,resourceRoot);
    const entry=snapshot.recordings?.find(row=>row.songId===song.id);
@@ -2363,6 +2365,26 @@ for(const song of songs){
      throw new Error(`Recording rights differ from the retained release: ${song.id}`);
    }
    const page=entry.checkedPage;
+   if(rights.catalogSource && (!entry.storefront || entry.storefront!==rights.storefront ||
+      rights.catalogSource!==entry.metadataSource ||
+      new URL(response.url).searchParams.get('country')?.toLowerCase()!==rights.storefront ||
+      !response.releaseIds?.includes(release.id))) {
+     throw new Error(`Recording catalog link differs from the retained release: ${song.id}`);
+   }
+   if(rights.releaseCover) {
+     const cover=entry.releaseArtwork;
+     const image=rights.releaseCover.match(appleArtPattern);
+     const share=cover?.shareImage?.match(appleArtPattern);
+     if(!page || !image || share?.[1]!==image[1] || image[2]!==image[3] ||
+        cover?.url!==rights.releaseCover || cover.pageDeclaredImage!==rights.releaseCover || cover.albumId!==release.id ||
+        cover.publication!==page.finalUrl || cover.httpStatus!==200 || !digestPattern.test(cover.sha256) ||
+        !digestPattern.test(cover.htmlSha256) || Date.parse(cover.observedAt)<Date.parse(cover.pageObservedAt) ||
+        !Number.isFinite(Date.parse(cover.observedAt)) || !Number.isFinite(Date.parse(cover.pageObservedAt)) ||
+        ![cover.bytes,cover.width,cover.height].every(value=>Number.isSafeInteger(value)&&value>0) ||
+        Math.max(cover.width,cover.height)!==Number(image[2]) || Math.min(cover.width,cover.height)<270) {
+       throw new Error(`Recording cover differs from the retained release: ${song.id}`);
+     }
+   }
    if(page) {
      const final=URL.parse(page.finalUrl);
      const local=entry.localCatalogMatch;
