@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1Y9iZYUE6y/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:26.591Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/3b475713e8e976c910160d8712f3d376a46f98da.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:26.968Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "695e8c32661cbab8715c29405c1fd979365279057a9755dc45ed4ea86d4d33c5",
+    "bytes": 244221,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Y9iZYUE6y",
+  "code": 0,
+  "sourceSha256": "c53095be9922977509afff99ad91b2f270a71612bdd6723f350dc4929f9080d2",
+  "metadata": {
+    "bvid": "BV1Y9iZYUE6y",
+    "title": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ￤みむかｩわナイストライ￤初音ミク￤ボカロ",
+    "owner": {
+      "mid": 1285606978,
+      "name": "ぬぬぬぬぬぬぬぬぬぬ"
+    },
+    "pubdate": 1733530200,
+    "duration": 219,
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/3b475713e8e976c910160d8712f3d376a46f98da.jpg",
+    "descriptionSha256": "f4a58f16dd2ac468de270c23d302bff9e3463d0587f5b541fe7f2b3e091144ee"
+  },
+  "descriptionSha256": "f4a58f16dd2ac468de270c23d302bff9e3463d0587f5b541fe7f2b3e091144ee",
+  "citedBy": [
+    {
+      "id": "bv1zcnh6ce7t",
+      "url": "https://www.bilibili.com/video/BV1ZcnH6CE7T/",
+      "bvid": "BV1ZcnH6CE7T",
+      "role": "original-video",
+      "rank": 205,
+      "evidence": {
+        "path": "content/research/2026-11-23/bv1zcnh6ce7t.json",
+        "sha256": "6eed03886e5c58f4968705cec28bee36377ce75ba66c1592adf5b8d51a9a3b7c",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

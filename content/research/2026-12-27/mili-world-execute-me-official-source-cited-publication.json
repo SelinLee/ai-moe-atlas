@@ -1,0 +1,196 @@
+{
+  "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:50:35.482Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i.ytimg.com/vi/ESx_hy1n7HA/hqdefault.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:50:41.719Z",
+    "width": 480,
+    "height": 360,
+    "format": "jpeg",
+    "sha256": "94ab32c2987d6f26b94423545258681823e8df9e54f9ce5b25e5fe8edeaed10d",
+    "bytes": 64532,
+    "blank": false
+  },
+  "oembed": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DESx_hy1n7HA&format=json",
+  "sha256": "be5a17263d369e93ac4c2558c2eb17256b9fa59d1746a8feb5fed8c5ed50f8fb",
+  "metadata": {
+    "title": "Mili - world.execute(me);",
+    "author_name": "Mili",
+    "author_url": "https://www.youtube.com/@ProjectMili",
+    "thumbnail_url": "https://i.ytimg.com/vi/ESx_hy1n7HA/hqdefault.jpg"
+  },
+  "citedBy": [
+    {
+      "id": "bv1jwhy6bemj",
+      "url": "https://www.bilibili.com/video/BV1Jwhy6BEMJ/",
+      "bvid": "BV1Jwhy6BEMJ",
+      "role": "original-music",
+      "rank": 256,
+      "evidence": {
+        "path": "content/research/2026-11-07/bv1jwhy6bemj.json",
+        "sha256": "4e869dc46912a5c22d3b736421b8b109dbacc73440fc270452c74490453836e7",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1qces6sebu",
+      "url": "https://www.bilibili.com/video/BV1qceS6sEbu/",
+      "bvid": "BV1qceS6sEbu",
+      "role": "original-music",
+      "rank": 723,
+      "evidence": {
+        "path": "content/research/2026-11-08/bv1qces6sebu.json",
+        "sha256": "e01c98856a9c45d024fbe0908d36c626a8aadeaa29d7a8a0485e514ce0aa8a42",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1qhpy6ue1s",
+      "url": "https://www.bilibili.com/video/BV1Qhpy6uE1s/",
+      "bvid": "BV1Qhpy6uE1s",
+      "role": "original-music",
+      "rank": 1668,
+      "evidence": {
+        "path": "content/research/2026-11-07/bv1qhpy6ue1s.json",
+        "sha256": "9f4f29489a543202d12279b968bcc72ea579447084fd38dd69e628f550d18158",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1jdnu6qetk",
+      "url": "https://www.bilibili.com/video/BV1jdnU6QEtk/",
+      "bvid": "BV1jdnU6QEtk",
+      "role": "original-song",
+      "rank": 1682,
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1jdnu6qetk.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "df84c75a3e712d6da05ac9c73a7b130cc719dfebca0484e907111e4475a304c7"
+      }
+    },
+    {
+      "id": "bv1oahg62eej",
+      "url": "https://www.bilibili.com/video/BV1oaHg62EEj/",
+      "bvid": "BV1oaHg62EEj",
+      "role": "music-original",
+      "rank": 2356,
+      "evidence": {
+        "path": "content/research/2026-11-29/bv1oahg62eej.json",
+        "sha256": "1538671cad2a88111e4624c50166c738045a219c072e8d777f5fbba4a6225fbb",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1zdwu6aesj",
+      "url": "https://www.bilibili.com/video/BV1ZdWU6aESJ/",
+      "bvid": "BV1ZdWU6aESJ",
+      "role": "original-song",
+      "rank": 2402,
+      "evidence": {
+        "path": "content/research/2026-11-25/bv1zdwu6aesj.json",
+        "sha256": "751bb2db3b251ea3d7ba0788cf35018cfabb9d7edd3c943ba10a58c5597c812c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1arpz6web7",
+      "url": "https://www.bilibili.com/video/BV1ARpZ6wEB7/",
+      "bvid": "BV1ARpZ6wEB7",
+      "role": "original-music",
+      "rank": 2586,
+      "evidence": {
+        "path": "content/research/2026-11-08/bv1arpz6web7.json",
+        "sha256": "15a8ef41d3af356a7a07bc7183814fbc4f183b7d195a8434d70bfdc779718302",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1mus66repn",
+      "url": "https://www.bilibili.com/video/BV1mus66REpN/",
+      "bvid": "BV1mus66REpN",
+      "role": "original-music",
+      "rank": 2596,
+      "evidence": {
+        "path": "content/research/2026-11-20/bv1mus66repn.json",
+        "sha256": "421c617b69095a75b65878cd72cc7935e75fe2fe947df38424d960355841f92f",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv17xpq6mer3",
+      "url": "https://www.bilibili.com/video/BV17XpQ6MER3/",
+      "bvid": "BV17XpQ6MER3",
+      "role": "official-song",
+      "rank": 2683,
+      "evidence": {
+        "path": "content/research/2026-11-21/bv17xpq6mer3.json",
+        "sha256": "7dbf5a40f1bec167e7daa6de86c544939bc225872e6eedff55901eb4d6bc62ee",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1q1w66teue",
+      "url": "https://www.bilibili.com/video/BV1q1W66TEue/",
+      "bvid": "BV1q1W66TEue",
+      "role": "song-author-release",
+      "rank": 2747,
+      "evidence": {
+        "path": "content/research/2026-11-27/bv1q1w66teue.json",
+        "sha256": "579707dcf2f7e3f37d03f3c52150d5df0e82fa80b1f0e32d6d92478cb7d9a23a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1zhydzke3l",
+      "url": "https://www.bilibili.com/video/BV1zHyDzKE3L/",
+      "bvid": "BV1zHyDzKE3L",
+      "role": "music-original",
+      "rank": 2970,
+      "evidence": {
+        "path": "content/research/2026-11-26/bv1zhydzke3l.json",
+        "sha256": "17540b012ec0439825e0efef1e2e01473ae2b4fed0ddba654484ed3b493107ea",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1bu23zweyg",
+      "url": "https://www.bilibili.com/video/BV1BU23zwEYG/",
+      "bvid": "BV1BU23zwEYG",
+      "role": "original-song",
+      "rank": 3026,
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1bu23zweyg.json",
+        "sha256": "a056c449254e4086f710524eb883eb8acf5c57985d25594be6b1b2444f17318b",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1pgnr62eyv",
+      "url": "https://www.bilibili.com/video/BV1pgnR62EYv/",
+      "bvid": "BV1pgnR62EYv",
+      "role": "music-original",
+      "rank": 3125,
+      "evidence": {
+        "path": "content/research/2026-11-27/bv1pgnr62eyv.json",
+        "sha256": "86c79e8e9df8546cbad6b7ade2cb3d2ca1a1bc6a30f84f822714b945f9e0b0e1",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1jjhl6we8q",
+      "url": "https://www.bilibili.com/video/BV1JjHL6wE8q/",
+      "bvid": "BV1JjHL6wE8q",
+      "role": "official-song",
+      "rank": 3128,
+      "evidence": {
+        "path": "content/research/2026-11-23/bv1jjhl6we8q.json",
+        "sha256": "d6963e2a4093f2dd93fb3b71015d1b18eee080f14e408cb34dd70e3bf56abc70",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

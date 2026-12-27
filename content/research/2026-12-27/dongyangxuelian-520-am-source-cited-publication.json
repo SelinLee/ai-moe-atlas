@@ -1,0 +1,61 @@
+{
+  "url": "https://www.bilibili.com/video/BV19K421a7kx/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:28.188Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/3bcfdf702e78fa687ec578fba31319cdd1d2ec81.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:28.663Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "b8a645b2bbd1e2180f50b0be3f9facf042981a11638edb0a80a7d0a19cbab67d",
+    "bytes": 224075,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19K421a7kx",
+  "code": 0,
+  "sourceSha256": "94d433227ea8ad424b510135bf21810af6f9d925a44df4b5ebc00802a329078f",
+  "metadata": {
+    "bvid": "BV19K421a7kx",
+    "title": "“恁咋不早说，咱俩某以后”《5:20AM》/AI東 雪蓮",
+    "owner": {
+      "mid": 1060544882,
+      "name": "东洋雪莲"
+    },
+    "pubdate": 1711704000,
+    "duration": 157,
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/3bcfdf702e78fa687ec578fba31319cdd1d2ec81.jpg",
+    "descriptionSha256": "8d7f2568ae97e2fd1906325a9605c3c2d592d6337a533951318d6fa0f36d9aab"
+  },
+  "descriptionSha256": "8d7f2568ae97e2fd1906325a9605c3c2d592d6337a533951318d6fa0f36d9aab",
+  "citedBy": [
+    {
+      "id": "bv1jqhv6hezn",
+      "url": "https://www.bilibili.com/video/BV1JQHV6hEZn/",
+      "bvid": "BV1JQHV6hEZn",
+      "role": "uploader-reference",
+      "rank": 245,
+      "evidence": {
+        "path": "content/research/2026-11-21/bv1jqhv6hezn.json",
+        "sha256": "2754203869801ca3031829865e1e41014727327f38845b380f2c9a02e2b87760",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1zdwu6aer6",
+      "url": "https://www.bilibili.com/video/BV1zdWU6aEr6/",
+      "bvid": "BV1zdWU6aEr6",
+      "role": "uploader-cited-audio-source",
+      "rank": 1108,
+      "evidence": {
+        "path": "content/research/2026-12-26/bv1zdwu6aer6.json",
+        "sha256": "6d30cef6e716ca788fb8b5aaba5205b7fa31e8d37d9230c6ecc4043f80cb6dcc",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

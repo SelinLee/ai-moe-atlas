@@ -1,0 +1,61 @@
+{
+  "url": "https://www.bilibili.com/video/BV19A8R69EYk/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:28.144Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/61e2cefa30e189e12f2bcefc61b2faa742cd3dff.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:28.416Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "ffedb96b94e6e56a75e11bf38f68982d9252439770ea1ea1aae68d2eed2d7610",
+    "bytes": 397580,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19A8R69EYk",
+  "code": 0,
+  "sourceSha256": "ffd0d9c6e6d1a2e0bfd3a9b858355933431f3089bab0480f54b0fc13d63621c2",
+  "metadata": {
+    "bvid": "BV19A8R69EYk",
+    "title": "【暴飲暴食P】本家投稿《说谎的马卡龙/うそつきマカロン》feat. 重音テト",
+    "owner": {
+      "mid": 3706942543366621,
+      "name": "暴飲暴食P_official"
+    },
+    "pubdate": 1787732245,
+    "duration": 170,
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/61e2cefa30e189e12f2bcefc61b2faa742cd3dff.jpg",
+    "descriptionSha256": "b5906635da5d18e74c5b6345bd37d245a9b69127f1c5244507a9d3b5e248ef16"
+  },
+  "descriptionSha256": "b5906635da5d18e74c5b6345bd37d245a9b69127f1c5244507a9d3b5e248ef16",
+  "citedBy": [
+    {
+      "id": "bv1dlwq64enf",
+      "url": "https://www.bilibili.com/video/BV1DLWQ64ENf/",
+      "bvid": "BV1DLWQ64ENf",
+      "role": "verified-song-release",
+      "rank": 65,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1dlwq64enf.json",
+        "sha256": "697076dade52eeaad5d3308336d9e6ed665f3f3114776e76b2ff8b50d593b51d",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1exnc6eewp",
+      "url": "https://www.bilibili.com/video/BV1eXnc6EEwp/",
+      "bvid": "BV1eXnc6EEwp",
+      "role": "song-author-release",
+      "rank": 1821,
+      "evidence": {
+        "path": "content/research/2026-11-27/bv1exnc6eewp.json",
+        "sha256": "f4363e613fc53328915041e6799596f124a904d360055eac083b844ae5692a0b",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

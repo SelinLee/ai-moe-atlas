@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1MKWF6kER1/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:20.145Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/df1effce90d4edd075421c19261e81d0f5909a9c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:20.389Z",
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg",
+    "sha256": "be2d46a45a603a5d1c255940ccbaa6bf0e838cdcde58c7dd8848ae1e96304bdf",
+    "bytes": 475377,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MKWF6kER1",
+  "code": 0,
+  "sourceSha256": "1f49a28ee67d018ce3d507dee02ffadd2c16dc337b321cdfb3d7b09bb954cd3e",
+  "metadata": {
+    "bvid": "BV1MKWF6kER1",
+    "title": "赶时间",
+    "owner": {
+      "mid": 3493269774272811,
+      "name": "不是唐嘉琦"
+    },
+    "pubdate": 1791842751,
+    "duration": 21,
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/df1effce90d4edd075421c19261e81d0f5909a9c.jpg",
+    "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "citedBy": [
+    {
+      "id": "bv12b1uztek5",
+      "url": "https://www.bilibili.com/video/BV12B1uzTEk5/",
+      "bvid": "BV12B1uzTEk5",
+      "role": "source-video-credit",
+      "rank": 58,
+      "evidence": {
+        "path": "content/research/2026-12-11/bv12b1uztek5.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "b643cfc8c2c0c93c0254441ff9bd9fc91461314a502ab9a508f123d4e416d5a0"
+      }
+    }
+  ]
+}

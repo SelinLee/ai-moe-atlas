@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1EbovBzEco/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:17.583Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/81252eb682012f24f808a0dd55ff7aa2f13122e8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:17.899Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "4b0a1a8727cf6b48f950e211aa2fc1586151090a06589102ed9c5098ec18fb53",
+    "bytes": 341972,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EbovBzEco",
+  "code": 0,
+  "sourceSha256": "515a6505ec7ebf37916f42217de1a01f73600927ce533f5ce6ec57cd3090d287",
+  "metadata": {
+    "bvid": "BV1EbovBzEco",
+    "title": "【明日方舟七周年】再见了，所有的Kal'tsit",
+    "owner": {
+      "mid": 29278342,
+      "name": "覆盆子和朗姆酒"
+    },
+    "pubdate": 1777211335,
+    "duration": 493,
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/81252eb682012f24f808a0dd55ff7aa2f13122e8.jpg",
+    "descriptionSha256": "35305483be72d2d6ec32bfe2375a43f47702f51c7b6ff1b6e7c3334da99614a9"
+  },
+  "descriptionSha256": "35305483be72d2d6ec32bfe2375a43f47702f51c7b6ff1b6e7c3334da99614a9",
+  "citedBy": [
+    {
+      "id": "bv1ir1tzmeis",
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "bvid": "BV1iR1TzmEis",
+      "role": "uploader-cited-video",
+      "rank": 9,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+        "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

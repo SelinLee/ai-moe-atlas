@@ -1,0 +1,136 @@
+{
+  "url": "https://www.youtube.com/watch?v=oec9R5ypf-o",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:50:35.468Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i.ytimg.com/vi/oec9R5ypf-o/hqdefault.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:50:41.477Z",
+    "width": 480,
+    "height": 360,
+    "format": "jpeg",
+    "sha256": "1b76ad596ee202322ec33166bb6fa46d6bab9051338f54256b055e2e598e3f1b",
+    "bytes": 17706,
+    "blank": false
+  },
+  "oembed": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Doec9R5ypf-o&format=json",
+  "sha256": "5f672649c0c6ac6aa78a59556c49d8de22e8d80e2cbb95cf784e128970608710",
+  "metadata": {
+    "title": "楊丞琳 Rainie Yang - 雨愛",
+    "author_name": "rainieyangVEVO",
+    "author_url": "https://www.youtube.com/@rainieyangVEVO",
+    "thumbnail_url": "https://i.ytimg.com/vi/oec9R5ypf-o/hqdefault.jpg"
+  },
+  "citedBy": [
+    {
+      "id": "bv1baxj61esa",
+      "url": "https://www.bilibili.com/video/BV1Baxj61ESa/",
+      "bvid": "BV1Baxj61ESa",
+      "role": "music-original",
+      "rank": 10,
+      "evidence": {
+        "path": "content/research/2026-11-29/bv1baxj61esa.json",
+        "sha256": "50ef16b8c81eff21b7ed25c6f3bdc1c3370d033cc2d0f423176a5c6869d3862e",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1kt4e6vemw",
+      "url": "https://www.bilibili.com/video/BV1KT4E6vEmw/",
+      "bvid": "BV1KT4E6vEmw",
+      "role": "verified-song-release",
+      "rank": 937,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1kt4e6vemw.json",
+        "sha256": "6921a00fa0c7b610fe0de468fdbb5680145c259c3d9929d8b4b01e3a944189c8",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv13yyazbe7m",
+      "url": "https://www.bilibili.com/video/BV13yyazBE7m/",
+      "bvid": "BV13yyazBE7m",
+      "role": "official-song",
+      "rank": 1777,
+      "evidence": {
+        "path": "content/research/2026-11-22/bv13yyazbe7m.json",
+        "sha256": "9d3d56d8f23e19d5c62a66121e4e80d4a24a8ec47a754f021598e1781987295a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1na476bebw",
+      "url": "https://www.bilibili.com/video/BV1Na476bEBw/",
+      "bvid": "BV1Na476bEBw",
+      "role": "music-original",
+      "rank": 1924,
+      "evidence": {
+        "path": "content/research/2026-11-27/bv1na476bebw.json",
+        "sha256": "e1d4eb85c7802d98d2b750b99fbd24dd8846440753b3e6602909b9bc01d24eaa",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv11fsc6be2h",
+      "url": "https://www.bilibili.com/video/BV11FsC6bE2h/",
+      "bvid": "BV11FsC6bE2h",
+      "role": "original-music",
+      "rank": 2389,
+      "evidence": {
+        "path": "content/research/2026-11-18/bv11fsc6be2h.json",
+        "sha256": "61d24f491ab089714418cbd9f39ad0c086e6d3d3657b8234c16c7c9b1c6503ab",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1evsb6fevj",
+      "url": "https://www.bilibili.com/video/BV1evsB6FEVj/",
+      "bvid": "BV1evsB6FEVj",
+      "role": "official-song",
+      "rank": 2431,
+      "evidence": {
+        "path": "content/research/2026-11-22/bv1evsb6fevj.json",
+        "sha256": "e627ba6bfa08b790bf3cb647f2f983f560ef798c7796ffc68df4f4b946c0c442",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1dhwj6venx",
+      "url": "https://www.bilibili.com/video/BV1dHWj6vENX/",
+      "bvid": "BV1dHWj6vENX",
+      "role": "official-song",
+      "rank": 2771,
+      "evidence": {
+        "path": "content/research/2026-11-22/bv1dhwj6venx.json",
+        "sha256": "24d95adbb5087d59570841353c8679bda87f8ce94166fe3adef7096cc578d0c6",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1xv1czhe8q",
+      "url": "https://www.bilibili.com/video/BV1XV1czHE8Q/",
+      "bvid": "BV1XV1czHE8Q",
+      "role": "original-song",
+      "rank": 2882,
+      "evidence": {
+        "path": "content/research/2026-11-25/bv1xv1czhe8q.json",
+        "sha256": "e95cceb6c1414e54512cd1c2d9643ad3dd78b9b3e7824689b4406f81c0faccd0",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1cjhk6gefl",
+      "url": "https://www.bilibili.com/video/BV1cJHK6gEFL/",
+      "bvid": "BV1cJHK6gEFL",
+      "role": "verified-song-release",
+      "rank": 2980,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1cjhk6gefl.json",
+        "sha256": "0a8b5780e045da7b8ca8c2c95d88a5565c908f6943743da7b17d8e06709218df",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

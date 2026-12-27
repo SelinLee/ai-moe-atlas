@@ -1,0 +1,145 @@
+{
+  "url": "https://www.bilibili.com/video/BV11wMh6DE41/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:25.304Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/d41f79604e938fbeb5e61d84eeb79e83225a77c4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:25.527Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "43f77eb36ac71f47b5c493135d13ebee289cca20b8b563ece48ec27901779288",
+    "bytes": 315370,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11wMh6DE41",
+  "code": 0,
+  "sourceSha256": "a3016a4f04f5cbf87c3e9b4e725226ebf34c4d9734ef121e1e3593dfcc290d92",
+  "metadata": {
+    "bvid": "BV11wMh6DE41",
+    "title": "DeepSeek这个蓝色大肥鱼！",
+    "owner": {
+      "mid": 23315338,
+      "name": "这个刀子真甜"
+    },
+    "pubdate": 1783447197,
+    "duration": 8,
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/d41f79604e938fbeb5e61d84eeb79e83225a77c4.jpg",
+    "descriptionSha256": "66a9c48ba336a490be441efccae20ca84ee004779ce9cfc1011e034ef2ed8d7b"
+  },
+  "descriptionSha256": "66a9c48ba336a490be441efccae20ca84ee004779ce9cfc1011e034ef2ed8d7b",
+  "citedBy": [
+    {
+      "id": "bv17rygzfekj",
+      "url": "https://www.bilibili.com/video/BV17RyGzFEKj/",
+      "bvid": "BV17RyGzFEKj",
+      "role": "credited-chibi-reference",
+      "rank": 161,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv17rygzfekj.json",
+        "sha256": "bc24bb8da917d5e85e97e39701950c43c582c4c98088764d2c17b10b08ee46cd",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1fawb6uen4",
+      "url": "https://www.bilibili.com/video/BV1FaWB6uEn4/",
+      "bvid": "BV1FaWB6uEn4",
+      "role": "credited-chibi-reference",
+      "rank": 418,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1fawb6uen4.json",
+        "sha256": "6368682f932d61a727c32da5a9740b52cdb9d725b7c2a34dda901a0065d69cd1",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1xtx96te7d",
+      "url": "https://www.bilibili.com/video/BV1xTx96tE7d/",
+      "bvid": "BV1xTx96tE7d",
+      "role": "credited-character-reference",
+      "rank": 959,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1xtx96te7d.json",
+        "sha256": "36dc3d005633551286a51c1d991cf19144f6caed053a52ad136e3f7eb263509b",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1u5xz64eaw",
+      "url": "https://www.bilibili.com/video/BV1u5xz64EaW/",
+      "bvid": "BV1u5xz64EaW",
+      "role": "credited-character-reference",
+      "rank": 1898,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1u5xz64eaw.json",
+        "sha256": "c1dd3f5603fadea3f649201a1cb1d36db3d071b89cd904b1997735438599c505",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv15bxj6lemj",
+      "url": "https://www.bilibili.com/video/BV15bxJ6LEmj/",
+      "bvid": "BV15bxJ6LEmj",
+      "role": "credited-character-reference",
+      "rank": 1949,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv15bxj6lemj.json",
+        "sha256": "822ec2405dc3ee05fa01ac9fd2fcd947cd0b64e65af00fcb7a8dc71c88c4313c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1p3xj6oe4u",
+      "url": "https://www.bilibili.com/video/BV1p3xJ6oE4u/",
+      "bvid": "BV1p3xJ6oE4u",
+      "role": "credited-character-reference",
+      "rank": 2281,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1p3xj6oe4u.json",
+        "sha256": "c9cfbcf94375fc9bb36379f57c1c2917005373c49b073d584b1a2b677a45ca27",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1rd1nzuenv",
+      "url": "https://www.bilibili.com/video/BV1Rd1NzuENV/",
+      "bvid": "BV1Rd1NzuENV",
+      "role": "credited-chibi-reference",
+      "rank": 2986,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1rd1nzuenv.json",
+        "sha256": "89d13a35c4afb58149c5cb963766bf7bb0dd60ee8a870e867682164659a58269",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1wr1nzseny",
+      "url": "https://www.bilibili.com/video/BV1wr1NzSENy/",
+      "bvid": "BV1wr1NzSENy",
+      "role": "credited-chibi-reference",
+      "rank": 3072,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1wr1nzseny.json",
+        "sha256": "cb2409d2360d95be36971add51cbb81845d37814d0320a5ab3d679d1f5a1f2d9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv19o1nzbekw",
+      "url": "https://www.bilibili.com/video/BV19o1NzBEkw/",
+      "bvid": "BV19o1NzBEkw",
+      "role": "credited-chibi-reference",
+      "rank": 3161,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv19o1nzbekw.json",
+        "sha256": "aff530b6649d7cca379ae1f3a836773620405e853b5bd8452da477da7e7d288c",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · 18 cited publications and two Whale Girl music adaptations
+
+Added 18 distinct publications cited by popular fan works to the source directory, including the original Humans Are Cats, Arknights’ official Innocence EP, SuiAan’s Sifeng version of Rainie Love and Mili’s original music video. Each record links the publisher’s post and cover and lists works in the atlas that cite it. [Humans Are Cats · original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#arknights-innocence-ep-source)
+
+Added the Big Fat Fish versions of My Sorrow Is Made of Water and If Summer Hasn’t Ended Yet, with their original songs. Bilibili reported 310 and 348 likes respectively, bringing the site ranking to 3,242 works. Checked 20 covers and added 15 cover links. Materials follow their respective rights holders’ terms. [My Sorrow Is Made of Water](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1v3hj6xeop) · [If Summer Hasn’t Ended Yet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1a4jy6aeky) · [Source and cover verification](../content/research/2026-12-27/cited-upstream-bilibili-and-youtube-publications.json) · [Official likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-cited-whale-works.json)
+
 ### 2026-12-27 · Two archived upload covers and credits for 22 popular fan works
 
 Recovered the Bilibili CDN cover links retained in the uploader indexes for the AI Girl Renaissance and the escaped-heiress story by 黑猫勇者. Checked the BV IDs, titles, uploaders, times and image SHA-256. The original upload endpoints are still unavailable, so the entries show the archive sources alongside the current original-cover status. [AI Girl Renaissance](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1hdpc6petf) · [Escaped Heiress](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1nqwh6qexz) · [Cover verification](../content/research/2026-12-27/bilibili-two-author-index-covers.json)

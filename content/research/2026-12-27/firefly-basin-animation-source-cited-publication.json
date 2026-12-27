@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV17PPazyEEu/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:20.346Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/70487197fe066d348da24148d5a8e0948fd14f72.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:20.582Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "fd0cc4734e3a7ba2ca7a8a47add39eea483829222df338303d84a515e0d41a64",
+    "bytes": 166365,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17PPazyEEu",
+  "code": 0,
+  "sourceSha256": "e7c97843d710c412bc7540d7f168acc8bd69e967e1bf5794367ebb949ca104b6",
+  "metadata": {
+    "bvid": "BV17PPazyEEu",
+    "title": "流萤 炸盆子",
+    "owner": {
+      "mid": 391634082,
+      "name": "小熊貓max80072"
+    },
+    "pubdate": 1772854283,
+    "duration": 16,
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/70487197fe066d348da24148d5a8e0948fd14f72.jpg",
+    "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "citedBy": [
+    {
+      "id": "bv15x3n6mewy",
+      "url": "https://www.bilibili.com/video/BV15X3n6mEWy/",
+      "bvid": "BV15X3n6mEWy",
+      "role": "inspiration",
+      "rank": 18,
+      "evidence": {
+        "path": "content/research/2026-11-07/bv15x3n6mewy.json",
+        "sha256": "fdcea13a65b3e2881b5eb32b85bbb412be8ae3e6caf824b73b3b3567566a5ae9",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

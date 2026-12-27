@@ -1,0 +1,85 @@
+{
+  "url": "https://www.bilibili.com/video/BV1faak6AEzm/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:18.888Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/902da8c3fbd5acdf3d2790fd515fc5126d476acf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:18.946Z",
+    "width": 1919,
+    "height": 1079,
+    "format": "jpeg",
+    "sha256": "d9498f799596bd7682c26476a34e1adf0327164bb8ea16beff4b98dbe4720b7f",
+    "bytes": 204948,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1faak6AEzm",
+  "code": 0,
+  "sourceSha256": "5a693efbfeccec768d53a7e597f33c064610c4dc7c6b0f7c6bc81cc5281fdbcf",
+  "metadata": {
+    "bvid": "BV1faak6AEzm",
+    "title": "「雨爱 (司凤版)」|“邦吧邦吧邦吧”|  \"听完感觉老通透了\"",
+    "owner": {
+      "mid": 3546966858401857,
+      "name": "随安SuiAan"
+    },
+    "pubdate": 1790906400,
+    "duration": 140,
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/902da8c3fbd5acdf3d2790fd515fc5126d476acf.jpg",
+    "descriptionSha256": "b5815f104c5c7f132e5d0be0a82229d71195d623a51a66b697ddca84d0a0a364"
+  },
+  "descriptionSha256": "b5815f104c5c7f132e5d0be0a82229d71195d623a51a66b697ddca84d0a0a364",
+  "citedBy": [
+    {
+      "id": "bv1baxj61esa",
+      "url": "https://www.bilibili.com/video/BV1Baxj61ESa/",
+      "bvid": "BV1Baxj61ESa",
+      "role": "music-credited-version",
+      "rank": 10,
+      "evidence": {
+        "path": "content/research/2026-11-29/bv1baxj61esa.json",
+        "sha256": "50ef16b8c81eff21b7ed25c6f3bdc1c3370d033cc2d0f423176a5c6869d3862e",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1zdxs6ue4j",
+      "url": "https://www.bilibili.com/video/BV1zdxS6uE4j/",
+      "bvid": "BV1zdxS6uE4j",
+      "role": "uploader-reference",
+      "rank": 239,
+      "evidence": {
+        "path": "content/research/2026-11-18/bv1zdxs6ue4j.json",
+        "sha256": "e338ff9219cbb3126156a026a640e913c6a863cdb811aea791c78084836a105e",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv1u64q69eym",
+      "url": "https://www.bilibili.com/video/BV1U64q69EYm/",
+      "bvid": "BV1U64q69EYm",
+      "role": "arrangement-source",
+      "rank": 1516,
+      "evidence": {
+        "path": "content/research/2026-11-08/bv1u64q69eym.json",
+        "sha256": "31690e65824e44caad8c21b36bcdfe4437e26f5086130b1c449a7b52559bcd26",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "bv13yyazbe7m",
+      "url": "https://www.bilibili.com/video/BV13yyazBE7m/",
+      "bvid": "BV13yyazBE7m",
+      "role": "uploader-reference",
+      "rank": 1777,
+      "evidence": {
+        "path": "content/research/2026-11-22/bv13yyazbe7m.json",
+        "sha256": "9d3d56d8f23e19d5c62a66121e4e80d4a24a8ec47a754f021598e1781987295a",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

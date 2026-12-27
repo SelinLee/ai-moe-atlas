@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1c49DBjEzq/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:18.903Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/c40532396b24fc7ae8fd32960cf176b846c3f0dd.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:19.130Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "55994a97ff8d210d10087ac7d36e3438804086d2f4f12e8d6d9d43ae77b38305",
+    "bytes": 286168,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c49DBjEzq",
+  "code": 0,
+  "sourceSha256": "ee2b929517f7664950fdefb5b3f7931010101a0d763f45de35a50464adacf1b4",
+  "metadata": {
+    "bvid": "BV1c49DBjEzq",
+    "title": "《明日方舟》EP - Innocence",
+    "owner": {
+      "mid": 161775300,
+      "name": "明日方舟"
+    },
+    "pubdate": 1777460400,
+    "duration": 295,
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/c40532396b24fc7ae8fd32960cf176b846c3f0dd.jpg",
+    "descriptionSha256": "54f08228f9c43a47ff4a424ad8d17777bb2036b97e834e2fce74990dfdffa445"
+  },
+  "descriptionSha256": "54f08228f9c43a47ff4a424ad8d17777bb2036b97e834e2fce74990dfdffa445",
+  "citedBy": [
+    {
+      "id": "bv1ir1tzmeis",
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "bvid": "BV1iR1TzmEis",
+      "role": "uploader-cited-official-animation",
+      "rank": 9,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+        "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

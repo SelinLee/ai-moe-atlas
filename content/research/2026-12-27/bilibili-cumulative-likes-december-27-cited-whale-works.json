@@ -1,0 +1,37 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "source": "bilibili-view-api",
+  "metric": "total-likes",
+  "videos": [
+    {
+      "bvid": "BV1V3Hj6xEop",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V3Hj6xEop",
+      "observedAt": "2026-12-27T08:50:05.199Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【deepseek大肥鱼】我的悲伤是水做的",
+      "publisher": "汐雾灼芙",
+      "publisherId": 3747562901212365,
+      "publicationDate": "2026-10-04",
+      "pubdate": 1791104400,
+      "likes": 310
+    },
+    {
+      "bvid": "BV1a4JY6aEKY",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a4JY6aEKY",
+      "observedAt": "2026-12-27T08:50:05.235Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "【蓝色大肥鱼】deepseek《若夏日还未完结》",
+      "publisher": "无所事事纯爱冰",
+      "publisherId": 3546565528521247,
+      "publicationDate": "2026-10-17",
+      "pubdate": 1792203884,
+      "likes": 348
+    }
+  ],
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-27T08:50:05.235Z",
+  "field": "data.stat.like"
+}

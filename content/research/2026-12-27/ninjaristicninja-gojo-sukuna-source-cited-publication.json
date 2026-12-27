@@ -1,0 +1,40 @@
+{
+  "url": "https://www.youtube.com/watch?v=X8xLl_802UU",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:50:35.488Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i.ytimg.com/vi/X8xLl_802UU/hqdefault.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:50:41.606Z",
+    "width": 480,
+    "height": 360,
+    "format": "jpeg",
+    "sha256": "47f5189a27d4a51507fe4a1bca448da061bb8a283b59393e13e45a3500ab0378",
+    "bytes": 28531,
+    "blank": false
+  },
+  "oembed": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DX8xLl_802UU&format=json",
+  "sha256": "727f0e63fce51b3d2f5226c7bd4dea8fd2da0d46f6ac6824a922ab177aa925fb",
+  "metadata": {
+    "title": "[MMV] Gojo vs Sukuna | Jujutsu Kaisen x coldrain",
+    "author_name": "NinjaristicNinja",
+    "author_url": "https://www.youtube.com/@NinjaristicNinja",
+    "thumbnail_url": "https://i.ytimg.com/vi/X8xLl_802UU/hqdefault.jpg"
+  },
+  "citedBy": [
+    {
+      "id": "bv1dsai6cerz",
+      "url": "https://www.bilibili.com/video/BV1dsai6CErz/",
+      "bvid": "BV1dsai6CErz",
+      "role": "uploader-cited-original-animation",
+      "rank": 11,
+      "evidence": {
+        "path": "content/research/2026-11-07/weekly-inaugural.json",
+        "sha256": "e30edea1ae428dd9a417331ce9de6e6fec4dfa4ee36398c58b44d9bb1a9dfe93",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

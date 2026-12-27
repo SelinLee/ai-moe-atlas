@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 十八条引用出处和两条鲸鱼娘音乐二创
+
+把高赞二创引用的 18 条独立发布接入出处目录，涵盖《人是猫》原曲、《明日方舟》官方 EP《Innocence》、随安的《雨爱》司凤版和 Mili 的原曲视频。每条核对发布者、原帖及封面，并列出引用它的站内作品。 [人是猫原曲](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#arknights-innocence-ep-source)
+
+补收《我的悲伤是水做的》和《若夏日还未完结》的大肥鱼版本，并关联对应原曲。官方观测分别为 310 赞和 348 赞，网站全榜有 3,242 条。共核对 20 个封面，新增 15 个封面链接；素材使用条件以各权利方说明为准。 [我的悲伤是水做的](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1v3hj6xeop) · [若夏日还未完结](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1a4jy6aeky) · [出处与封面核验](../content/research/2026-12-27/cited-upstream-bilibili-and-youtube-publications.json) · [官方点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-cited-whale-works.json)
+
 ### 2026-12-27 · 两条旧投稿档案封面与 22 条高赞二创署名
 
 恢复《AI 娘的文艺复兴》和《负债800亿出逃大小姐不会遇见蓝色大肥鱼》在作者档案中保留的 B 站封面链接。核对 BV 号、标题、作者、发布时间和图片 SHA-256。原投稿接口暂未返回封面，作品页同时标出档案出处和原封面状态。 [AI 娘的文艺复兴](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1hdpc6petf) · [负债800亿出逃大小姐](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1nqwh6qexz) · [封面核验](../content/research/2026-12-27/bilibili-two-author-index-covers.json)

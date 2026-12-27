@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1bfpF6GEcw/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:22.095Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/a209c83199e977266b367283740833286c42b9fa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:22.161Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "sha256": "fe0c9296295e1f8661f2927cb331d67d5c4d4c83beab4de1a1fc69b74b84f058",
+    "bytes": 64672,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bfpF6GEcw",
+  "code": 0,
+  "sourceSha256": "b0f01e88d61ae552b26568c3cb9608cf7842730d626b522c3fc3f8f149f841d2",
+  "metadata": {
+    "bvid": "BV1bfpF6GEcw",
+    "title": "若不是你突然闯进我生活",
+    "owner": {
+      "mid": 72589033,
+      "name": "末儿克丝Morx"
+    },
+    "pubdate": 1791263837,
+    "duration": 32,
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/a209c83199e977266b367283740833286c42b9fa.jpg",
+    "descriptionSha256": "a576e8cce69d9e3b77ad71d707cadfe6583c0d95884b4b655e2a16cd47a0f9ec"
+  },
+  "descriptionSha256": "a576e8cce69d9e3b77ad71d707cadfe6583c0d95884b4b655e2a16cd47a0f9ec",
+  "citedBy": [
+    {
+      "id": "bv1bbkwzxe5a",
+      "url": "https://www.bilibili.com/video/BV1BBkWzXE5a/",
+      "bvid": "BV1BBkWzXE5a",
+      "role": "uploader-reference",
+      "rank": 77,
+      "evidence": {
+        "path": "content/research/2026-12-11/bv1bbkwzxe5a.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "ccbf0efcfbf431a1b00922ed332a7f4221b80e86c9ca41a018215bbe2f5042c4"
+      }
+    }
+  ]
+}

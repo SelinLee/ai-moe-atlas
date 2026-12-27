@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV18SeF6BERw/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:26.559Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/cb55661671d73b6d0a55737f5e0d2401563eafc2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:26.772Z",
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg",
+    "sha256": "d95747165c651978028fd283d6b42c5be5caa3038fe0e2dbe6b6d49f2501dfce",
+    "bytes": 590334,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV18SeF6BERw",
+  "code": 0,
+  "sourceSha256": "ba9f47cdf0af729e0c2ee9c169d8cd4d0a08b21d67127f74e4d1b92813f8c58f",
+  "metadata": {
+    "bvid": "BV18SeF6BERw",
+    "title": "假装找陌生人借寿，看看路人是什么反应",
+    "owner": {
+      "mid": 3546595199028183,
+      "name": "临沂空少"
+    },
+    "pubdate": 1789533958,
+    "duration": 26,
+    "copyright": 3,
+    "pic": "http://i2.hdslb.com/bfs/archive/cb55661671d73b6d0a55737f5e0d2401563eafc2.jpg",
+    "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "citedBy": [
+    {
+      "id": "bv1wzhe6nesr",
+      "url": "https://www.bilibili.com/video/BV1WZhe6nEsr/",
+      "bvid": "BV1WZhe6nEsr",
+      "role": "credited-source-video",
+      "rank": 218,
+      "evidence": {
+        "path": "content/research/2026-11-28/bv1wzhe6nesr.json",
+        "sha256": "8f39fc588b4b908cb65f8c5b6d33fb92c7147ca4a05c2b90b10ad4cd6a4414f8",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

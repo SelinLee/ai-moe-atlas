@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 参照された公開作品18件とクジラ娘の音楽二次創作2本
+
+人気二次創作が引用した公開作品18件を出典一覧に追加しました。「人是猫」の原曲、『アークナイツ』公式 EP「Innocence」、随安の「雨愛」司鳳版、Mili の原曲動画などです。各項目に投稿者、元投稿、カバーと、参照した収録作品を掲載しました。 [人は猫・原曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#arknights-innocence-ep-source)
+
+大肥魚版の「我的悲伤是水做的」「若夏日还未完结」と各原曲を関連付けました。Bilibili の累計いいねはそれぞれ310、348で、サイトの全ランキングは3,242本です。カバー20点を確認し、15件のカバーリンクを追加しました。素材の利用条件は各権利者の案内に従います。 [我的悲伤是水做的](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1v3hj6xeop) · [若夏日还未完结](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1a4jy6aeky) · [出典とカバーの確認記録](../content/research/2026-12-27/cited-upstream-bilibili-and-youtube-publications.json) · [公式いいね観測記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-cited-whale-works.json)
+
 ### 2026-12-27 · 旧投稿カバーの出典2件と人気二次創作22本のクレジット
 
 「AI 娘のルネサンス」と黑猫勇者の借金を抱えた令嬢の作品について、作者別アーカイブに記録された Bilibili のカバー画像リンクを復元。BV 番号、タイトル、投稿者、公開時刻、画像の SHA-256 を照合しました。元投稿のカバーは現在取得できないため、作品ページでアーカイブ出典と元カバーの状態を確認できます。 [AI 娘のルネサンス](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1hdpc6petf) · [逃げ出した令嬢](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1nqwh6qexz) · [カバーの確認記録](../content/research/2026-12-27/bilibili-two-author-index-covers.json)

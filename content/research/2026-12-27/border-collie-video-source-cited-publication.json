@@ -1,0 +1,49 @@
+{
+  "url": "https://www.bilibili.com/video/BV1HuHs6fEHA/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:49:22.100Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/66e4d1a2cf3db11acc5ab695228ed441ab283cb1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:49:22.662Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "db090e8ca7a14822b5d2606170a534e90e8452b61a7489a1b2ff9cb9bd9dd3e9",
+    "bytes": 317225,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HuHs6fEHA",
+  "code": 0,
+  "sourceSha256": "55b873caf320a5fe734f0f4108bff16722b241e55d898b07281f4f8d070f5892",
+  "metadata": {
+    "bvid": "BV1HuHs6fEHA",
+    "title": "边牧的智商有多高，将主人心态拿捏死死的，暗通狗情世故！",
+    "owner": {
+      "mid": 3493130917644462,
+      "name": "人性智慧之光"
+    },
+    "pubdate": 1791191684,
+    "duration": 112,
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/66e4d1a2cf3db11acc5ab695228ed441ab283cb1.jpg",
+    "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112"
+  },
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "citedBy": [
+    {
+      "id": "bv1r6pe6te4j",
+      "url": "https://www.bilibili.com/video/BV1R6pE6TE4j/",
+      "bvid": "BV1R6pE6TE4j",
+      "role": "uploader-cited-original-video",
+      "rank": 82,
+      "evidence": {
+        "path": "content/research/2026-11-07/weekly-inaugural.json",
+        "sha256": "e30edea1ae428dd9a417331ce9de6e6fec4dfa4ee36398c58b44d9bb1a9dfe93",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

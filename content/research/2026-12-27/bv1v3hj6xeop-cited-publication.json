@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1V3Hj6xEop/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:50:05.199Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/246853ec3aa576346c2f4f4f2ec3c9e5c5ed26c6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:50:05.546Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "b6a05f6716669286340563c812abdeebb848f248faa8e839c3a748e295f93eb6",
+    "bytes": 425740,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V3Hj6xEop",
+  "code": 0,
+  "sourceSha256": "a9b099613fa32bd332873b6a3ec95ac2696c8e4229109bb76e60c3c9d4664dab",
+  "metadata": {
+    "bvid": "BV1V3Hj6xEop",
+    "title": "【deepseek大肥鱼】我的悲伤是水做的",
+    "owner": {
+      "mid": 3747562901212365,
+      "name": "汐雾灼芙"
+    },
+    "pubdate": 1791104400,
+    "duration": 226,
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/246853ec3aa576346c2f4f4f2ec3c9e5c5ed26c6.jpg",
+    "descriptionSha256": "7f2a4973650913f73a6ef936667ca9f0b1f5855909c6334645a5eae24b3527c2"
+  },
+  "descriptionSha256": "7f2a4973650913f73a6ef936667ca9f0b1f5855909c6334645a5eae24b3527c2",
+  "citedBy": [
+    {
+      "id": "bv12pp16eefh",
+      "url": "https://www.bilibili.com/video/BV12pp16eEfh/",
+      "bvid": "BV12pp16eEfh",
+      "role": "uploader-cited-video",
+      "rank": 106,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv12pp16eefh.json",
+        "sha256": "26a3622e03db40c04b1f28fc58ce251c7a439de3c40181328c74cfeb8de6922b",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "creditedOriginal": {
+    "publication": "https://www.bilibili.com/video/BV1Qc411h7Ys/",
+    "song": "my-sorrow-is-made-of-water"
+  }
+}

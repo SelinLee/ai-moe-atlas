@@ -1,0 +1,53 @@
+{
+  "url": "https://www.bilibili.com/video/BV1a4JY6aEKY/",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T08:50:05.235Z",
+  "scope": "Publisher metadata and the source-declared static cover. Explicit source links were checked against existing cataloged citations. Music and video streams were not collected.",
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/f4a3045306278d66f0e290a52f2446467c92d91a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T08:50:05.426Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "sha256": "38e7cde0d6ab3c2b48a85a2bc3e0ce705615c33c8a1e7d561887c737c0314a4a",
+    "bytes": 141475,
+    "blank": false
+  },
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a4JY6aEKY",
+  "code": 0,
+  "sourceSha256": "e32ef1d761a7caf4ef7a93d2b99f881f8fcfb561b39b6097eedb97b049af6855",
+  "metadata": {
+    "bvid": "BV1a4JY6aEKY",
+    "title": "【蓝色大肥鱼】deepseek《若夏日还未完结》",
+    "owner": {
+      "mid": 3546565528521247,
+      "name": "无所事事纯爱冰"
+    },
+    "pubdate": 1792203884,
+    "duration": 350,
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/f4a3045306278d66f0e290a52f2446467c92d91a.jpg",
+    "descriptionSha256": "81734daf9913ec5b00899d08fbd03a01bc17f55803f940e2e78f21b31ba9c721"
+  },
+  "descriptionSha256": "81734daf9913ec5b00899d08fbd03a01bc17f55803f940e2e78f21b31ba9c721",
+  "citedBy": [
+    {
+      "id": "bv1xxjy6aen2",
+      "url": "https://www.bilibili.com/video/BV1XxJY6AEN2/",
+      "bvid": "BV1XxJY6AEN2",
+      "role": "uploader-cited-video",
+      "rank": 140,
+      "evidence": {
+        "path": "content/research/2026-11-30/bv1xxjy6aen2.json",
+        "sha256": "bf2a2302df6a4bdd18bdd0f7acff31e1a93f433248319976beae162ca397d181",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "creditedOriginal": {
+    "publication": "https://www.bilibili.com/video/BV1X3gd6BES2/",
+    "song": "if-summer-must-end"
+  }
+}
