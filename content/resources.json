@@ -7447,9 +7447,9 @@
       "url": "https://www.bilibili.com/video/BV1F34G6BEVA/",
       "publisher": "莫末陌寞",
       "summary": {
-        "zh": "发布者展示 Gemini 聊天表情，标题标注 64 张，简介将角色设定署名给 ZipZipPipe。",
-        "en": "The creator’s Gemini chat sticker post lists 64 stickers in the title and credits ZipZipPipe for the character design.",
-        "ja": "Gemini チャットスタンプの作者投稿。題名に64点と記載し、デザインは ZipZipPipe を出典としている。"
+        "zh": "作者发布的 Gemini 聊天表情展示，标题注明 64 张，简介署名 ZipZipPipe 的角色设定。",
+        "en": "The creator’s Gemini chat sticker showcase lists 64 images in the title and credits ZipZipPipe for the design.",
+        "ja": "Gemini のチャットスタンプ紹介。タイトルに64点、概要に ZipZipPipe の原案を記載。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-11-03",
@@ -7457,30 +7457,36 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "发布说明提供取用入口。独立再分发和逐张许可仍待核。",
-        "en": "The post provides an access route. Independent redistribution and sticker-specific terms await verification.",
-        "ja": "投稿は入手先を案内。独立した再配布とスタンプごとの条件は確認待ち。"
+        "zh": "作者建议在 QQ 聊天中分享。转载到其他平台、改绘及逐张使用条件仍待权利方确认。",
+        "en": "The uploader recommends sharing in QQ chats. Republication elsewhere, adaptation and sticker-specific terms remain unconfirmed.",
+        "ja": "投稿者は QQ のチャット内での共有を案内。他サイトへの転載、改変、各スタンプの利用条件は確認待ち。"
       },
       "relations": [
         {
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
         }
       ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-07T14:55:24.289Z",
         "httpStatus": 200,
-        "scope": "Official creator video metadata and description checked. Sticker files and per-item usage terms were not accessed."
+        "attemptedAt": "2026-12-27T07:11:13.797Z",
+        "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title."
       },
       "evidence": {
-        "path": "content/research/2026-11-07/momo-gemini-sticker-release.json",
-        "sha256": "ff756177817959aa075a175cfabb2240233860a632b22b82ae0461c95616a25a",
+        "path": "content/research/2026-12-27/momo-gemini-sticker-release-sharing-and-cover.json",
+        "sha256": "6ed09c2d2536dd193634b2f89908e6dc97580a622108acd13e99c31c79fb5564",
         "kind": "browser-metadata-extract"
       },
-      "bvid": "BV1F34G6BEVA"
+      "bvid": "BV1F34G6BEVA",
+      "sourceTitle": "[Gemini]A创聊天表情64张"
     },
     {
       "id": "bv175nt6fenf",
@@ -28874,18 +28880,33 @@
           "role": "cubism-core-license",
           "title": "Live2D Cubism Core · SDK license",
           "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md"
+        },
+        {
+          "role": "project-website",
+          "title": "Copiwaifu · 官网页面",
+          "url": "https://copiwaifu.panzer-jack.cn/"
+        },
+        {
+          "role": "published-project-icon",
+          "title": "Copiwaifu · 官网页签图标",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/icon.png"
+        },
+        {
+          "role": "published-site-artwork",
+          "title": "Copiwaifu · 官网首屏图",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/assets/images/main.png"
         }
       ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-18T09:28:45.981Z",
         "httpStatus": 200,
-        "scope": "Pinned project README and code license checked."
+        "attemptedAt": "2026-12-27T07:12:32.242Z",
+        "scope": "Official website and pinned project files verify the website icon and hero image reference. Standalone artwork and model reuse permissions were not identified."
       },
       "evidence": {
-        "path": "content/research/2026-11-18/copiwaifu-live2d.json",
-        "sha256": "5b01d804d6815e35f70da57cdc857cf30da3bdc1c648a56ea63fa8057e2800e4",
+        "path": "content/research/2026-12-27/copiwaifu-yulia-website-artwork-and-terms.json",
+        "sha256": "efeab4bb48020f0fea37e7180930c5090834a00ea645edbb86610ff5dd4060d2",
         "kind": "browser-metadata-extract"
       }
     },
@@ -98779,14 +98800,14 @@
       "url": "https://www.bilibili.com/video/BV1nuxQ6EEoN/",
       "publisher": "莫末陌寞",
       "summary": {
-        "zh": "作者在原帖给出 64 张聊天表情的分享入口，署名 ZipZipPipe 人设。",
-        "en": "The uploader shares 64 chat stickers and credits ZipZipPipe for the character design.",
-        "ja": "投稿者がチャットスタンプ64枚を共有し、キャラクター原案に ZipZipPipe をクレジット。"
+        "zh": "作者发布的 Claude 聊天表情展示，标题注明 64 张，简介署名 ZipZipPipe 的角色设定。",
+        "en": "The creator’s Claude chat sticker showcase lists 64 images in the title and credits ZipZipPipe for the design.",
+        "ja": "Claude のチャットスタンプ紹介。タイトルに64点、概要に ZipZipPipe の原案を記載。"
       },
       "rights": {
-        "zh": "原帖允许其分享方式下的获取。改编及其他用途依各权利方条件。",
-        "en": "Use the sharing route specified by the uploader. Adaptations and other uses follow the respective rights holders’ terms.",
-        "ja": "入手は投稿者指定の共有先を使用。改変などは各権利者の条件を参照。"
+        "zh": "作者建议在 QQ 聊天中分享。转载到其他平台、改绘及逐张使用条件仍待权利方确认。",
+        "en": "The uploader recommends sharing in QQ chats. Republication elsewhere, adaptation and sticker-specific terms remain unconfirmed.",
+        "ja": "投稿者は QQ のチャット内での共有を案内。他サイトへの転載、改変、各スタンプの利用条件は確認待ち。"
       },
       "relations": [
         {
@@ -98798,11 +98819,16 @@
           "role": "credited-character-reference",
           "title": "ZipZipPipe",
           "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
         }
       ],
       "evidence": {
-        "path": "content/research/2026-11-27/momo-claude-chat-stickers.json",
-        "sha256": "9035f99603125ac0de6ebe17f4c6431556c26bf078a6e9594dc25d875e7516ab",
+        "path": "content/research/2026-12-27/momo-claude-chat-stickers-sharing-and-cover.json",
+        "sha256": "ba08b3076d653cca1acb23613c062f5e33940660f7a9eeaf7eb3dd3143985806",
         "kind": "browser-metadata-extract"
       },
       "usage": "source-only",
@@ -98812,12 +98838,13 @@
       "publicationDateBasis": "bilibili-pubdate",
       "verification": {
         "result": "metadata-verified",
-        "method": "isolated-headless-google-chrome-bilibili-public-view",
-        "attemptedAt": "2026-11-27T12:14:26.369Z",
+        "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "scope": "Original upload identity, creator wording and any credited source were checked. This entry links the publication and does not archive artwork for redistribution."
+        "attemptedAt": "2026-12-27T07:11:13.762Z",
+        "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title."
       },
-      "bvid": "BV1nuxQ6EEoN"
+      "bvid": "BV1nuxQ6EEoN",
+      "sourceTitle": "[Claude]A创聊天表情64张"
     },
     {
       "id": "murdersans-glm-fox-comic",
@@ -109870,6 +109897,11 @@
           "role": "uploader-profile",
           "title": "不想待在银河系",
           "url": "https://space.bilibili.com/6415162"
+        },
+        {
+          "role": "credited-in-fan-video",
+          "title": "莫末陌寞 · 引用模型的 THE BADDEST",
+          "url": "https://www.bilibili.com/video/BV11pWB65EEi/"
         }
       ],
       "usage": "source-only",
@@ -171671,6 +171703,11 @@
           "role": "cataloged-project-terms",
           "title": "Esmerubphire · 固定版授权说明",
           "url": "https://github.com/Esmerubphire/astrbot_plugin_feiyu_voice/blob/6e02fa44b0b88963c9bc551968825cecea74bf86/COPYRIGHT.md"
+        },
+        {
+          "role": "credited-in-fan-video",
+          "title": "莫末陌寞 · 使用歌唱音色的 THE BADDEST",
+          "url": "https://www.bilibili.com/video/BV11pWB65EEi/"
         }
       ],
       "usage": "source-only",
@@ -215225,16 +215262,16 @@
         "ja": "奶白的雪莉 · 青い大肥魚 Live2D ワークショップ配布"
       },
       "summary": {
-        "zh": "Steam 工坊发布的 VTube Studio 模型，包含表情与大小调整。玹乐喵的 B 站演示指向同一个工坊条目。",
-        "en": "A VTube Studio model with facial expressions and size controls. 玹乐喵’s Bilibili showcase links this Workshop item.",
-        "ja": "表情とサイズ調整を備えた VTube Studio モデル。玹乐喵 の Bilibili 実演からこのワークショップ項目へリンク。"
+        "zh": "奶白的雪莉发布的工坊 Live2D 配布。原帖致谢 ZipZipPipe、绽星、Quietkoe 和方块格子_。",
+        "en": "奶白的雪莉’s Workshop Live2D release credits ZipZipPipe, 绽星, Quietkoe and 方块格子_.",
+        "ja": "奶白的雪莉 の Workshop 向け Live2D 配布。ZipZipPipe、绽星、Quietkoe、方块格子_ に謝辞。"
       },
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816528748",
       "publisher": "奶白的雪莉",
       "rights": {
-        "zh": "工坊标有须署名。发布者回复可在遵守 CC 4.0 条件时直播，具体许可分支和模型文件再分发条件仍待核。",
-        "en": "The Workshop item is tagged Credit Required. The publisher says livestreaming is allowed under CC 4.0 conditions. The specific license variant and model file redistribution terms await confirmation.",
-        "ja": "工房タグはクレジット必須。公開者は CC 4.0 の条件に従った配信を認めている。具体的なライセンスの種類とモデルファイルの再配布条件は確認待ち。"
+        "zh": "工坊标有署名要求，发布者说可自行决定是否标其本人。发布者答复可在遵守 CC 4.0 条件时直播，具体许可分支与模型再分发条件待核。",
+        "en": "The Workshop lists a credit requirement. The uploader makes credit to them personally optional and allows streaming under the stated CC 4.0 conditions. The exact CC variant and model redistribution terms remain unconfirmed.",
+        "ja": "Workshop はクレジットを要求し、投稿者本人へのクレジットは任意と説明。CC 4.0 の条件に従う配信は可。CC の種類とモデルの再配布条件は確認中。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -215242,16 +215279,16 @@
       "publicationDate": null,
       "publicationDateBasis": null,
       "evidence": {
-        "path": "content/research/2026-12-25/naibai-whale-workshop-livestream-terms-recheck.json",
-        "sha256": "61681db3bc07d1916aade30cc3046a3b1da34d3a38d6ebaf76ad98bcfc1218b3",
+        "path": "content/research/2026-12-27/naibai-live2d-workshop-artist-credits-and-permission-scope.json",
+        "sha256": "9e6fbf299589f075f90dacffa6074e14c53bd527eda43a174002fd8879f90e51",
         "kind": "browser-metadata-extract"
       },
       "verification": {
-        "method": "isolated-headless-google-chrome",
         "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-25T04:50:01.504Z",
-        "scope": "The Workshop author allows livestreaming under the stated CC 4.0 conditions. The author reply does not specify the license variant, and the item’s Workshop tag requires credit."
+        "attemptedAt": "2026-12-27T07:08:25.833Z",
+        "scope": "Workshop author, art credits, attribution wording and the named author’s streaming reply were verified. The precise CC variant is not stated."
       },
       "relations": [
         {
@@ -274568,6 +274605,1161 @@
           "role": "ordered-playlist-entry",
           "title": "56. GPT白龙娘的预制圣诞视频！红丝绒白毛绒一镜到底【AI娘】",
           "url": "https://www.bilibili.com/video/BV1unSTzyELy/"
+        }
+      ]
+    },
+    {
+      "id": "bv1cwp46teyx",
+      "bvid": "BV1cwp46TEYX",
+      "url": "https://www.bilibili.com/video/BV1cwp46TEYX/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "对克劳德及其残忍的输入",
+        "en": "Cruel Prompts for Claude",
+        "ja": "Claude への残酷な入力"
+      },
+      "sourceTitle": "对克劳德及其残忍的输入",
+      "summary": {
+        "zh": "多角色同人 MV。简介注明一版 Claude 形象的作者仍待确认。",
+        "en": "A fan MV featuring several AI characters. The uploader says one Claude design’s artist is unknown.",
+        "ja": "複数の AI キャラクターが登場する二次創作MV。Claude の一部デザインは作者未確認と記載。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-10-09",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-09T09:16:21.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1cwp46teyx.json",
+        "sha256": "323643b7d77cb27f5fbbe161fbc9dd984d1153b9787b3e82ccdd38e49bf67d55",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜 · 小 DeepSeek 原案",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:08.251Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 41,
+        "observedAt": "2026-12-27T07:11:08.251Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cwp46TEYX",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1capn6hech",
+      "bvid": "BV1capn6HEch",
+      "url": "https://www.bilibili.com/video/BV1capn6HEch/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "Claude，你快回来吧 · 司 A 音乐版",
+        "en": "Come Back, Claude · Music Version",
+        "ja": "Claude、戻ってきて · 音楽版"
+      },
+      "sourceTitle": "[司A音乐]Claude你快回来吧",
+      "summary": {
+        "zh": "同人音乐演出，简介为五位角色署名 ZipZipPipe。",
+        "en": "A fan music performance that credits ZipZipPipe for five character designs.",
+        "ja": "ZipZipPipe に5人のキャラクター原案をクレジットした音楽二次創作。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-10-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-12T00:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1capn6hech.json",
+        "sha256": "17d6e420456d8799232002d580247c496f53bb283f77da0e5db92f6c420bacc3",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:08.225Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 26,
+        "observedAt": "2026-12-27T07:11:08.225Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1capn6HEch",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jgpk6yety",
+      "bvid": "BV1JGpk6yEtY",
+      "url": "https://www.bilibili.com/video/BV1JGpk6yEtY/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "Claude，你快回来吧 · 克劳德版",
+        "en": "Come Back, Claude · Claude Version",
+        "ja": "Claude、戻ってきて · Claude 版"
+      },
+      "sourceTitle": "[自用]《克劳德の小曲》“Claude，你快回来吧！”《luvsic》克劳德版",
+      "summary": {
+        "zh": "投稿者分别署名原曲、演唱参考和 ZipZipPipe 角色设计。",
+        "en": "The uploader separately credits the source song, performance reference and ZipZipPipe’s design.",
+        "ja": "原曲、歌唱の参照元、ZipZipPipe のキャラクター原案をそれぞれクレジット。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-10-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-14T02:03:18.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1jgpk6yety.json",
+        "sha256": "80804dac967fd4bbf40cc3755473a2ffe233cc83e52e7308bd1c4e8d7ec71be3",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:09.735Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 7,
+        "observedAt": "2026-12-27T07:11:09.735Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JGpk6yEtY",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1etjx6yem1",
+      "bvid": "BV1EtJX6YEM1",
+      "url": "https://www.bilibili.com/video/BV1EtJX6YEM1/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "大肥鱼 · 肥鱼捶胸",
+        "en": "Fat Fish · Beating Her Chest",
+        "ja": "大肥魚 · 胸を叩く"
+      },
+      "sourceTitle": "肥鱼捶胸",
+      "summary": {
+        "zh": "大肥鱼短片。简介注明参考《妄想学生会》及 ZipZipPipe 的人设。",
+        "en": "A Fat Fish short citing Seitokai Yakuindomo and ZipZipPipe’s character design.",
+        "ja": "『生徒会役員共』と ZipZipPipe の原案を参照した大肥魚の短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-10-16",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-16T09:30:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1etjx6yem1.json",
+        "sha256": "a34ebeb73ddbda2fdc1884d490a39ff834d21e966c7975a88230ad19b83e207e",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "uploader-cited-work",
+          "title": "妄想学生会 · 作者引用",
+          "url": "https://www.bilibili.com/video/BV14s411Y7Ah/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:11.084Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 27,
+        "observedAt": "2026-12-27T07:11:11.084Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EtJX6YEM1",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1ujxu6cehb",
+      "bvid": "BV1ujxu6CEHb",
+      "url": "https://www.bilibili.com/video/BV1ujxu6CEHb/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "Gemini · 哈，基米你神了",
+        "en": "Gemini · You Did It",
+        "ja": "Gemini · やるじゃないか"
+      },
+      "sourceTitle": "哈!基米你神了",
+      "summary": {
+        "zh": "莫末陌寞合集中的角色短片。",
+        "en": "A character short from 莫末陌寞’s playlist.",
+        "ja": "莫末陌寞 の合集にあるキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-10-28",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-10-27T22:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1ujxu6cehb.json",
+        "sha256": "3858f866ac315e4f08655ca7b3fb5dad8271d1871bfe1b54fe6c670b1d310c79",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:12.438Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 1972,
+        "observedAt": "2026-12-27T07:11:12.438Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ujxu6CEHb",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "momo-deepseek-chat-stickers",
+      "url": "https://www.bilibili.com/video/BV1zz446yEEQ/",
+      "category": "sources",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "莫末陌寞 · DeepSeek 聊天表情原发布",
+        "en": "莫末陌寞 · Original DeepSeek Chat Stickers",
+        "ja": "莫末陌寞 · DeepSeek チャットスタンプの原投稿"
+      },
+      "sourceTitle": "[Deepseek]A创聊天表情64张",
+      "summary": {
+        "zh": "作者发布的 DeepSeek 聊天表情展示，标题注明 64 张，简介署名 ZipZipPipe 的角色设定。",
+        "en": "The creator’s DeepSeek chat sticker showcase lists 64 images in the title and credits ZipZipPipe for the design.",
+        "ja": "DeepSeek のチャットスタンプ紹介。タイトルに64点、概要に ZipZipPipe の原案を記載。"
+      },
+      "rights": {
+        "zh": "作者建议在 QQ 聊天中分享。转载到其他平台、改绘及逐张使用条件仍待权利方确认。",
+        "en": "The uploader recommends sharing in QQ chats. Republication elsewhere, adaptation and sticker-specific terms remain unconfirmed.",
+        "ja": "投稿者は QQ のチャット内での共有を案内。他サイトへの転載、改変、各スタンプの利用条件は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-05",
+      "publicationDateBasis": "bilibili-pubdate",
+      "evidence": {
+        "path": "content/research/2026-12-27/momo-deepseek-chat-stickers-sharing-and-cover.json",
+        "sha256": "5fbdc6d9c4a78ce92eca77baed500e16d420e8edf99bdea06210dd022882b163",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:15.076Z",
+        "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title."
+      },
+      "bvid": "BV1zz446yEEQ"
+    },
+    {
+      "id": "bv1hgw76herc",
+      "bvid": "BV1hGW76hErc",
+      "url": "https://www.bilibili.com/video/BV1hGW76hErc/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "DeepSeek 的 SOS · Unity 渲染展示",
+        "en": "DeepSeek’s SOS · Unity Rendering Showcase",
+        "ja": "DeepSeek の SOS · Unity レンダリング"
+      },
+      "sourceTitle": "Deepseek的SOS",
+      "summary": {
+        "zh": "作者用 Unity UTS3 渲染同人模型，简介分列模型、动作和镜头署名。",
+        "en": "The creator renders a fan model in Unity UTS3 and credits the model, motion and camera separately.",
+        "ja": "Unity UTS3 を使った同人モデルのレンダリング。モデル、モーション、カメラを個別にクレジット。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-08",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-08T09:24:21.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1hgw76herc.json",
+        "sha256": "e142ff24f407540af8c71a0fded49f179a1edce2e5b116a99cde8f85c366a83b",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:15.081Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 16,
+        "observedAt": "2026-12-27T07:11:15.081Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hGW76hErc",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv11pwb65eei",
+      "bvid": "BV11pWB65EEi",
+      "url": "https://www.bilibili.com/video/BV11pWB65EEi/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "THE BADDEST · DeepSeek 大肥鱼 MV",
+        "en": "THE BADDEST · DeepSeek Fat Fish MV",
+        "ja": "THE BADDEST · DeepSeek 大肥魚 MV"
+      },
+      "sourceTitle": "THE BADDEST / DEEPSEEK",
+      "summary": {
+        "zh": "投稿简介单列 K/DA 原曲、大肥鱼模型、动作、镜头与歌唱声线。",
+        "en": "The uploader names the K/DA song and credits the Fat Fish model, motion, camera and singing voice model.",
+        "ja": "K/DA の原曲、大肥魚モデル、モーション、カメラ、歌声モデルを投稿概要に明記。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-14",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-13T23:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv11pwb65eei.json",
+        "sha256": "7df29160170d308b22fc88eb9eca9f29910537bd58c4cf2c1906bcb3757b9df1",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "original-song",
+          "title": "K/DA · THE BADDEST",
+          "url": "https://music.apple.com/cn/song/1832012006"
+        },
+        {
+          "role": "credited-model-demonstration",
+          "title": "不想待在银河系 · 大肥鱼 MMD 模型演示",
+          "url": "https://www.bilibili.com/video/BV1Gj4B6cE73/"
+        },
+        {
+          "role": "credited-singing-voice-model",
+          "title": "星落落_oi · 大肥鱼歌唱音色模型",
+          "url": "https://www.bilibili.com/video/BV1cbH56KER3/"
+        },
+        {
+          "role": "uploader-cited-motion",
+          "title": "兰若_Ruo · 动作与表情",
+          "url": "https://www.bilibili.com/video/BV1wK4y1L7qP/"
+        },
+        {
+          "role": "uploader-cited-camera",
+          "title": "是谦亦呀 · 镜头",
+          "url": "https://www.bilibili.com/video/BV1VY411F7E2/"
+        },
+        {
+          "role": "uploader-cited-video",
+          "title": "BV1pt4y1K7bJ · 参照",
+          "url": "https://www.bilibili.com/video/BV1pt4y1K7bJ/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-collaborator",
+          "title": "東京塆 · 参演",
+          "url": "https://space.bilibili.com/233418842"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:16.660Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 15,
+        "observedAt": "2026-12-27T07:11:16.660Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11pWB65EEi",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1sast6heq2",
+      "bvid": "BV1sast6HEQ2",
+      "url": "https://www.bilibili.com/video/BV1sast6HEQ2/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "Gemini 骑鹈鹕",
+        "en": "Gemini Rides a Pelican",
+        "ja": "Gemini、ペリカンに乗る"
+      },
+      "sourceTitle": "Gemini骑鹈鹕",
+      "summary": {
+        "zh": "莫末陌寞合集中的角色短片。",
+        "en": "A character short from 莫末陌寞’s playlist.",
+        "ja": "莫末陌寞 の合集にあるキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-11-19T01:24:34.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1sast6heq2.json",
+        "sha256": "c4b5e805851cc4f748faee6241e72a249e118dde7686a31b28f056f6ce4ee624",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:16.625Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 5,
+        "observedAt": "2026-12-27T07:11:16.625Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sast6HEQ2",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1lbcwzxelw",
+      "bvid": "BV1LbCWzXELW",
+      "url": "https://www.bilibili.com/video/BV1LbCWzXELW/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "The Banana Gemini · 跑步分层图",
+        "en": "The Banana Gemini · Layered Run Cycle",
+        "ja": "The Banana Gemini · ランニングのレイヤー素材"
+      },
+      "sourceTitle": "The Banana Gemini",
+      "summary": {
+        "zh": "作者展示 Gemini 猫娘跑步的分层图，简介链接透明素材页面。",
+        "en": "The creator shows a layered Gemini run cycle and links the transparent artwork page.",
+        "ja": "Gemini 猫耳娘の走りをレイヤー素材で紹介し、透過素材のページにリンク。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-11T02:50:56.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1lbcwzxelw.json",
+        "sha256": "996c9c2dc2e91adbe608dd540ee795fa5952bd2e882abc614305f2205e39cf95",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "creator-artwork-page",
+          "title": "莫末陌寞 · 透明跑步分层图",
+          "url": "https://docs.qq.com/document/DSWNhV2tmdXpCSGd0"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:17.938Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 351,
+        "observedAt": "2026-12-27T07:11:17.938Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LbCWzXELW",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1gzcxz9evf",
+      "bvid": "BV1GzCxz9Evf",
+      "url": "https://www.bilibili.com/video/BV1GzCxz9Evf/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "当 CNI 遇见 USI",
+        "en": "When CNI Meets USI",
+        "ja": "CNI が USI に出会うとき"
+      },
+      "sourceTitle": "当CNI遇见USI",
+      "summary": {
+        "zh": "莫末陌寞合集中的角色短片。",
+        "en": "A character short from 莫末陌寞’s playlist.",
+        "ja": "莫末陌寞 の合集にあるキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-11T06:11:08.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1gzcxz9evf.json",
+        "sha256": "3d34d3db1cffba14160fcc3d01daee9acfb6e909d611584655563568b61bc164",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "uploader-cited-video",
+          "title": "BV1Tt411L7ok · 出处",
+          "url": "https://www.bilibili.com/video/BV1Tt411L7ok/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:19.264Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 34,
+        "observedAt": "2026-12-27T07:11:19.264Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GzCxz9Evf",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1vocszwej6",
+      "bvid": "BV1VoCszWEJ6",
+      "url": "https://www.bilibili.com/video/BV1VoCszWEJ6/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "被 Gemini 67 了",
+        "en": "Gemini’s 67 Joke",
+        "ja": "Gemini の「67」ネタ"
+      },
+      "sourceTitle": "被Gemini67了",
+      "summary": {
+        "zh": "莫末陌寞合集中的角色短片。",
+        "en": "A character short from 莫末陌寞’s playlist.",
+        "ja": "莫末陌寞 の合集にあるキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-11",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-11T09:15:30.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1vocszwej6.json",
+        "sha256": "d630bc062f75b29fb3cbfbd00489573cebfd494b73a9725ec59df8c18d9dcacb",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "uploader-cited-video",
+          "title": "BV11x411F7a1 · 出处",
+          "url": "https://www.bilibili.com/video/BV11x411F7a1/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:19.261Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 10,
+        "observedAt": "2026-12-27T07:11:19.261Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VoCszWEJ6",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1jayfz4ezi",
+      "bvid": "BV1jayFz4Ezi",
+      "url": "https://www.bilibili.com/video/BV1jayFz4Ezi/",
+      "category": "animation",
+      "subtype": "game",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "小 AI 工作室 · 网页演示",
+        "en": "Little AI Studio · Web Demo",
+        "ja": "小さな AI スタジオ · ウェブ実演"
+      },
+      "sourceTitle": "小AI工作室",
+      "summary": {
+        "zh": "作者在简介链接网页演示与 HalfneMiku 代码出处，并列出角色设计和参考投稿。",
+        "en": "The uploader links a web demo, the HalfneMiku code and credited character and video references.",
+        "ja": "ウェブ実演、HalfneMiku のコード、キャラクターの原案と参照動画を概要に掲載。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-12",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-12T00:56:33.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1jayfz4ezi.json",
+        "sha256": "dc349462676b282cbb9b4f64b77683faea648e92044aef85f45d21b3836ce4dd",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        },
+        {
+          "role": "creator-web-demo",
+          "title": "莫末陌寞 · 小 AI 工作室",
+          "url": "https://docs.qq.com/page/DSVJ2S0hqa05wcFdP"
+        },
+        {
+          "role": "uploader-cited-code",
+          "title": "Bietol · HalfneMiku",
+          "url": "https://github.com/Bietol/HalfneMiku"
+        },
+        {
+          "role": "uploader-cited-video",
+          "title": "BV1os411f7n7 · 出处",
+          "url": "https://www.bilibili.com/video/BV1os411f7n7/"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:20.549Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 3,
+        "observedAt": "2026-12-27T07:11:20.549Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jayFz4Ezi",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1mpuhz2ev5",
+      "bvid": "BV1mpUHz2Ev5",
+      "url": "https://www.bilibili.com/video/BV1mpUHz2Ev5/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "莫末陌寞",
+      "title": {
+        "zh": "Gemini Krypton · 新氦革氢",
+        "en": "Gemini Krypton Character Short",
+        "ja": "Gemini Krypton の短編"
+      },
+      "sourceTitle": "[Gemini]新氦革氢，恭喜Krypton可以撑地了",
+      "summary": {
+        "zh": "莫末陌寞合集中的角色短片。",
+        "en": "A character short from 莫末陌寞’s playlist.",
+        "ja": "莫末陌寞 の合集にあるキャラクター短編。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-20",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-20T05:20:12.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1mpuhz2ev5.json",
+        "sha256": "e9dc9e92fca4d44037355dfd7c805430cce0f574ec4b87583af93d11b9f01639",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "莫末陌寞 · OPENAI",
+          "url": "https://space.bilibili.com/4444306/lists/9284505?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:11:20.565Z",
+        "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+      },
+      "likes": {
+        "count": 53,
+        "observedAt": "2026-12-27T07:11:20.565Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mpUHz2Ev5",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json",
+          "sha256": "d5df460b13c6fa885454f0e0c959d700977ebf42edbbb2bcaf62ad077c8d75db",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "momo-openai-creator-playlist",
+      "category": "sources",
+      "publisher": "莫末陌寞",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "title": {
+        "zh": "莫末陌寞 · OPENAI 作者合集",
+        "en": "莫末陌寞 · OPENAI Creator Playlist",
+        "ja": "莫末陌寞 · OPENAI 作者合集"
+      },
+      "sourceTitle": "OPENAI",
+      "summary": {
+        "zh": "保留作者排序的 20 条投稿，包含 Gemini、Claude、DeepSeek 的三套聊天表情展示和同人短片。",
+        "en": "Twenty uploads in the creator’s order, including Gemini, Claude and DeepSeek sticker showcases and fan shorts.",
+        "ja": "Gemini、Claude、DeepSeek のスタンプ紹介と二次創作短編など、作者順に20本を掲載。"
+      },
+      "rights": {
+        "zh": "提供作者投稿与署名出处。角色原稿、视频画面与配乐适用各权利方条件。",
+        "en": "Links to the creator’s upload and sources. Original designs, video imagery and music follow their respective rights holders’ terms.",
+        "ja": "投稿者の元投稿とクレジットを案内。キャラクター原案、映像、楽曲は各権利者の利用条件に従う。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "evidence": {
+        "path": "content/research/2026-12-27/momo-openai-creator-playlist.json",
+        "sha256": "4913a10f5a530cffc0328b5945352e1fe45105b7787f46c3f88c812738e7922d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T07:10:47.842Z",
+        "scope": "The uploader’s Bilibili playlist order and declared cover are verified. OPENAI is the creator’s playlist title."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "莫末陌寞",
+          "url": "https://space.bilibili.com/4444306"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "1. 对克劳德及其残忍的输入",
+          "url": "https://www.bilibili.com/video/BV1cwp46TEYX/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "2. [Live]没有claude酱的话，瓦达西",
+          "url": "https://www.bilibili.com/video/BV1capn6HEch/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "3. 注意看，UP使用音乐播放器测试Web Gemini 4 Argon，这下观众要吃到好的了",
+          "url": "https://www.bilibili.com/video/BV1fGpk6CEsu/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "4. [自用]《克劳德の小曲》“Claude，你快回来吧！”《luvsic》克劳德版",
+          "url": "https://www.bilibili.com/video/BV1JGpk6yEtY/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "5. 不用上Bilibili直接在GPT看AI关系",
+          "url": "https://www.bilibili.com/video/BV1FBp16sEVP/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "6. 肥鱼捶胸",
+          "url": "https://www.bilibili.com/video/BV1EtJX6YEM1/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "7. 哈!基米你神了",
+          "url": "https://www.bilibili.com/video/BV1ujxu6CEHb/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "8. 粉书坑孺",
+          "url": "https://www.bilibili.com/video/BV1Df4b6zEbg/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "9. [Gemini]A创聊天表情64张",
+          "url": "https://www.bilibili.com/video/BV1F34G6BEVA/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "10. [Claude]A创聊天表情64张",
+          "url": "https://www.bilibili.com/video/BV1nuxQ6EEoN/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "11. [Deepseek]A创聊天表情64张",
+          "url": "https://www.bilibili.com/video/BV1zz446yEEQ/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "12. Deepseek的SOS",
+          "url": "https://www.bilibili.com/video/BV1hGW76hErc/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "13. THE BADDEST / DEEPSEEK",
+          "url": "https://www.bilibili.com/video/BV11pWB65EEi/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "14. Gemini骑鹈鹕",
+          "url": "https://www.bilibili.com/video/BV1sast6HEQ2/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "15. 再见了3.8，再见了所有的玉玉症，还有反重力我吃柠檬",
+          "url": "https://www.bilibili.com/video/BV1KeydzYESX/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "16. The Banana Gemini",
+          "url": "https://www.bilibili.com/video/BV1LbCWzXELW/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "17. CNI遇见USI",
+          "url": "https://www.bilibili.com/video/BV1GzCxz9Evf/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "18. 被Gemini67了",
+          "url": "https://www.bilibili.com/video/BV1VoCszWEJ6/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "19. 小AI工作室",
+          "url": "https://www.bilibili.com/video/BV1jayFz4Ezi/"
+        },
+        {
+          "role": "ordered-playlist-entry",
+          "title": "20. [Gemini]新氦革氢，恭喜Krypton可以撑地了",
+          "url": "https://www.bilibili.com/video/BV1mpUHz2Ev5/"
         }
       ]
     }

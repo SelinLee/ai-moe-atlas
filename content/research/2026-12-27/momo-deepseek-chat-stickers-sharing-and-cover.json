@@ -1,0 +1,60 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zz446yEEQ/",
+  "bvid": "BV1zz446yEEQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zz446yEEQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:15.076Z",
+  "sourceSha256": "050f6cd8a089fc278cd96e589d8510be655020e5ec7511daa4c489aad36b0a99",
+  "metadata": {
+    "bvid": "BV1zz446yEEQ",
+    "title": "[Deepseek]A创聊天表情64张",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1793861439,
+    "duration": 64
+  },
+  "descriptionSha256": "e8015f4cc7a1c84c3335ab105a07401cd823c8ad120db831910df028889ecec2",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[Deepseek]A创聊天表情64张"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e7bbf969649d2b51028ad7913f07dfe8a3c506ec.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:15.494Z",
+    "sha256": "59db46c40d3451ffc1b68b5b1c0d58d130d5331a5464c85c38e752628e777094",
+    "bytes": 88301,
+    "width": 1024,
+    "height": 576,
+    "format": "jpeg"
+  },
+  "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title.",
+  "stickerCountInTitle": 64,
+  "sharingStatement": "建议一人下载然后QQ流传",
+  "scopeOfPermission": "The uploader recommends QQ chat sharing. Separate permission for reposting, adaptation and different uses was not established."
+}

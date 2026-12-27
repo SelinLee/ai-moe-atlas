@@ -4259,5 +4259,33 @@
         "type": "mv"
       }
     ]
+  },
+  {
+    "id": "the-baddest-kda",
+    "title": {
+      "zh": "THE BADDEST · K/DA",
+      "en": "THE BADDEST · K/DA",
+      "ja": "THE BADDEST · K/DA"
+    },
+    "original": {
+      "credit": "K/DA · Riot Games Music",
+      "url": "https://music.apple.com/cn/song/1832012006",
+      "rights": {
+        "notice": "℗ 2020 Riot Games",
+        "source": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000",
+        "releaseTitle": "ALL OUT - EP",
+        "evidence": {
+          "path": "content/research/2026-12-27/riot-the-baddest-all-out-recording.json",
+          "sha256": "571c5adacdd5f43b44eb0ee9888d5e1b2f6938c8dab29a2892003436eab307bc",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "bv11pwb65eei",
+        "type": "mv"
+      }
+    ]
   }
 ]

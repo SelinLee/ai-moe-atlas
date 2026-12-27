@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VoCszWEJ6/",
+  "bvid": "BV1VoCszWEJ6",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VoCszWEJ6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:19.261Z",
+  "sourceSha256": "0874f797a2d8675e79c94c2ce18f8abc0b557e0304075268384d587772a3f169",
+  "metadata": {
+    "bvid": "BV1VoCszWEJ6",
+    "title": "被Gemini67了",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1796980530,
+    "duration": 27
+  },
+  "descriptionSha256": "99ee29b668ab699305ef9e8e08f4dce054af4a50b17e521b40ab09248f337bec",
+  "creditedSources": [
+    {
+      "role": "uploader-cited-video",
+      "title": "BV11x411F7a1 · 出处",
+      "url": "https://www.bilibili.com/video/BV11x411F7a1/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "被Gemini67了"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c1b3e3eec4f37d3482522bd72bfa41d1055b4398.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:19.451Z",
+    "sha256": "9ecaf7fe8db9bc71c4331f3b4fd68be87244c6d51fc37da8a9fbe4559d7cbdd2",
+    "bytes": 167109,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

@@ -1,0 +1,72 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jayFz4Ezi/",
+  "bvid": "BV1jayFz4Ezi",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jayFz4Ezi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:20.549Z",
+  "sourceSha256": "e2bf7995a6358f782d618f782d7dc22345f0febe08994380f19cbb56f9c23715",
+  "metadata": {
+    "bvid": "BV1jayFz4Ezi",
+    "title": "小AI工作室",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1797036993,
+    "duration": 127
+  },
+  "descriptionSha256": "896975b98032e8b3d72b6019507ac0fb2b6fd41b8e92981d64054e5bbb01c237",
+  "creditedSources": [
+    {
+      "role": "creator-web-demo",
+      "title": "莫末陌寞 · 小 AI 工作室",
+      "url": "https://docs.qq.com/page/DSVJ2S0hqa05wcFdP"
+    },
+    {
+      "role": "uploader-cited-code",
+      "title": "Bietol · HalfneMiku",
+      "url": "https://github.com/Bietol/HalfneMiku"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1os411f7n7 · 出处",
+      "url": "https://www.bilibili.com/video/BV1os411f7n7/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "小AI工作室"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/277843bfd5a358f22ff8afce2ebb1fe1df1e5a90.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:20.781Z",
+    "sha256": "4f49314d3777356e0f86ded3f794b20c99045bd5a012b8eaec909d594ce350ea",
+    "bytes": 186907,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

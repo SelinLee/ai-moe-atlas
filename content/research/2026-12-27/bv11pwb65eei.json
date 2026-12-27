@@ -1,0 +1,93 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11pWB65EEi/",
+  "bvid": "BV11pWB65EEi",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11pWB65EEi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:16.660Z",
+  "sourceSha256": "c8deb588de7ca0540204fd292c5eaa57a8a56724949636fe54bf748350e39121",
+  "metadata": {
+    "bvid": "BV11pWB65EEi",
+    "title": "THE BADDEST / DEEPSEEK",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1794610800,
+    "duration": 163
+  },
+  "descriptionSha256": "afa020194a87ba47fc22dab2f9af15282cb39ae7cf885804ca86fd710a71f4b0",
+  "creditedSources": [
+    {
+      "role": "original-song",
+      "title": "K/DA · THE BADDEST",
+      "url": "https://music.apple.com/cn/song/1832012006"
+    },
+    {
+      "role": "credited-model-demonstration",
+      "title": "不想待在银河系 · 大肥鱼 MMD 模型演示",
+      "url": "https://www.bilibili.com/video/BV1Gj4B6cE73/"
+    },
+    {
+      "role": "credited-singing-voice-model",
+      "title": "星落落_oi · 大肥鱼歌唱音色模型",
+      "url": "https://www.bilibili.com/video/BV1cbH56KER3/"
+    },
+    {
+      "role": "uploader-cited-motion",
+      "title": "兰若_Ruo · 动作与表情",
+      "url": "https://www.bilibili.com/video/BV1wK4y1L7qP/"
+    },
+    {
+      "role": "uploader-cited-camera",
+      "title": "是谦亦呀 · 镜头",
+      "url": "https://www.bilibili.com/video/BV1VY411F7E2/"
+    },
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1pt4y1K7bJ · 参照",
+      "url": "https://www.bilibili.com/video/BV1pt4y1K7bJ/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [
+    {
+      "mid": 233418842,
+      "name": "東京塆",
+      "role": "参演"
+    }
+  ],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "THE BADDEST / DEEPSEEK"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/18b29ded50c39aca8beb5bb194366c7175c06c55.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:16.842Z",
+    "sha256": "da70b47e0dcd34f25c15917e76bb79570764185d33c9d93bbb5f5dd783892a84",
+    "bytes": 149535,
+    "width": 1311,
+    "height": 737,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

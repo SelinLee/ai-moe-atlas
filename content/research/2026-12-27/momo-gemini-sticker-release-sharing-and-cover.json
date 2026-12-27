@@ -1,0 +1,65 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1F34G6BEVA/",
+  "bvid": "BV1F34G6BEVA",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1F34G6BEVA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:13.797Z",
+  "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+  "metadata": {
+    "bvid": "BV1F34G6BEVA",
+    "title": "[Gemini]A创聊天表情64张",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1793714526,
+    "duration": 119
+  },
+  "descriptionSha256": "cb434211a619a7e686083f0c0b9651ea04d4213b7a8971bcfff31931e463887c",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[Gemini]A创聊天表情64张"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9e749fc7e4d0a60b6b1fa2c8e68d8c22e97fd668.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:13.957Z",
+    "sha256": "b1c508239df469c4a5bc4a2ce3d64a21b585c12badf3f0fb2525947d34dde7a7",
+    "bytes": 45706,
+    "width": 740,
+    "height": 416,
+    "format": "jpeg"
+  },
+  "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title.",
+  "stickerCountInTitle": 64,
+  "sharingStatement": "建议一人下载然后QQ流传",
+  "scopeOfPermission": "The uploader recommends QQ chat sharing. Separate permission for reposting, adaptation and different uses was not established.",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-07/momo-gemini-sticker-release.json",
+    "sha256": "ff756177817959aa075a175cfabb2240233860a632b22b82ae0461c95616a25a",
+    "kind": "browser-metadata-extract"
+  }
+}

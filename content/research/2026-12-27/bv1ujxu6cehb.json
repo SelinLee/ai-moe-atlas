@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ujxu6CEHb/",
+  "bvid": "BV1ujxu6CEHb",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ujxu6CEHb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:12.438Z",
+  "sourceSha256": "9fe300c9b3e90c2a1a6b1d330c8bd5409632fdaaa7f9485cda69a51cafec9979",
+  "metadata": {
+    "bvid": "BV1ujxu6CEHb",
+    "title": "哈!基米你神了",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1793138400,
+    "duration": 63
+  },
+  "descriptionSha256": "5164cc380c95e4a966bb7864c9caf2f657d3104d87e960d56e2f4e41f93e7b68",
+  "creditedSources": [],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "哈!基米你神了"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/bf0638eeb815816192263906df5fcdaacdee5992.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:12.656Z",
+    "sha256": "9bf79b1fd22050fbab23a29cab651a01239d1fb216812da8297b06fad5392ea8",
+    "bytes": 334698,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

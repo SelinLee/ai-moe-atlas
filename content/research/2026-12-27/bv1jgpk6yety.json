@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JGpk6yEtY/",
+  "bvid": "BV1JGpk6yEtY",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JGpk6yEtY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:09.735Z",
+  "sourceSha256": "fccb475730474d1c58941010741ab4fd433bb68ae8a2bc90d9a1015b73df891a",
+  "metadata": {
+    "bvid": "BV1JGpk6yEtY",
+    "title": "[自用]《克劳德の小曲》“Claude，你快回来吧！”《luvsic》克劳德版",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1791943398,
+    "duration": 39
+  },
+  "descriptionSha256": "6a0743bf8a21d564dfe79e2a33679b49b0058c6f5f9d850dcacfb6b7e96477d9",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[自用]《克劳德の小曲》“Claude，你快回来吧！”《luvsic》克劳德版"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/48d7934cb8cde571d99993a5bb1c4a7b42178a22.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:09.946Z",
+    "sha256": "986beefce9ad88c5e3db145ce8b50f9f0e56adced458d6d460c46f1222d9d33e",
+    "bytes": 76587,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

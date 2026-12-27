@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1capn6HEch/",
+  "bvid": "BV1capn6HEch",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1capn6HEch",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:08.225Z",
+  "sourceSha256": "3aadc2a43ebf03cea42398e4decdde5924063d84c960a809e3286bc9b81abff5",
+  "metadata": {
+    "bvid": "BV1capn6HEch",
+    "title": "[司A音乐]Claude你快回来吧",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1791763200,
+    "duration": 183
+  },
+  "descriptionSha256": "8e32ec708a7a3c1bac16c344a7a7d0fd86bc273440b012084847e72f9f35a9bb",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[Live]没有claude酱的话，瓦达西"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3f5e37605bf63ba46f9ac876e63747219e35c33b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:08.470Z",
+    "sha256": "09614a9bf00d1bfd87c048a704c9b99e479f092bac3e6ca4ae3b0133bfee15a4",
+    "bytes": 120821,
+    "width": 1083,
+    "height": 609,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

@@ -1,0 +1,69 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "momo-openai-creator-playlist",
+      "publication": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "sourceUrl": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "publisher": "莫末陌寞",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/momo-openai-creator-playlist.json",
+        "sha256": "4913a10f5a530cffc0328b5945352e1fe45105b7787f46c3f88c812738e7922d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1F34G6BEVA",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1F34G6BEVA",
+        "observedAt": "2026-12-27T07:10:47.842Z",
+        "sha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+        "title": "OPENAI",
+        "seasonId": 9284505,
+        "publisherId": 4444306,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 4444306,
+          "season_id": 9284505,
+          "title": "OPENAI",
+          "cover": "https://archive.biliimg.com/bfs/archive/637dfcfdf004e5575f81c2eef04e0d367e657517.jpg",
+          "total": 20
+        },
+        "members": [
+          "BV1cwp46TEYX",
+          "BV1capn6HEch",
+          "BV1fGpk6CEsu",
+          "BV1JGpk6yEtY",
+          "BV1FBp16sEVP",
+          "BV1EtJX6YEM1",
+          "BV1ujxu6CEHb",
+          "BV1Df4b6zEbg",
+          "BV1F34G6BEVA",
+          "BV1nuxQ6EEoN",
+          "BV1zz446yEEQ",
+          "BV1hGW76hErc",
+          "BV11pWB65EEi",
+          "BV1sast6HEQ2",
+          "BV1KeydzYESX",
+          "BV1LbCWzXELW",
+          "BV1GzCxz9Evf",
+          "BV1VoCszWEJ6",
+          "BV1jayFz4Ezi",
+          "BV1mpUHz2Ev5"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/637dfcfdf004e5575f81c2eef04e0d367e657517.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T07:10:48.210Z",
+        "sha256": "9c9c311f949a246a2744d680a783f2ff8437dbbfe5f888e8e7a5dc1ac208f38f",
+        "sha1": "637dfcfdf004e5575f81c2eef04e0d367e657517",
+        "width": 2158,
+        "height": 1214,
+        "format": "jpeg",
+        "bytes": 191350
+      }
+    }
+  ]
+}

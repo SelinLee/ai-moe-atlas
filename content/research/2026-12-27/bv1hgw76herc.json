@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hGW76hErc/",
+  "bvid": "BV1hGW76hErc",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hGW76hErc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:15.081Z",
+  "sourceSha256": "f893be60ea23227534b8bfe64a456e22341e41a0c3b85dc74ec8c9d29b143e88",
+  "metadata": {
+    "bvid": "BV1hGW76hErc",
+    "title": "Deepseek的SOS",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1794129861,
+    "duration": 258
+  },
+  "descriptionSha256": "3c002e5ed4e5986d2b318f28ca3cb6d80d570291413165f9e1cf311961013cd4",
+  "creditedSources": [],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "Deepseek的SOS"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e28fbeb7291d6f794f135523007d075964289c9b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:15.300Z",
+    "sha256": "245547680a4b1147d3084f9a1498d8f766df832e355e12f1aa8a500659417b8e",
+    "bytes": 299235,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified.",
+  "credits": {
+    "modelAccounts": [
+      "hihihihi202",
+      "sdn1111"
+    ],
+    "movement": [
+      "万代南宫梦",
+      "anonRipper"
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T07:12:32.242Z",
+  "pinnedDocument": {
+    "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+    "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+    "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+    "sourceSha256": "88f163cc2dea3d53b2a6d30693ddbdfa545f5a6a875d56723fe9be079beb40e7"
+  },
+  "documents": [
+    {
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+      "sourceSha256": "c779812be49f00a72391924a29cce4c89ecb3f305802bfc34ccf7398031f58d2"
+    }
+  ],
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+  "scope": "Official website and pinned project files verify the website icon and hero image reference. Standalone artwork and model reuse permissions were not identified.",
+  "website": {
+    "url": "https://copiwaifu.panzer-jack.cn/",
+    "finalUrl": "https://copiwaifu.panzer-jack.cn/",
+    "title": "Copiwaifu",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:12:32.242Z",
+    "sha256": "449ef69d8ca0ce70f2d1b477b7be405f2082dc0680178b9ebdce0b8121c5cd12",
+    "icon": "https://copiwaifu.panzer-jack.cn/icon.png"
+  },
+  "siteIcon": {
+    "url": "https://copiwaifu.panzer-jack.cn/icon.png",
+    "observedAt": "2026-12-27T07:13:40.369Z",
+    "httpStatus": 200,
+    "sha256": "6b8371f8887760258206964aaa6797cdafcab7a4e8c465d7083b36ac1c50ecfb",
+    "bytes": 297866,
+    "width": 512,
+    "height": 512,
+    "format": "png",
+    "matchesPinned": true
+  },
+  "siteFiles": [
+    {
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/index.html",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/index.html",
+      "path": "docs/index.html",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:12:33.592Z",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "sha256": "5cf98d7b4b41552250baa35e789719ab0bd550b8006cff22d5ae794484e68e53",
+      "gitBlobSha": "a0a0937222dca753a7cd39973bdeda982c6a5e02",
+      "bytes": 2647,
+      "declarations": [
+        {
+          "line": 5,
+          "text": "<link rel=\"icon\" href=\"https://copiwaifu.panzer-jack.cn/icon.png\" />"
+        },
+        {
+          "line": 7,
+          "text": "<title>Copiwaifu</title>"
+        },
+        {
+          "line": 10,
+          "text": "content=\"Copiwaifu is a desktop Live2D AI navigator that syncs with Claude Code, GitHub Copilot, Codex, Gemini CLI, and OpenCode, with optional AI Talk bubbles for completed coding"
+        },
+        {
+          "line": 14,
+          "text": "content=\"Copiwaifu, Live2D, Claude Code, GitHub Copilot, Codex, Gemini CLI, OpenCode, AI Talk, Tauri, desktop pet, AI navigator\""
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/App.vue",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/App.vue",
+      "path": "docs/src/App.vue",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:12:34.091Z",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "sha256": "4addea2836fba41002c306d5c9ec890707b6914c678624c662b009b8c1caa83f",
+      "gitBlobSha": "c5f704eaba06015b461516c663cf420ea1ce93b7",
+      "bytes": 8180,
+      "declarations": [
+        {
+          "line": 3,
+          "text": "import main from '@/assets/images/main.png'"
+        },
+        {
+          "line": 5,
+          "text": "const repositoryHref = 'https://github.com/Panzer-Jack/Copiwaifu'"
+        },
+        {
+          "line": 27,
+          "text": "Copiwaifu"
+        },
+        {
+          "line": 42,
+          "text": "Copiwaifu"
+        },
+        {
+          "line": 50,
+          "text": "Copiwaifu is built on top of"
+        },
+        {
+          "line": 82,
+          "text": "<section class=\"hero-stage\" aria-label=\"Copiwaifu Live2D preview\">"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/README.md",
+      "path": "docs/README.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:12:34.588Z",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "sha256": "08438b322e57d1fb6d59cb356a62e395390312188525ac9b0b7eace7ace55a5b",
+      "gitBlobSha": "c762561b78d9a8bbb7e039d5238866b56b48414c",
+      "bytes": 717,
+      "declarations": [
+        {
+          "line": 1,
+          "text": "# Copiwaifu Website"
+        },
+        {
+          "line": 3,
+          "text": "This directory contains the public Copiwaifu website source for https://copiwaifu.panzer-jack.cn/."
+        },
+        {
+          "line": 17,
+          "text": "- The Live2D preview uses assets from `public/Core/` and `public/Resources/Yulia/`."
+        },
+        {
+          "line": 18,
+          "text": "- The hero links to the Copiwaifu GitHub repository and latest release page."
+        },
+        {
+          "line": 20,
+          "text": "- `scripts/rss.ts` writes Copiwaifu RSS metadata for the static build."
+        }
+      ]
+    }
+  ],
+  "pinnedArtwork": [
+    {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "docs/public/icon.png",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/public/icon.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:09:25.815Z",
+      "sha256": "6b8371f8887760258206964aaa6797cdafcab7a4e8c465d7083b36ac1c50ecfb",
+      "gitBlobSha": "da9d433a32187dae4860991e347b5eac82bbff17",
+      "bytes": 297866,
+      "width": 512,
+      "height": 512,
+      "format": "png"
+    },
+    {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "docs/src/assets/images/main.png",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/assets/images/main.png",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/assets/images/main.png",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:09:26.788Z",
+      "sha256": "0be12bda497e4ccf949518b4d19b19db617df27da7f0f4a447ab93335df67da3",
+      "gitBlobSha": "93941bc06b343f71f8b3f1fb860661ab7974ff68",
+      "bytes": 3147790,
+      "width": 2046,
+      "height": 1117,
+      "format": "png"
+    }
+  ],
+  "licenseDocuments": [
+    {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "README.zh-CN.md",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:09:25.013Z",
+      "sha256": "88f163cc2dea3d53b2a6d30693ddbdfa545f5a6a875d56723fe9be079beb40e7",
+      "gitBlobSha": "54de5042abc01dba14416579ae3f3ff8b65eb5b6",
+      "bytes": 7519
+    },
+    {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "LICENSE",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:09:25.090Z",
+      "sha256": "c779812be49f00a72391924a29cce4c89ecb3f305802bfc34ccf7398031f58d2",
+      "gitBlobSha": "1f1415aac6c9991441fd8ed11ecc599aeee8e7cf",
+      "bytes": 1073
+    },
+    {
+      "repo": "Panzer-Jack/Copiwaifu",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "path": "public/Core/LICENSE.md",
+      "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:09:24.921Z",
+      "sha256": "b81e37048010ef1d336106151201a0323c3309cae44aecdedf57831fe88fa991",
+      "gitBlobSha": "4139d4f3b286105705790e02aba8539fc6150020",
+      "bytes": 520
+    }
+  ],
+  "artworkTerms": "The pinned README names MIT for the project and separate Live2D Cubism Core terms. No independent Yulia image or model license was located.",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-18/copiwaifu-live2d.json",
+    "sha256": "5b01d804d6815e35f70da57cdc857cf30da3bdc1c648a56ea63fa8057e2800e4",
+    "kind": "browser-metadata-extract"
+  }
+}

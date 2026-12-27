@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LbCWzXELW/",
+  "bvid": "BV1LbCWzXELW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LbCWzXELW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:17.938Z",
+  "sourceSha256": "3e3ce5dafcd4643bc94b394d731cecd349683355f8252056903367b9fcb5bf2b",
+  "metadata": {
+    "bvid": "BV1LbCWzXELW",
+    "title": "The Banana Gemini",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1796957456,
+    "duration": 66
+  },
+  "descriptionSha256": "9e46643bcf6bb7ad07a380362f5d36b34aa70394547e0b35ce4459543837c929",
+  "creditedSources": [
+    {
+      "role": "creator-artwork-page",
+      "title": "莫末陌寞 · 透明跑步分层图",
+      "url": "https://docs.qq.com/document/DSWNhV2tmdXpCSGd0"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "The Banana Gemini"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cbd09708dd56edcc50512fdf18c262e62620fd7d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:17.991Z",
+    "sha256": "a4ed845abf347587f6249eb8bdc0ef0110c8cd27f5e53a9e61f22f65346ab048",
+    "bytes": 109136,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

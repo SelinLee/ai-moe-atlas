@@ -1,0 +1,106 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "usage": "external-link-only",
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=1832012000&country=US&entity=song&limit=25",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:13:34.438Z",
+      "responseSha256": "4a3ffb4ba1bec8644fecc3ca28c6b3efd7c0d39bdd182d6de7ca5b2875bd1dd3",
+      "releaseIds": [
+        1832012000
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1832012006&country=CN",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T07:13:34.534Z",
+      "responseSha256": "37c4f4e665651b6cc79ba39e50522e3cbae128eb562306812d86732fcd2a6ee8",
+      "releaseIds": [
+        1832012000
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "the-baddest-kda",
+      "originalSource": "https://music.apple.com/cn/song/1832012006",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1832012000&country=US&entity=song&limit=25",
+      "release": {
+        "id": 1832012000,
+        "title": "ALL OUT - EP",
+        "artist": "K/DA",
+        "copyright": "℗ 2020 Riot Games",
+        "url": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000",
+        "releasedAt": "2020-11-06T08:00:00Z"
+      },
+      "track": {
+        "id": 1832012006,
+        "releaseId": 1832012000,
+        "position": 1,
+        "title": "THE BADDEST (feat. Bea Miller & League of Legends Music)",
+        "artist": "K/DA, i-dle & Wolftyla",
+        "url": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000?i=1832012006&uo=4"
+      },
+      "notice": "℗ 2020 Riot Games",
+      "checkedPage": {
+        "title": "‎《ALL OUT - EP》- K/DA的专辑 - Apple Music",
+        "canonical": "https://music.apple.com/cn/album/all-out-ep/1832012000",
+        "declared": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/1200x630wp-60.jpg",
+        "structuredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/296x296bb.webp 296w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/316x316bb.webp 316w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/592x592bb.webp 592w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/632x632bb.webp 632w",
+        "url": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000",
+        "finalUrl": "https://music.apple.com/cn/album/all-out-ep/1832012000",
+        "observedAt": "2026-12-27T07:13:37.072Z",
+        "httpStatus": 200,
+        "htmlSha256": "8665e15149143a8eeef71f6477f63ea2739d4bfa0f9b09ac271e531f982b9c65"
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1832012006&country=CN",
+        "releaseId": 1832012000,
+        "trackId": 1832012006,
+        "trackPosition": 1
+      }
+    }
+  ],
+  "trackPage": {
+    "title": "‎THE BADDEST (feat. Bea Miller & League of Legends Music) - K/DA, i-dle & Wolftyla演唱（含有歌词） - Apple Music",
+    "canonical": "https://music.apple.com/cn/song/the-baddest-feat-bea-miller-league-of-legends-music/1832012006",
+    "declared": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/1200x630wp-60.jpg",
+    "structuredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/180x180bb.webp 180w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/208x208bb.webp 208w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/300x300bb.webp 300w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/360x360bb.webp 360w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/416x416bb.webp 416w,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/600x600bb.webp 600w",
+    "url": "https://music.apple.com/cn/song/1832012006",
+    "finalUrl": "https://music.apple.com/cn/song/the-baddest-feat-bea-miller-league-of-legends-music/1832012006",
+    "observedAt": "2026-12-27T07:13:36.565Z",
+    "httpStatus": 200,
+    "htmlSha256": "442c161f134fc5452ec8e43b81918c8b979ff7baeb6a9cb9916b816331e0f954"
+  },
+  "releaseCover": {
+    "publication": "https://music.apple.com/cn/song/1832012006",
+    "store": "cn",
+    "releaseKind": "song",
+    "recordId": 1832012006,
+    "title": "THE BADDEST (feat. Bea Miller & League of Legends Music)",
+    "albumTitle": "ALL OUT - EP",
+    "albumId": 1832012000,
+    "albumUrl": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000",
+    "trackUrl": "https://music.apple.com/cn/album/the-baddest-feat-bea-miller-league-of-legends-music/1832012000?i=1832012006&uo=4",
+    "publisher": "K/DA, i-dle & Wolftyla",
+    "artistId": 1439420229,
+    "snapshotUrl": "https://itunes.apple.com/lookup?id=1832012006&country=CN",
+    "observedAt": "2026-12-27T07:13:34.534Z",
+    "httpStatus": 200,
+    "sourceSha256": "37c4f4e665651b6cc79ba39e50522e3cbae128eb562306812d86732fcd2a6ee8",
+    "lookupArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/100x100bb.jpg",
+    "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/600x600bb.webp",
+    "imageObservedAt": "2026-12-27T07:13:37.197Z",
+    "imageHttpStatus": 200,
+    "width": 600,
+    "height": 600,
+    "format": "webp",
+    "sha256": "737de6668ab81429d452be900b092939106e49d0fd44764d4fd153a798b30bd0",
+    "bytes": 36138,
+    "htmlSha256": "442c161f134fc5452ec8e43b81918c8b979ff7baeb6a9cb9916b816331e0f954",
+    "artworkPage": "https://music.apple.com/cn/song/the-baddest-feat-bea-miller-league-of-legends-music/1832012006",
+    "albumArtDeclared": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/600x600bb.webp",
+    "pageObservedAt": "2026-12-27T07:13:36.565Z"
+  }
+}

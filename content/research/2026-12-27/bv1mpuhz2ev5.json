@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mpUHz2Ev5/",
+  "bvid": "BV1mpUHz2Ev5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mpUHz2Ev5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:20.565Z",
+  "sourceSha256": "652fdbd494ea6db36e2d03096fc596fd24e393a0cabf94dc83522c5c8f87047d",
+  "metadata": {
+    "bvid": "BV1mpUHz2Ev5",
+    "title": "[Gemini]新氦革氢，恭喜Krypton可以撑地了",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1797744012,
+    "duration": 21
+  },
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "creditedSources": [],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[Gemini]新氦革氢，恭喜Krypton可以撑地了"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/41f94dfadd006d4e092cb076fa93bd977665670c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:21.141Z",
+    "sha256": "764ee3eccbd76ad8acd62c1db71390017e986adcfae40a295dca1a05548091e7",
+    "bytes": 333215,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

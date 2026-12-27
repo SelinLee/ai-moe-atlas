@@ -1,0 +1,65 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nuxQ6EEoN/",
+  "bvid": "BV1nuxQ6EEoN",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nuxQ6EEoN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:13.762Z",
+  "sourceSha256": "c16b70076d21970d0c9caef0808688dde724ffa0a77efbc7f35ce74f930bcd3b",
+  "metadata": {
+    "bvid": "BV1nuxQ6EEoN",
+    "title": "[Claude]A创聊天表情64张",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1793784246,
+    "duration": 65
+  },
+  "descriptionSha256": "3222323ff7c3473948b2828cffa0b1b74e486be515712679ac3717f944b9fa27",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "[Claude]A创聊天表情64张"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/1a3a4708aef688d9a029a31e26579e62d111b161.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:13.966Z",
+    "sha256": "d062d3c66bfc4fae422816a4816121c3810cf5200d1e6b26350d5440175ec931",
+    "bytes": 114117,
+    "width": 1024,
+    "height": 576,
+    "format": "jpeg"
+  },
+  "scope": "Original title, uploader, declared cover and QQ chat-sharing statement verified. Sticker count follows the title.",
+  "stickerCountInTitle": 64,
+  "sharingStatement": "建议一人下载然后QQ流传",
+  "scopeOfPermission": "The uploader recommends QQ chat sharing. Separate permission for reposting, adaptation and different uses was not established.",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/momo-claude-chat-stickers.json",
+    "sha256": "9035f99603125ac0de6ebe17f4c6431556c26bf078a6e9594dc25d875e7516ab",
+    "kind": "browser-metadata-extract"
+  }
+}

@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Three chat sticker sets, a creator playlist and two desktop project sources
+
+Added 莫末陌寞’s DeepSeek sticker showcase and verified the covers, ZipZipPipe design credit and QQ sharing statement for the Gemini, Claude and DeepSeek sets. Each title lists 64 stickers. Permission for republication elsewhere and sticker-specific adaptations remains unconfirmed. [Three sticker sets](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers&q=莫末陌寞) · [DeepSeek sticker showcase](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#momo-deepseek-chat-stickers)
+
+Preserved all 20 entries in the creator’s OPENAI playlist in its published order and verified the official cover. Added 13 fan works with original covers and cumulative-like observations, bringing the full ranking to 3,240 entries. The DeepSeek fan MV for THE BADDEST links to K/DA’s ALL OUT release, the model and singing voice demonstrations, and credited motion and camera references. [Creator playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#momo-openai-creator-playlist) · [Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#the-baddest-kda) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json)
+
+Linked Copiwaifu’s site icon and hero artwork at a pinned commit and matched the published icon to the repository file by SHA-256. The Live2D Workshop entry by 奶白的雪莉 lists four credited creators and records both the Workshop credit tag and the uploader’s statement that credit to them personally is optional. The exact CC variant and model redistribution terms remain unconfirmed. [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#copiwaifu-live2d) · [Live2D Workshop](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#naibai-blue-fat-fish-live2d-workshop)
+
 ### 2026-12-27 · 38 recording notices and a historical Copilot illustration
 
 Added edition-specific ℗ notices for 38 songs already in the atlas, including Gokuraku Jodo, Wings That Won’t Burn Away and NIGHT DANCER. The review matched release IDs, track IDs and track positions and checked the mainland China release pages. The song catalog now has notices for 133 tracks. Seven further releases still need an exact match in the mainland catalog. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Release evidence](../content/research/2026-12-27/apple-japanese-editions-verified-mainland-track-notices.json)

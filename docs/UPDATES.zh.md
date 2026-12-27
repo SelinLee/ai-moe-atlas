@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 莫末陌寞的三套聊天表情、作者合集与两项桌宠出处
+
+补齐莫末陌寞的 DeepSeek 聊天表情发布页，逐条核对 Gemini、Claude 和 DeepSeek 三套表情的投稿封面、ZipZipPipe 原设署名和 QQ 聊天分享说明。各套的 64 张来自投稿标题。转载到其他平台与逐张改绘许可待核。 [三套表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers&q=莫末陌寞) · [DeepSeek 表情原发布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#momo-deepseek-chat-stickers)
+
+按作者排序收录《OPENAI》合集的 20 个投稿入口和官方封面。新增 13 条有原封面及累计点赞观测的二创，网站完整榜单达 3,240 条。《THE BADDEST》的 DeepSeek MV 关联 K/DA 的《ALL OUT》发行、原模型演示、歌唱音色模型及动作与镜头署名。 [作者合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#momo-openai-creator-playlist) · [歌曲条目](https://selinlee.github.io/ai-moe-atlas/zh/songs/#the-baddest-kda) · [点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json)
+
+Copiwaifu 补上官网图标与首屏图的固定版出处，官网图标和仓库原件 SHA-256 一致。奶白的雪莉的 Live2D 工坊条目补齐四位创作者署名，并区分工坊的署名标签和发布者本人署名可选的说明。确切 CC 分支与模型再分发条件仍待核。 [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#copiwaifu-live2d) · [Live2D 工坊](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#naibai-blue-fat-fish-live2d-workshop)
+
 ### 2026-12-27 · 补齐 38 首歌曲的录音声明和 Copilot 历史配图
 
 为《极乐净土》《灼烧不落之翼》《NIGHT DANCER》等 38 首已收录歌曲补齐发行版 ℗ 声明。逐一核对发行编号、音轨编号和位置，确认大陆区发行页，记录原作和发行的对应关系。歌曲目录已有 133 首附录音声明，另有七首的大陆区同版发行仍待核。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [发行核验](../content/research/2026-12-27/apple-japanese-editions-verified-mainland-track-notices.json)

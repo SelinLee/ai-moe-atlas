@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1cwp46TEYX/",
+  "bvid": "BV1cwp46TEYX",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cwp46TEYX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:08.251Z",
+  "sourceSha256": "8b1834bc9378ecf24b77b4011a0cc0cfec4da26f8fa527f833515408fedd893e",
+  "metadata": {
+    "bvid": "BV1cwp46TEYX",
+    "title": "对克劳德及其残忍的输入",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1791537381,
+    "duration": 65
+  },
+  "descriptionSha256": "da30944e66b06d3447080d993dae7907bf40b87401f401411301e35c1975c937",
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "这个刀子真甜 · 小 DeepSeek 原案",
+      "url": "https://space.bilibili.com/23315338"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "对克劳德及其残忍的输入"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ac9b5f20abbe2f8591aded0d3e6d7abd8f4966e6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:08.525Z",
+    "sha256": "8592658b55023df658e08fd9f535d310243a1654e335980ea8fc73b36872eeed",
+    "bytes": 141441,
+    "width": 2160,
+    "height": 1214,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

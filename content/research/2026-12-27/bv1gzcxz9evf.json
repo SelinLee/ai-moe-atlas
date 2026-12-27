@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GzCxz9Evf/",
+  "bvid": "BV1GzCxz9Evf",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GzCxz9Evf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:19.264Z",
+  "sourceSha256": "3959393cab425bbb4bdd8758d52e6251f6d5141ce18f896be0a7119ce3a60b1b",
+  "metadata": {
+    "bvid": "BV1GzCxz9Evf",
+    "title": "当CNI遇见USI",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1796969468,
+    "duration": 77
+  },
+  "descriptionSha256": "daa98b1e5391913aa6420b0cce03cb70d45cba4d7743e9579084fcad973e774c",
+  "creditedSources": [
+    {
+      "role": "uploader-cited-video",
+      "title": "BV1Tt411L7ok · 出处",
+      "url": "https://www.bilibili.com/video/BV1Tt411L7ok/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "CNI遇见USI"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2836e479c9545552fc559c0e892b5ab8e33ce65e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:19.375Z",
+    "sha256": "260af4c48f4320fa5c4f604c42a1e186ab1e41d897c6274d208b168ca14bfb8b",
+    "bytes": 246773,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

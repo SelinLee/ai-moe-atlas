@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sast6HEQ2/",
+  "bvid": "BV1sast6HEQ2",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sast6HEQ2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:16.625Z",
+  "sourceSha256": "1c31075f56dd5f5921e88868002a7a30bbd81d50d83770b5cbef741f08b547da",
+  "metadata": {
+    "bvid": "BV1sast6HEQ2",
+    "title": "Gemini骑鹈鹕",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1795051474,
+    "duration": 111
+  },
+  "descriptionSha256": "261f24177b7c73a29ba496b2773e351b81fe29a44a1d3702f247ba8765971fb4",
+  "creditedSources": [],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "Gemini骑鹈鹕"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/94d587251ae07c30184533ad60d783839ba4924c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:16.730Z",
+    "sha256": "d93e6453c8d469efb3ba1a91ae4873c6de0fe0cceb9c6bb43529529048c0231a",
+    "bytes": 15824,
+    "width": 505,
+    "height": 284,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

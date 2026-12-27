@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1EtJX6YEM1/",
+  "bvid": "BV1EtJX6YEM1",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EtJX6YEM1",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T07:11:11.084Z",
+  "sourceSha256": "93599eb764fdd8dac13a6792936e0ef6c919d316b42d16151c9b5a1984ff06e6",
+  "metadata": {
+    "bvid": "BV1EtJX6YEM1",
+    "title": "肥鱼捶胸",
+    "owner": {
+      "mid": 4444306,
+      "name": "莫末陌寞"
+    },
+    "pubdate": 1792143000,
+    "duration": 202
+  },
+  "descriptionSha256": "757107d9a71199fa6b9b5ed76ede639d5664cf2e6fa4cff03b901e886fa23cd5",
+  "creditedSources": [
+    {
+      "role": "uploader-cited-work",
+      "title": "妄想学生会 · 作者引用",
+      "url": "https://www.bilibili.com/video/BV14s411Y7Ah/"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "staff": [],
+  "season": {
+    "id": 9284505,
+    "title": "OPENAI",
+    "total": 20
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "momo-openai",
+      "url": "https://space.bilibili.com/4444306/lists/9284505?type=season",
+      "observedAt": "2026-12-27T07:10:47.842Z",
+      "sourceSha256": "64165297c03b4603e21d68176e9e46a0434d4a494bffc33eb09f251fe021d2b2",
+      "seasonId": 9284505,
+      "publisherId": 4444306,
+      "title": "肥鱼捶胸"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/0244f4a00b8d7fd0c12b98ea90854aea6c9064b3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T07:11:11.300Z",
+    "sha256": "b67950f86446a7b1e0bca59e21c34f8a99c8c3d16ee5a63bd95832d6cd89cba5",
+    "bytes": 205374,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "Official upload, cumulative likes, declared cover, credited sources and creator playlist membership verified."
+}

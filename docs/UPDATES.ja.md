@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 3種のチャットスタンプ、作者合集、デスクトップ作品2件の出典
+
+莫末陌寞 の DeepSeek スタンプ紹介を追加。Gemini、Claude、DeepSeek の3種について、元投稿のカバー、ZipZipPipe の原案、QQ チャットでの共有に関する説明を確認した。点数はいずれも投稿タイトルに記載された64点。ほかのサイトへの転載と個々の改変許諾は確認待ち。 [3種のスタンプ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers&q=莫末陌寞) · [DeepSeek のスタンプ紹介](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#momo-deepseek-chat-stickers)
+
+作者の「OPENAI」合集20本を掲載順に並べ、公式カバーを確認。元投稿カバーと累計いいね観測が揃った二次創作13本を追加し、ランキングは3,240件となった。「THE BADDEST」の DeepSeek 二次創作MVから、K/DA の『ALL OUT』、モデルと歌声の実演、モーションとカメラの参照元に案内する。 [作者合集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#momo-openai-creator-playlist) · [楽曲](https://selinlee.github.io/ai-moe-atlas/ja/songs/#the-baddest-kda) · [いいね確認記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-momo-creator-playlist.json)
+
+Copiwaifu 公式サイトのアイコンとメイン画像の固定版にリンクし、公開アイコンとリポジトリの SHA-256 が一致することを確認した。奶白的雪莉 の Live2D 配布には4人のクレジットを記録。Workshop のクレジットタグと、投稿者本人へのクレジットは任意とする説明を掲載した。CC の種類とモデル再配布の条件は確認中。 [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#copiwaifu-live2d) · [Live2D Workshop](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#naibai-blue-fat-fish-live2d-workshop)
+
 ### 2026-12-27 · 38曲の原盤権表示と旧 Copilot の公式イラスト
 
 「極楽浄土」「灼け落ちない翼」「NIGHT DANCER」など収録済み38曲に、該当する配信版の ℗ 表示を追加。配信版ID、トラックID、曲順を照合し、中国本土向けの配信ページを確認した。原盤権表示のある楽曲は計133曲。7曲は中国本土向けの同一版を確認待ち。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [配信版の確認記録](../content/research/2026-12-27/apple-japanese-editions-verified-mainland-track-notices.json)
