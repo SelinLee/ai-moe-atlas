@@ -1,0 +1,80 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://github.com/RyanNiu/codexpet-nest/blob/6827dd276c3d5489f19c7642216b9deddde00bc2/apps/desktop-tauri/src-tauri/tauri.conf.json",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T04:45:04.951Z",
+  "scope": "The publisher homepage links the same project and declares this cover as its hero image. The pinned app config and public macOS release identify the companion. Code and visual assets require separate permissions.",
+  "pinnedDocument": {
+    "url": "https://github.com/RyanNiu/codexpet-nest/blob/6827dd276c3d5489f19c7642216b9deddde00bc2/apps/desktop-tauri/src-tauri/tauri.conf.json",
+    "rawUrl": "https://raw.githubusercontent.com/RyanNiu/codexpet-nest/6827dd276c3d5489f19c7642216b9deddde00bc2/apps/desktop-tauri/src-tauri/tauri.conf.json",
+    "commit": "6827dd276c3d5489f19c7642216b9deddde00bc2",
+    "path": "apps/desktop-tauri/src-tauri/tauri.conf.json",
+    "gitBlobSha": "745dcfafe93745b1f24fe46f43e0c5fb6827ea4a",
+    "sourceSha256": "128b943604d6a0584ce0fdb776fd5345fdae8648e550bf63699c89a718af5b06",
+    "bytes": 1081,
+    "productName": "CodexPet Nest",
+    "identifier": "xyz.codexpet.nest"
+  },
+  "website": {
+    "url": "https://codexpet.xyz/nest/",
+    "canonical": "https://codexpet.xyz/nest/",
+    "title": "CodexPet Nest - Desktop Nests & Widgets for Codex Pets | Codex Pet",
+    "observedAt": "2026-12-27T04:45:04.951Z",
+    "htmlSha256": "45080c846d4af74add82a6153fdcd21537302fbce0120714e9de978c7824ab80",
+    "declaredRepository": "https://github.com/RyanNiu/codexpet-nest",
+    "openGraphImage": "https://codexpet.xyz/og/codexpet-nest.png",
+    "heroImage": {
+      "url": "https://codexpet.xyz/og/codexpet-nest.png",
+      "alt": "CodexPet Nest Hero Visual",
+      "declared": "/og/codexpet-nest.png"
+    },
+    "templates": [
+      {
+        "title": "Basket Pomodoro Nest\n\nA cozy basket where the pet rests with a focused Pomodoro timer.\n\nView details and install",
+        "url": "https://codexpet.xyz/nest/detail?id=basket-pomodoro-nest"
+      },
+      {
+        "title": "Legend Status Nest\n\nA game status panel that maps long quota to HP and short quota to MP.\n\nView details and install",
+        "url": "https://codexpet.xyz/nest/detail?id=legend-status-nest"
+      },
+      {
+        "title": "Trainer Card Nest\n\nA futuristic trainer profile card displaying usage details and status badges.\n\nView details and install",
+        "url": "https://codexpet.xyz/nest/detail?id=trainer-card-nest"
+      },
+      {
+        "title": "Nest Terminal\n\nA retro computer terminal where the pet lives inside the screen with quota readouts.\n\nView details and install",
+        "url": "https://codexpet.xyz/nest/detail?id=window-desk-nest"
+      }
+    ]
+  },
+  "cover": {
+    "url": "https://codexpet.xyz/og/codexpet-nest.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:45:44.454Z",
+    "sha256": "6016a89fab625a01f88ac8e8f4ba4b416257b05ef3a9a23d54e1f1b227e838fb",
+    "bytes": 2000942,
+    "width": 1651,
+    "height": 953,
+    "format": "png"
+  },
+  "release": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/RyanNiu/codexpet-nest/releases/download/v0.1.12/CodexPet.Nest-0.1.12.dmg",
+        "digest": "sha256:9728d8ca118f8234b040ab36514329f67816ab32f20540aa90c0a8228e8ef16a",
+        "name": "CodexPet.Nest-0.1.12.dmg",
+        "size": 4916228
+      }
+    ],
+    "author": "github-actions[bot]",
+    "html_url": "https://github.com/RyanNiu/codexpet-nest/releases/tag/v0.1.12",
+    "published_at": "2026-05-31T01:11:59Z",
+    "tag_name": "v0.1.12"
+  },
+  "repositoryTree": {
+    "commit": "6827dd276c3d5489f19c7642216b9deddde00bc2",
+    "sha256": "a959d0d1d5dc8a24d96bfea21d2bd393820e4c50af358dc4eaf04114c4290bc7",
+    "rootLicenseListed": false
+  }
+}

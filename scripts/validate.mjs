@@ -1196,8 +1196,9 @@ async function matchesProjectPublication(cover, record) {
     const direct=cover.sourceRole==='source-publication' && cover.sourceUrl===record.url;
     const issueArchive=cover.sourceRole==='secondary-index' &&
       /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/[1-9]\d*$/.test(record.url);
+    const workPage=/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+(?:\d+|-([a-f0-9]{12}))\.html$/.exec(cover.sourceUrl);
     if ((!direct && !issueArchive) ||
-        !/^https:\/\/xn--pssy23gqgbz2d718b\.com\/works\/[a-z]+\d+\.html$/.test(cover.sourceUrl) ||
+        !workPage || (workPage[1] && workPage[1]!==cover.sha256.slice(12,24)) ||
         !['.jpg','.png','.webp'].some(ext=>cover.imageUrl===images+'/originals/'+asset+ext) ||
         cover.publisher!==record.publisher || source.id!==record.id ||
         source.earlierEvidence?.path!==record.evidence.path || source.earlierEvidence.sha256!==record.evidence.sha256 ||

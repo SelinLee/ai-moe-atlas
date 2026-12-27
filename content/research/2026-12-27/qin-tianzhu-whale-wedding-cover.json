@@ -1,0 +1,63 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "qin-tianzhu-whale-wedding-archive",
+      "publication": "https://xn--pssy23gqgbz2d718b.com/works/deepseek-cfb15cb5ef92.html",
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/deepseek-cfb15cb5ef92.html",
+      "publisher": "秦天柱",
+      "kind": "archive-publication-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json",
+        "sha256": "b48c05e3525f888f5981192ce98f53024ca0a51c828f00e4440f19bcc03b8b94",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/deepseek-cfb15cb5ef92.html",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:43:38.000Z",
+        "sha256": "f4227282c68b39286ded9b1b0b845a43d132054c38b6bd587456c51c9555fe9c",
+        "title": "DeepSeek娘·深蓝鲸婚纱 · DeepSeek娘二创插画 - AI拟人化 | 蓝色大肥鱼",
+        "facts": {
+          "author": {
+            "texts": [
+              "原作者未标注"
+            ]
+          },
+          "credit": {
+            "texts": [
+              "秦天柱"
+            ]
+          },
+          "license": {
+            "url": "https://xn--pssy23gqgbz2d718b.com/about#license-unknown"
+          }
+        }
+      },
+      "image": {
+        "id": "wedding",
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.png",
+        "finalUrl": "https://img.xn--pssy23gqgbz2d718b.com/originals/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:45:14.278Z",
+        "sha256": "3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb",
+        "bytes": 1491413,
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "gitBlobSha": "834c46bbd7651277d4e40d0f54a5a02a47c4cc56"
+      },
+      "declaration": {
+        "kind": "archive-original-link",
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.png",
+        "bodyPreview": "https://img.xn--pssy23gqgbz2d718b.com/display/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.webp",
+        "alt": "画面中的DeepSeek娘身穿深蓝与白色蕾丝层叠的婚纱，头戴贝壳纹样的银金冠冕和透明头纱，手捧蓝白花束；裙摆点缀鲸鱼与海浪图案，整体呈现柔和梦幻的蓝白氛围。",
+        "metadata": [
+          "og:image",
+          "twitter:image"
+        ]
+      }
+    }
+  ]
+}

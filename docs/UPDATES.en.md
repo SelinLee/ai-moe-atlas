@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Wedding set cover, Seedance portrait and CodexPet Nest
+
+Linked the blue whale wedding dress to the AI Girls Wedding Set. The archive’s 1024 × 1024 PNG matches the GitHub submission byte for byte. The archive credits 秦天柱 and marks reuse terms as unknown. This is the only submission file with an exact match in the current archive manifest. [Wedding set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [Original file verification](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)
+
+Linked the 3072 × 5504 Seedance portrait. The pinned archive copy matches image 11 of ZipZipPipe’s Pixiv gallery and follows the creator’s attribution and non-commercial terms. Added CodexPet Nest with its publisher cover, macOS release and four publisher templates. The likes chart has 3,099 entries and 42 pending. No scheduled reviews were due. [Seedance portrait](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zipzippipe-seedance-pixiv-p11-archive) · [CodexPet Nest](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ryanniu-codexpet-nest)
+
 ### 2026-12-27 · Six original upload covers and three recording sources
 
 Added six source uploads and their platform covers for works already in the atlas. The Fat Fish covers now link to 御坂12543号’s vocal arrangement of Silicon Dream, 龙馍馍’s lyric reference for Rotten Miracle and 张卡斯’s cat a cappella version of Humans Are Cats. The Let Me Go PV links to 沈y2’s web animation demo. [Source catalog](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#silicon-dream-vocal-arrangement)

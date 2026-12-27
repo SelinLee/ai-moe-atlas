@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 婚纱图集封面、Seedance 原图与 CodexPet Nest
+
+《婚纱 AI 娘》接入深蓝鲸婚纱原图。档案站的 1024 × 1024 PNG 与 GitHub 投稿附件逐字节一致。档案页署名秦天柱，标注使用许可未注明。本次清单只有这一张和投稿原件精确匹配。[婚纱图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [原图校验](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)
+
+补上 ZipZipPipe 的 Seedance 立绘入口，3072 × 5504 的固定版档案与 Pixiv 第 11 张 JPEG 字节一致，沿用作者的署名和非商用条款。收录 CodexPet Nest 的官方封面、macOS 发布与四款制作方模板。点赞榜有 3,099 条，42 条待核，本轮无到期复查。[Seedance 原图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zipzippipe-seedance-pixiv-p11-archive) · [CodexPet Nest](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ryanniu-codexpet-nest)
+
 ### 2026-12-27 · 六张原投稿封面与三首歌曲的录音出处
 
 接入 6 条已收录二创引用的上游投稿及其原封面。《硅晶之梦》核到御坂12543号的人声重编版，《烂奇迹》补了龙馍馍的填词参考，《鱼是猫》连到张卡斯的喵卡贝拉版。《Let Me Go》摸鱼 PV 补上沈y2 的网页动画参考。[出处目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#silicon-dream-vocal-arrangement)

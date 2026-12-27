@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "zipzippipe-seedance-pixiv-p11-archive",
+      "publication": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+      "sourceUrl": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+      "publisher": "ZipZipPipe",
+      "kind": "direct-artwork-file",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/zipzippipe-seedance-pixiv-p11-archive.json",
+        "sha256": "3b72d2f24349cefae2cad9ff1a73548137af03a4cd17eabb69c6db146dcdaa60",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:45:17.770Z",
+        "sha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+        "title": "ZipZipPipe · Seedance 娘原图档案"
+      },
+      "image": {
+        "id": "seed",
+        "url": "https://raw.githubusercontent.com/shuaizenge/ai-girls/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+        "finalUrl": "https://raw.githubusercontent.com/shuaizenge/ai-girls/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:45:17.770Z",
+        "sha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+        "bytes": 8380978,
+        "width": 3072,
+        "height": 5504,
+        "format": "jpeg",
+        "gitBlobSha": "d18a596740e243fd27bee489f898503122f446ca"
+      }
+    }
+  ]
+}

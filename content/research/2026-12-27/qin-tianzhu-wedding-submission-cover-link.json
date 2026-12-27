@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previews": [
+    {
+      "publication": "https://github.com/lmy414/ai-girl-stickers/issues/150",
+      "referencedPublication": "https://xn--pssy23gqgbz2d718b.com/works/deepseek-cfb15cb5ef92.html",
+      "relationRole": "secondary-index",
+      "previousEvidence": {
+        "path": "content/research/2026-12-27/qin-tianzhu-wedding-ai-girls.json",
+        "sha256": "c21fe3251361bd2aabb1e60345e234dee83e73fc14e47a0ab9e5d067a393b3e0",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json",
+        "sha256": "b48c05e3525f888f5981192ce98f53024ca0a51c828f00e4440f19bcc03b8b94",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/works/deepseek-cfb15cb5ef92.html",
+      "image": {
+        "id": "wedding",
+        "url": "https://img.xn--pssy23gqgbz2d718b.com/originals/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.png",
+        "finalUrl": "https://img.xn--pssy23gqgbz2d718b.com/originals/3b/3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:45:14.278Z",
+        "sha256": "3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb",
+        "bytes": 1491413,
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "gitBlobSha": "834c46bbd7651277d4e40d0f54a5a02a47c4cc56"
+      }
+    }
+  ]
+}

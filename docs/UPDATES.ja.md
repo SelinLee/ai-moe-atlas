@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 婚礼イラスト集のカバー、Seedanceの原画、CodexPet Nest
+
+AI 娘の婚礼イラスト集に深海のクジラのウェディングドレスをリンクした。アーカイブの 1024 × 1024 PNG は GitHub の投稿添付とバイト単位で一致。秦天柱のクレジットがあり、利用許可は未記載。現在のアーカイブ一覧で投稿原本と一致したのはこの1枚だった。[婚礼イラスト集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qin-tianzhu-wedding-ai-girls) · [原本の照合記録](../content/research/2026-12-27/qin-tianzhu-whale-wedding-archive.json)
+
+ZipZipPipe の Seedance の立ち絵に原画リンクを追加。固定版の 3072 × 5504 JPEG は Pixiv の11枚目と一致し、作者名の表示と非商用の条件が適用される。CodexPet Nest の公開カバー、macOS 版と配布元のテンプレート4種も収録。「いいね」は3,099件、確認待ちは42件。今回の定期確認の対象はなかった。[Seedance の原画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zipzippipe-seedance-pixiv-p11-archive) · [CodexPet Nest](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ryanniu-codexpet-nest)
+
 ### 2026-12-27 · 元投稿のカバー6点と楽曲3曲の音源出典
 
 収録済みの作品が参照する元投稿6件と、そのカバーを追加。「硅晶之梦」は御坂12543号のボーカル再編版、「烂奇迹」は龙馍馍の歌詞の参照元、「鱼是猫」は张卡斯の猫アカペラ版を掲載。「Let Me Go」のPVから沈y2のウェブアニメーションも参照できる。[出典一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#silicon-dream-vocal-arrangement)

@@ -1,0 +1,66 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T04:45:17.770Z",
+  "scope": "The pinned JPEG matches the creator’s Pixiv page 11 byte for byte. The pinned archive README identifies Seedance and cites the first image in the related Bilibili post, whose recorded bytes differ.",
+  "pinnedDocument": {
+    "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+    "rawUrl": "https://raw.githubusercontent.com/shuaizenge/ai-girls/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+    "commit": "0e4d101171fa1ee6034288748343346131cff62c",
+    "path": "characters/seed/adult/zipzippipe-pixiv-148186519-p10.jpg",
+    "gitBlobSha": "d18a596740e243fd27bee489f898503122f446ca",
+    "sourceSha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+    "width": 3072,
+    "height": 5504,
+    "bytes": 8380978,
+    "httpStatus": 200,
+    "accessedAt": "2026-12-27T04:45:17.770Z"
+  },
+  "archiveDocuments": [
+    {
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/characters/seed/README.md",
+      "commit": "0e4d101171fa1ee6034288748343346131cff62c",
+      "gitBlobSha": "f0ee923b8dc1b440f90d7bdab14a9db06889c23b",
+      "sourceSha256": "65f57817093c58f150853867f968a962e532efddfed15ac1d1c08188e37ae2c3",
+      "bytes": 1262
+    },
+    {
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/NOTICE.md",
+      "commit": "0e4d101171fa1ee6034288748343346131cff62c",
+      "gitBlobSha": "474758e25f7647a219a4c66f1fd01ed88efd22db",
+      "sourceSha256": "6a41d95bb3f6d48018d628301d41413a4f089aae8acbd9037052d558e056c75c",
+      "bytes": 4450
+    },
+    {
+      "url": "https://github.com/shuaizenge/ai-girls/blob/0e4d101171fa1ee6034288748343346131cff62c/catalog.json",
+      "commit": "0e4d101171fa1ee6034288748343346131cff62c",
+      "gitBlobSha": "ad62551492383e7ab638105196938e158a514899",
+      "sourceSha256": "9c7bfd311e185a740cbe87a126f8c6892a03157492778ba6c2bbe7d78ccadd34",
+      "bytes": 51699
+    }
+  ],
+  "creatorOriginal": {
+    "url": "https://www.pixiv.net/artworks/148186519",
+    "author": "ZipZipPipe",
+    "profile": "https://www.pixiv.net/users/18604994",
+    "pageNumber": 11,
+    "sourceUrl": "https://i.pximg.net/img-original/img/2026/08/09/01/18/27/148186519_p10.jpg",
+    "sourceSha256": "a923dd580c161ecb0f869b8c0457deaece480a74d0f0f00e4abadf55521d99ce",
+    "dossier": "content/sources/zipzippipe-doubao.json",
+    "dossierSha256": "efcc5862f8773661945043b1a0cfa7165fb06dd1f0ab2b2bd1f3679774624cda"
+  },
+  "relatedPost": {
+    "url": "https://www.bilibili.com/opus/1236803362705375305",
+    "evidence": {
+      "path": "content/research/2026-11-21/zipzippipe-second-batch-nine-files.json",
+      "sha256": "ec5e3600742e260af7020a397ccbbabbaf21d0fd6e25c58623dfb5163eb049a1",
+      "kind": "browser-metadata-extract"
+    },
+    "position": 1,
+    "sourceSha256": "81b76f71e19ed9f926e32c70f1710b7551e60efdfa858b46a4ee099d16e47847",
+    "width": 3072,
+    "height": 5504
+  }
+}
