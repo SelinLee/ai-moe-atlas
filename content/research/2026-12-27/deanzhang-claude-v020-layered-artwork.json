@@ -1,0 +1,118 @@
+{
+  "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/README.md",
+  "accessedAt": "2026-12-27T09:07:28.273Z",
+  "httpStatus": 200,
+  "method": "isolated-headless-google-chrome",
+  "scope": "Verified the v0.2.0 release, pinned README, author terms, static preview, packed atlas and the 81 layer entries in the model descriptor. The Windows package checksum is publisher-reported.",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-25/deanzhang-claude-2-5d-desktop-pet.json",
+    "sha256": "5a9b496cf44138cfbc81246e0d778f44cde7fedaf1e81d23b70c3fe1fe3d3019",
+    "kind": "browser-metadata-extract"
+  },
+  "repo": "deanzhang2026-max/claude-chan-desktop-pet",
+  "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+  "files": {
+    "README.md": {
+      "path": "README.md",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/9621b238f67f545a13d328497c87ff513b4a57d2/README.md",
+      "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+      "httpStatus": 200,
+      "sha256": "e74b577a80bd6bff103a73185a97cbbb43fcc9544fb4f18fd839e52022dc46bb",
+      "gitBlobSha": "41a1a7ad2917de3bb14d1935bafe4dc70ea7e0a9",
+      "observedAt": "2026-12-27T09:07:28.273Z",
+      "bytes": 7116
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/9621b238f67f545a13d328497c87ff513b4a57d2/LICENSE",
+      "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+      "httpStatus": 200,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd",
+      "gitBlobSha": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+      "observedAt": "2026-12-27T09:07:28.842Z",
+      "bytes": 20850
+    },
+    "web/puppet/claude/model.json": {
+      "path": "web/puppet/claude/model.json",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/model.json",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/model.json",
+      "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+      "httpStatus": 200,
+      "sha256": "7ecf6521d87a82ea841b227b1adc8523427c54c8b5310b19792cdb18f76c364e",
+      "gitBlobSha": "54444df2d8523a44a95fc5962d751949158a6bd0",
+      "observedAt": "2026-12-27T09:07:29.349Z",
+      "bytes": 11218
+    },
+    "web/puppet/claude/atlas.webp": {
+      "path": "web/puppet/claude/atlas.webp",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/atlas.webp",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/atlas.webp",
+      "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+      "httpStatus": 200,
+      "sha256": "a9248436ce23e708af3c2f52db2ca99310c6da65808f46f675c307a9fc1cdfff",
+      "gitBlobSha": "4dabdf994b6e6941bfd15464bb07dd7f093e43f4",
+      "observedAt": "2026-12-27T09:07:31.108Z",
+      "bytes": 1001096,
+      "width": 4096,
+      "height": 3422,
+      "format": "webp"
+    },
+    "docs/preview.png": {
+      "path": "docs/preview.png",
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/docs/preview.png",
+      "rawUrl": "https://raw.githubusercontent.com/deanzhang2026-max/claude-chan-desktop-pet/9621b238f67f545a13d328497c87ff513b4a57d2/docs/preview.png",
+      "commit": "9621b238f67f545a13d328497c87ff513b4a57d2",
+      "httpStatus": 200,
+      "sha256": "a061d263491365aeac1c88a3497c5b61f689900362f536529ff9916b20d3af81",
+      "gitBlobSha": "294e2a4a4b9fe258e2c023cd01c539c2380acfe9",
+      "observedAt": "2026-12-27T09:07:31.800Z",
+      "bytes": 359201,
+      "width": 720,
+      "height": 800,
+      "format": "png"
+    }
+  },
+  "shape": {
+    "keys": [
+      "source",
+      "size",
+      "atlas",
+      "layers"
+    ],
+    "arrays": {
+      "size": 2,
+      "atlas": 2,
+      "layers": 81
+    }
+  },
+  "release": {
+    "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/releases/tag/v0.2.0",
+    "tag": "v0.2.0",
+    "publishedAt": "2026-12-17T08:43:32Z",
+    "attachments": [
+      {
+        "name": "ClaudeChan-DesktopPet-v0.2.0-win64.zip",
+        "bytes": 155806070,
+        "digest": "sha256:d7e9f8e32aece26ff6962541b5affb96576dce92f983be21d6f0798ea23ce11a",
+        "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/releases/download/v0.2.0/ClaudeChan-DesktopPet-v0.2.0-win64.zip"
+      }
+    ]
+  },
+  "previewDeclaration": {
+    "line": 6,
+    "text": "<p align=\"center\"><img src=\"docs/preview.png\" width=\"420\" alt=\"Claude娘桌宠\"></p>"
+  },
+  "atlasDescription": {
+    "layers": 81,
+    "logicalSize": [
+      2001,
+      1673
+    ],
+    "textureSize": [
+      4096,
+      3422
+    ]
+  }
+}

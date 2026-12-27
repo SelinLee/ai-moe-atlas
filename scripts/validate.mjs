@@ -1078,6 +1078,20 @@ async function matchesProjectPublication(cover, record) {
 
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
+  if (cover.sourceKind==='booth-model-listing-image') {
+    const item=/^https:\/\/booth\.pm\/(?:en|ja)\/items\/([1-9]\d*)$/.exec(record.url)?.[1];
+    const {document,image}=source;
+    const artwork=cover.imageUrl.match(/^https:\/\/booth\.pximg\.net\/c\/620x620\/[a-f0-9-]{36}\/i\/(\d+)\/[a-f0-9-]{36}_base_resized\.jpg$/);
+    return Boolean(item) && cover.sourceRole==='source-publication' && cover.sourceUrl===record.url &&
+      evidence.usage==='external-link-only' && evidence.method==='isolated-headless-google-chrome' &&
+      document.url===record.url && document.finalUrl===record.url && document.canonical===`https://booth.pm/ja/items/${item}` &&
+      document.title===cover.title && document.merchant===record.publisher &&
+      record.relations.some(link=>link.role==='publisher-shop' && link.title===document.merchant && link.url===document.merchantUrl) &&
+      document.httpStatus===cover.httpStatus && document.observedAt===cover.observedAt &&
+      document.declaredImage===cover.imageUrl && artwork?.[1]===item &&
+      image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
+      image.width===cover.width && image.height===cover.height && image.format==='jpeg';
+  }
   if (cover.sourceKind==='pinned-interactive-artwork') return matchesPinnedInteractiveArtwork(cover,record,source,evidence);
   if (cover.sourceKind==='pixiv-publisher-preview') return matchesPixivPublisherPreview(cover,record,source);
   if (cover.sourceKind==='author-index-video-image') {
@@ -1732,7 +1746,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview','booth-model-listing-image'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const archivedVideoCover=['weekly-editorial-image','author-index-video-image'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :

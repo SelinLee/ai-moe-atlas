@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Mizuhara’s model releases and Claude Girl’s hand-drawn desktop pet
+
+Added Mizuhara’s Warudo Workshop and BOOTH listings. Verified the Workshop item, uploader, publication time and 800 × 800 cover, and retained the BOOTH image hash. BOOTH distinguishes Warudo, VRChat v1.1 and the VRM release that moved to Bilibili. The avatar URL listed by the artist returned HTTP 403. [Warudo Workshop](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH listing](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mizuhara-fat-fish-booth-distribution)
+
+Added the hand-drawn Claude Girl desktop pet v0.2.0. Checked the pinned preview, 81 layer entries, texture atlas, publisher-reported Windows package checksum and the project’s terms, including the commissioned artist’s request for anonymity. The earlier entry links to the new release. No likes snapshots were due for review. [Claude Girl v0.2.0](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet-v020) · [Model verification](../content/research/2026-12-27/deanzhang-claude-v020-layered-artwork.json)
+
 ### 2026-12-27 · 18 cited publications and two Whale Girl music adaptations
 
 Added 18 distinct publications cited by popular fan works to the source directory, including the original Humans Are Cats, Arknights’ official Innocence EP, SuiAan’s Sifeng version of Rainie Love and Mili’s original music video. Each record links the publisher’s post and cover and lists works in the atlas that cite it. [Humans Are Cats · original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#arknights-innocence-ep-source)

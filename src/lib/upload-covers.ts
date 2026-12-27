@@ -59,6 +59,7 @@ const projectPreviewLabels = {
   'line-store-cover': 'releaseCover',
   'langcore-source-artwork': 'sourceArtwork',
   'publisher-model-preview': 'projectPreview',
+  'booth-model-listing-image': 'releaseCover',
   'model-card-example': 'generatedArt',
   'pixiv-publisher-preview': 'pixivPreviewFile',
   'archive-publication-image': 'archiveImage',

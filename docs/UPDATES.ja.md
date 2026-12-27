@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 水原鏡のモデル配布と Claude 娘デスクトップペットの手描き版
+
+水原鏡の Warudo ワークショップと BOOTH 配布を追加しました。ワークショップの項目、作者、公開時刻、800 × 800 のカバーを確認し、BOOTH の画像ハッシュも記録しました。BOOTH は Warudo、VRChat v1.1、Bilibili に移った VRM を区別しています。作者が公開したアバター URL は今回 HTTP 403 を返しました。 [Warudo ワークショップ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH 配布](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mizuhara-fat-fish-booth-distribution)
+
+Claude 娘デスクトップペット v0.2.0 の手描き版を追加しました。固定版のプレビュー、81件のレイヤー、アトラス、公開元が掲示する Windows パッケージの SHA-256、匿名を希望した画師とプロジェクトの利用条件を確認しました。旧版から新版を開けます。今回「いいね」の再確認期限に達した作品はありません。 [Claude 娘 v0.2.0](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet-v020) · [モデルの確認記録](../content/research/2026-12-27/deanzhang-claude-v020-layered-artwork.json)
+
 ### 2026-12-27 · 参照された公開作品18件とクジラ娘の音楽二次創作2本
 
 人気二次創作が引用した公開作品18件を出典一覧に追加しました。「人是猫」の原曲、『アークナイツ』公式 EP「Innocence」、随安の「雨愛」司鳳版、Mili の原曲動画などです。各項目に投稿者、元投稿、カバーと、参照した収録作品を掲載しました。 [人は猫・原曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#arknights-innocence-ep-source)

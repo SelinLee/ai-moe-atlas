@@ -76430,6 +76430,11 @@
           "role": "upstream-derivative-use-statement",
           "title": "ZipZipPipe · Creator sharing statement",
           "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
+        },
+        {
+          "role": "current-creator-release",
+          "title": "deanzhang2026-max · v0.2.0",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/README.md"
         }
       ],
       "addedAt": "2026-11-25",
@@ -194467,6 +194472,11 @@
           "role": "related-model-format",
           "title": "水原镜 · MMD",
           "url": "https://www.aplaybox.com/details/model/j9z4quaACJV1"
+        },
+        {
+          "role": "creator-store-listing",
+          "title": "Mzkagami · BOOTH",
+          "url": "https://booth.pm/en/items/8777527"
         }
       ],
       "usage": "source-only",
@@ -194542,6 +194552,11 @@
           "role": "related-model-format",
           "title": "水原镜 · MMD",
           "url": "https://www.aplaybox.com/details/model/j9z4quaACJV1"
+        },
+        {
+          "role": "creator-store-listing",
+          "title": "Mzkagami · BOOTH VRC v1.1",
+          "url": "https://booth.pm/en/items/8777527"
         }
       ],
       "usage": "source-only",
@@ -281246,6 +281261,218 @@
       "evidence": {
         "path": "content/research/2026-12-27/mili-world-execute-me-official-source-cited-publication.json",
         "sha256": "79c3773494fa44e009c5f3f8c9fee6bfcb1a1b3ee2cf3542fc3b9f19d23019c4",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "mizuhara-fat-fish-warudo-workshop",
+      "category": "sources",
+      "title": {
+        "zh": "蓝色大肥鱼 · Warudo 创意工坊",
+        "en": "Big Fat Blue Fish · Warudo Workshop",
+        "ja": "青くて太ったお魚 · Warudo ワークショップ"
+      },
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792169576",
+      "publisher": "Mzkagami",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "sourceTitle": "蓝色大肥鱼（Big Fat Blue Fish）",
+      "publicationDate": "2026-08-29",
+      "publicationDateBasis": "steam-workshop-metadata",
+      "summary": {
+        "zh": "水原镜发布的 Warudo 订阅页。Steam 元数据确认这是 Warudo 工坊条目，作者 BOOTH 说明列出 ARKit 表情捕捉和 15 项表情。",
+        "en": "Mzkagami’s Warudo subscription page. Steam identifies it as a Warudo Workshop item, and the artist’s BOOTH listing documents ARKit face tracking and 15 expressions.",
+        "ja": "水原鏡による Warudo のサブスクライブページ。Steam の情報で Warudo ワークショップ項目と確認し、作者の BOOTH 説明には ARKit 対応と15種類の表情が記載されています。"
+      },
+      "rights": {
+        "zh": "工坊页面注明仅供个人娱乐、禁止商用。原演示说明允许录制视频，并禁止作为自己的形象直播。",
+        "en": "The Workshop listing specifies personal entertainment and prohibits commercial use. The original demo permits video recording and prohibits streaming as this avatar.",
+        "ja": "ワークショップの説明では個人利用のみで、商用は禁止。元の実演投稿は動画の収録を認め、自分のアバターとしての配信を禁止しています。"
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "Mzkagami · Steam Workshop",
+          "url": "https://steamcommunity.com/profiles/76561198295126772/myworkshopfiles/?appid=2079120"
+        },
+        {
+          "role": "creator-demonstration",
+          "title": "水原镜 · Warudo",
+          "url": "https://www.bilibili.com/video/BV1WNt86bEyu/"
+        },
+        {
+          "role": "creator-store-listing",
+          "title": "Mzkagami · BOOTH",
+          "url": "https://booth.pm/en/items/8777527"
+        }
+      ],
+      "evidence": {
+        "path": "content/research/2026-12-27/mizuhara-warudo-workshop-distribution.json",
+        "sha256": "ee950a95f1d94433a40655dc7103af9d6f9e89295b06b1d598c51fd1817f3718",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T09:07:52.283Z",
+        "scope": "Verified the public Warudo Workshop listing, its author, creation date, item size and image declaration. The Workshop bundle was not retrieved."
+      }
+    },
+    {
+      "id": "mizuhara-fat-fish-booth-distribution",
+      "category": "sources",
+      "title": {
+        "zh": "蓝色大肥鱼 · 水原镜 BOOTH 配布",
+        "en": "Big Fat Blue Fish · Mzkagami’s BOOTH release",
+        "ja": "青くて太ったお魚 · 水原鏡の BOOTH 配布"
+      },
+      "url": "https://booth.pm/en/items/8777527",
+      "publisher": "Mzkagami",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "sourceTitle": "【FREE 3D Model】Big Fat Blue Fish / 【無料3Dモデル】青くて太ったお魚 / 「蓝色大肥鱼」 - Mzkagami - BOOTH",
+      "publicationDate": null,
+      "summary": {
+        "zh": "作者发布 Warudo 包和 VRChat UnityPackage v1.1，并记录 VRM 已迁往 B 站教程。VRChat 头像地址由作者公开列出，本次访问该头像页返回 403。",
+        "en": "The artist lists the Warudo package and VRChat UnityPackage v1.1, and directs VRM users to the Bilibili tutorial. The VRChat avatar link is published on BOOTH. The avatar page returned HTTP 403 when checked.",
+        "ja": "作者は Warudo パックと VRChat UnityPackage v1.1 を掲載し、VRM の入手先を Bilibili の解説動画に変更しています。BOOTH に掲載された VRChat アバターページは今回の確認で HTTP 403 を返しました。"
+      },
+      "rights": {
+        "zh": "发布页标注 CC BY-NC-SA 4.0，并说明 VRChat 版可私下上传自用、修改颜色和服装，禁止商用、二次分发和拆取部件用于其他模型。",
+        "en": "The release page lists CC BY-NC-SA 4.0. For the VRChat package it allows private personal uploads, recoloring and outfit edits, and prohibits commercial use, redistribution and extracting parts for other models.",
+        "ja": "公開ページには CC BY-NC-SA 4.0 と記載。VRChat 版は非公開での個人利用、色替え、衣装の変更を認め、商用、再配布、他モデルへのパーツ流用を禁止しています。"
+      },
+      "relations": [
+        {
+          "role": "publisher-shop",
+          "title": "Mzkagami",
+          "url": "https://mzkagami.booth.pm/"
+        },
+        {
+          "role": "workshop-distribution",
+          "title": "Mzkagami · Warudo Workshop",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3792169576"
+        },
+        {
+          "role": "creator-vrm-distribution",
+          "title": "水原镜 · VRM",
+          "url": "https://www.bilibili.com/video/BV1Tgxv6CE1Z/"
+        },
+        {
+          "role": "creator-vrchat-demonstration",
+          "title": "水原镜 · VRChat",
+          "url": "https://www.bilibili.com/video/BV1VjtZ6REKk/"
+        },
+        {
+          "role": "avatar-publication",
+          "title": "Mzkagami · VRChat",
+          "url": "https://vrchat.com/home/avatar/avtr_ca087814-344b-4855-9984-1f41dbd4125f"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · AI 娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T09:05:21.244Z",
+        "scope": "The public creator listing distinguishes the Warudo and VRChat packages from the archived VRM listing and its current creator-directed distribution link."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/mizuhara-booth-model-distribution.json",
+        "sha256": "99c1efae1e7231bc61e10453879736d34940b28e7e81536c8e9873d87161e465",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "deanzhang-claude-2-5d-desktop-pet-v020",
+      "category": "interactive",
+      "title": {
+        "zh": "Claude 娘桌宠 · v0.2.0 手绘版",
+        "en": "Claude Girl desktop pet · Hand-drawn v0.2.0",
+        "ja": "Claude 娘デスクトップペット · v0.2.0 手描き版"
+      },
+      "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/README.md",
+      "publisher": "deanzhang2026-max",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "sourceTitle": "Claude娘桌宠 · v0.2.0",
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "github-release",
+      "summary": {
+        "zh": "v0.2.0 主形象采用约稿手绘分层，固定版清单包含 81 个图层条目。新版由项目自写的 WebGL 网格形变程序驱动，旧版 Anime2.5DRig 保留作后备。",
+        "en": "The main v0.2.0 puppet uses commissioned hand-drawn layers. The pinned descriptor lists 81 layers. It runs the project’s WebGL mesh renderer and keeps Anime2.5DRig as a fallback.",
+        "ja": "v0.2.0 のメインモデルは依頼制作の手描きレイヤーを使用。固定版の定義に81個のレイヤー項目があり、独自の WebGL メッシュ変形で動きます。Anime2.5DRig は予備用です。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 为原设。约稿画师同意随项目公开分层立绘，并要求匿名。仓库将自身代码和美术列为 CC BY-NC-SA 4.0，第三方组件各自依原许可。",
+        "en": "The project credits ZipZipPipe for the original design. The artist agreed to publication of the layered art with the project and requested anonymity. The repository lists its own code and art under CC BY-NC-SA 4.0 and retains the licenses of third-party components.",
+        "ja": "原案は ZipZipPipe。依頼先の画師はプロジェクトとともに分割立ち絵の公開に同意し、匿名を希望しています。自作のコードと美術は CC BY-NC-SA 4.0、第三者の部品には各原ライセンスが適用されます。"
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "deanzhang2026-max · v0.2.0",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/releases/tag/v0.2.0"
+        },
+        {
+          "role": "model-descriptor",
+          "title": "model.json",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/model.json"
+        },
+        {
+          "role": "creator-atlas",
+          "title": "atlas.webp",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/web/puppet/claude/atlas.webp"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "LICENSE · CC BY-NC-SA 4.0",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/9621b238f67f545a13d328497c87ff513b4a57d2/LICENSE"
+        },
+        {
+          "role": "earlier-creator-release",
+          "title": "deanzhang2026-max · Anime2.5DRig",
+          "url": "https://github.com/deanzhang2026-max/claude-chan-desktop-pet/blob/333898b36c591037d8716b8e4d408abb5fd7045c/README.md"
+        },
+        {
+          "role": "design-creator",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-design-gallery",
+          "title": "ZipZipPipe · AI 娘化 · Claude source gallery",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "upstream-derivative-use-statement",
+          "title": "ZipZipPipe · Creator sharing statement",
+          "url": "https://www.bilibili.com/video/BV1bARXBYEZz/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T09:07:28.273Z",
+        "scope": "Verified the v0.2.0 release, pinned README, author terms, static preview, packed atlas and the 81 layer entries in the model descriptor. The Windows package checksum is publisher-reported."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/deanzhang-claude-v020-layered-artwork.json",
+        "sha256": "e53857ded3e527bceb36ad83d75b300f37c6555473ed75ac9d7458c088579808",
         "kind": "browser-metadata-extract"
       }
     }

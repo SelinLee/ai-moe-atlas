@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 水原镜的模型配布与 Claude 娘桌宠手绘版
+
+补收水原镜的 Warudo 创意工坊和 BOOTH 配布页。核对工坊条目、作者、发布时间和 800 × 800 原封面，BOOTH 封面也附文件哈希。BOOTH 将 Warudo、VRChat v1.1 和已迁到 B 站的 VRM 分列；作者公布的 VRChat 头像入口本轮返回 403。 [Warudo 工坊](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mizuhara-fat-fish-warudo-workshop) · [BOOTH 配布](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mizuhara-fat-fish-booth-distribution)
+
+收录 Claude 娘桌宠 v0.2.0 的手绘版，核对固定版预览、81 个图层条目、分层图集、发布页公布的 Windows 包 SHA-256，以及约稿画师要求匿名和项目自有代码、美术的授权说明。旧版页面已加上新版入口。本轮点赞榜无到期复查项。 [Claude 娘 v0.2.0](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs#deanzhang-claude-2-5d-desktop-pet-v020) · [模型核验记录](../content/research/2026-12-27/deanzhang-claude-v020-layered-artwork.json)
+
 ### 2026-12-27 · 十八条引用出处和两条鲸鱼娘音乐二创
 
 把高赞二创引用的 18 条独立发布接入出处目录，涵盖《人是猫》原曲、《明日方舟》官方 EP《Innocence》、随安的《雨爱》司凤版和 Mili 的原曲视频。每条核对发布者、原帖及封面，并列出引用它的站内作品。 [人是猫原曲](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#humans-are-cats-source) · [Innocence EP](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#arknights-innocence-ep-source)
