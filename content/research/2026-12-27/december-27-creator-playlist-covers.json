@@ -1,0 +1,283 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "zhongfen-home-ai-new-playlist",
+      "publication": "https://space.bilibili.com/3706939525564443/lists/9867245?type=season",
+      "sourceUrl": "https://space.bilibili.com/3706939525564443/lists/9867245?type=season",
+      "publisher": "中分_背带裤",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/zhongfen-home-ai-new-playlist.json",
+        "sha256": "979e7d1537922f17dc6abc93110be45563541c2f7fdaf41fab524290574853b2",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1HpSYzgEQ6",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpSYzgEQ6",
+        "observedAt": "2026-12-27T04:13:18.299Z",
+        "sha256": "8ae52f87d6899ae9f7a1fa541c7c39cf66a856105c3c7ab3aa3ee1d170e686ad",
+        "title": "家养ai（新）",
+        "seasonId": 9867245,
+        "publisherId": 3706939525564443,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 3706939525564443,
+          "season_id": 9867245,
+          "title": "家养ai（新）",
+          "cover": "https://archive.biliimg.com/bfs/archive/173a7ff346ccb7fd91071adcf5a2cf4a6baf3b35.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV1SzSKzCEUb",
+          "BV1GpSpz8EoM",
+          "BV1HpSYzgEQ6"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/173a7ff346ccb7fd91071adcf5a2cf4a6baf3b35.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:18.658Z",
+        "bytes": 265869,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "173a7ff346ccb7fd91071adcf5a2cf4a6baf3b35",
+        "sha256": "51402c3e0a5078b0b7a5167c4001a7fccbeed99a1016dedf694006dcdfcb3093"
+      }
+    },
+    {
+      "id": "yinghua-jingchuan-anomaly-playlist",
+      "publication": "https://space.bilibili.com/2015579/lists/9731578?type=season",
+      "sourceUrl": "https://space.bilibili.com/2015579/lists/9731578?type=season",
+      "publisher": "樱华辉月",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/yinghua-jingchuan-anomaly-playlist.json",
+        "sha256": "047484a17a97798be874bddaddc8ffc096a1548296513c9f6eefc9439ca0eaf7",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1BCStznEXR",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BCStznEXR",
+        "observedAt": "2026-12-27T04:13:19.598Z",
+        "sha256": "be50e53a4d18159255fdad7429f6674369305841a72fd29328a3be442807ee98",
+        "title": "镜川异常档案",
+        "seasonId": 9731578,
+        "publisherId": 2015579,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 2015579,
+          "season_id": 9731578,
+          "title": "镜川异常档案",
+          "cover": "https://archive.biliimg.com/bfs/archive/2d56b84c80106d3fd6190e80d1217fb873e8725c.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV1CPkezdESk",
+          "BV1WECxzMEvE",
+          "BV1BCStznEXR"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/2d56b84c80106d3fd6190e80d1217fb873e8725c.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:19.880Z",
+        "bytes": 83001,
+        "width": 1462,
+        "height": 822,
+        "sha1": "2d56b84c80106d3fd6190e80d1217fb873e8725c",
+        "sha256": "10191e115021ca79b3c2accd4d2c26770f52aea1a00343358176656da6cad846"
+      }
+    },
+    {
+      "id": "yinghua-ah-gemini-playlist",
+      "publication": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "sourceUrl": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "publisher": "樱华辉月",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/yinghua-ah-gemini-playlist.json",
+        "sha256": "5b73f370780bbe2489e39f9eeb5565bbec438daa76a85d95a5421c91dae80c8d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV13AUizoEQz",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+        "observedAt": "2026-12-27T04:13:20.834Z",
+        "sha256": "c3c949e5d1daec2ccbbc77678dcb84302a6dba522415291b9b1f8f7e4074b452",
+        "title": "哈，吉米奈……",
+        "seasonId": 9641277,
+        "publisherId": 2015579,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 2015579,
+          "season_id": 9641277,
+          "title": "哈，吉米奈……",
+          "cover": "https://archive.biliimg.com/bfs/archive/496611750edf7e8c0f703d675c3aaa43db3536af.jpg",
+          "total": 5
+        },
+        "members": [
+          "BV1c3y5zMEdM",
+          "BV1gnyQzdEkN",
+          "BV1r81JzWEPN",
+          "BV1R413zpEjV",
+          "BV13AUizoEQz"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/496611750edf7e8c0f703d675c3aaa43db3536af.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:20.896Z",
+        "bytes": 235049,
+        "width": 1920,
+        "height": 1080,
+        "sha1": "496611750edf7e8c0f703d675c3aaa43db3536af",
+        "sha256": "e5b7876b826b42bc9ae1fa601240ad454f292089c5e04e074856741a15507619"
+      }
+    },
+    {
+      "id": "xingluoluo-fat-fish-theatre-playlist",
+      "publication": "https://space.bilibili.com/30584746/lists/9683552?type=season",
+      "sourceUrl": "https://space.bilibili.com/30584746/lists/9683552?type=season",
+      "publisher": "星落落_oi",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/xingluoluo-fat-fish-theatre-playlist.json",
+        "sha256": "72a4ecee4b3b7786f020a90f7d14593340357baa9bedf3c51aea2b7731c33723",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1zYUQzHEUx",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zYUQzHEUx",
+        "observedAt": "2026-12-27T04:13:21.868Z",
+        "sha256": "9b45886680e5ff3a34d22549659a759525eced231c1f7c3c4a6f18bd6bee086a",
+        "title": "大肥鱼小剧场",
+        "seasonId": 9683552,
+        "publisherId": 30584746,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 30584746,
+          "season_id": 9683552,
+          "title": "大肥鱼小剧场",
+          "cover": "https://archive.biliimg.com/bfs/archive/e950b80ead68b1bd4d9de8550ec14c47c78a3a7d.jpg",
+          "total": 4
+        },
+        "members": [
+          "BV1LQykzCEto",
+          "BV1Co1LzEEpU",
+          "BV1D4yczUEho",
+          "BV1zYUQzHEUx"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/e950b80ead68b1bd4d9de8550ec14c47c78a3a7d.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:22.190Z",
+        "bytes": 637816,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "e950b80ead68b1bd4d9de8550ec14c47c78a3a7d",
+        "sha256": "38829ade2c587991bf744d45fb22eefbfe500a4dbab78877a7da9c56a5bef075"
+      }
+    },
+    {
+      "id": "muzhiming-fat-fish-hits-playlist",
+      "publication": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "sourceUrl": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "publisher": "暮之鸣",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/muzhiming-fat-fish-hits-playlist.json",
+        "sha256": "cd81bf4a4bf7a9416f5437ed6cca2ce2b6a421da319ef69ac2e99684d624c022",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV14oULzFE7M",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+        "observedAt": "2026-12-27T04:13:23.167Z",
+        "sha256": "1014d86cf640080cb303e43833d094c8ba5d4523504c68472e9d6393f085273b",
+        "title": "肥鱼金曲",
+        "seasonId": 9668502,
+        "publisherId": 38871361,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 38871361,
+          "season_id": 9668502,
+          "title": "肥鱼金曲",
+          "cover": "https://archive.biliimg.com/bfs/archive/a6385919b1548e2ef87e0a9e18b25f2876b93de1.jpg",
+          "total": 5
+        },
+        "members": [
+          "BV1Zy1WzbE2z",
+          "BV1WpJR6yERp",
+          "BV1fmJ66cEXJ",
+          "BV1pue56AEyL",
+          "BV14oULzFE7M"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/a6385919b1548e2ef87e0a9e18b25f2876b93de1.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:23.451Z",
+        "bytes": 238120,
+        "width": 1448,
+        "height": 814,
+        "sha1": "a6385919b1548e2ef87e0a9e18b25f2876b93de1",
+        "sha256": "8e86ffc7e05d60f69481b7fc56b8f1dca29b5a1fef2ba8442a89b1807f1328ee"
+      }
+    },
+    {
+      "id": "ningqing-original-pv-playlist",
+      "publication": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season",
+      "sourceUrl": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season",
+      "publisher": "柠晴_official",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/ningqing-original-pv-playlist.json",
+        "sha256": "9dd74c3d8c249b37973c7ec4ade76c342cdc92195d9a2f7da09ca4a45bfa8012",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV17bSMzFEoS",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bSMzFEoS",
+        "observedAt": "2026-12-27T04:13:24.407Z",
+        "sha256": "01fea096f989e7b1fc280ce069640d3d2a8b47d7f3440dd0cf5dee9dcfb4c837",
+        "title": "原创PV",
+        "seasonId": 9649321,
+        "publisherId": 3747562213345768,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 3747562213345768,
+          "season_id": 9649321,
+          "title": "原创PV",
+          "cover": "https://archive.biliimg.com/bfs/archive/f8b1ca0877e8948b0122555a3d4e27a6205df6fb.jpg",
+          "total": 5
+        },
+        "members": [
+          "BV1Jc4B63EVB",
+          "BV1Pj14zjEYp",
+          "BV1YCypz7EXE",
+          "BV1PAkpzZE7C",
+          "BV17bSMzFEoS"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/f8b1ca0877e8948b0122555a3d4e27a6205df6fb.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:13:24.694Z",
+        "bytes": 294048,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "f8b1ca0877e8948b0122555a3d4e27a6205df6fb",
+        "sha256": "a20b7f05c9e008d75bd906df5415da66f9f2e91448c6d6b7e9665ab62eee8fdf"
+      }
+    }
+  ]
+}

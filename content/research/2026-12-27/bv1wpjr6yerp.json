@@ -1,0 +1,74 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WpJR6yERp/",
+  "bvid": "BV1WpJR6yERp",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WpJR6yERp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:31.691Z",
+  "sourceSha256": "7027a50cec6e90a2c256b994f9cfd17638791469f828c31c98f548a88eb60af1",
+  "descriptionSha256": "5e03c461eb7cf801ddf54cc71d4e5ea708b9f6d0594e7e6dfc0d617047df0e02",
+  "metadata": {
+    "bvid": "BV1WpJR6yERp",
+    "title": "“致瞬息万变之物，及亘古不变之物”[硅晶之梦]AI大肥鱼翻唱版[AI音乐]",
+    "owner": {
+      "mid": 38871361,
+      "name": "暮之鸣"
+    },
+    "pubdate": 1792420138,
+    "duration": 221
+  },
+  "discovery": [
+    {
+      "publisher": "暮之鸣",
+      "mid": "38871361",
+      "playlist": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "playlistId": 9668502,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+      "playlistSha256": "c70428d58eded262506ec19f1e4f2e17d90d51b49bc853fb3fadd96d29b51c05",
+      "observedAt": "2026-12-27T04:12:06.017Z",
+      "order": 2,
+      "indexedPubdate": 1792420138
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 1931150416,
+      "name": "蒙德砍壬",
+      "role": "参演"
+    },
+    {
+      "mid": 3546316,
+      "name": "那就那就打断",
+      "role": "参演"
+    },
+    {
+      "mid": 1513368379,
+      "name": "桃莉鸭",
+      "role": "参演"
+    },
+    {
+      "mid": 38731235,
+      "name": "沉默寡言佰佰佰",
+      "role": "参演"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a75bac6a6780b70fdd3ab737c8d769984cdfe2f0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:31.914Z",
+    "sha256": "06500ed2465095b8cc06fde1a8a7720ff6d093346cc292d8aaf4d2e1414d27e5",
+    "bytes": 306996,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "uploader-cited-original",
+      "title": "硅晶之梦 · 投稿原曲链接",
+      "url": "https://www.bilibili.com/video/BV12ZBRYKEwV/"
+    }
+  ],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

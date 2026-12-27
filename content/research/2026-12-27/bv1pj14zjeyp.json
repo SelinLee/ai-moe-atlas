@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Pj14zjEYp/",
+  "bvid": "BV1Pj14zjEYp",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pj14zjEYp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:34.331Z",
+  "sourceSha256": "99d390190c2a0a72ab8af74a5b3d321b93b870c8534d6f10e0342d22302c2027",
+  "descriptionSha256": "8e31f04477c63271409f4a1d219d511e731278b80a7053b6cb3f9cf6ef6048ed",
+  "metadata": {
+    "bvid": "BV1Pj14zjEYp",
+    "title": "deepseek翻唱《烂奇迹》【PV】",
+    "owner": {
+      "mid": 3747562213345768,
+      "name": "柠晴_official"
+    },
+    "pubdate": 1795777200,
+    "duration": 207
+  },
+  "discovery": [
+    {
+      "publisher": "柠晴_official",
+      "mid": "3747562213345768",
+      "playlist": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season",
+      "playlistId": 9649321,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bSMzFEoS",
+      "playlistSha256": "c90f82be6596b7595a79f8b4950bf4c512e0073bc3bc7fd70bec9d5311727046",
+      "observedAt": "2026-12-27T04:12:06.963Z",
+      "order": 2,
+      "indexedPubdate": 1795777200
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e8f07f83eba3af30d356ffe358711d022e025ce5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:34.443Z",
+    "sha256": "bedbae7819ba5b864d4ceffc4d973992e154b1d389baf72ced739572e1803954",
+    "bytes": 461687,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "recording-reference",
+      "title": "星落落_oi · 大肥鱼翻唱烂奇迹",
+      "url": "https://www.bilibili.com/video/BV1fzs26bETg/"
+    }
+  ],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

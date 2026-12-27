@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14PmUzDEst/",
+  "bvid": "BV14PmUzDEst",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14PmUzDEst",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:44.104Z",
+  "sourceSha256": "f0668dcc4e0bf91dfdbcf7334774cce372a858e518ee5edbf076e3833f716365",
+  "descriptionSha256": "ba0c4f2d39089cb140513d90f626f162bdc7b11a9167ca9b6187d454b53f6278",
+  "metadata": {
+    "bvid": "BV14PmUzDEst",
+    "title": "《双子小猫咪随时在线》｜深蓝紫星光赛博风原创唱跳 MV",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1797412171,
+    "duration": 177
+  },
+  "discovery": [
+    {
+      "publisher": "鲸歌不吃鱼",
+      "mid": "412142712",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%B8%E6%AD%8C%E4%B8%8D%E5%90%83%E9%B1%BC",
+      "searchSha256": "5480d7a2f457c0a62fb9c7ad8b82033632bf10141eb38e2d3c9c34a46397c89e",
+      "observedAt": "2026-12-27T04:09:45.193Z",
+      "indexedPubdate": 1797412171
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0f4d82cf81575b92e3042ac026f741c2f98b16fa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:44.181Z",
+    "sha256": "8337be3dd73b0c705fb5fdc12678b35007f8577f1af3f3066a97186de497030e",
+    "bytes": 230530,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

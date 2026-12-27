@@ -1,0 +1,115 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17bSMzFEoS/",
+  "bvid": "BV17bSMzFEoS",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bSMzFEoS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:41.405Z",
+  "sourceSha256": "fde7fe713ac590122f9d549de8685a0270aa9c19c845df681e1f5ffbec9063a1",
+  "descriptionSha256": "937e0a98f0b810c3590124b1b34077ba30fc33a31eef4b7d5ae45d6cadb42d2a",
+  "metadata": {
+    "bvid": "BV17bSMzFEoS",
+    "title": "当所有AI娘都站在你面前，你能一眼认出我吗？｜Mili《City Blue》",
+    "owner": {
+      "mid": 3747562213345768,
+      "name": "柠晴_official"
+    },
+    "pubdate": 1798197600,
+    "duration": 180
+  },
+  "discovery": [
+    {
+      "publisher": "黑猫勇者",
+      "mid": "69180811",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85",
+      "searchSha256": "2ac16469b68dc706eaa23ea5b806dad9abd687b63c8fa98bd7960f50fcfa73c2",
+      "observedAt": "2026-12-27T04:09:43.379Z",
+      "indexedPubdate": 1798197600
+    },
+    {
+      "publisher": "桃莉鸭",
+      "mid": "1513368379",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%A1%83%E8%8E%89%E9%B8%AD",
+      "searchSha256": "01fafef31732ac3b1444d219dc140442cd4aeb13988ef5a236a1f6cb04b81fc4",
+      "observedAt": "2026-12-27T04:09:44.324Z",
+      "indexedPubdate": 1798197600
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 690796,
+      "name": "ACity_莫铃",
+      "role": "后期"
+    },
+    {
+      "mid": 69180811,
+      "name": "黑猫勇者",
+      "role": "后期"
+    },
+    {
+      "mid": 1513368379,
+      "name": "桃莉鸭",
+      "role": "后期"
+    },
+    {
+      "mid": 3546316,
+      "name": "那就那就打断",
+      "role": "后期"
+    },
+    {
+      "mid": 3537113502976173,
+      "name": "千秋岁引Autumn",
+      "role": "后期"
+    },
+    {
+      "mid": 389005135,
+      "name": "UUのUU",
+      "role": "后期"
+    },
+    {
+      "mid": 397498774,
+      "name": "偶鲸鲸",
+      "role": "后期"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9fdf96eaad808ff3a0182212704670e2803f868f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:41.551Z",
+    "sha256": "e60de6b6bed950af0a36ca18bc701aabcff3803679f6877593f36aeb0be376e7",
+    "bytes": 344792,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "official-music-upload",
+      "title": "ProjectMili · City Blue",
+      "url": "https://www.bilibili.com/video/BV1ALs465E2V/"
+    },
+    {
+      "role": "official-recording-release",
+      "title": "Mili · City Blue - Single",
+      "url": "https://music.apple.com/us/album/city-blue-single/6830174263"
+    }
+  ],
+  "verifiedMusicPublication": {
+    "key": "city-blue",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ALs465E2V",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:01.053Z",
+    "code": 0,
+    "sha256": "42ddd25cf1d9caabfc3eb6b7184aea4f55e08f9b452f884709111342a7d6cff5",
+    "result": {
+      "bvid": "BV1ALs465E2V",
+      "title": "Mili - City Blue（都市之蓝）",
+      "publisher": "ProjectMili",
+      "publisherId": 23340150,
+      "pubdate": 1795086000
+    }
+  },
+  "projectCredit": "蓝色大肥鱼图库网站 as named by the uploader; the site was not identified by URL in the description.",
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1PAkpzZE7C/",
+  "bvid": "BV1PAkpzZE7C",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PAkpzZE7C",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:35.672Z",
+  "sourceSha256": "295989598fa49e4fa1b7a308364e4473efa5d9d483566273591a82dc62c9ffc2",
+  "descriptionSha256": "ba1984b70c2c48c168224aef36c6b1f75a4aad39d48256d828414070ad7fe7d4",
+  "metadata": {
+    "bvid": "BV1PAkpzZE7C",
+    "title": "我给千问大小姐选了首《铁血莲华》",
+    "owner": {
+      "mid": 3747562213345768,
+      "name": "柠晴_official"
+    },
+    "pubdate": 1796382000,
+    "duration": 241
+  },
+  "discovery": [
+    {
+      "publisher": "柠晴_official",
+      "mid": "3747562213345768",
+      "playlist": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season",
+      "playlistId": 9649321,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bSMzFEoS",
+      "playlistSha256": "c90f82be6596b7595a79f8b4950bf4c512e0073bc3bc7fd70bec9d5311727046",
+      "observedAt": "2026-12-27T04:12:06.963Z",
+      "order": 4,
+      "indexedPubdate": 1796382000
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/757ee15020767956c32dd3abf788a1be67ec0b9b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:35.749Z",
+    "sha256": "ebd7523c7c4eecd00197a601a3db9c5297027593d292042704b7dd9e8c05905f",
+    "bytes": 217685,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

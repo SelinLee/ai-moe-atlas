@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1c3y5zMEdM/",
+  "bvid": "BV1c3y5zMEdM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c3y5zMEdM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:27.788Z",
+  "sourceSha256": "275fb227b51c0c7ce1f321c1c806f28975350c9473b25d298dc2cccd13ad916e",
+  "descriptionSha256": "e28a6622baa8365d1f79858150e34908d0b794bfc2ec995a474617061309dded",
+  "metadata": {
+    "bvid": "BV1c3y5zMEdM",
+    "title": "家里的哈基米好像吃醋了……",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795404300,
+    "duration": 35
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "playlist": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "playlistId": 9641277,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+      "playlistSha256": "91c4766ab0972d29bebbd1cc3c34907be4278f5d8a18acde890968395d0c9b12",
+      "observedAt": "2026-12-27T04:12:04.060Z",
+      "order": 1,
+      "indexedPubdate": 1795404300
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/496611750edf7e8c0f703d675c3aaa43db3536af.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:27.959Z",
+    "sha256": "e5b7876b826b42bc9ae1fa601240ad454f292089c5e04e074856741a15507619",
+    "bytes": 235049,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

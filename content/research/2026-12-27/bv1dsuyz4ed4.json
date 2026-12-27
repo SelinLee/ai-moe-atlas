@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1dSUyz4ED4/",
+  "bvid": "BV1dSUyz4ED4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dSUyz4ED4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:38.932Z",
+  "sourceSha256": "42db9375875b766a82e621615dab11c1cd6a2e79e45d843870604a87fca05716",
+  "descriptionSha256": "0c5b94ce709a248944f2111913ddbb697dd7bb56e4b423e82acb1c30142b3c50",
+  "metadata": {
+    "bvid": "BV1dSUyz4ED4",
+    "title": "问过猫神没有！",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1797996300,
+    "duration": 74
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88",
+      "searchSha256": "314fc7e5d626edbe7d475f522a8e6184433199bef1d19dd89e03e0804fc76307",
+      "observedAt": "2026-12-27T04:09:41.719Z",
+      "indexedPubdate": 1797996300
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/8db6b22713c601c1f1bc88b6648e98870b917b3e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:38.991Z",
+    "sha256": "9343c70e41721713ca96378bd8a84b1b951d91aefbf666cce71b9d097009000f",
+    "bytes": 184397,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

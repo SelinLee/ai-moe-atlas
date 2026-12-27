@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Six creator playlists and the full Hold You For Me video
+
+Verified all 25 entries across six creator playlists, including the new Keeping AI Pets series, Jingchuan Anomaly Files, Ah, Gemini…, Fat Fish Shorts, Fat Fish Hits and 柠晴_official’s original PVs. The atlas links the six playlist covers and lists the episodes in creator order. Added 26 works with their original covers, verified credits and official cumulative likes. The full chart now lists 3,099 uploads, with none due for a scheduled refresh. [Keeping AI Pets · New Series](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zhongfen-home-ai-new-playlist) · [Playlist covers](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)
+
+Hold You For Me now opens the full video by 星落落_oi. Both uploads retain their individual likes and the full version credits animation by 一依_oi. Added versions of Let Me Go, Rotting Miracle and Humans Are Cats, verified the City Blue ensemble video’s collaborators and the original ProjectMili upload, and added Twin Kittens Are Always Online as an original song. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/#hold-you-for-me) · [City Blue credits](../content/research/2026-12-27/bv17bsmzfeos.json)
+
 ### 2026-12-27 · Eight recording notices and Qin Tianzhu’s wedding illustrations
 
 Added official release links and recording copyright notices for eight songs, including Silhouette Dance, Kawaikute Gomen, Phony and LOSER. Each entry matches the artist, vocal version and track position. The original publication and its cover remain available. [Release verification](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)

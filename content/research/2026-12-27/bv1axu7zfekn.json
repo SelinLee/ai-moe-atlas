@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1AxU7zFEKn/",
+  "bvid": "BV1AxU7zFEKn",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AxU7zFEKn",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:42.689Z",
+  "sourceSha256": "68020f0d93f4fdd49e0ff0ceaa96e2f8787c64793b1b3c9cda7bbc6ef785fac7",
+  "descriptionSha256": "f08569332bd8c701fc1c639ad89ef1e10f5d7b255fefb60fc20f17f6c8829088",
+  "metadata": {
+    "bvid": "BV1AxU7zFEKn",
+    "title": "Claude用户真实写照：从绑卡到维持封禁，一首歌唱完$20的归宿",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1797685335,
+    "duration": 178
+  },
+  "discovery": [
+    {
+      "publisher": "鲸歌不吃鱼",
+      "mid": "412142712",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%B8%E6%AD%8C%E4%B8%8D%E5%90%83%E9%B1%BC",
+      "searchSha256": "5480d7a2f457c0a62fb9c7ad8b82033632bf10141eb38e2d3c9c34a46397c89e",
+      "observedAt": "2026-12-27T04:09:45.193Z",
+      "indexedPubdate": 1797685335
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ee36406f0be8d5e365840a41d49f1477198623c0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:42.966Z",
+    "sha256": "009d6a600d74916d340fbf7e10d0c0605213adcce283736ebe8a22eb55c3dcf7",
+    "bytes": 662620,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

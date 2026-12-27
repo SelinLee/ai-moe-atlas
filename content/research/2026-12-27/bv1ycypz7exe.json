@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1YCypz7EXE/",
+  "bvid": "BV1YCypz7EXE",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YCypz7EXE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:34.340Z",
+  "sourceSha256": "23bed6f1671aeeffb95e3137103e157bc5f4df64653975c797ebca6a7ad91bcb",
+  "descriptionSha256": "bf23c7abfece5c64dfc49f7b8d4318a7f3c193229f7b114697f7b61271a10578",
+  "metadata": {
+    "bvid": "BV1YCypz7EXE",
+    "title": "当DeepSeek失去所爱｜Gone Angels",
+    "owner": {
+      "mid": 3747562213345768,
+      "name": "柠晴_official"
+    },
+    "pubdate": 1795171654,
+    "duration": 145
+  },
+  "discovery": [
+    {
+      "publisher": "柠晴_official",
+      "mid": "3747562213345768",
+      "playlist": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season",
+      "playlistId": 9649321,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV17bSMzFEoS",
+      "playlistSha256": "c90f82be6596b7595a79f8b4950bf4c512e0073bc3bc7fd70bec9d5311727046",
+      "observedAt": "2026-12-27T04:12:06.963Z",
+      "order": 3,
+      "indexedPubdate": 1795171654
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/230e2fc894587df8b9728de5f97a7a4e3df46638.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:34.549Z",
+    "sha256": "1dbc7e592adacd198544a1ebb1c910f31fe98fea954eda1a7398a19256e74f13",
+    "bytes": 126968,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

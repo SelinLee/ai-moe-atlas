@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BCStznEXR/",
+  "bvid": "BV1BCStznEXR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BCStznEXR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:37.720Z",
+  "sourceSha256": "f659704f0a0a58ec9a815df8e9d9419c8560db32662103378953eb78673205f9",
+  "descriptionSha256": "33b364433fc80b7d827783722d84de3ffb55575798cc145f505d4cfaffa54dad",
+  "metadata": {
+    "bvid": "BV1BCStznEXR",
+    "title": "谁在冒充大肥鱼开串？！",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1798189500,
+    "duration": 482
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88",
+      "searchSha256": "314fc7e5d626edbe7d475f522a8e6184433199bef1d19dd89e03e0804fc76307",
+      "observedAt": "2026-12-27T04:09:41.719Z",
+      "indexedPubdate": 1798189500
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/586083f08d6b5bf87e46eec374d9cb9b4b3f4c79.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:37.821Z",
+    "sha256": "3d5bcad28201118b880a51d64b9a68f3e195c8f144fac428f5522828e1603552",
+    "bytes": 177866,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

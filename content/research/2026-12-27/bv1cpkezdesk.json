@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CPkezdESk/",
+  "bvid": "BV1CPkezdESk",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CPkezdESk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:27.792Z",
+  "sourceSha256": "521eaf7cd1bd7a2e40bf3b88a48ec5d5dc0fc700ab1c5c875b005b8b9139e6b5",
+  "descriptionSha256": "cd0c505865920626c38ea7ca3bec0f6b35989b854659857f5a5f5b258920dfac",
+  "metadata": {
+    "bvid": "BV1CPkezdESk",
+    "title": "大肥鱼串累了？鱼神，启动！｜Ep01",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1796464300,
+    "duration": 375
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "playlist": "https://space.bilibili.com/2015579/lists/9731578?type=season",
+      "playlistId": 9731578,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BCStznEXR",
+      "playlistSha256": "23074f097482fac18a669b664f3221f504507b8d6c29652ea1dcb85accb890e2",
+      "observedAt": "2026-12-27T04:12:03.063Z",
+      "order": 1,
+      "indexedPubdate": 1796464300
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f2b8b88f7c1f10b7443e3ab78c407cacf50b5150.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:27.930Z",
+    "sha256": "e4e2a347110d77ecdf02fc41a97a62cbb0d0acfa991f09f777fd3b25e79e78a2",
+    "bytes": 179261,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

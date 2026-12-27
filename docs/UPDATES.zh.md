@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 六组作者合集与《Hold You For Me》完整 MV
+
+核对《家养 AI（新）》《镜川异常档案》《哈，吉米奈……》《大肥鱼小剧场》《肥鱼金曲》和柠晴_official 的《原创 PV》六组作者合集，共 25 个成员条目。保留作者顺序、每集原投稿与六张合集封面。补录 26 条二创，逐条保存原投稿封面、官方累计点赞及署名。完整榜单增至 3,099 条，本轮无到期复查。[新版《家养 AI》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zhongfen-home-ai-new-playlist) · [合集封面核验](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)
+
+《Hold You For Me》以星落落_oi 发布的完整 MV 为歌曲入口，并保留早期上传和两版各自的点赞。一依_oi 的动画制作署名已接入。为《Let Me Go》《烂奇迹》《人是猫》补上二创版本，核对《City Blue》群像 PV 的联合制作名单与 ProjectMili 的原投稿，并收录《双子小猫咪随时在线》的作者原曲。[歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hold-you-for-me) · [《City Blue》署名核验](../content/research/2026-12-27/bv17bsmzfeos.json)
+
 ### 2026-12-27 · 八首歌曲的录音出处与《婚纱 AI 娘》
 
 为《影色舞》《可愛くてごめん》《フォニイ》《LOSER》等 8 首已收录歌曲补齐正式发行和对应录音的版权声明。按发行曲序、艺人和演唱版本核对，保留原投稿及原封面入口。[发行核验](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)

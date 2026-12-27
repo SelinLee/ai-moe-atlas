@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zYUQzHEUx/",
+  "bvid": "BV1zYUQzHEUx",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zYUQzHEUx",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:40.148Z",
+  "sourceSha256": "2c148a9942bb3381f70f0bd7f06ad1a0f5521fe8763913cff794cfa4006b2de0",
+  "descriptionSha256": "8c62b02c6ea54888c39119f44d20355024232336ebcfe919701ef735f26e6fbf",
+  "metadata": {
+    "bvid": "BV1zYUQzHEUx",
+    "title": "这猫条怎么一股大米饭味！",
+    "owner": {
+      "mid": 30584746,
+      "name": "星落落_oi"
+    },
+    "pubdate": 1798104600,
+    "duration": 114
+  },
+  "discovery": [
+    {
+      "publisher": "星落落_oi",
+      "mid": "30584746",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%98%9F%E8%90%BD%E8%90%BD_oi",
+      "searchSha256": "71ae3b532c2d76323ef87f06fb21df541e81b2bb0386ae0a196f103ee36e2449",
+      "observedAt": "2026-12-27T04:09:42.528Z",
+      "indexedPubdate": 1798104600
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cb1b3c3f4089ad77ff843712c15622184cbd5f7b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:40.212Z",
+    "sha256": "1a6323268fc9fff569ee060324e8b2eb053b183acc2cf82e4aee354995d8328a",
+    "bytes": 112813,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

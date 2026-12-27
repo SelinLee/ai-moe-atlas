@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1r81JzWEPN/",
+  "bvid": "BV1r81JzWEPN",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1r81JzWEPN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:29.075Z",
+  "sourceSha256": "d27c7555b7820202dd4ea84a0706887515cc85f64c701c5b046ab7adc61eac6a",
+  "descriptionSha256": "1f589a61f2571ab01f7fc27790e050f5b6f2cc671807bd06c04634f867ae7b76",
+  "metadata": {
+    "bvid": "BV1r81JzWEPN",
+    "title": "家里的哈基米好像要做坏事……？",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795749900,
+    "duration": 28
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "playlist": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "playlistId": 9641277,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+      "playlistSha256": "91c4766ab0972d29bebbd1cc3c34907be4278f5d8a18acde890968395d0c9b12",
+      "observedAt": "2026-12-27T04:12:04.060Z",
+      "order": 3,
+      "indexedPubdate": 1795749900
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7874c9452dedb1ea51548e360c9d36e3fc8c24b6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:29.172Z",
+    "sha256": "6254b455487761d6badb6d22f55661dc40292e72cadaa47c33dee376356eeffa",
+    "bytes": 247058,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

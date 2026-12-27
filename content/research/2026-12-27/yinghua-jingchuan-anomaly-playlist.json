@@ -1,0 +1,52 @@
+{
+  "url": "https://space.bilibili.com/2015579/lists/9731578?type=season",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:13:19.598Z",
+  "playlistId": 9731578,
+  "creator": "樱华辉月",
+  "collectionFromVideo": {
+    "bvid": "BV1BCStznEXR",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BCStznEXR",
+    "observedAt": "2026-12-27T04:13:19.598Z",
+    "sha256": "be50e53a4d18159255fdad7429f6674369305841a72fd29328a3be442807ee98",
+    "title": "镜川异常档案",
+    "seasonId": 9731578,
+    "publisherId": 2015579
+  },
+  "members": [
+    {
+      "bvid": "BV1CPkezdESk",
+      "title": "大肥鱼串累了？鱼神，启动！｜Ep01",
+      "officialTitle": "大肥鱼串累了？鱼神，启动！｜Ep01",
+      "cover": "http://i1.hdslb.com/bfs/archive/f2b8b88f7c1f10b7443e3ab78c407cacf50b5150.jpg",
+      "pubdate": 1796464300,
+      "publisherId": 2015579,
+      "likes": 5079,
+      "duration": 375
+    },
+    {
+      "bvid": "BV1WECxzMEvE",
+      "title": "大肥鱼开播了？捕风捉鱼！",
+      "officialTitle": "大肥鱼开播了？捕风捉鱼！",
+      "cover": "http://i1.hdslb.com/bfs/archive/67bedf76717a8c3a5247a60f68f250abc6609821.jpg",
+      "pubdate": 1796979600,
+      "publisherId": 2015579,
+      "likes": 2036,
+      "duration": 341
+    },
+    {
+      "bvid": "BV1BCStznEXR",
+      "title": "谁在冒充大肥鱼开串？！",
+      "officialTitle": "谁在冒充大肥鱼开串？！",
+      "cover": "http://i0.hdslb.com/bfs/archive/586083f08d6b5bf87e46eec374d9cb9b4b3f4c79.jpg",
+      "pubdate": 1798189500,
+      "publisherId": 2015579,
+      "likes": 1951,
+      "duration": 482
+    }
+  ],
+  "selection": "Author playlist order, episode IDs, and official upload titles were checked through the creator’s Bilibili season metadata. The publisher’s declared playlist cover is linked separately.",
+  "publicationScope": "public author playlist"
+}

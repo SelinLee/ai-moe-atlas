@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SzSKzCEUb/",
+  "bvid": "BV1SzSKzCEUb",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SzSKzCEUb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:37.691Z",
+  "sourceSha256": "3d1b07d7624196858725dd9f40c05afe89ba08c710184aacd7b400cd9deec9ca",
+  "descriptionSha256": "8fc788ecd98a8c531fcde6090d8d9784055f3da805fbbddf245c783c4d78f62f",
+  "metadata": {
+    "bvid": "BV1SzSKzCEUb",
+    "title": "家养AI｜一手摸龙，一手摸鱼，谁来打游戏？【AI整活放映厅】",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1797904641,
+    "duration": 184
+  },
+  "discovery": [
+    {
+      "publisher": "中分_背带裤",
+      "mid": "3706939525564443",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%B8%AD%E5%88%86_%E8%83%8C%E5%B8%A6%E8%A3%A4",
+      "searchSha256": "3e7917db38633e925f80a76c1c27d14debf88af00860fbaa75867478a58e2f31",
+      "observedAt": "2026-12-27T04:09:40.888Z",
+      "indexedPubdate": 1797904641
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e76d886daae2416e2db945f8ed9871d42cba6beb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:37.779Z",
+    "sha256": "a7022854a8754c6a7ce6862bbb2615e6a35bbed25e85f2a4b7134a6e08ba8eeb",
+    "bytes": 363911,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gnyQzdEkN/",
+  "bvid": "BV1gnyQzdEkN",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gnyQzdEkN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:29.068Z",
+  "sourceSha256": "2f0a296577eda3562751025d1db8cc70b3d3113306eb46099cf9fc11bd6b1fa5",
+  "descriptionSha256": "f3227cbcd811fa1927120b20d9317a8da5113998a31afcd29ce3149b2a49e50c",
+  "metadata": {
+    "bvid": "BV1gnyQzdEkN",
+    "title": "撞见家里的哈基米演手偶剧，意外听到了……",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795490700,
+    "duration": 42
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "playlist": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "playlistId": 9641277,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+      "playlistSha256": "91c4766ab0972d29bebbd1cc3c34907be4278f5d8a18acde890968395d0c9b12",
+      "observedAt": "2026-12-27T04:12:04.060Z",
+      "order": 2,
+      "indexedPubdate": 1795490700
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/f71d6f8237ce0fca18d208982da77549aacade3d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:29.324Z",
+    "sha256": "f76c5ae7948d9b1accceae999eab3fb072c8de54e8062a5d58db5b82bec58ef8",
+    "bytes": 220750,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

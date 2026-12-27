@@ -1,0 +1,74 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1pue56AEyL/",
+  "bvid": "BV1pue56AEyL",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pue56AEyL",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:33.016Z",
+  "sourceSha256": "2380980b41e16a765a6e6a2e463174e17551340d412a55320e3fb9774ed9da0b",
+  "descriptionSha256": "581391092076d0cadfbb15d0b7fe1c321c9896df2f5c8835ed00d092abb1fe5a",
+  "metadata": {
+    "bvid": "BV1pue56AEyL",
+    "title": "[AI]肥鱼摸鱼曲PV《LetMeGo》by肥鱼4.1flash",
+    "owner": {
+      "mid": 38871361,
+      "name": "暮之鸣"
+    },
+    "pubdate": 1789395405,
+    "duration": 267
+  },
+  "discovery": [
+    {
+      "publisher": "暮之鸣",
+      "mid": "38871361",
+      "playlist": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "playlistId": 9668502,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+      "playlistSha256": "c70428d58eded262506ec19f1e4f2e17d90d51b49bc853fb3fadd96d29b51c05",
+      "observedAt": "2026-12-27T04:12:06.017Z",
+      "order": 4,
+      "indexedPubdate": 1789395405
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 290500073,
+      "name": "罐装毕加索",
+      "role": "填词"
+    },
+    {
+      "mid": 30584746,
+      "name": "星落落_oi",
+      "role": "作曲"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/cb7476d26e29c040362b6a9bce67677e5f8503db.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:33.213Z",
+    "sha256": "9eb1a2652e85e9269b00034707f7374b9e881d34b3d0068cb73a5b6d228c8488",
+    "bytes": 140749,
+    "width": 1587,
+    "height": 892,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "arrangement-source",
+      "title": "罐装毕加索 · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+    },
+    {
+      "role": "song-original",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "作者注明的视频参考",
+      "url": "https://www.bilibili.com/video/BV1WX826EEDY/"
+    }
+  ],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

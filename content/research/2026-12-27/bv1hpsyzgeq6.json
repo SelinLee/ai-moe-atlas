@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HpSYzgEQ6/",
+  "bvid": "BV1HpSYzgEQ6",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpSYzgEQ6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:36.321Z",
+  "sourceSha256": "88cf2514f17dd4b436979e106b37f86add0bc3c88d23421df0029dfc08acc4cd",
+  "descriptionSha256": "31bbbb40d17ca2185bf2d5e425a50229939bef754bb885c8d37af8019ebda42c",
+  "metadata": {
+    "bvid": "BV1HpSYzgEQ6",
+    "title": "圣诞节谨防破坏愿望的圣诞女巫claude",
+    "owner": {
+      "mid": 3706939525564443,
+      "name": "中分_背带裤"
+    },
+    "pubdate": 1798172325,
+    "duration": 188
+  },
+  "discovery": [
+    {
+      "publisher": "中分_背带裤",
+      "mid": "3706939525564443",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%B8%AD%E5%88%86_%E8%83%8C%E5%B8%A6%E8%A3%A4",
+      "searchSha256": "3e7917db38633e925f80a76c1c27d14debf88af00860fbaa75867478a58e2f31",
+      "observedAt": "2026-12-27T04:09:40.888Z",
+      "indexedPubdate": 1798172325
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fbe33352b3aacb2840abd73b63a99d6768e7a8f9.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:36.439Z",
+    "sha256": "523320e77380a2c57c10d7197b6b00390137c658fae537fa3d547b03ba677123",
+    "bytes": 317956,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

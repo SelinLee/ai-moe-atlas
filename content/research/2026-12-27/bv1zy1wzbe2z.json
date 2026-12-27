@@ -1,0 +1,79 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Zy1WzbE2z/",
+  "bvid": "BV1Zy1WzbE2z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Zy1WzbE2z",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:31.666Z",
+  "sourceSha256": "7b82b4f46743b88a9ac2c36b83804d2d6aae631b88cbe4c53f1ae74cca944b7e",
+  "descriptionSha256": "787022c3c576871fd19fffb45b35458074a3e307ae7e324888cbab6f2848d109",
+  "metadata": {
+    "bvid": "BV1Zy1WzbE2z",
+    "title": "肥鱼金曲-不小心养了肥鱼《烂奇迹》【AI MV大赛】",
+    "owner": {
+      "mid": 38871361,
+      "name": "暮之鸣"
+    },
+    "pubdate": 1795762800,
+    "duration": 114
+  },
+  "discovery": [
+    {
+      "publisher": "暮之鸣",
+      "mid": "38871361",
+      "playlist": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "playlistId": 9668502,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+      "playlistSha256": "c70428d58eded262506ec19f1e4f2e17d90d51b49bc853fb3fadd96d29b51c05",
+      "observedAt": "2026-12-27T04:12:06.017Z",
+      "order": 1,
+      "indexedPubdate": 1795762800
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 23315338,
+      "name": "这个刀子真甜",
+      "role": "设计"
+    },
+    {
+      "mid": 1513368379,
+      "name": "桃莉鸭",
+      "role": "参演"
+    },
+    {
+      "mid": 3537113502976173,
+      "name": "千秋岁引Autumn",
+      "role": "参演"
+    },
+    {
+      "mid": 38731235,
+      "name": "沉默寡言佰佰佰",
+      "role": "设计"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c35af9cccd4105b17971f73a2084a5482347374b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:31.768Z",
+    "sha256": "a912385f36c2b56845182c7b0b684a37e7d3585bcff2edbaf4453d5cc8b8a7f5",
+    "bytes": 208722,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "song-original",
+      "title": "杨羊烊Koi · 烂奇迹",
+      "url": "https://www.bilibili.com/video/BV1kxWi6eEBE/"
+    },
+    {
+      "role": "lyric-reference",
+      "title": "投稿列出的填词参考",
+      "url": "https://www.bilibili.com/video/BV1FPykz2EYe/"
+    }
+  ],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 作者の合集6件と「Hold You For Me」の完成版 MV
+
+「家の AI（新）」「鏡川異常記録」「はあ、ジミナイ……」「大肥魚の小劇場」「大肥魚ヒット曲」、柠晴_official の「オリジナル PV」の全25本を照合した。作者の順序、各話の元投稿、合集カバー6点を掲載。二次創作26本について、元カバー、公式累計「いいね」、クレジットを記録した。ランキング全体は3,099件。定期確認の対象はなかった。[家の AI（新）](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zhongfen-home-ai-new-playlist) · [合集カバーの確認記録](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [「いいね」の記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)
+
+「Hold You For Me」の楽曲ページから、星落落_oi が公開した完成版 MV を開ける。以前の投稿と両版の「いいね」を個別に掲載し、完成版のアニメーションは一依_oi と明記した。「Let Me Go」「烂奇迹」「人は猫」の二次創作を追加。「City Blue」の群像 PV は共同制作者と ProjectMili の元投稿を照合した。「双子の子猫はいつでもオンライン」の作者原曲も収録した。[楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hold-you-for-me) · [「City Blue」のクレジット](../content/research/2026-12-27/bv17bsmzfeos.json)
+
 ### 2026-12-27 · 楽曲8曲の原盤情報と AI 娘のウェディングドレス画集
 
 「影色舞」「可愛くてごめん」「フォニイ」「LOSER」など、収録済みの8曲に正式な配信情報と原盤の権利表記を追加した。アーティスト、歌唱の版、曲順を照合し、元投稿とカバーへのリンクも掲載している。[配信情報の確認記録](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)

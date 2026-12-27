@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13AUizoEQz/",
+  "bvid": "BV13AUizoEQz",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:38.930Z",
+  "sourceSha256": "5de9a041bc9725758b4e3e1f541e745158c305d4d67f3935a07509c539a37b0c",
+  "descriptionSha256": "0bc53823fef2c14fa7c1005eb29fd97183f492098de06c64259ca78b5defcdc0",
+  "metadata": {
+    "bvid": "BV13AUizoEQz",
+    "title": "家里的哈基米凌晨三点来查房了……？",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1797650700,
+    "duration": 76
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%A8%B1%E5%8D%8E%E8%BE%89%E6%9C%88",
+      "searchSha256": "314fc7e5d626edbe7d475f522a8e6184433199bef1d19dd89e03e0804fc76307",
+      "observedAt": "2026-12-27T04:09:41.719Z",
+      "indexedPubdate": 1797650700
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ea33bc191ab3ad5445efa739587d8b2b03f744f8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:39.014Z",
+    "sha256": "46335dcd5aab83afe69595f772189a4d8cf4a64198d6c7a2a75517b1a9aafb5d",
+    "bytes": 275222,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

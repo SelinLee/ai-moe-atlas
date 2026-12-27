@@ -1,0 +1,44 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bpUYzjEwR/",
+  "bvid": "BV1bpUYzjEwR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bpUYzjEwR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:44.111Z",
+  "sourceSha256": "2fc9ac82f73c698795d0a3c18215e940f43c0393c0fc7b1a75b1a6aceff49188",
+  "descriptionSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+  "metadata": {
+    "bvid": "BV1bpUYzjEwR",
+    "title": "ClaudeMV前瞻预览版",
+    "owner": {
+      "mid": 412142712,
+      "name": "鲸歌不吃鱼"
+    },
+    "pubdate": 1797573619,
+    "duration": 11
+  },
+  "discovery": [
+    {
+      "publisher": "鲸歌不吃鱼",
+      "mid": "412142712",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%B8%E6%AD%8C%E4%B8%8D%E5%90%83%E9%B1%BC",
+      "searchSha256": "5480d7a2f457c0a62fb9c7ad8b82033632bf10141eb38e2d3c9c34a46397c89e",
+      "observedAt": "2026-12-27T04:09:45.193Z",
+      "indexedPubdate": 1797573619
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/19f32a0dc0425ea60cd3384852fc645adbd1b8b5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:44.244Z",
+    "sha256": "1d5ffd7b266a873985059ec5643ecf338668f7be0568e6b07798d61097ab47f3",
+    "bytes": 112362,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1fmJ66cEXJ/",
+  "bvid": "BV1fmJ66cEXJ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fmJ66cEXJ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:33.047Z",
+  "sourceSha256": "d910c9b93603670a99e5bac7e643866f5ba585d87b737ed13c56be5956310c7f",
+  "descriptionSha256": "e3a08dfa017e9ae2c86eed23586815a6bcf37a0d36037c912197bdef31ac0698",
+  "metadata": {
+    "bvid": "BV1fmJ66cEXJ",
+    "title": "《鱼是猫》 [AI音乐]",
+    "owner": {
+      "mid": 38871361,
+      "name": "暮之鸣"
+    },
+    "pubdate": 1792033800,
+    "duration": 266
+  },
+  "discovery": [
+    {
+      "publisher": "暮之鸣",
+      "mid": "38871361",
+      "playlist": "https://space.bilibili.com/38871361/lists/9668502?type=season",
+      "playlistId": 9668502,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+      "playlistSha256": "c70428d58eded262506ec19f1e4f2e17d90d51b49bc853fb3fadd96d29b51c05",
+      "observedAt": "2026-12-27T04:12:06.017Z",
+      "order": 3,
+      "indexedPubdate": 1792033800
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 1931150416,
+      "name": "蒙德砍壬",
+      "role": "设计"
+    },
+    {
+      "mid": 3546316,
+      "name": "那就那就打断",
+      "role": "舞者"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e15243f632c3168b3b9ccd859876c7a750d5a3ee.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:33.099Z",
+    "sha256": "7f2932bdd017ac4b21f81ef84219a583ba6b2913bb155613f4d494a69891d2ba",
+    "bytes": 11593,
+    "width": 432,
+    "height": 243,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "uploader-cited-upload",
+      "title": "投稿注明的参考作品",
+      "url": "https://www.bilibili.com/video/BV1HQKD6wEUf/"
+    }
+  ],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

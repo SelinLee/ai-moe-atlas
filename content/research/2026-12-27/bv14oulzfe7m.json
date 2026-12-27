@@ -1,0 +1,77 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14oULzFE7M/",
+  "bvid": "BV14oULzFE7M",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14oULzFE7M",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:10:41.386Z",
+  "sourceSha256": "44debaeddc98f028fb2c752352312f45df1cbf736b43bfe869c756feecea5702",
+  "descriptionSha256": "2c505c33004771b599b3ab8b20c8c3d6538f0e7eb0fb4688e8cde65575ca7186",
+  "metadata": {
+    "bvid": "BV14oULzFE7M",
+    "title": "𝐿𝑒𝑡𝑀𝑒𝐺𝑜.exe",
+    "owner": {
+      "mid": 38871361,
+      "name": "暮之鸣"
+    },
+    "pubdate": 1797674400,
+    "duration": 148
+  },
+  "discovery": [
+    {
+      "publisher": "星落落_oi",
+      "mid": "30584746",
+      "searchSource": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E6%98%9F%E8%90%BD%E8%90%BD_oi",
+      "searchSha256": "71ae3b532c2d76323ef87f06fb21df541e81b2bb0386ae0a196f103ee36e2449",
+      "observedAt": "2026-12-27T04:09:42.528Z",
+      "indexedPubdate": 1797674400
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 30584746,
+      "name": "星落落_oi",
+      "role": "作曲"
+    },
+    {
+      "mid": 3537113502976173,
+      "name": "千秋岁引Autumn",
+      "role": "后期"
+    },
+    {
+      "mid": 23315338,
+      "name": "这个刀子真甜",
+      "role": "设计"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/497a7ee95a5e30bd8b24216e60696bd7068a3251.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:10:41.479Z",
+    "sha256": "c76489fb5b6164f78ef8378bea89832df67138e6f79c0861a71dfb2e2bacb260",
+    "bytes": 225936,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "arrangement-source",
+      "title": "罐装毕加索 · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV1XbY66nEWr/"
+    },
+    {
+      "role": "song-original",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    },
+    {
+      "role": "production-inspiration",
+      "title": "西西弗斯的风车 · Windows MV",
+      "url": "https://www.bilibili.com/video/BV1xCai6aE9g/"
+    }
+  ],
+  "usageScope": "The uploader permits modification of its Windows-window project. Its notice leaves the music and illustrations with their respective rights holders.",
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}

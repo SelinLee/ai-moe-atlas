@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1R413zpEjV/",
+  "bvid": "BV1R413zpEjV",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R413zpEjV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:12:30.410Z",
+  "sourceSha256": "71449a9fb6c20f66de76abeea145edfcc5d1359b4d290a6f9ed2ce0fd9816101",
+  "descriptionSha256": "32d3573e5475d64ea3b11a83adc73e3e5b3ba504b7542862f52b983d597e4379",
+  "metadata": {
+    "bvid": "BV1R413zpEjV",
+    "title": "家里的哈基米好像不太会道歉……？",
+    "owner": {
+      "mid": 2015579,
+      "name": "樱华辉月"
+    },
+    "pubdate": 1795922700,
+    "duration": 30
+  },
+  "discovery": [
+    {
+      "publisher": "樱华辉月",
+      "mid": "2015579",
+      "playlist": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+      "playlistId": 9641277,
+      "playlistSource": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+      "playlistSha256": "91c4766ab0972d29bebbd1cc3c34907be4278f5d8a18acde890968395d0c9b12",
+      "observedAt": "2026-12-27T04:12:04.060Z",
+      "order": 4,
+      "indexedPubdate": 1795922700
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/daccb37562e16e29d33b13bd1b720712694306a6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:12:30.471Z",
+    "sha256": "6251bec5d9ec068c010dc024b92a68ec8a7cf19354b62f9acde4f6be3cb4ac5f",
+    "bytes": 301580,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili ID, uploader, posting time, declared cover and cumulative likes checked using public official metadata. No audio or playable video was fetched."
+}
