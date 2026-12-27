@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Daisy Crown’s restored cover and 11 recording editions
+
+Rechecked 26 uploads with missing covers. Bilibili again returned the original 1280 × 720 cover for 星落落_oi’s Daisy Crown cover, and its SHA-256 was verified. The upload credits Neuron (Empty old City) for composition and 黑金雨 for lyrics. The new official observation is 480 cumulative likes, up from 474. The other 25 original covers remain pending. No scheduled like reviews were due. [Upload record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1pgam69enl) · [Song versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#daisy-crown) · [Cover recheck](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)
+
+Added edition-specific ℗ notices for 11 songs, including Lagtrain, Science and Mesmerizer. Eight have matching mainland release pages and release artwork with verified SHA-256 hashes. Three link to the issuing catalogs in the relevant storefronts. The song directory now includes recording notices for 177 songs. [Song directory](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Release and cover evidence](../content/research/2026-12-27/selected-original-release-artwork-and-recording-notices-december-27.json)
+
 ### 2026-12-27 · ByteDance Seed Girl and all 14 originals
 
 Added 甶丶’s independent fan character to the Doubao family. The fantasy and science-fiction designs in v1.62 include six portraits, two turnarounds and a 4320 × 3860 comparison among their 14 originals. Dimensions and SHA-256 hashes are tied to the pinned creator revision, and all hashes match the publisher inventory. The design notes link the credit and CC BY-NC-SA 4.0 declaration. Brand marks have separate terms. The edition history records the withdrawal of the older four-tier Doubao derivatives in v1.62. No like reviews were due. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-bytedance-seed/#creator-gallery) · [Original and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-bytedance-seed-original) · [File review](../content/research/2026-12-27/fuh-bytedance-seed-original.json)

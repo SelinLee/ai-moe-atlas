@@ -1,0 +1,862 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "usage": "external-link-only",
+  "scope": "Release and track identifiers and phonogram notices match the issuing catalog. The eight mainland links and cover files match the same track identifiers and notices on the public album pages. The remaining releases link their issuing catalog. This evidence describes the cited recording editions.",
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T11:19:22.218Z",
+      "responseSha256": "bb01eadc44dcabf09b301a953b390b71a219a1c53a0b57aa9f5ab207bf1cd0db",
+      "releaseIds": [
+        1526635530,
+        1785357257,
+        1745015570,
+        1287847734,
+        1866453702,
+        505371451
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1148047003%2C1893563212&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T11:19:22.705Z",
+      "responseSha256": "9a4e5bb72ad51c510fe8c2906596324d540e0c0cb08187a35916bd555fa69d5d",
+      "releaseIds": [
+        1148047003,
+        1893563212
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1444409443%2C1866513276%2C1850409281&country=us&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T11:19:24.308Z",
+      "responseSha256": "0dbe4f4f34b232b7787aed7373ef1ac354182b601b36c37838bae61ee64dd149",
+      "releaseIds": [
+        1444409443,
+        1866513276,
+        1850409281
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "lagtrain",
+      "originalSource": "https://www.bilibili.com/video/BV1fK4y1s7Qf/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3+%E7%A8%B2%E8%91%89%E6%9B%87&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:50.326Z",
+        "httpStatus": 200,
+        "sha256": "7a4c3689d8bad80431b628f42c3f6ccba49302025ed1c9c825eb39166e6aa271"
+      },
+      "release": {
+        "id": 1526635530,
+        "title": "ラグトレイン - Single",
+        "artist": "稲葉曇",
+        "url": "https://music.apple.com/cn/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "releasedAt": "2020-07-16T07:00:00Z",
+        "copyright": "℗ 2020 稲葉曇"
+      },
+      "track": {
+        "id": 1526635531,
+        "releaseId": 1526635530,
+        "position": 1,
+        "title": "ラグトレイン",
+        "artist": "稲葉曇",
+        "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3/1526635530?i=1526635531"
+      },
+      "notice": "℗ 2020 稲葉曇",
+      "catalogRelease": {
+        "id": 1526635530,
+        "title": "ラグトレイン - Single",
+        "artist": "稲葉曇",
+        "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "releasedAt": "2020-07-16T07:00:00Z",
+        "copyright": "℗ 2020 稲葉曇"
+      },
+      "checkedPage": {
+        "songId": "lagtrain",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "releaseId": 1526635530,
+        "trackId": 1526635531,
+        "trackTitle": "ラグトレイン",
+        "notice": "℗ 2020 稲葉曇",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "observedAt": "2026-12-27T11:20:03.864Z",
+        "htmlSha256": "e21c9e1bcf6ea2929ff4bb6d91a04848e58244ca179852676d735ce323317f75",
+        "canonical": "https://music.apple.com/cn/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "heading": "ラグトレイン - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/1200x630wp-60.jpg",
+        "title": "‎《ラグトレイン - Single》- 稲葉曇的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "lagtrain",
+        "albumId": 1526635530,
+        "publication": "https://music.apple.com/cn/album/%E3%83%A9%E3%82%B0%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1526635530",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "e21c9e1bcf6ea2929ff4bb6d91a04848e58244ca179852676d735ce323317f75",
+        "pageObservedAt": "2026-12-27T11:20:30.765Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/ac/d1/b4acd1c8-b1b7-ef7b-cf6f-8516f91a59b5/088792_J.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.406Z",
+        "sha256": "29150126c10747d49ea930dc049e4dc5e2a351c86c8f1455d6fe836ed25c841f",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 21802
+      }
+    },
+    {
+      "songId": "science-mimi",
+      "originalSource": "https://www.bilibili.com/video/BV1rmc6ziEHN/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9+MIMI+%E9%87%8D%E9%9F%B3&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:50.402Z",
+        "httpStatus": 200,
+        "sha256": "e95598021dc24def6563bc04f5215cb1ac2b68d95199c8e9c7699b6414fe821e"
+      },
+      "release": {
+        "id": 1785357257,
+        "title": "Science (feat. KASANE TETO) - Single",
+        "artist": "MIMI",
+        "url": "https://music.apple.com/cn/album/science-feat-kasane-teto-single/1785357257",
+        "releasedAt": "2024-12-15T08:00:00Z",
+        "copyright": "℗ 2024 MIMI"
+      },
+      "track": {
+        "id": 1785357472,
+        "releaseId": 1785357257,
+        "position": 1,
+        "title": "サイエンス (feat. 重音テト)",
+        "artist": "MIMI",
+        "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1785357257?i=1785357472"
+      },
+      "notice": "℗ 2024 MIMI",
+      "catalogRelease": {
+        "id": 1785357257,
+        "title": "Science (feat. KASANE TETO) - Single",
+        "artist": "MIMI",
+        "url": "https://music.apple.com/jp/album/science-feat-kasane-teto-single/1785357257",
+        "releasedAt": "2024-12-15T08:00:00Z",
+        "copyright": "℗ 2024 MIMI"
+      },
+      "checkedPage": {
+        "songId": "science-mimi",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/science-feat-kasane-teto-single/1785357257",
+        "releaseId": 1785357257,
+        "trackId": 1785357472,
+        "trackTitle": "サイエンス (feat. 重音テト)",
+        "notice": "℗ 2024 MIMI",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/science-feat-kasane-teto-single/1785357257",
+        "observedAt": "2026-12-27T11:20:07.405Z",
+        "htmlSha256": "ff34cc0643bb53c5b4609b7e1e0a96c9587c5f8dc7668b57132f7a88b31c3874",
+        "canonical": "https://music.apple.com/cn/album/science-feat-kasane-teto-single/1785357257",
+        "heading": "Science (feat. KASANE TETO) - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ec/f6/cbecf68c-0f57-b612-c3ea-e46d8b1fcc78/4571640599439_cover.jpg/1200x630wp-60.jpg",
+        "title": "‎《Science (feat. KASANE TETO) - Single》- MIMI的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "science-mimi",
+        "albumId": 1785357257,
+        "publication": "https://music.apple.com/cn/album/science-feat-kasane-teto-single/1785357257",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ec/f6/cbecf68c-0f57-b612-c3ea-e46d8b1fcc78/4571640599439_cover.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ec/f6/cbecf68c-0f57-b612-c3ea-e46d8b1fcc78/4571640599439_cover.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "ff34cc0643bb53c5b4609b7e1e0a96c9587c5f8dc7668b57132f7a88b31c3874",
+        "pageObservedAt": "2026-12-27T11:20:30.648Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ec/f6/cbecf68c-0f57-b612-c3ea-e46d8b1fcc78/4571640599439_cover.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.262Z",
+        "sha256": "5775f7907bbd98506cabb8c9a229ad90c809649d44e5e1e09178e0b4ee507909",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 20136
+      }
+    },
+    {
+      "songId": "mesmerizer-satsuki",
+      "originalSource": "https://www.bilibili.com/video/BV15J4m1A7qy/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E3%83%A1%E3%82%BA%E3%83%9E%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC+%E3%82%B5%E3%83%84%E3%82%AD&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:52.839Z",
+        "httpStatus": 200,
+        "sha256": "e15305d5f04b523f7d2c5917db80ad847620fbb468664b744898e5bead4026e4"
+      },
+      "release": {
+        "id": 1745015570,
+        "title": "Mesmerizer - Single",
+        "artist": "サツキ, 初音ミク & 重音テト",
+        "url": "https://music.apple.com/cn/album/mesmerizer-single/1745015570",
+        "releasedAt": "2024-05-17T07:00:00Z",
+        "copyright": "℗ 2024 サツキ"
+      },
+      "track": {
+        "id": 1745015575,
+        "releaseId": 1745015570,
+        "position": 1,
+        "title": "メズマライザー",
+        "artist": "サツキ, 初音ミク & 重音テト",
+        "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%82%BA%E3%83%9E%E3%83%A9%E3%82%A4%E3%82%B6%E3%83%BC/1745015570?i=1745015575"
+      },
+      "notice": "℗ 2024 サツキ",
+      "catalogRelease": {
+        "id": 1745015570,
+        "title": "Mesmerizer - Single",
+        "artist": "サツキ, 初音ミク & 重音テト",
+        "url": "https://music.apple.com/jp/album/mesmerizer-single/1745015570",
+        "releasedAt": "2024-05-17T07:00:00Z",
+        "copyright": "℗ 2024 サツキ"
+      },
+      "checkedPage": {
+        "songId": "mesmerizer-satsuki",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/mesmerizer-single/1745015570",
+        "releaseId": 1745015570,
+        "trackId": 1745015575,
+        "trackTitle": "メズマライザー",
+        "notice": "℗ 2024 サツキ",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/mesmerizer-single/1745015570",
+        "observedAt": "2026-12-27T11:20:07.840Z",
+        "htmlSha256": "25db83dfdf64c04ff1b74fdbf4350646475029e3a466d3f39d6bc02f89f0c1cb",
+        "canonical": "https://music.apple.com/cn/album/mesmerizer-single/1745015570",
+        "heading": "Mesmerizer - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/01/8d/21018d62-7ba7-b855-c40f-e3561a490b66/4511820-60212.jpg/1200x630wp-60.jpg",
+        "title": "‎《Mesmerizer - Single》- サツキ, Hatsune Miku & 重音テト的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "mesmerizer-satsuki",
+        "albumId": 1745015570,
+        "publication": "https://music.apple.com/cn/album/mesmerizer-single/1745015570",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/01/8d/21018d62-7ba7-b855-c40f-e3561a490b66/4511820-60212.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/01/8d/21018d62-7ba7-b855-c40f-e3561a490b66/4511820-60212.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "25db83dfdf64c04ff1b74fdbf4350646475029e3a466d3f39d6bc02f89f0c1cb",
+        "pageObservedAt": "2026-12-27T11:20:30.776Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/01/8d/21018d62-7ba7-b855-c40f-e3561a490b66/4511820-60212.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.262Z",
+        "sha256": "a20a7c69a7387339b31ab0c06c4d5b8fd5f660d455cbb59f9b4988e7a66e88b6",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 53084
+      }
+    },
+    {
+      "songId": "sana-she-goes-on-a-journey",
+      "originalSource": "https://www.bilibili.com/video/BV1fy4y1B7yQ/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E5%BD%BC%E5%A5%B3%E3%81%AF%E6%97%85%E3%81%AB%E5%87%BA%E3%82%8B+%E9%8E%96%E9%82%A3&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:52.763Z",
+        "httpStatus": 200,
+        "sha256": "4042214597fdcbe993c1d9160ff30c3d4998909b31df8de7426b1cb5a0ad9905"
+      },
+      "release": {
+        "id": 1287847734,
+        "title": "Hush a by little girl",
+        "artist": "鎖那",
+        "url": "https://music.apple.com/cn/album/hush-a-by-little-girl/1287847734",
+        "releasedAt": "2017-09-27T07:00:00Z",
+        "copyright": "℗ 2017 PRIX"
+      },
+      "track": {
+        "id": 1287848228,
+        "releaseId": 1287847734,
+        "position": 4,
+        "title": "彼女は旅に出る",
+        "artist": "鎖那",
+        "url": "https://music.apple.com/jp/album/%E5%BD%BC%E5%A5%B3%E3%81%AF%E6%97%85%E3%81%AB%E5%87%BA%E3%82%8B/1287847734?i=1287848228"
+      },
+      "notice": "℗ 2017 PRIX",
+      "catalogRelease": {
+        "id": 1287847734,
+        "title": "Hush a by little girl",
+        "artist": "鎖那",
+        "url": "https://music.apple.com/jp/album/hush-a-by-little-girl/1287847734",
+        "releasedAt": "2017-09-27T07:00:00Z",
+        "copyright": "℗ 2017 PRIX"
+      },
+      "checkedPage": {
+        "songId": "sana-she-goes-on-a-journey",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/hush-a-by-little-girl/1287847734",
+        "releaseId": 1287847734,
+        "trackId": 1287848228,
+        "trackTitle": "彼女は旅に出る",
+        "notice": "℗ 2017 PRIX",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/hush-a-by-little-girl/1287847734",
+        "observedAt": "2026-12-27T11:20:12.563Z",
+        "htmlSha256": "90044d1526a07ee29ba9a687552cc1b393de4679e8569d0b290265e20ced0764",
+        "canonical": "https://music.apple.com/cn/album/hush-a-by-little-girl/1287847734",
+        "heading": "Hush a by little girl",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/07/08/eb070802-e416-8b76-d789-4fbd05f428bf/4562250641434_cover.jpg/1200x630wp-60.jpg",
+        "title": "‎《Hush a by little girl》- Sana的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "sana-she-goes-on-a-journey",
+        "albumId": 1287847734,
+        "publication": "https://music.apple.com/cn/album/hush-a-by-little-girl/1287847734",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/07/08/eb070802-e416-8b76-d789-4fbd05f428bf/4562250641434_cover.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/07/08/eb070802-e416-8b76-d789-4fbd05f428bf/4562250641434_cover.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "90044d1526a07ee29ba9a687552cc1b393de4679e8569d0b290265e20ced0764",
+        "pageObservedAt": "2026-12-27T11:20:30.687Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/07/08/eb070802-e416-8b76-d789-4fbd05f428bf/4562250641434_cover.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.346Z",
+        "sha256": "b396670d8feac5cd456bfc3c69225e2fdff3dfc20bd0eabf5d4f5c55eaee85da",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 50578
+      }
+    },
+    {
+      "songId": "tokidoki-dokidoki",
+      "originalSource": "https://www.bilibili.com/video/BV1P9vhBnESW/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E3%81%A8%E3%81%8D%E3%81%A9%E3%81%8D%E3%81%A9%E3%81%8D%E3%81%A9%E3%81%8D+%E3%82%86%E3%83%BC%E3%82%8A&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:52.649Z",
+        "httpStatus": 200,
+        "sha256": "b7824c23add2473e2abbb633794fa37b2a13372bb660f3a759fc5da50fbe4ccb"
+      },
+      "release": {
+        "id": 1866453702,
+        "title": "Tokidoki Dokidoki - Single",
+        "artist": "ゆーり",
+        "url": "https://music.apple.com/cn/album/tokidoki-dokidoki-single/1866453702",
+        "releasedAt": "2026-01-14T08:00:00Z",
+        "copyright": "℗ Victor Entertainment"
+      },
+      "track": {
+        "id": 1866453703,
+        "releaseId": 1866453702,
+        "position": 1,
+        "title": "ときどきどきどき",
+        "artist": "ゆーり",
+        "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%81%A9%E3%81%8D%E3%81%A9%E3%81%8D%E3%81%A9%E3%81%8D/1866453702?i=1866453703"
+      },
+      "notice": "℗ Victor Entertainment",
+      "catalogRelease": {
+        "id": 1866453702,
+        "title": "Tokidoki Dokidoki - Single",
+        "artist": "ゆーり",
+        "url": "https://music.apple.com/jp/album/tokidoki-dokidoki-single/1866453702",
+        "releasedAt": "2026-01-14T08:00:00Z",
+        "copyright": "℗ Victor Entertainment"
+      },
+      "checkedPage": {
+        "songId": "tokidoki-dokidoki",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/tokidoki-dokidoki-single/1866453702",
+        "releaseId": 1866453702,
+        "trackId": 1866453703,
+        "trackTitle": "ときどきどきどき",
+        "notice": "℗ Victor Entertainment",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/tokidoki-dokidoki-single/1866453702",
+        "observedAt": "2026-12-27T11:20:19.106Z",
+        "htmlSha256": "b0cf0923d2482a42d2e88a636eb4f90da24efcb1d3f371ab6f0c6523e20359c0",
+        "canonical": "https://music.apple.com/cn/album/tokidoki-dokidoki-single/1866453702",
+        "heading": "Tokidoki Dokidoki - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/2e/e7/742ee7af-c717-62ce-5170-9748f968ea1a/VEATP-44611.jpg/1200x630wp-60.jpg",
+        "title": "‎《Tokidoki Dokidoki - Single》- yuri的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "tokidoki-dokidoki",
+        "albumId": 1866453702,
+        "publication": "https://music.apple.com/cn/album/tokidoki-dokidoki-single/1866453702",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/2e/e7/742ee7af-c717-62ce-5170-9748f968ea1a/VEATP-44611.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/2e/e7/742ee7af-c717-62ce-5170-9748f968ea1a/VEATP-44611.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "b0cf0923d2482a42d2e88a636eb4f90da24efcb1d3f371ab6f0c6523e20359c0",
+        "pageObservedAt": "2026-12-27T11:20:31.712Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/2e/e7/742ee7af-c717-62ce-5170-9748f968ea1a/VEATP-44611.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:32.247Z",
+        "sha256": "deb6a662de3d7b6a22000581b9c744839c73e3f4b99bb2f50bd592e1cce200eb",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 45550
+      }
+    },
+    {
+      "songId": "senbonzakura",
+      "originalSource": "https://www.youtube.com/watch?v=shs0rAiwsGQ",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1526635530%2C1785357257%2C1745015570%2C1287847734%2C1866453702%2C505371451&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=WhiteFlame+%E5%8D%83%E6%9C%AC%E6%A1%9C+%E9%BB%92%E3%81%86%E3%81%95P&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:54.099Z",
+        "httpStatus": 200,
+        "sha256": "aa24a35b7673ab3e595ac0caa5726bba83ea11553f84c9a59c2e6a899ec272f6"
+      },
+      "release": {
+        "id": 505371451,
+        "title": "Senbonzakura (feat. Hatsune Miku) - Single",
+        "artist": "黒うさP",
+        "url": "https://music.apple.com/jp/album/senbonzakura-feat-hatsune-miku-single/505371451",
+        "releasedAt": "2012-02-29T08:00:00Z",
+        "copyright": "℗ 2011 ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc."
+      },
+      "track": {
+        "id": 505371452,
+        "releaseId": 505371451,
+        "position": 1,
+        "title": "千本桜 (feat. 初音ミク)",
+        "artist": "黒うさP",
+        "url": "https://music.apple.com/jp/album/%E5%8D%83%E6%9C%AC%E6%A1%9C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/505371451?i=505371452"
+      },
+      "notice": "℗ 2011 ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc.",
+      "webAvailability": {
+        "local": {
+          "songId": "senbonzakura",
+          "country": "cn",
+          "url": "https://music.apple.com/cn/album/senbonzakura-feat-hatsune-miku-single/505371451",
+          "releaseId": 505371451,
+          "trackId": 505371452,
+          "trackTitle": "千本桜 (feat. 初音ミク)",
+          "notice": "℗ 2011 ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/senbonzakura-feat-hatsune-miku-single/505371451",
+          "observedAt": "2026-12-27T11:20:19.590Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "senbonzakura",
+          "country": "jp",
+          "url": "https://music.apple.com/jp/album/senbonzakura-feat-hatsune-miku-single/505371451",
+          "releaseId": 505371451,
+          "trackId": 505371452,
+          "trackTitle": "千本桜 (feat. 初音ミク)",
+          "notice": "℗ 2011 ドワンゴ・ミュージックエンタテインメント　第２事業部 / CFM inc.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T11:20:20.200Z",
+          "htmlSha256": "9acb8b8916307868b138844fb3d1ffb3365a1ca566d9826d82c3bafb110cd7c9",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "yuuhizaka",
+      "originalSource": "https://www.nicovideo.jp/watch/sm2736134",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1148047003%2C1893563212&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E5%A4%95%E6%97%A5%E5%9D%82+doriko&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:53.932Z",
+        "httpStatus": 200,
+        "sha256": "21265caf8f388387128664be0d60582696b76fbfe8b53008ace2376939387db7"
+      },
+      "release": {
+        "id": 1148047003,
+        "title": "doriko BEST 2008-2016 (feat. Hatsune Miku)",
+        "artist": "doriko feat.初音ミク",
+        "url": "https://music.apple.com/jp/album/doriko-best-2008-2016-feat-hatsune-miku/1148047003",
+        "releasedAt": "2016-08-31T07:00:00Z",
+        "copyright": "℗ Being,INC."
+      },
+      "track": {
+        "id": 1148047020,
+        "releaseId": 1148047003,
+        "position": 14,
+        "title": "夕日坂 (feat. Hatsune Miku)",
+        "artist": "doriko feat.初音ミク",
+        "url": "https://music.apple.com/jp/album/%E5%A4%95%E6%97%A5%E5%9D%82-feat-hatsune-miku/1148047003?i=1148047020"
+      },
+      "notice": "℗ Being,INC.",
+      "webAvailability": {
+        "local": {
+          "songId": "yuuhizaka",
+          "country": "cn",
+          "url": "https://music.apple.com/cn/album/doriko-best-2008-2016-feat-hatsune-miku/1148047003",
+          "releaseId": 1148047003,
+          "trackId": 1148047020,
+          "trackTitle": "夕日坂 (feat. Hatsune Miku)",
+          "notice": "℗ Being,INC.",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/doriko-best-2008-2016-feat-hatsune-miku/1148047003",
+          "observedAt": "2026-12-27T11:20:21.101Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "yuuhizaka",
+          "country": "jp",
+          "url": "https://music.apple.com/jp/album/doriko-best-2008-2016-feat-hatsune-miku/1148047003",
+          "releaseId": 1148047003,
+          "trackId": 1148047020,
+          "trackTitle": "夕日坂 (feat. Hatsune Miku)",
+          "notice": "℗ Being,INC.",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T11:20:21.509Z",
+          "htmlSha256": "9acb8b8916307868b138844fb3d1ffb3365a1ca566d9826d82c3bafb110cd7c9",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    },
+    {
+      "songId": "kakizaki-cappuccino",
+      "originalSource": "https://www.bilibili.com/video/BV18XRLBeEQn/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1148047003%2C1893563212&country=jp&entity=song",
+      "storefront": "jp",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=%E3%82%AB%E3%83%97%E3%83%81%E3%83%BC%E3%83%8E+%E6%9F%BF%E5%B4%8E%E3%83%A6%E3%82%A6%E3%82%BF&country=jp&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:56.265Z",
+        "httpStatus": 200,
+        "sha256": "13ddae347c6230dc6c1a46c6420e4a310f9261074a5d24d5204b971aa1095732"
+      },
+      "release": {
+        "id": 1893563212,
+        "title": "Cappuccino - Single",
+        "artist": "柿崎ユウタ",
+        "url": "https://music.apple.com/cn/album/cappuccino-single/1893563212",
+        "releasedAt": "2026-04-29T07:00:00Z",
+        "copyright": "℗ 2026 kakizaki yuta"
+      },
+      "track": {
+        "id": 1893563213,
+        "releaseId": 1893563212,
+        "position": 1,
+        "title": "カプチーノ",
+        "artist": "柿崎ユウタ",
+        "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%97%E3%83%81%E3%83%BC%E3%83%8E/1893563212?i=1893563213"
+      },
+      "notice": "℗ 2026 kakizaki yuta",
+      "catalogRelease": {
+        "id": 1893563212,
+        "title": "Cappuccino - Single",
+        "artist": "柿崎ユウタ",
+        "url": "https://music.apple.com/jp/album/cappuccino-single/1893563212",
+        "releasedAt": "2026-04-29T07:00:00Z",
+        "copyright": "℗ 2026 kakizaki yuta"
+      },
+      "checkedPage": {
+        "songId": "kakizaki-cappuccino",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/cappuccino-single/1893563212",
+        "releaseId": 1893563212,
+        "trackId": 1893563213,
+        "trackTitle": "カプチーノ",
+        "notice": "℗ 2026 kakizaki yuta",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/cappuccino-single/1893563212",
+        "observedAt": "2026-12-27T11:20:23.547Z",
+        "htmlSha256": "ff536e2fa3f9c5ef431a4c028616fdf32ff9a0d4f2dc39b14d0ba254f4f8710a",
+        "canonical": "https://music.apple.com/cn/album/cappuccino-single/1893563212",
+        "heading": "Cappuccino - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/0d/04/f30d0413-9b6d-708a-1156-87858a114b14/4550755450576_cover.jpg/1200x630wp-60.jpg",
+        "title": "‎《Cappuccino - Single》- Kakizaki Yuta的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": false,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "kakizaki-cappuccino",
+        "albumId": 1893563212,
+        "publication": "https://music.apple.com/cn/album/cappuccino-single/1893563212",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/0d/04/f30d0413-9b6d-708a-1156-87858a114b14/4550755450576_cover.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/0d/04/f30d0413-9b6d-708a-1156-87858a114b14/4550755450576_cover.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "ff536e2fa3f9c5ef431a4c028616fdf32ff9a0d4f2dc39b14d0ba254f4f8710a",
+        "pageObservedAt": "2026-12-27T11:20:31.644Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/0d/04/f30d0413-9b6d-708a-1156-87858a114b14/4550755450576_cover.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.758Z",
+        "sha256": "8ff44b6fc4a159df8ae0b4582062db86b9b8a50649905e941a9608b2d5164bc9",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 9668
+      }
+    },
+    {
+      "songId": "rbb-red-velvet",
+      "originalSource": "https://www.youtube.com/watch?v=IWJUPY-2EIM",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1444409443%2C1866513276%2C1850409281&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=Red+Velvet+Really+Bad+Boy&country=us&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:55.229Z",
+        "httpStatus": 200,
+        "sha256": "537071d3091ef529592941f05a750a0e0b76b9a68c0d96de56de427a325ab1cf"
+      },
+      "release": {
+        "id": 1444409443,
+        "title": "RBB - The 5th Mini Album - EP",
+        "artist": "Red Velvet",
+        "url": "https://music.apple.com/cn/album/rbb-the-5th-mini-album-ep/1444409443",
+        "releasedAt": "2018-11-30T08:00:00Z",
+        "copyright": "℗ 2018 SM Entertainment"
+      },
+      "track": {
+        "id": 1444409444,
+        "releaseId": 1444409443,
+        "position": 1,
+        "title": "RBB (Really Bad Boy)",
+        "artist": "Red Velvet",
+        "url": "https://music.apple.com/us/album/rbb-really-bad-boy/1444409443?i=1444409444"
+      },
+      "notice": "℗ 2018 SM Entertainment",
+      "catalogRelease": {
+        "id": 1444409443,
+        "title": "RBB - The 5th Mini Album - EP",
+        "artist": "Red Velvet",
+        "url": "https://music.apple.com/us/album/rbb-the-5th-mini-album-ep/1444409443",
+        "releasedAt": "2018-11-30T08:00:00Z",
+        "copyright": "℗ 2018 SM Entertainment"
+      },
+      "checkedPage": {
+        "songId": "rbb-red-velvet",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/rbb-the-5th-mini-album-ep/1444409443",
+        "releaseId": 1444409443,
+        "trackId": 1444409444,
+        "trackTitle": "RBB (Really Bad Boy)",
+        "notice": "℗ 2018 SM Entertainment",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/rbb-the-5th-mini-album-ep/1444409443",
+        "observedAt": "2026-12-27T11:20:23.022Z",
+        "htmlSha256": "9b42df1be97d55a76c1fde6a6c898a345ade57efb7e81857fd142c50a1c8350c",
+        "canonical": "https://music.apple.com/cn/album/rbb-the-5th-mini-album-ep/1444409443",
+        "heading": "RBB - The 5th Mini Album - EP",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/e9/00/a4e90023-0af1-a499-d875-6b2fcafacb3d/RBB_DIGITAL_COVER.jpg/1200x630wp-60.jpg",
+        "title": "‎《RBB - The 5th Mini Album - EP》- Red Velvet的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "rbb-red-velvet",
+        "albumId": 1444409443,
+        "publication": "https://music.apple.com/cn/album/rbb-the-5th-mini-album-ep/1444409443",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/e9/00/a4e90023-0af1-a499-d875-6b2fcafacb3d/RBB_DIGITAL_COVER.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/e9/00/a4e90023-0af1-a499-d875-6b2fcafacb3d/RBB_DIGITAL_COVER.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "9b42df1be97d55a76c1fde6a6c898a345ade57efb7e81857fd142c50a1c8350c",
+        "pageObservedAt": "2026-12-27T11:20:31.643Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/e9/00/a4e90023-0af1-a499-d875-6b2fcafacb3d/RBB_DIGITAL_COVER.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.921Z",
+        "sha256": "08fcffd079a0859b2153109bab9c2516857266782f05eac22c7cf3da0f2a04ad",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 45420
+      }
+    },
+    {
+      "songId": "tiny-giant-zenless-zone-zero",
+      "originalSource": "https://zenless.hoyoverse.com/en-us/news/161671",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1444409443%2C1866513276%2C1850409281&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=Tiny+Giant+HOYO-MiX&country=us&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:59.698Z",
+        "httpStatus": 200,
+        "sha256": "01ff774b092cbeca530330ef89fe13cb6ce3affcc02be186fa8634ffa29a857a"
+      },
+      "release": {
+        "id": 1866513276,
+        "title": "Tiny Giant - Single",
+        "artist": "Sān-Z, HOYO-MiX & Ashley Alisha",
+        "url": "https://music.apple.com/cn/album/tiny-giant-single/1866513276",
+        "releasedAt": "2025-12-26T08:00:00Z",
+        "copyright": "℗ 2025 miHoYo"
+      },
+      "track": {
+        "id": 1866513467,
+        "releaseId": 1866513276,
+        "position": 1,
+        "title": "Tiny Giant",
+        "artist": "Sān-Z, HOYO-MiX & Ashley Alisha",
+        "url": "https://music.apple.com/us/album/tiny-giant/1866513276?i=1866513467"
+      },
+      "notice": "℗ 2025 miHoYo",
+      "catalogRelease": {
+        "id": 1866513276,
+        "title": "Tiny Giant - Single",
+        "artist": "Sān-Z, HOYO-MiX & Ashley Alisha",
+        "url": "https://music.apple.com/us/album/tiny-giant-single/1866513276",
+        "releasedAt": "2025-12-26T08:00:00Z",
+        "copyright": "℗ 2025 miHoYo"
+      },
+      "checkedPage": {
+        "songId": "tiny-giant-zenless-zone-zero",
+        "country": "cn",
+        "url": "https://music.apple.com/cn/album/tiny-giant-single/1866513276",
+        "releaseId": 1866513276,
+        "trackId": 1866513467,
+        "trackTitle": "Tiny Giant",
+        "notice": "℗ 2025 miHoYo",
+        "httpStatus": 200,
+        "finalUrl": "https://music.apple.com/cn/album/tiny-giant-single/1866513276",
+        "observedAt": "2026-12-27T11:20:25.611Z",
+        "htmlSha256": "f42b5822fd3f485083fea289789c563b8bc174c42da7a19fffaacd1fbfa6d96c",
+        "canonical": "https://music.apple.com/cn/album/tiny-giant-single/1866513276",
+        "heading": "Tiny Giant - Single",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/1200x630wp-60.jpg",
+        "title": "‎《Tiny Giant - Single》- Sān-Z, HOYO-MiX & Ashley Alisha的专辑 - Apple Music",
+        "rightsLine": true,
+        "trackTitleInPage": true,
+        "trackTitleInList": false,
+        "trackIdInPage": true
+      },
+      "releaseArtwork": {
+        "songId": "tiny-giant-zenless-zone-zero",
+        "albumId": 1866513276,
+        "publication": "https://music.apple.com/cn/album/tiny-giant-single/1866513276",
+        "declaredVia": "image-srcset",
+        "pageDeclaredImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/632x632bb.webp",
+        "shareImage": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/1200x630wp-60.jpg",
+        "htmlSha256": "f42b5822fd3f485083fea289789c563b8bc174c42da7a19fffaacd1fbfa6d96c",
+        "pageObservedAt": "2026-12-27T11:20:31.584Z",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/63/99/8e639972-f779-b10e-58c0-02875ff1e451/cover.jpg/632x632bb.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T11:20:31.935Z",
+        "sha256": "e62b4c559133e634ac649f2f9ce25b55e0d48aa61980780ac0b3f74353da794f",
+        "width": 632,
+        "height": 632,
+        "format": "webp",
+        "bytes": 53704
+      }
+    },
+    {
+      "songId": "ripples-of-past-reverie",
+      "originalSource": "https://sr.mihoyo.com/news/160771?type=news",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1444409443%2C1866513276%2C1850409281&country=us&entity=song",
+      "storefront": "us",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?term=Ripples+of+Past+Reverie+HOYO-MiX&country=us&media=music&entity=song&limit=20",
+        "observedAt": "2026-12-27T11:18:59.667Z",
+        "httpStatus": 200,
+        "sha256": "08ebe43fb0a393fdc13a4db151bfb95b63e5eef90d8d481b1289699d8aa5178f"
+      },
+      "release": {
+        "id": 1850409281,
+        "title": "Ripples of Past Reverie (Honkai: Star Rail Cyrene Animated Short Single) - EP",
+        "artist": "HOYO-MiX",
+        "url": "https://music.apple.com/us/album/ripples-of-past-reverie-honkai-star-rail-cyrene/1850409281",
+        "releasedAt": "2025-11-06T08:00:00Z",
+        "copyright": "℗ 2025 miHoYo"
+      },
+      "track": {
+        "id": 1850409308,
+        "releaseId": 1850409281,
+        "position": 2,
+        "title": "Ripples of Past Reverie (Chinese Ver.)",
+        "artist": "HOYO-MiX & Angela Chang",
+        "url": "https://music.apple.com/us/album/ripples-of-past-reverie-chinese-ver/1850409281?i=1850409308"
+      },
+      "notice": "℗ 2025 miHoYo",
+      "webAvailability": {
+        "local": {
+          "songId": "ripples-of-past-reverie",
+          "country": "cn",
+          "url": "https://music.apple.com/cn/album/ripples-of-past-reverie-honkai-star-rail-cyrene/1850409281",
+          "releaseId": 1850409281,
+          "trackId": 1850409308,
+          "trackTitle": "Ripples of Past Reverie (Chinese Ver.)",
+          "notice": "℗ 2025 miHoYo",
+          "httpStatus": 404,
+          "finalUrl": "https://music.apple.com/cn/album/ripples-of-past-reverie-honkai-star-rail-cyrene/1850409281",
+          "observedAt": "2026-12-27T11:20:27.368Z",
+          "htmlSha256": "3a9ee89b9fbe2755d83a0a1095cef3ba62525d36019a5041188db3fd6ef0db3d",
+          "title": "",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        },
+        "storefront": {
+          "songId": "ripples-of-past-reverie",
+          "country": "us",
+          "url": "https://music.apple.com/us/album/ripples-of-past-reverie-honkai-star-rail-cyrene/1850409281",
+          "releaseId": 1850409281,
+          "trackId": 1850409308,
+          "trackTitle": "Ripples of Past Reverie (Chinese Ver.)",
+          "notice": "℗ 2025 miHoYo",
+          "httpStatus": 200,
+          "finalUrl": "https://music.apple.com/cn/new",
+          "observedAt": "2026-12-27T11:20:26.684Z",
+          "htmlSha256": "9acb8b8916307868b138844fb3d1ffb3365a1ca566d9826d82c3bafb110cd7c9",
+          "canonical": "https://music.apple.com/cn/new",
+          "heading": "新发现",
+          "image": "https://music.apple.com/assets/meta/apple-music.png",
+          "title": "‎Apple Music - 网页播放器",
+          "rightsLine": false,
+          "trackTitleInPage": false,
+          "trackTitleInList": false,
+          "trackIdInPage": false
+        }
+      }
+    }
+  ]
+}

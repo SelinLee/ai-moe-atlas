@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 「Daisy Crown」の投稿カバー復旧と11曲の配信版の確認
+
+カバー確認待ちの26投稿を元の BV 番号で再確認しました。星落落_oi の「Daisy Crown」カバー投稿は、1280 × 720 の元カバーを再取得でき、SHA-256 を照合しました。投稿説明にある作曲 Neuron（Empty old City）と作詞 黑金雨のクレジットを追記しました。累計いいね数は前回の474件から、今回の公式確認で480件となりました。残る25件の元カバーは確認待ちです。今回は定期再確認の対象はありません。 [元投稿の項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1pgam69enl) · [楽曲の各版](https://selinlee.github.io/ai-moe-atlas/ja/songs/#daisy-crown) · [照合記録](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)
+
+「ラグトレイン」「サイエンス」「メズマライザー」など収録済みの11曲に、該当する配信版の ℗ 表記を追加しました。8曲は中国本土向けの同一配信版と SHA-256 を確認したジャケットへ、残る3曲はそれぞれの地域の公式カタログへリンクしています。録音の権利表記付きの楽曲は計177曲です。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [配信版とジャケットの照合](../content/research/2026-12-27/selected-original-release-artwork-and-recording-notices-december-27.json)
+
 ### 2026-12-27 · ByteDance Seed 娘の原案と原画14点
 
 甶丶による独立したファン擬人化を豆包ファミリーに追加しました。v1.62 の幻想版・SF版は、立ち絵6点、三面図2点、4320 × 3860 の成長比較図など計14点です。作者の固定版で寸法と SHA-256 を確認し、全点のハッシュが公開一覧と一致しました。クレジットと CC BY-NC-SA 4.0 の表明はキャラクター設定から確認できます。ブランドマークの利用条件は別途適用されます。v1.62 で公開一覧から外れた旧豆包の4段階の差分は、版の履歴に記録しました。今回は「いいね」の定期再確認対象がありません。 [原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-bytedance-seed/#creator-gallery) · [原作とカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-bytedance-seed-original) · [照合記録](../content/research/2026-12-27/fuh-bytedance-seed-original.json)

@@ -1,0 +1,27 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/zh-Hans",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-27T11:19:46.814Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "selected-catalog-and-candidates",
+  "videos": [
+    {
+      "bvid": "BV1pgam69EnL",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
+      "observedAt": "2026-12-27T11:19:46.814Z",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "如果菲比遇见到的大肥鱼呢？翻唱《daisy crown》",
+      "publisher": "星落落_oi",
+      "publisherId": 30584746,
+      "publicationDate": "2026-10-02",
+      "pubdate": 1790929609,
+      "likes": 480
+    }
+  ],
+  "pendingCandidates": [],
+  "refreshFailures": []
+}

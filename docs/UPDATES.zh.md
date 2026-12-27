@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 《Daisy Crown》原投稿封面恢复与 11 首歌曲的发行核验
+
+按原 BV 号复查 26 条待补封面的投稿。星落落_oi 的《Daisy Crown》翻唱恢复返回 1280 × 720 原封面，图片 SHA-256 已核对。简介补录 Neuron（Empty old City）的作曲署名和黑金雨的作词署名。此次官方累计点赞为 480，覆盖此前的 474 赞快照。其余 25 条仍待补。点赞榜本轮无到期项。 [原投稿条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1pgam69enl) · [歌曲版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#daisy-crown) · [封面与旧投稿复查](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)
+
+为《ラグトレイン》《サイエンス》《メズマライザー》等 11 首已收录歌曲补上对应发行版的 ℗ 声明。8 首提供大陆区同版发行页和已核对 SHA-256 的发行封面，另 3 首链接至对应地区的官方发行目录。歌曲目录现有 177 首附录音声明。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [发行与封面核验](../content/research/2026-12-27/selected-original-release-artwork-and-recording-notices-december-27.json)
+
 ### 2026-12-27 · ByteDance Seed 娘原设与 14 张原图
 
 在豆包家族加入甶丶的独立拟人设定。v1.62 的奇幻、科幻两线共 14 张，包括 6 张立绘、2 张三视图和 4320 × 3860 的成长对照图。已核对作者固定提交、原图尺寸和 SHA-256，文件哈希与作者清单一致。署名与 CC BY-NC-SA 4.0 声明见原设，品牌标识的使用条件另计。作者在 v1.62 下架的旧豆包四档差分已记入版本记录。本轮点赞榜无到期项。 [角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-bytedance-seed/#creator-gallery) · [原作与封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-bytedance-seed-original) · [逐图核验](../content/research/2026-12-27/fuh-bytedance-seed-original.json)

@@ -175554,9 +175554,9 @@
       },
       "url": "https://www.bilibili.com/video/BV1pgam69EnL/",
       "summary": {
-        "zh": "作者合集第 16 项。歌曲目录已按原曲归并这个版本。",
-        "en": "Entry 16 in the creator’s playlist. This version has a track entry in the song directory.",
-        "ja": "投稿者シリーズの掲載順で16番目。楽曲ページで同じ曲の版をまとめて掲載。"
+        "zh": "星落落_oi 的作者合集第 16 项。投稿简介注明作曲为 Neuron（Empty old City）、作词为黑金雨。歌曲目录归并到芜桃演唱的中文版。",
+        "en": "Entry 16 in 星落落_oi’s playlist. The upload credits Neuron (Empty old City) for composition and 黑金雨 for lyrics. The song directory links to 芜桃’s Chinese version.",
+        "ja": "星落落_oi のシリーズ第16項。投稿説明では作曲が Neuron（Empty old City）、作詞が黑金雨と記載されています。楽曲ページでは芜桃の中国語版に紐付けています。"
       },
       "rights": {
         "zh": "提供原发布和可核对署名。视频、音乐与图像按各权利方的条件使用。",
@@ -175586,28 +175586,28 @@
       "publicationDate": "2026-10-02",
       "publicationDateBasis": "bilibili-pubdate",
       "evidence": {
-        "path": "content/research/2026-11-30/bv1pgam69enl.json",
-        "sha256": "bbf323b6934e7d2b1f95563d566eed7d04b07e752a727938aa5758fea7274447",
+        "path": "content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json",
+        "sha256": "38fb2ba52709407a182d4a93b40a78fb949735da3efefb43c42f03ecc962a24a",
         "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
         "method": "bilibili-view-api-via-isolated-headless-google-chrome",
-        "attemptedAt": "2026-11-29T17:07:10.907Z",
+        "attemptedAt": "2026-12-27T11:19:46.814Z",
         "httpStatus": 200,
-        "scope": "Official Bilibili view metadata identifies the uploader, publication time and cumulative likes. Track and design links retain the scope of the original credits."
+        "scope": "Verified the original title, uploader, timestamp, original cover and cumulative likes after the upload resumed returning public metadata."
       },
       "bvid": "BV1pgam69EnL",
       "sourceTitle": "如果菲比遇见到的大肥鱼呢？翻唱《daisy crown》",
       "subtype": "mv",
       "publishedAt": "2026-10-02T08:26:49.000Z",
       "likes": {
-        "count": 474,
-        "observedAt": "2026-11-29T17:07:10.907Z",
+        "count": 480,
+        "observedAt": "2026-12-27T11:19:46.814Z",
         "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pgam69EnL",
         "evidence": {
-          "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-xingluoluo-and-fan-music.json",
-          "sha256": "422ed94d2359ee0d22d2bd657a6f69cded626bba78880fe3c3c9e14c320ab97c",
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-daisy-crown-recovery.json",
+          "sha256": "93255fc05e8a457d64af70c080e54520952da2d2b1c29ebc34c1fc1f44a18d94",
           "kind": "browser-metadata-extract"
         }
       }
