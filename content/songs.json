@@ -1,10 +1,83 @@
 [
   {
     "id": "humans-are-cats",
-    "title": {"zh": "人是猫", "en": "Humans Are Cats", "ja": "人は猫"},
-    "original": {"credit": "张卡斯 · 洛天依", "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"},
-    "image": {"path": "collected/deep-whale-maid/delighted/preview.webp", "kind": "characterReference", "credit": "上善无形 → ZipZipPipe → Small-tailqwq", "source": "https://github.com/Small-tailqwq/dsh-deep-whale/tree/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier"},
-    "versions": [{"id": "bv1fypn6sek9", "type": "cover"}, {"id": "bv1drpn65erx", "type": "mv"}, {"id": "bv1xxhd6see7", "type": "cover"}, {"id": "bv1tujd63ejp", "type": "mv"}, {"id": "bv1jn4y1z7hu", "type": "mv"}, {"id": "bv11kh76mezy", "type": "cover"}, {"id": "bv1vzw36uesr", "type": "mv"}, {"id": "bv1nzynzcefb", "type": "mv"}, {"id": "bv1q4pm6keyp", "type": "cover"}, {"id": "bv1ppkyzrem3", "type": "cover"}, {"id": "bv1kmmy6tejd", "type": "mv"}, {"id": "bv1xmhg65ewo", "type": "cover"}, {"id": "bv1zsxp61evk", "type": "mv"}, {"id": "bv1fmj66cexj", "type": "arrangement"}]
+    "title": {
+      "zh": "人是猫",
+      "en": "Humans Are Cats",
+      "ja": "人は猫"
+    },
+    "original": {
+      "credit": "张卡斯 · 洛天依",
+      "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+    },
+    "image": {
+      "path": "collected/deep-whale-maid/delighted/preview.webp",
+      "kind": "characterReference",
+      "credit": "上善无形 → ZipZipPipe → Small-tailqwq",
+      "source": "https://github.com/Small-tailqwq/dsh-deep-whale/tree/825d02b0e569c370ae15ceed12d9393559b3e4f4/maid-atelier"
+    },
+    "versions": [
+      {
+        "id": "bv1fypn6sek9",
+        "type": "cover"
+      },
+      {
+        "id": "bv1drpn65erx",
+        "type": "mv"
+      },
+      {
+        "id": "bv1xxhd6see7",
+        "type": "cover"
+      },
+      {
+        "id": "bv1tujd63ejp",
+        "type": "mv"
+      },
+      {
+        "id": "bv1jn4y1z7hu",
+        "type": "mv"
+      },
+      {
+        "id": "bv11kh76mezy",
+        "type": "cover"
+      },
+      {
+        "id": "bv1vzw36uesr",
+        "type": "mv"
+      },
+      {
+        "id": "bv1nzynzcefb",
+        "type": "mv"
+      },
+      {
+        "id": "bv1q4pm6keyp",
+        "type": "cover"
+      },
+      {
+        "id": "bv1ppkyzrem3",
+        "type": "cover"
+      },
+      {
+        "id": "bv1kmmy6tejd",
+        "type": "mv"
+      },
+      {
+        "id": "bv1xmhg65ewo",
+        "type": "cover"
+      },
+      {
+        "id": "bv1zsxp61evk",
+        "type": "mv"
+      },
+      {
+        "id": "bv1fmj66cexj",
+        "type": "arrangement"
+      },
+      {
+        "id": "humans-are-cats-kas-a-cappella",
+        "type": "arrangement"
+      }
+    ]
   },
   {
     "id": "let-me-go",
@@ -15,7 +88,11 @@
   },
   {
     "id": "world-execute-me",
-    "title": {"zh": "world.execute(me);", "en": "world.execute(me);", "ja": "world.execute(me);"},
+    "title": {
+      "zh": "world.execute(me);",
+      "en": "world.execute(me);",
+      "ja": "world.execute(me);"
+    },
     "original": {
       "credit": "Mili",
       "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA",
@@ -37,23 +114,82 @@
       "source": "https://github.com/Nyankomintsu/world-execute-me-lyric-mv/blob/93ac63775ee58b33ff102167514f2603a48940cc/CREDITS.md"
     },
     "versions": [
-      {"id": "bv186pc65e68", "type": "mv"},
-      {"id": "bv1xcai6ae9g", "type": "mv"},
-      {"id": "bv1byxb6eesq", "type": "mv"},
-      {"id": "bv1j5nu6se4d", "type": "mv"},
-      {"id": "bv1qene6vex3", "type": "mv"},
-      {"id": "bv1mus66repn", "type": "mv"},
-      {"id": "bv1jwhy6bemj", "type": "mv"},
-      {"id": "bv1qces6sebu", "type": "mv"},
-      {"id": "bv1qhpy6ue1s", "type": "mv"},
-      {"id": "bv1arpz6web7", "type": "mv"},
-      {"id": "bv17xpq6mer3", "type": "mv"},
-      {"id": "bv1jjhl6we8q", "type": "mv"},
-      {"id": "bv1zdwu6aesj", "type": "mv"},
-      {"id": "bv1zhydzke3l", "type": "mv"},
-      {"id": "bv1q1w66teue", "type": "mv"}, {"id": "bv1pgnr62eyv", "type": "mv"},
-      {"id": "bv1oahg62eej", "type": "mv"},
-      {"id": "bv1jdnu6qetk", "type": "mv"}
+      {
+        "id": "bv186pc65e68",
+        "type": "mv"
+      },
+      {
+        "id": "bv1xcai6ae9g",
+        "type": "mv"
+      },
+      {
+        "id": "bv1byxb6eesq",
+        "type": "mv"
+      },
+      {
+        "id": "bv1j5nu6se4d",
+        "type": "mv"
+      },
+      {
+        "id": "bv1qene6vex3",
+        "type": "mv"
+      },
+      {
+        "id": "bv1mus66repn",
+        "type": "mv"
+      },
+      {
+        "id": "bv1jwhy6bemj",
+        "type": "mv"
+      },
+      {
+        "id": "bv1qces6sebu",
+        "type": "mv"
+      },
+      {
+        "id": "bv1qhpy6ue1s",
+        "type": "mv"
+      },
+      {
+        "id": "bv1arpz6web7",
+        "type": "mv"
+      },
+      {
+        "id": "bv17xpq6mer3",
+        "type": "mv"
+      },
+      {
+        "id": "bv1jjhl6we8q",
+        "type": "mv"
+      },
+      {
+        "id": "bv1zdwu6aesj",
+        "type": "mv"
+      },
+      {
+        "id": "bv1zhydzke3l",
+        "type": "mv"
+      },
+      {
+        "id": "bv1q1w66teue",
+        "type": "mv"
+      },
+      {
+        "id": "bv1pgnr62eyv",
+        "type": "mv"
+      },
+      {
+        "id": "bv1oahg62eej",
+        "type": "mv"
+      },
+      {
+        "id": "bv1jdnu6qetk",
+        "type": "mv"
+      },
+      {
+        "id": "shen-world-execute-me-animation-demo",
+        "type": "mv"
+      }
     ]
   },
   {
@@ -690,22 +826,39 @@
   },
   {
     "id": "city-blue-mili",
-    "title": {"zh": "City Blue · 都市之蓝", "en": "City Blue", "ja": "City Blue"},
+    "title": {
+      "zh": "City Blue · 都市之蓝",
+      "en": "City Blue",
+      "ja": "City Blue"
+    },
     "original": {
       "credit": "Mili",
       "url": "https://music.apple.com/us/album/city-blue-single/6830174263",
       "rights": {
         "notice": "℗ 2026 HAAKO Records",
-        "source": "https://music.apple.com/us/album/city-blue-single/6830174263",
+        "source": "https://music.apple.com/cn/album/city-blue-single/6830174263",
         "releaseTitle": "City Blue - Single",
         "evidence": {
-          "path": "content/research/2026-12-26/apple-music-original-releases-and-cover-corrections.json",
-          "sha256": "fc7293045c6d748fb6c7fa7ab2f924680f84aa3d869ebff9a46f23df48fa4db8",
+          "path": "content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json",
+          "sha256": "73bb81f3ef27ad876a3cc6044b7584601cd49c33fda013517a5f54341a25be41",
           "kind": "browser-metadata-extract"
         }
       }
     },
-    "versions": [{"id": "bv1kryezzest", "type": "cover"}, {"id": "bv17bsmzfeos", "type": "mv"}]
+    "versions": [
+      {
+        "id": "bv1kryezzest",
+        "type": "cover"
+      },
+      {
+        "id": "bv17bsmzfeos",
+        "type": "mv"
+      },
+      {
+        "id": "city-blue-mili-official-upload",
+        "type": "mv"
+      }
+    ]
   },
   {
     "id": "take-me-anywhere-to-the-moon",
@@ -728,9 +881,33 @@
   },
   {
     "id": "rotting-miracle",
-    "title": {"zh": "烂奇迹", "en": "Rotten Miracle", "ja": "烂奇迹"},
-    "original": {"credit": "杨羊烊Koi", "url": "https://www.bilibili.com/video/BV1kxWi6eEBE/"},
-    "versions": [{"id": "bv1fzs26betg", "type": "cover"}, {"id": "bv1zy1wzbe2z", "type": "arrangement"}, {"id": "bv1pj14zjeyp", "type": "cover"}]
+    "title": {
+      "zh": "烂奇迹",
+      "en": "Rotten Miracle",
+      "ja": "烂奇迹"
+    },
+    "original": {
+      "credit": "杨羊烊Koi",
+      "url": "https://www.bilibili.com/video/BV1kxWi6eEBE/"
+    },
+    "versions": [
+      {
+        "id": "bv1fzs26betg",
+        "type": "cover"
+      },
+      {
+        "id": "bv1zy1wzbe2z",
+        "type": "arrangement"
+      },
+      {
+        "id": "bv1pj14zjeyp",
+        "type": "cover"
+      },
+      {
+        "id": "rotting-miracle-cat-lyric-reference",
+        "type": "arrangement"
+      }
+    ]
   },
   {
     "id": "renai-circulation",
@@ -3334,6 +3511,66 @@
       {
         "id": "bv14pmuzdest",
         "type": "original-mv"
+      }
+    ]
+  },
+  {
+    "id": "gone-angels-mili",
+    "title": {
+      "zh": "Gone Angels · 别离的天使",
+      "en": "Gone Angels",
+      "ja": "Gone Angels"
+    },
+    "original": {
+      "credit": "Mili",
+      "url": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606",
+      "rights": {
+        "notice": "℗ 2021 Saihate Records",
+        "source": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606",
+        "releaseTitle": "To Kill a Living Book -For Library of Ruina-",
+        "evidence": {
+          "path": "content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json",
+          "sha256": "73bb81f3ef27ad876a3cc6044b7584601cd49c33fda013517a5f54341a25be41",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "bv1ycypz7exe",
+        "type": "mv"
+      }
+    ]
+  },
+  {
+    "id": "iron-lotus-mili",
+    "title": {
+      "zh": "Iron Lotus · 铁血莲华",
+      "en": "Iron Lotus",
+      "ja": "Iron Lotus"
+    },
+    "original": {
+      "credit": "Mili",
+      "url": "https://www.bilibili.com/video/BV1Dh411r7KA/",
+      "rights": {
+        "notice": "℗ 2021 Saihate Records",
+        "source": "https://music.apple.com/cn/album/iron-lotus/1590634453?i=1590634602",
+        "releaseTitle": "To Kill a Living Book -For Library of Ruina-",
+        "evidence": {
+          "path": "content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json",
+          "sha256": "73bb81f3ef27ad876a3cc6044b7584601cd49c33fda013517a5f54341a25be41",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "iron-lotus-mili-official-upload",
+        "type": "original-mv"
+      },
+      {
+        "id": "bv1pakpzze7c",
+        "type": "mv"
       }
     ]
   }

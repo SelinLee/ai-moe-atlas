@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ALs465E2V/",
+  "bvid": "BV1ALs465E2V",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ALs465E2V",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:33.658Z",
+  "sourceSha256": "9f969df4207dc0bde63b9bf32d44a0041daf6cf92abb39bb8018bb16ac8ef908",
+  "descriptionSha256": "7cc726a5cf6e878f2820188ca4932ca5f3bd5743408fc24bd8cbc3772f93e7b0",
+  "metadata": {
+    "bvid": "BV1ALs465E2V",
+    "title": "Mili - City Blue（都市之蓝）",
+    "owner": {
+      "mid": 23340150,
+      "name": "ProjectMili"
+    },
+    "pubdate": 1795086000,
+    "duration": 190
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d354940957b04084fad559c9501c494e673dd515.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:33.856Z",
+    "sha256": "56e44f44aba94dd7ccc18b2b35815e17cb767df0aabe89d3a7ceb7d45424b49c",
+    "bytes": 604732,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "scope": "The official ProjectMili account and exact title match the original music credited by the fan MV."
+}

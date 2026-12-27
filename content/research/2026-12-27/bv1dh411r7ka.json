@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Dh411r7KA/",
+  "bvid": "BV1Dh411r7KA",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dh411r7KA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:33.562Z",
+  "sourceSha256": "a34b5107b447a25d8bf6f1c369893563cefbe88d051a7e8b5393d172c41a77a2",
+  "descriptionSha256": "f1fe85d3f61ae2310cea6e6fcf6d9bb0e45e76843c976b719b074b2dd40befd0",
+  "metadata": {
+    "bvid": "BV1Dh411r7KA",
+    "title": "Mili - Iron Lotus（铁莲）废墟图书馆",
+    "owner": {
+      "mid": 23340150,
+      "name": "ProjectMili"
+    },
+    "pubdate": 1614337202,
+    "duration": 241
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c4dbbbc4d9dd8713d10df3124238b411c53f0983.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:33.662Z",
+    "sha256": "6761daea66fa40a926382ba8d6111b5d448148e3b083f7087cb5c108b57bd927",
+    "bytes": 272695,
+    "width": 1728,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "scope": "The official ProjectMili account and exact English song title match the music credit in the Qwen fan PV."
+}

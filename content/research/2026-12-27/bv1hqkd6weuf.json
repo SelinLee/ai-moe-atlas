@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HQKD6wEUf/",
+  "bvid": "BV1HQKD6wEUf",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HQKD6wEUf",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:32.354Z",
+  "sourceSha256": "1c2669fc4c78c92e01dcad40ed4a5c208675be049d5b0b6b80aafb7d4f5a03a7",
+  "descriptionSha256": "1caeef7d92494697a764683c256e70dcf6f0a19111477a52d3cebc5aa201bef3",
+  "metadata": {
+    "bvid": "BV1HQKD6wEUf",
+    "title": "【本家二创】人是猫 喵卡贝拉版",
+    "owner": {
+      "mid": 1080170095,
+      "name": "张卡斯"
+    },
+    "pubdate": 1782738250,
+    "duration": 134
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/019d956bcff77ec335876a847919d42526ea1e5e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:32.438Z",
+    "sha256": "e127fed73ac050b9c9e74192a6c7830ce35c402daedcd7dc3ff4f1d87ebcd558",
+    "bytes": 113036,
+    "width": 2476,
+    "height": 1392,
+    "format": "jpeg"
+  },
+  "scope": "The title identifies an a cappella self-adaptation by the same official account credited for the source song."
+}

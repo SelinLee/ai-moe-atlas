@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 元投稿のカバー6点と楽曲3曲の音源出典
+
+収録済みの作品が参照する元投稿6件と、そのカバーを追加。「硅晶之梦」は御坂12543号のボーカル再編版、「烂奇迹」は龙馍馍の歌詞の参照元、「鱼是猫」は张卡斯の猫アカペラ版を掲載。「Let Me Go」のPVから沈y2のウェブアニメーションも参照できる。[出典一覧](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#silicon-dream-vocal-arrangement)
+
+Miliの「City Blue」「Gone Angels」「Iron Lotus」の公式配信と原盤権の表記、ProjectMiliの公式動画2件を追加。西西弗斯的风车のPVで使われたクジラ娘の立ち絵、表情、それらから派生した映像の CC BY-NC-SA 4.0 の条件も確認した。「いいね」の全ランキングは3,099件、確認待ちは42件。今回の定期確認の対象はなかった。[楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/#gone-angels-mili) · [音源の確認記録](../content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json) · [クジラ娘の素材の利用条件](../content/research/2026-12-27/bv1xcai6ae9g-whale-artwork-scope.json)
+
 ### 2026-12-27 · 作者の合集6件と「Hold You For Me」の完成版 MV
 
 「家の AI（新）」「鏡川異常記録」「はあ、ジミナイ……」「大肥魚の小劇場」「大肥魚ヒット曲」、柠晴_official の「オリジナル PV」の全25本を照合した。作者の順序、各話の元投稿、合集カバー6点を掲載。二次創作26本について、元カバー、公式累計「いいね」、クレジットを記録した。ランキング全体は3,099件。定期確認の対象はなかった。[家の AI（新）](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#zhongfen-home-ai-new-playlist) · [合集カバーの確認記録](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [「いいね」の記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)

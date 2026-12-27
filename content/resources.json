@@ -2469,9 +2469,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "只收录原投稿和署名。角色、配乐及视频的使用条件分别核对。",
-        "en": "Original post and credits only. Review the character, music and video terms separately.",
-        "ja": "原投稿とクレジットを掲載。キャラクター、音楽、動画の利用条件は個別に確認。"
+        "zh": "原投稿与制作说明将 CC BY-NC-SA 4.0 限于鲸鱼娘立绘、表情及由这些素材派生的画面。音乐和原片舞者的权利分别核对。",
+        "en": "The original upload and production notice apply CC BY-NC-SA 4.0 to the whale girl portrait, expressions and visuals derived from them. Music and the original dancer have separate terms.",
+        "ja": "元投稿と制作時の告知は、クジラ娘の立ち絵、表情、その素材から派生した映像を CC BY-NC-SA 4.0 の対象としている。楽曲と元のダンサーには別途条件がある。"
       },
       "relations": [
         {
@@ -2483,6 +2483,26 @@
           "role": "production-credits",
           "title": "MisakaZentai · world.execute(me) DSH PV",
           "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/a598092a1b1db91fa43961a81269353d13419f6f/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "MisakaZentai · NOTICE",
+          "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/a598092a1b1db91fa43961a81269353d13419f6f/NOTICE.md"
+        },
+        {
+          "role": "character-original",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "character-reference",
+          "title": "ZipZipPipe · 女仆版",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · Let Me Go.exe",
+          "url": "https://www.bilibili.com/video/BV14oULzFE7M/"
         }
       ],
       "verification": {
@@ -51874,6 +51894,11 @@
           "role": "creator-playlist",
           "title": "作者合集「大肥鱼完整的一生 · 星落落」",
           "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+        },
+        {
+          "role": "fan-version",
+          "title": "柠晴_official · DeepSeek 翻唱 PV",
+          "url": "https://www.bilibili.com/video/BV1Pj14zjEYp/"
         }
       ],
       "verification": {
@@ -53226,6 +53251,16 @@
           "role": "fan-version",
           "title": "星落落_oi · Fat Fish cover",
           "url": "https://www.bilibili.com/video/BV1fzs26bETg/"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · 肥鱼金曲",
+          "url": "https://www.bilibili.com/video/BV1Zy1WzbE2z/"
+        },
+        {
+          "role": "fan-version",
+          "title": "柠晴_official · DeepSeek 翻唱 PV",
+          "url": "https://www.bilibili.com/video/BV1Pj14zjEYp/"
         }
       ],
       "usage": "source-only",
@@ -260395,7 +260430,7 @@
         },
         {
           "role": "lyric-reference",
-          "title": "投稿列出的填词参考",
+          "title": "龙馍馍 · 不小心捡了只猫咪",
           "url": "https://www.bilibili.com/video/BV1FPykz2EYe/"
         },
         {
@@ -260436,9 +260471,9 @@
       },
       "sourceTitle": "“致瞬息万变之物，及亘古不变之物”[硅晶之梦]AI大肥鱼翻唱版[AI音乐]",
       "summary": {
-        "zh": "大肥鱼的《硅晶之梦》翻唱。投稿注明原曲和星落落_oi 的声源参考。",
-        "en": "Fat Fish covers Silicon Dream. The upload identifies its original song and 星落落_oi as a voice reference.",
-        "ja": "大肥魚による「硅晶之梦」のカバー。原曲と音声の参照元である星落落_oi を記載。"
+        "zh": "暮之鸣的翻唱投稿链接到御坂12543号的人声重编版，简介另列参演和角色形象署名。",
+        "en": "暮之鸣’s cover links to 御坂12543号’s vocal arrangement and credits the performers and character designs.",
+        "ja": "暮之鸣のカバーは御坂12543号によるボーカル再編版を参照。出演者とキャラクターデザインも記載。"
       },
       "rights": {
         "zh": "收录原投稿、公开封面与可核对的作者署名。二创涉及的画面、音轨与角色原设按各自权利人条件使用。",
@@ -260493,14 +260528,14 @@
           "url": "https://space.bilibili.com/23315338"
         },
         {
-          "role": "uploader-cited-original",
-          "title": "硅晶之梦 · 投稿原曲链接",
-          "url": "https://www.bilibili.com/video/BV12ZBRYKEwV/"
-        },
-        {
           "role": "creator-playlist",
           "title": "肥鱼金曲",
           "url": "https://space.bilibili.com/38871361/lists/9668502?type=season"
+        },
+        {
+          "role": "arrangement-source",
+          "title": "御坂12543号 · 硅晶之梦人声重编版",
+          "url": "https://www.bilibili.com/video/BV12ZBRYKEwV/"
         }
       ],
       "verification": {
@@ -260583,7 +260618,7 @@
         },
         {
           "role": "uploader-cited-upload",
-          "title": "投稿注明的参考作品",
+          "title": "张卡斯 · 人是猫 喵卡贝拉版",
           "url": "https://www.bilibili.com/video/BV1HQKD6wEUf/"
         },
         {
@@ -260672,7 +260707,7 @@
         },
         {
           "role": "uploader-cited-upload",
-          "title": "作者注明的视频参考",
+          "title": "沈y2 · world.execute(me); 网页动画",
           "url": "https://www.bilibili.com/video/BV1WX826EEDY/"
         },
         {
@@ -260763,6 +260798,11 @@
           "role": "creator-playlist",
           "title": "原创PV",
           "url": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season"
+        },
+        {
+          "role": "song-original",
+          "title": "杨羊烊Koi · 烂奇迹",
+          "url": "https://www.bilibili.com/video/BV1kxWi6eEBE/"
         }
       ],
       "verification": {
@@ -260832,6 +260872,11 @@
           "role": "creator-playlist",
           "title": "原创PV",
           "url": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season"
+        },
+        {
+          "role": "official-recording-release",
+          "title": "Mili · Gone Angels",
+          "url": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606"
         }
       ],
       "verification": {
@@ -260901,6 +260946,11 @@
           "role": "creator-playlist",
           "title": "原创PV",
           "url": "https://space.bilibili.com/3747562213345768/lists/9649321?type=season"
+        },
+        {
+          "role": "official-music-upload",
+          "title": "ProjectMili · Iron Lotus",
+          "url": "https://www.bilibili.com/video/BV1Dh411r7KA/"
         }
       ],
       "verification": {
@@ -261320,6 +261370,347 @@
         }
       ],
       "publicationDate": null
+    },
+    {
+      "id": "silicon-dream-vocal-arrangement",
+      "category": "sources",
+      "title": {
+        "zh": "《硅晶之梦》· 人声重编版",
+        "en": "Silicon Dream · Vocal Arrangement",
+        "ja": "「硅晶之梦」· ボーカル再編版"
+      },
+      "url": "https://www.bilibili.com/video/BV12ZBRYKEwV/",
+      "publisher": "御坂12543号",
+      "summary": {
+        "zh": "御坂12543号发布的人声重编版，简介注明 Suno V4 演绎及人工微调。暮之鸣的翻唱链接到这一版。",
+        "en": "御坂12543号 credits Suno V4 and manual adjustments for this vocal arrangement. 暮之鸣 links to this version from the Fat Fish cover.",
+        "ja": "御坂12543号は Suno V4 と手作業による調整を明記。暮之鸣のカバーが参照したボーカル再編版。"
+      },
+      "rights": {
+        "zh": "提供原投稿与平台封面链接，转载和再利用以各权利人的公开条款为准。",
+        "en": "Links to the original upload and its platform cover. Reuse follows the terms of the relevant rights holders.",
+        "ja": "元投稿とプラットフォームのカバーに案内する。再利用は各権利者が公開した条件に従う。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv12zbrykewv.json",
+        "sha256": "7c3892703775a64feeb193f1fc4763faadbd44d91d57ee199343be16ec3c345c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:30.936Z",
+        "httpStatus": 200,
+        "scope": "The cited publication calls itself a vocal arrangement and identifies Suno V4 plus manual adjustments. The original recording has not been attributed to this uploader."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "御坂12543号",
+          "url": "https://space.bilibili.com/49708139"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · 大肥鱼翻唱",
+          "url": "https://www.bilibili.com/video/BV1WpJR6yERp/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2024-11-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV12ZBRYKEwV"
+    },
+    {
+      "id": "rotting-miracle-cat-lyric-reference",
+      "category": "sources",
+      "title": {
+        "zh": "《不小心捡了只猫咪》· 填词参考",
+        "en": "《不小心捡了只猫咪》 · Lyric Adaptation Reference",
+        "ja": "「不小心捡了只猫咪」· 歌詞アレンジの参照元"
+      },
+      "url": "https://www.bilibili.com/video/BV1FPykz2EYe/",
+      "publisher": "龙馍馍",
+      "summary": {
+        "zh": "龙馍馍投稿注明杨羊烊的《烂奇迹》为原曲。暮之鸣发布的大肥鱼版列这段作品为填词参考。",
+        "en": "龙馍馍 credits 杨羊烊’s Rotten Miracle as the source song. 暮之鸣 cites this adaptation as a lyric reference for the Fat Fish version.",
+        "ja": "龙馍馍は原曲として杨羊烊の「烂奇迹」を記載。暮之鸣は大きな魚版の歌詞の参照元として本作にリンク。"
+      },
+      "rights": {
+        "zh": "提供原投稿与平台封面链接，转载和再利用以各权利人的公开条款为准。",
+        "en": "Links to the original upload and its platform cover. Reuse follows the terms of the relevant rights holders.",
+        "ja": "元投稿とプラットフォームのカバーに案内する。再利用は各権利者が公開した条件に従う。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1fpykz2eye.json",
+        "sha256": "931f652854048c5b6f282449cfdb63a16125fc83dad3ab9d67025cd55c324f55",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:31.111Z",
+        "httpStatus": 200,
+        "scope": "The uploader credits 杨羊烊’s Rotten Miracle. 暮之鸣’s description cites this video as the lyric reference."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "龙馍馍",
+          "url": "https://space.bilibili.com/11164088"
+        },
+        {
+          "role": "song-original",
+          "title": "杨羊烊Koi · 烂奇迹",
+          "url": "https://www.bilibili.com/video/BV1kxWi6eEBE/"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · 大肥鱼版",
+          "url": "https://www.bilibili.com/video/BV1Zy1WzbE2z/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV1FPykz2EYe"
+    },
+    {
+      "id": "humans-are-cats-kas-a-cappella",
+      "category": "sources",
+      "title": {
+        "zh": "《人是猫》· 张卡斯喵卡贝拉版",
+        "en": "Humans Are Cats · Cat A Cappella by 张卡斯",
+        "ja": "「人是猫」· 张卡斯の猫アカペラ版"
+      },
+      "url": "https://www.bilibili.com/video/BV1HQKD6wEUf/",
+      "publisher": "张卡斯",
+      "summary": {
+        "zh": "张卡斯在原作者账号发布的喵卡贝拉版，暮之鸣《鱼是猫》列为参考投稿。",
+        "en": "The a cappella reworking was published by 张卡斯 and is cited in 暮之鸣’s Fat Fish adaptation.",
+        "ja": "张卡斯が自身のアカウントで公開した猫アカペラ版。暮之鸣の「鱼是猫」が参照元として記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与平台封面链接，转载和再利用以各权利人的公开条款为准。",
+        "en": "Links to the original upload and its platform cover. Reuse follows the terms of the relevant rights holders.",
+        "ja": "元投稿とプラットフォームのカバーに案内する。再利用は各権利者が公開した条件に従う。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1hqkd6weuf.json",
+        "sha256": "58b7e2b6fbf55277907d2729162743513e3522a481bd0deb756c7b11b2f3ca4a",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:32.354Z",
+        "httpStatus": 200,
+        "scope": "The title identifies an a cappella self-adaptation by the same official account credited for the source song."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "张卡斯",
+          "url": "https://space.bilibili.com/1080170095"
+        },
+        {
+          "role": "song-original",
+          "title": "张卡斯 · 洛天依",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · 鱼是猫",
+          "url": "https://www.bilibili.com/video/BV1fmJ66cEXJ/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-06-29",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV1HQKD6wEUf"
+    },
+    {
+      "id": "shen-world-execute-me-animation-demo",
+      "category": "sources",
+      "title": {
+        "zh": "沈y2 · 《world.execute(me);》网页动画演示",
+        "en": "沈y2 · “world.execute(me);” Web Animation Demo",
+        "ja": "沈y2 · 「world.execute(me);」ウェブアニメーションのデモ"
+      },
+      "url": "https://www.bilibili.com/video/BV1WX826EEDY/",
+      "publisher": "沈y2",
+      "summary": {
+        "zh": "沈y2 的 DeepSeek V4-Flash-Vision-Exp 网页动画演示。暮之鸣的《Let Me Go》摸鱼曲 PV 把这条投稿列为视频参考。",
+        "en": "A DeepSeek V4-Flash-Vision-Exp web animation demo by 沈y2, cited as a visual reference for 暮之鸣’s Let Me Go PV.",
+        "ja": "沈y2による DeepSeek V4-Flash-Vision-Exp のウェブアニメーション実演。暮之鸣の「Let Me Go」PV が映像の参照元として記載。"
+      },
+      "rights": {
+        "zh": "制作仓库列 Apache-2.0 代码许可，音轨使用条件须查权利人。目录提供演示的原投稿和平台封面链接。",
+        "en": "The production repository lists Apache-2.0 for the code. Check soundtrack terms with its rights holder. The catalog links to the demo and its platform cover.",
+        "ja": "制作リポジトリはコードに Apache-2.0 を掲載。楽曲の利用条件は権利者に確認。デモの元投稿とカバーに案内する。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1wx826eedy.json",
+        "sha256": "d901ecd2a919bc339e84d7d96b3dc2ff7149c0fa401708c31d94381208108651",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:32.337Z",
+        "httpStatus": 200,
+        "scope": "Exact video and linked production README verified. The code license provides no evidence of a separate soundtrack grant."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "沈y2",
+          "url": "https://space.bilibili.com/107920065"
+        },
+        {
+          "role": "production-credits",
+          "title": "沈y2 · README",
+          "url": "https://github.com/Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-/blob/d417a489f22a03d556b4ae44bed0f53ec45f1be3/README.md"
+        },
+        {
+          "role": "code-license",
+          "title": "沈y2 · Apache-2.0",
+          "url": "https://github.com/Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-/blob/d417a489f22a03d556b4ae44bed0f53ec45f1be3/LICENSE"
+        },
+        {
+          "role": "song-original",
+          "title": "Mili · world.execute(me);",
+          "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA"
+        },
+        {
+          "role": "fan-version",
+          "title": "暮之鸣 · Let Me Go PV",
+          "url": "https://www.bilibili.com/video/BV1pue56AEyL/"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-08-22",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV1WX826EEDY"
+    },
+    {
+      "id": "city-blue-mili-official-upload",
+      "category": "sources",
+      "title": {
+        "zh": "Mili《City Blue（都市之蓝）》· 官方投稿",
+        "en": "Mili — City Blue · Official Upload",
+        "ja": "Mili「City Blue」· 公式投稿"
+      },
+      "url": "https://www.bilibili.com/video/BV1ALs465E2V/",
+      "publisher": "ProjectMili",
+      "summary": {
+        "zh": "ProjectMili 发布的《City Blue》官方视频。柠晴_official 的 AI 娘群像使用这首歌并链接该投稿。",
+        "en": "The official ProjectMili video for City Blue, linked as the music source in 柠晴_official’s AI-girl ensemble MV.",
+        "ja": "ProjectMiliによる「City Blue」の公式動画。柠晴_official のAI娘群像MVが楽曲の出典として記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与平台封面链接，转载和再利用以各权利人的公开条款为准。",
+        "en": "Links to the original upload and its platform cover. Reuse follows the terms of the relevant rights holders.",
+        "ja": "元投稿とプラットフォームのカバーに案内する。再利用は各権利者が公開した条件に従う。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1als465e2v.json",
+        "sha256": "1bf385529298c593b56a4cd5544c1000628ea330dc980da88cbbc70dac61df4d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:33.658Z",
+        "httpStatus": 200,
+        "scope": "The official ProjectMili account and exact title match the original music credited by the fan MV."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "ProjectMili",
+          "url": "https://space.bilibili.com/23340150"
+        },
+        {
+          "role": "fan-version",
+          "title": "柠晴_official · AI 娘群像",
+          "url": "https://www.bilibili.com/video/BV17bSMzFEoS/"
+        },
+        {
+          "role": "official-recording-release",
+          "title": "Mili · City Blue - Single",
+          "url": "https://music.apple.com/cn/album/city-blue-single/6830174263"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-11-19",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV1ALs465E2V"
+    },
+    {
+      "id": "iron-lotus-mili-official-upload",
+      "category": "sources",
+      "title": {
+        "zh": "Mili《Iron Lotus（铁莲）》· 官方投稿",
+        "en": "Mili — Iron Lotus · Official Upload",
+        "ja": "Mili「Iron Lotus」· 公式投稿"
+      },
+      "url": "https://www.bilibili.com/video/BV1Dh411r7KA/",
+      "publisher": "ProjectMili",
+      "summary": {
+        "zh": "ProjectMili 发布的《废墟图书馆》歌曲《Iron Lotus（铁莲）》。柠晴_official 的千问二创注明使用此曲。",
+        "en": "ProjectMili’s official Iron Lotus upload for Library of Ruina. 柠晴_official credits this song in the Qwen fan PV.",
+        "ja": "ProjectMiliによる『Library of Ruina』の楽曲「Iron Lotus」の公式動画。柠晴_official のQwen二次創作PVが楽曲を記載。"
+      },
+      "rights": {
+        "zh": "提供原投稿与平台封面链接，转载和再利用以各权利人的公开条款为准。",
+        "en": "Links to the original upload and its platform cover. Reuse follows the terms of the relevant rights holders.",
+        "ja": "元投稿とプラットフォームのカバーに案内する。再利用は各権利者が公開した条件に従う。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1dh411r7ka.json",
+        "sha256": "5f61b15b6282844f04357393e8757d9830cf9173e5a002af7a1f04dc17521fdf",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T04:27:33.562Z",
+        "httpStatus": 200,
+        "scope": "The official ProjectMili account and exact English song title match the music credit in the Qwen fan PV."
+      },
+      "relations": [
+        {
+          "role": "publisher-profile",
+          "title": "ProjectMili",
+          "url": "https://space.bilibili.com/23340150"
+        },
+        {
+          "role": "fan-version",
+          "title": "柠晴_official · 千问大小姐的《铁血莲华》",
+          "url": "https://www.bilibili.com/video/BV1PAkpzZE7C/"
+        },
+        {
+          "role": "official-recording-release",
+          "title": "Mili · To Kill a Living Book -For Library of Ruina-",
+          "url": "https://music.apple.com/cn/album/iron-lotus/1590634453?i=1590634602"
+        }
+      ],
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2021-02-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "bvid": "BV1Dh411r7KA"
     }
   ],
   "interactiveStarEvidence": {

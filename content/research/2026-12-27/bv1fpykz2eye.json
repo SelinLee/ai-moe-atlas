@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1FPykz2EYe/",
+  "bvid": "BV1FPykz2EYe",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FPykz2EYe",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:31.111Z",
+  "sourceSha256": "fdd9c050983c4ac0cf41322644cb3dc7aa452670c39aeedf398d868fdf1b63d0",
+  "descriptionSha256": "4556095874a8205d62be50a481e88aaa42e42efe4f297ce8f6ae52d9737e1df5",
+  "metadata": {
+    "bvid": "BV1FPykz2EYe",
+    "title": "《不小心捡了只猫咪》",
+    "owner": {
+      "mid": 11164088,
+      "name": "龙馍馍"
+    },
+    "pubdate": 1795651200,
+    "duration": 139
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/e5a113ff4e51bd0b952ea5d20c2929a8160d85e3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:31.243Z",
+    "sha256": "c2d46b9e329b5a4be3b10c0874a75511db27d814a16958d3e4c53416a7de204f",
+    "bytes": 102477,
+    "width": 1632,
+    "height": 918,
+    "format": "jpeg"
+  },
+  "scope": "The uploader credits 杨羊烊’s Rotten Miracle. 暮之鸣’s description cites this video as the lyric reference."
+}

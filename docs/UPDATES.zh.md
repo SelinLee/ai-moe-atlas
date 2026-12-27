@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 六张原投稿封面与三首歌曲的录音出处
+
+接入 6 条已收录二创引用的上游投稿及其原封面。《硅晶之梦》核到御坂12543号的人声重编版，《烂奇迹》补了龙馍馍的填词参考，《鱼是猫》连到张卡斯的喵卡贝拉版。《Let Me Go》摸鱼 PV 补上沈y2 的网页动画参考。[出处目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#silicon-dream-vocal-arrangement)
+
+歌曲目录补齐 Mili《City Blue》《Gone Angels》《Iron Lotus》的正式发行和录音权利声明，并接入两条 ProjectMili 官方视频。西西弗斯的风车的鲸鱼娘 PV 已核对立绘、表情和派生画面的 CC BY-NC-SA 4.0 条款。完整点赞榜仍有 3,099 条，42 条待核，本轮无到期复查。[歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/#gone-angels-mili) · [录音核验](../content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json) · [鲸鱼娘素材授权](../content/research/2026-12-27/bv1xcai6ae9g-whale-artwork-scope.json)
+
 ### 2026-12-27 · 六组作者合集与《Hold You For Me》完整 MV
 
 核对《家养 AI（新）》《镜川异常档案》《哈，吉米奈……》《大肥鱼小剧场》《肥鱼金曲》和柠晴_official 的《原创 PV》六组作者合集，共 25 个成员条目。保留作者顺序、每集原投稿与六张合集封面。补录 26 条二创，逐条保存原投稿封面、官方累计点赞及署名。完整榜单增至 3,099 条，本轮无到期复查。[新版《家养 AI》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#zhongfen-home-ai-new-playlist) · [合集封面核验](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)

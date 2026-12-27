@@ -1,0 +1,32 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12ZBRYKEwV/",
+  "bvid": "BV12ZBRYKEwV",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12ZBRYKEwV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:30.936Z",
+  "sourceSha256": "7d2fa4a74ba3377751cd8bb748d065a517f8024c67dfb701192a382fac079854",
+  "descriptionSha256": "46ea79243881045bd3cf72ceeffe35b5587afcf1acd54cb2baa4f551fedd321a",
+  "metadata": {
+    "bvid": "BV12ZBRYKEwV",
+    "title": "【TNO】《硅晶之梦 Silicon Dream》人声重编版",
+    "owner": {
+      "mid": 49708139,
+      "name": "御坂12543号"
+    },
+    "pubdate": 1732712080,
+    "duration": 399
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/31d5cffecf095ff486fbda20ef6e6506e5a97954.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:31.081Z",
+    "sha256": "ac9e8e6b9c3948681670296b334d6e6c063fff18f4ad39fce804dba83b0bb7e8",
+    "bytes": 108855,
+    "width": 1367,
+    "height": 772,
+    "format": "jpeg"
+  },
+  "scope": "The cited publication calls itself a vocal arrangement and identifies Suno V4 plus manual adjustments. The original recording has not been attributed to this uploader."
+}

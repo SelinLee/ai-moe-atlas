@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xCai6aE9g/",
+  "bvid": "BV1xCai6aE9g",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xCai6aE9g",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:34.983Z",
+  "sourceSha256": "fea226eed50d9cb531e69fadcd82771fb968ad5d9eca1152d3aae8118ea3b8be",
+  "descriptionSha256": "b5d2916a222ddfd78ebab1b544a5afd4e3cd619e5c0d34209da7ff296d6bef37",
+  "metadata": {
+    "bvid": "BV1xCai6aE9g",
+    "title": "【4K】如果聊天窗口就是她的整个世界 —— world.execute(me)",
+    "owner": {
+      "mid": 6992634,
+      "name": "西西弗斯的风车"
+    },
+    "pubdate": 1790571477,
+    "duration": 212
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c7a2c5026f5d78541b52f4df01ee3dfcc17b0b49.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:35.083Z",
+    "sha256": "203af93097c849a105d9119719edc97eca77088eec432201295c0208c54222bc",
+    "bytes": 344243,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "review": {
+    "previousEvidence": {
+      "path": "content/research/2026-11-07/bv1xcai6ae9g.json",
+      "sha256": "d83a823b3af8e0efe9f1fcdcb2d7585a55e7f86fa26be13b2aa3c2a051ecdda6",
+      "kind": "browser-metadata-extract"
+    },
+    "artworkTerms": {
+      "license": "CC BY-NC-SA 4.0",
+      "scope": "whale girl portrait, expressions and visuals derived from those assets",
+      "excludedFromGrant": [
+        "music",
+        "separately credited dancer"
+      ],
+      "notice": {
+        "url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv/blob/a598092a1b1db91fa43961a81269353d13419f6f/NOTICE.md",
+        "sha256": "62bbbe95dcdb55731b518f12892c7d7045c5b3ed2c8fe94f395210050a458779"
+      },
+      "characterOriginal": "https://www.bilibili.com/opus/1231977657712771073",
+      "designReference": "https://www.pixiv.net/artworks/148186519"
+    }
+  },
+  "scope": "The original description and the pinned NOTICE identify CC BY-NC-SA 4.0 for the whale girl portrait, expressions and visuals derived from them. The license scope excludes the music and the separately credited dancer."
+}

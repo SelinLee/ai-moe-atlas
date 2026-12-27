@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Six original upload covers and three recording sources
+
+Added six source uploads and their platform covers for works already in the atlas. The Fat Fish covers now link to 御坂12543号’s vocal arrangement of Silicon Dream, 龙馍馍’s lyric reference for Rotten Miracle and 张卡斯’s cat a cappella version of Humans Are Cats. The Let Me Go PV links to 沈y2’s web animation demo. [Source catalog](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#silicon-dream-vocal-arrangement)
+
+Added official releases and recording credits for Mili’s City Blue, Gone Angels and Iron Lotus, plus two official ProjectMili videos. Verified that CC BY-NC-SA 4.0 covers the whale girl portrait, expressions and visuals derived from those assets in the PV by 西西弗斯的风车. The full likes chart has 3,099 ranked entries and 42 pending. No scheduled reviews were due. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/#gone-angels-mili) · [Recording evidence](../content/research/2026-12-27/mili-city-blue-and-library-of-ruina-recordings.json) · [Whale girl artwork terms](../content/research/2026-12-27/bv1xcai6ae9g-whale-artwork-scope.json)
+
 ### 2026-12-27 · Six creator playlists and the full Hold You For Me video
 
 Verified all 25 entries across six creator playlists, including the new Keeping AI Pets series, Jingchuan Anomaly Files, Ah, Gemini…, Fat Fish Shorts, Fat Fish Hits and 柠晴_official’s original PVs. The atlas links the six playlist covers and lists the episodes in creator order. Added 26 works with their original covers, verified credits and official cumulative likes. The full chart now lists 3,099 uploads, with none due for a scheduled refresh. [Keeping AI Pets · New Series](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#zhongfen-home-ai-new-playlist) · [Playlist covers](../content/research/2026-12-27/december-27-creator-playlist-covers.json) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-creator-series.json)

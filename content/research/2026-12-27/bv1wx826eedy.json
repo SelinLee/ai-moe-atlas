@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WX826EEDY/",
+  "bvid": "BV1WX826EEDY",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WX826EEDY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T04:27:32.337Z",
+  "sourceSha256": "a85b7dd8485d03bf4b7566dfaa7572585c9c8b56adb695e9abde3e78afa39c88",
+  "descriptionSha256": "6b705c7f42ce80256504d849f8283a2a55357bbe821f2a4f07ecd02fc017dc6c",
+  "metadata": {
+    "bvid": "BV1WX826EEDY",
+    "title": "装上了眼睛的大肥鱼有多强？实测DeepSeek-V4-Flash-Vision-Exp生成world.execute(me); 动画",
+    "owner": {
+      "mid": 107920065,
+      "name": "沈y2"
+    },
+    "pubdate": 1787407545,
+    "duration": 221
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/405e77376ecb83167d7e967a630868c2224ca8e2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T04:27:32.416Z",
+    "sha256": "79653b5753242da9b1666510e48e120e4b217418b5e25572d92ca10150ea7ebd",
+    "bytes": 92017,
+    "width": 1287,
+    "height": 723,
+    "format": "jpeg"
+  },
+  "review": {
+    "copyright": "The pinned project has an Apache-2.0 LICENSE. The README refers to a separate copy of the track, and does not document an artwork or recording grant.",
+    "pinnedDocuments": [
+      {
+        "url": "https://github.com/Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-/blob/d417a489f22a03d556b4ae44bed0f53ec45f1be3/README.md",
+        "sha256": "154008d0569928f03ce6a72862426bcfcb9cf02c2be6995e3a9fc6126c7dafbe"
+      },
+      {
+        "url": "https://github.com/Sy2RK/DeepSeek-V4-Flash-Vision-Exp-World.Execute-me-/blob/d417a489f22a03d556b4ae44bed0f53ec45f1be3/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      }
+    ]
+  },
+  "scope": "Exact video and linked production README verified. The code license provides no evidence of a separate soundtrack grant."
+}

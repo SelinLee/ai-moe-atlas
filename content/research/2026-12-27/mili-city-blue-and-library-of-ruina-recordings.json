@@ -1,0 +1,117 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "priorCityBlueResearch": {
+    "path": "content/research/2026-12-26/apple-music-original-releases-and-cover-corrections.json",
+    "sha256": "fc7293045c6d748fb6c7fa7ab2f924680f84aa3d869ebff9a46f23df48fa4db8",
+    "kind": "browser-metadata-extract"
+  },
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=1590634453&entity=song&country=JP",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:28:20.539Z",
+      "responseSha256": "43c9f9298e80afad07f3d8379aeab9616945af33033fdec7af9e89656c45b90c"
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=6830174263&entity=song&country=JP",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:28:21.366Z",
+      "responseSha256": "f1070d7a0adc2ee6066472ae36b84407346c6ccf11ca48b9d5cb754714dca814"
+    }
+  ],
+  "publicReleasePages": [
+    {
+      "url": "https://music.apple.com/cn/album/to-kill-a-living-book-for-library-of-ruina/1590634453?i=1590634606",
+      "finalUrl": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:29:12.753Z",
+      "responseSha256": "b801fdbfd967b0bea2ee91c5684e47357624f2c3308974e034b7ece8ee2fa32e",
+      "title": "‎Gone Angels - Mili演唱（含有歌词） - Apple Music"
+    },
+    {
+      "url": "https://music.apple.com/cn/album/to-kill-a-living-book-for-library-of-ruina/1590634453?i=1590634602",
+      "finalUrl": "https://music.apple.com/cn/album/iron-lotus/1590634453?i=1590634602",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:29:15.274Z",
+      "responseSha256": "571411fc4035401a3cf9437508d17589f2783902e4c1e7331094459aeff934ca",
+      "title": "‎Iron Lotus - Mili演唱（含有歌词） - Apple Music"
+    },
+    {
+      "url": "https://music.apple.com/cn/album/city-blue-single/6830174263",
+      "finalUrl": "https://music.apple.com/cn/album/city-blue-single/6830174263",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:29:15.334Z",
+      "responseSha256": "87de2ad761112915404d6008555fb8991a7ea74b4e165430fc601f549cf290c1",
+      "title": "‎《City Blue - Single》- Mili的专辑 - Apple Music"
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "city-blue-mili",
+      "originalSource": "https://music.apple.com/us/album/city-blue-single/6830174263",
+      "notice": "℗ 2026 HAAKO Records",
+      "metadataSource": "https://itunes.apple.com/lookup?id=6830174263&entity=song&country=JP",
+      "release": {
+        "id": 6830174263,
+        "title": "City Blue - Single",
+        "url": "https://music.apple.com/cn/album/city-blue-single/6830174263",
+        "copyright": "℗ 2026 HAAKO Records",
+        "artist": "Mili",
+        "releaseDate": "2026-11-20T08:00:00Z"
+      },
+      "track": {
+        "id": 6830174266,
+        "releaseId": 6830174263,
+        "position": 1,
+        "title": "City Blue",
+        "artist": "Mili",
+        "url": "https://music.apple.com/jp/album/city-blue/6830174263?i=6830174266"
+      }
+    },
+    {
+      "songId": "gone-angels-mili",
+      "originalSource": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606",
+      "notice": "℗ 2021 Saihate Records",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1590634453&entity=song&country=JP",
+      "release": {
+        "id": 1590634453,
+        "title": "To Kill a Living Book -For Library of Ruina-",
+        "url": "https://music.apple.com/cn/album/gone-angels/1590634453?i=1590634606",
+        "copyright": "℗ 2021 Saihate Records",
+        "artist": "Mili",
+        "releaseDate": "2021-10-29T07:00:00Z"
+      },
+      "track": {
+        "id": 1590634606,
+        "releaseId": 1590634453,
+        "position": 6,
+        "title": "Gone Angels",
+        "artist": "Mili",
+        "url": "https://music.apple.com/jp/album/gone-angels/1590634453?i=1590634606"
+      }
+    },
+    {
+      "songId": "iron-lotus-mili",
+      "originalSource": "https://www.bilibili.com/video/BV1Dh411r7KA/",
+      "notice": "℗ 2021 Saihate Records",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1590634453&entity=song&country=JP",
+      "release": {
+        "id": 1590634453,
+        "title": "To Kill a Living Book -For Library of Ruina-",
+        "url": "https://music.apple.com/cn/album/iron-lotus/1590634453?i=1590634602",
+        "copyright": "℗ 2021 Saihate Records",
+        "artist": "Mili",
+        "releaseDate": "2021-10-29T07:00:00Z"
+      },
+      "track": {
+        "id": 1590634602,
+        "releaseId": 1590634453,
+        "position": 4,
+        "title": "Iron Lotus",
+        "artist": "Mili",
+        "url": "https://music.apple.com/jp/album/iron-lotus/1590634453?i=1590634602"
+      }
+    }
+  ],
+  "scope": "Public track and release metadata only. The stated recording rights notices are attribution, not redistribution permissions."
+}
