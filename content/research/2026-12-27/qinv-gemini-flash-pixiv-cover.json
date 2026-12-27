@@ -1,0 +1,63 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "qinv-gemini-flash-pixiv-edition",
+      "publication": "https://www.pixiv.net/artworks/150323953",
+      "publisher": "我已经有杰米奈了",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-16/qinv-gemini-flash-pixiv-creator-edition.json",
+        "sha256": "019b45d5b36ba1bc75ea6edd223077902597f362cd62202a36846571db84591a",
+        "kind": "browser-metadata-extract"
+      },
+      "sourceUrl": "https://www.pixiv.net/artworks/150323953",
+      "sourceRole": "source-publication",
+      "kind": "pixiv-publisher-preview",
+      "document": {
+        "url": "https://www.pixiv.net/artworks/150323953",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:42:46.061Z",
+        "sha256": "b5692b6f1b6d2cd0be03168bca498cd1877c0b268e4ca8d43d0a5b82740ef378",
+        "title": "#Gemini Gemini Flash ver1.00 - 邪三s裹桃教切t映击g剑杨技徒的插画 - pixiv",
+        "openGraphImage": "https://embed.pixiv.net/artwork.php?illust_id=150323953&mdate=1790844281",
+        "creator": {
+          "url": "https://www.pixiv.net/ajax/illust/150323953?lang=zh",
+          "httpStatus": 200,
+          "observedAt": "2026-12-27T05:42:46.050Z",
+          "sha256": "a936fab4e75d08d98e8b353980e2e8e2a940e3bbd45788fc05cc834a088ba192",
+          "id": "129846508",
+          "name": "邪三s裹桃教切t映击g剑杨技徒",
+          "artworkId": "150323953",
+          "title": "Gemini Flash ver1.00"
+        }
+      },
+      "image": {
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150323953&mdate=1790844281",
+        "httpStatus": 200,
+        "mime": "image/jpeg",
+        "contentDisposition": "attachment; filename=\"150323953.jpg\"; filename*=UTF-8''150323953.jpg",
+        "sha256": "cb14c943563acc8af5235d0dc05b1c95f8bb00eda10dbad682e13276492c400f",
+        "bytes": 103459,
+        "observedAt": "2026-12-27T05:42:48.409Z",
+        "width": 1200,
+        "height": 630,
+        "format": "jpeg"
+      },
+      "originalAccess": {
+        "status": 403,
+        "finalUrl": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p0.jpg",
+        "httpType": "text/html",
+        "sha256": "25fb23868ebf48348f9e438e00cb9b9d9b3a054f32482a781c762cc4f9cc6393",
+        "bytes": 548,
+        "observedAt": "2026-12-27T05:42:50.580Z"
+      },
+      "downloadCheck": {
+        "url": "https://embed.pixiv.net/artwork.php?illust_id=150323953&mdate=1790844281",
+        "filename": "150323953.jpg",
+        "sha256": "cb14c943563acc8af5235d0dc05b1c95f8bb00eda10dbad682e13276492c400f",
+        "checkedAt": "2026-12-27T05:42:52.038Z"
+      }
+    }
+  ]
+}

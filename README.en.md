@@ -139,7 +139,7 @@ The top ten by each project’s last verified GitHub star count. Ties use reposi
 
 ## Character galleries
 
-[**AnimaVN · 65 expressions for five characters**](https://selinlee.github.io/ai-moe-atlas/en/animavn/) · Search by character or expression and select a full illustration.
+[**AnimaVN · 65 expressions for five characters**](https://selinlee.github.io/ai-moe-atlas/en/animavn/) · [Whale Girl’s 10 expressions and credits](https://selinlee.github.io/ai-moe-atlas/en/animavn/#deepseek)
 
 <a id="doodle-gallery"></a>
 

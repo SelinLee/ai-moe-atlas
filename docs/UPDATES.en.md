@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Source artwork for Shuangyao, Gemini Flash and AnimaVN’s Whale Girl
+
+Added image links to three existing entries. Shuangyao links to the creator’s second-edition full-body illustration from the pinned README. Gemini Flash links to the Pixiv preview, with user ID 129846508 confirming the current display name belongs to the originally credited account. AnimaVN’s Whale Girl expression pack links to the pinned character-card avatar and credits. Verified SHA-256 for all three files. Each entry gives its source and artwork terms. [Shuangyao](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yujianjuzi-shuangyao-originals) · [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-flash-pixiv-edition) · [Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#animavn-deepseek-maid-sticker-set)
+
+Blue Miracle still returns a transparent placeholder, and MiMo’s model rankings video returns a solid black cover. Both first-frame images match the previous copies byte for byte and remain labeled as first frames in the catalog. [Cover and first-frame recheck](../content/research/2026-12-27/december-27-placeholder-cover-recheck.json)
+
 ### 2026-12-27 · Two AI × MBTI galleries, a NotebookLM picture book and cover rechecks
 
 Added the two AI × MBTI galleries by 导演梅林君, with 24 original sheets each. Verified the author’s links, dimensions and SHA-256 for all 48 sheets. Eight sheets for NotebookLM, Cursor, Suno and Midjourney match the originals already cataloged. The atlas links to the creator’s files. Permission for republication or avatar crops awaits confirmation. [Concept gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [Chibi gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aimbti-merlin-chibi-design-gallery)

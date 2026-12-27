@@ -139,7 +139,7 @@
 
 ## 角色图集
 
-[**AnimaVN · 五位角色的 65 张表情**](https://selinlee.github.io/ai-moe-atlas/zh/animavn/) · 按角色与表情名浏览，点击查看完整立绘。
+[**AnimaVN · 五位角色的 65 张表情**](https://selinlee.github.io/ai-moe-atlas/zh/animavn/) · [鲸鱼娘的 10 张表情与署名](https://selinlee.github.io/ai-moe-atlas/zh/animavn/#deepseek)
 
 <a id="doodle-gallery"></a>
 

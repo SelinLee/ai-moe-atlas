@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 双曜、Gemini Flash 与 AnimaVN 鲸鱼娘的出处配图
+
+为三个已收录条目补齐配图入口。双曜连接作者固定版 README 的第二版全身立绘。Gemini Flash 连接 Pixiv 发布的预览图，按账号 ID 129846508 确认当前昵称与原署名的对应。AnimaVN 鲸鱼娘表情包连接固定版角色卡头像及署名文件。三处均核对 SHA-256，原件和授权范围见各条目。[双曜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yujianjuzi-shuangyao-originals) · [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-flash-pixiv-edition) · [鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#animavn-deepseek-maid-sticker-set)
+
+《蓝色奇迹》仍返回透明占位图，MiMo 兔娘的模型榜单投稿仍返回纯黑封面。平台声明的两张首帧与上次的字节一致，目录继续以「视频首帧」标明出处。[封面与首帧复查](../content/research/2026-12-27/december-27-placeholder-cover-recheck.json)
+
 ### 2026-12-27 · AI × MBTI 双版原图、NotebookLM 绘本与旧封面复查
 
 接入导演梅林君的《AI × MBTI》有梗版和萌版设定集，两版各 24 张。逐张核对作者页面的原图链接、尺寸和 SHA-256，其中 NotebookLM、Cursor、Suno 和 Midjourney 的 8 张图与已收录原件一致。目录提供作者原图链接，独立转载和头像制作许可仍待核。[有梗版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [萌版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aimbti-merlin-chibi-design-gallery)

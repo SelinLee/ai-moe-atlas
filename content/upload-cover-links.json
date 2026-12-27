@@ -60474,10 +60474,10 @@
     {
       "bvid": "BV1h8yxz9ENV",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
-      "observedAt": "2026-12-12T18:12:58.793Z",
+      "observedAt": "2026-12-27T05:44:07.851Z",
       "httpStatus": 200,
       "code": 0,
-      "sourceSha256": "59912a99b5b937ed623b4b52093d06cefc53418a0a32ef21d7f0b75e1c4b77cd",
+      "sourceSha256": "11eec53e7597b354d5557401d58e210cfa5f25fbd2e99b3da23a74bf114579ac",
       "reason": "platform-placeholder",
       "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
     },
@@ -60655,13 +60655,13 @@
     {
       "bvid": "BV1Pcsn68EJQ",
       "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
-      "observedAt": "2026-12-12T18:12:55.237Z",
+      "observedAt": "2026-12-27T05:44:07.850Z",
       "httpStatus": 200,
       "code": 0,
-      "sourceSha256": "30e1648252ec7891c4d274fa5c07bcd13b8b2f098d9daf7802e3d8721cb6e892",
+      "sourceSha256": "8ad35efd3156325c35909062ef7d01495280aa3b42fa53393fe0fa780d0620ec",
       "reason": "blank-cdn-image",
       "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
-      "imageObservedAt": "2026-12-12T18:12:58.310Z",
+      "imageObservedAt": "2026-12-27T05:44:07.996Z",
       "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
       "bytes": 269,
       "width": 1080,
@@ -69381,6 +69381,27 @@
       "previewEvidence": {
         "path": "content/research/2026-12-27/white-dragon-pet-creator-preview.json",
         "sha256": "9c9c55a87997487d677d89116a63e331d73ff6d80c350db5344dd59e2d71d9ee",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+      "publisher": "遇見橘子Juzi",
+      "commit": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+      "kind": "source-artwork",
+      "assetPath": "%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+      "imageDeclaration": "![双曜手托星座光球，红黄绿三色飘带向两侧展开](美术资源/2026-11-04-第二版/全身立绘.png)",
+      "imageUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-27T05:42:25.142Z",
+      "imageGitBlob": "c4fa6638c46fad956d7e7e2ae37941002f257b07",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 4389223,
+      "sha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5",
+      "previewEvidence": {
+        "path": "content/research/2026-12-27/yujianjuzi-shuangyao-creator-cover.json",
+        "sha256": "bf7117ddbaa2997abb994f8301b91f1b47427c07f40c2e17f8b62d7d62d4ee84",
         "kind": "browser-metadata-extract"
       }
     }
@@ -79572,6 +79593,29 @@
         "sha256": "7c33f8918bbbc6bc7bd00256ad57ce06a94c00377c2f7d721cca5562635895c5",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "publication": "https://www.pixiv.net/artworks/150323953",
+      "sourceUrl": "https://www.pixiv.net/artworks/150323953",
+      "sourceRole": "source-publication",
+      "sourceKind": "pixiv-publisher-preview",
+      "imageUrl": "https://embed.pixiv.net/artwork.php?illust_id=150323953&mdate=1790844281",
+      "publisher": "我已经有杰米奈了",
+      "title": "#Gemini Gemini Flash ver1.00 - 邪三s裹桃教切t映击g剑杨技徒的插画 - pixiv",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T05:42:46.061Z",
+      "sourceSha256": "b5692b6f1b6d2cd0be03168bca498cd1877c0b268e4ca8d43d0a5b82740ef378",
+      "imageHttpStatus": 200,
+      "imageObservedAt": "2026-12-27T05:42:48.409Z",
+      "sha256": "cb14c943563acc8af5235d0dc05b1c95f8bb00eda10dbad682e13276492c400f",
+      "width": 1200,
+      "height": 630,
+      "bytes": 103459,
+      "previewEvidence": {
+        "path": "content/research/2026-12-27/qinv-gemini-flash-pixiv-cover.json",
+        "sha256": "22ac121c929c061dffb496ed9b117d8742f8c8c343c7f971b0be97c6fec52d3f",
+        "kind": "browser-metadata-extract"
+      }
     }
   ],
   "hatenaPostImages": [
@@ -80288,7 +80332,7 @@
       "height": 1792
     }
   ],
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T05:44:08.207Z",
   "linkedSourcePreviews": [
     {
       "publication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/assets/deepy/README.md",
@@ -80499,6 +80543,16 @@
         "sha256": "e8d1bb294087f9a8877a3f084c7b55ea244c4f5dc42d219b8b97efeed27f1cc6",
         "kind": "browser-metadata-extract"
       }
+    },
+    {
+      "publication": "https://github.com/JayziLi/AnimaVN/tree/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan",
+      "referencedPublication": "https://github.com/JayziLi/AnimaVN/blob/cfff9e8f43d4747e9f8ceb7cef91336efad1c434/AnimaBackend/app/seed_data/deepseek-chan/card.json",
+      "relationRole": "creator-character-card",
+      "evidence": {
+        "path": "content/research/2026-12-27/animavn-deepseek-creator-avatar-link.json",
+        "sha256": "43dafc175ffb31f6e17d3662e5816a31a0a2723614896fddbfe38fb0be9f4c3f",
+        "kind": "browser-metadata-extract"
+      }
     }
   ],
   "bilibiliFirstFrames": [
@@ -80507,8 +80561,8 @@
       "bvid": "BV1Pcsn68EJQ",
       "imageUrl": "https://i2.hdslb.com/bfs/storyff/_00000cadihwqtpicg2l4pudigb2z00b_firsti.jpg",
       "evidence": {
-        "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
-        "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+        "path": "content/research/2026-12-27/december-27-placeholder-cover-recheck.json",
+        "sha256": "26c1680afccecbc4220eae4c672ae0c622b1e0c6d41f84657672dac1ed845e1a",
         "kind": "browser-metadata-extract"
       }
     },
@@ -80517,8 +80571,8 @@
       "bvid": "BV1h8yxz9ENV",
       "imageUrl": "https://i1.hdslb.com/bfs/storyff/_00001pydljtiap3w22htez76l10ijtb_firsti.jpg",
       "evidence": {
-        "path": "content/research/2026-12-13/bilibili-first-frame-review.json",
-        "sha256": "7dc139cf0427610f67c56b92f4ba8cb1f05ba729dde4a86536c4e2caa4685f8f",
+        "path": "content/research/2026-12-27/december-27-placeholder-cover-recheck.json",
+        "sha256": "26c1680afccecbc4220eae4c672ae0c622b1e0c6d41f84657672dac1ed845e1a",
         "kind": "browser-metadata-extract"
       }
     }

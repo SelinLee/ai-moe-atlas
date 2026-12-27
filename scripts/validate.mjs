@@ -793,13 +793,25 @@ async function matchesPixivPublisherPreview(cover, record, source) {
       source.id!==record.id || source.earlierEvidence?.path!==record.evidence.path ||
       source.earlierEvidence.sha256!==record.evidence.sha256 || document.url!==record.url ||
       document.httpStatus!==cover.httpStatus || document.observedAt!==cover.observedAt ||
-      document.openGraphImage!==cover.imageUrl || !document.title?.includes(record.publisher)) return false;
+      document.openGraphImage!==cover.imageUrl) return false;
   const retained=await readEvidence(record.evidence,resourceRoot);
-  const creator=retained.pixiv ?? await readEvidence({kind:'browser-metadata-extract',...retained.previousEvidence},resourceRoot);
-  const original=retained.pixiv?.original ?? retained.original;
+  const firstPage=retained.pages?.find(page=>page.index===0);
+  const creator=firstPage ? retained : retained.pixiv ??
+    await readEvidence({kind:'browser-metadata-extract',...retained.previousEvidence},resourceRoot);
+  const original=firstPage ? {url:firstPage.rawUrl,sourceSha256:firstPage.sourceSha256} :
+    retained.pixiv?.original ?? retained.original;
+  const authorId=String(creator.authorId??creator.userId);
+  const observed=document.creator;
+  const identityMatches=firstPage
+    ? observed?.url===`https://www.pixiv.net/ajax/illust/${artworkId}?lang=zh` &&
+      observed.httpStatus===200 && observed.id===authorId && observed.artworkId===artworkId &&
+      String(retained.illustId)===artworkId && observed.title===creator.title &&
+      observed.name?.trim() && document.title?.includes(observed.name) && digestPattern.test(observed.sha256) &&
+      Number.isFinite(Date.parse(observed.observedAt))
+    : document.title?.includes(record.publisher);
   const filename=artworkId+'.jpg';
   return retained.url===record.url && creator.url===record.url && creator.author===record.publisher &&
-    /^[1-9]\d*$/.test(creator.authorId) && document.title.includes(creator.title) &&
+    /^[1-9]\d*$/.test(authorId) && identityMatches && document.title.includes(creator.title) &&
     original?.url===originalAccess?.finalUrl && originalAccess?.status===403 &&
     digestPattern.test(original?.sourceSha256) && image.sha256!==original.sourceSha256 &&
     digestPattern.test(originalAccess.sha256) && Number.isFinite(Date.parse(originalAccess.observedAt)) &&

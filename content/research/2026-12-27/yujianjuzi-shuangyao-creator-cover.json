@@ -1,0 +1,79 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "yujianjuzi-shuangyao-originals",
+      "publication": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+      "publisher": "遇見橘子Juzi",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-26/yujianjuzi-shuangyao-two-editions.json",
+        "sha256": "4ae1cb4400e889cf35e0a0b51142490442780af5289ce5b7bd33564e78d13fd2",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "repo": "Yujianjuzi/Gemini",
+        "commit": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+        "path": "README.md",
+        "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/README.md",
+        "gitBlobSha": "ff900321f9b5690a0b9a09931b2abf8c43964aa2",
+        "sourceSha256": "814b00fc86aded0dea694eb62d593b1802139e7c4cc68572286bc6132ae090bf",
+        "bytes": 2388,
+        "observedAt": "2026-12-26T11:52:15.422Z",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-27T05:42:22.305Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![双曜手托星座光球，红黄绿三色飘带向两侧展开](美术资源/2026-11-04-第二版/全身立绘.png)"
+      },
+      "title": {
+        "line": 1,
+        "text": "# 双曜（Gemini）"
+      },
+      "image": {
+        "repo": "Yujianjuzi/Gemini",
+        "commit": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+        "path": "美术资源/2026-11-04-第二版/全身立绘.png",
+        "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+        "rawUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/%E7%BE%8E%E6%9C%AF%E8%B5%84%E6%BA%90/2026-11-04-%E7%AC%AC%E4%BA%8C%E7%89%88/%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+        "gitBlobSha": "c4fa6638c46fad956d7e7e2ae37941002f257b07",
+        "sourceSha256": "0c0178f2249baaa7830b9b2f8a766d2e41de5ef5722de03d69e27b7f94abc5f5",
+        "bytes": 4389223,
+        "observedAt": "2026-12-26T11:57:23.560Z",
+        "width": 2048,
+        "height": 2048,
+        "format": "png",
+        "hasAlpha": false,
+        "id": "second-portrait",
+        "label": {
+          "zh": "第二版全身立绘",
+          "en": "Second edition portrait",
+          "ja": "第2版の全身立ち絵"
+        },
+        "edition": "2026-11-04-第二版",
+        "use": "licensed-pack",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-27T05:42:25.142Z"
+      },
+      "terms": {
+        "repo": "Yujianjuzi/Gemini",
+        "commit": "07756b7396540c2d828627f9acd7c5b0592f4b7b",
+        "path": "LICENSE.md",
+        "url": "https://github.com/Yujianjuzi/Gemini/blob/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+        "rawUrl": "https://raw.githubusercontent.com/Yujianjuzi/Gemini/07756b7396540c2d828627f9acd7c5b0592f4b7b/LICENSE.md",
+        "gitBlobSha": "e0242c7e132ae8d6229b9dc14778bb0e312b88f0",
+        "sourceSha256": "fe15c35d79fc153f6ed79e605b6c01bac9055c083bbd2280cd221da297cbf426",
+        "bytes": 2642,
+        "observedAt": "2026-12-26T11:52:17.966Z",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-27T05:42:22.810Z",
+        "declaration": {
+          "line": 3,
+          "text": "作者为[遇见橘子（Yujianjuzi）](https://github.com/Yujianjuzi)。本项目中的角色设定、插画及相关素材，仅在作者拥有相应权利且明确纳入授权的范围内，采用[署名—非商业性使用—相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。"
+        }
+      }
+    }
+  ]
+}

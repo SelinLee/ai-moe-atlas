@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 双曜、Gemini Flash、AnimaVN のクジラ娘の出典画像
+
+収録済みの3件に画像リンクを追加。双曜には固定版 README に掲載された第2版の全身立ち絵、Gemini Flash には Pixiv のプレビューを掲載した。Pixiv のユーザー ID 129846508 で、現在の表示名と収録時の作者名が同じアカウントに属することを確認。AnimaVN のクジラ娘には固定版のキャラクターカード用アイコンとクレジットを案内した。3件とも SHA-256 を確認し、出典と利用条件を各項目に掲載。 [双曜](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yujianjuzi-shuangyao-originals) · [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-flash-pixiv-edition) · [クジラ娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#animavn-deepseek-maid-sticker-set)
+
+「蓝色奇迹」のカバーは透明なプレースホルダー、MiMo のモデルランキング動画は全面が黒のカバーだった。プラットフォームが示す最初のフレームは2件とも前回のファイルとバイト単位で一致し、図鑑では最初のフレームと明記している。 [カバーと最初のフレームの再確認](../content/research/2026-12-27/december-27-placeholder-cover-recheck.json)
+
 ### 2026-12-27 · AI × MBTI の2版、NotebookLM の絵本、未確認カバーの再確認
 
 导演梅林君の「AI × MBTI」コンセプト版とちび版を追加。各24枚について作者の原画リンク、寸法、SHA-256 を確認した。NotebookLM、Cursor、Suno、Midjourney の8枚は収録済みの原本と一致した。作者の原画に案内し、転載やアイコン制作の許可は確認待ち。[コンセプト版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [ちび版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aimbti-merlin-chibi-design-gallery)
