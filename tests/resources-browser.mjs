@@ -431,7 +431,9 @@ try{
     'bilibili-toy-icon':{zh:'项目图标',en:'Project icon',ja:'プロジェクトのアイコン'},
   };
   for (const cover of uploadEvidence.projectExternalPreviews.filter(entry=>Object.hasOwn(publicationImageLabels,entry.sourceKind))) {
-    const label=publicationImageLabels[cover.sourceKind][lang];
+    const label=cover.sourceRole==='historical-character-publication'
+      ? publicationImageLabels['archive-publication-image'][lang]
+      : publicationImageLabels[cover.sourceKind][lang];
     const resource=registry.records.find(record=>record.url===cover.publication);
     const card=details.get(resource.id);
     assert.equal(card.label,label+' ↗');

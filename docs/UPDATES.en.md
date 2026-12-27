@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · 38 recording notices and a historical Copilot illustration
+
+Added edition-specific ℗ notices for 38 songs already in the atlas, including Gokuraku Jodo, Wings That Won’t Burn Away and NIGHT DANCER. The review matched release IDs, track IDs and track positions and checked the mainland China release pages. The song catalog now has notices for 133 tracks. Seven further releases still need an exact match in the mainland catalog. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Release evidence](../content/research/2026-12-27/apple-japanese-editions-verified-mainland-track-notices.json)
+
+The retired GitHub Copilot mascot entry now links to an official illustration from the 2023 Design Conference. Both originals match their retained SHA-256 hashes. GitHub’s guide records the design’s retirement in early 2026. The pinned trees of five interactive projects contain no standalone files in the checked image formats. NotebookLM’s illustrations remain available through their creators’ pages while display permission is pending. [Historical Copilot entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#github-copilot-retired-mascot-original) · [Image gap review](../content/research/2026-12-27/selected-image-gaps-and-notebooklm-source-search.json)
+
 ### 2026-12-27 · Four creator playlists and sources for 56 fan works
 
 Linked 18 existing entries to What Dragon Is This?, GPT Works, AI Girls STG and AI Girls Theater. Preserved all 78 episode links in Bilibili’s playlist order and verified four playlist covers with SHA-256. Four AI news uploads remain in the theater playlist. [What Dragon Is This?](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-what-dragon-playlist) · [GPT Works](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-frost-gpt-works-playlist) · [AI Girls STG](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-ai-girls-stg-playlist) · [AI Girls Theater](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-ai-girls-theater-playlist)

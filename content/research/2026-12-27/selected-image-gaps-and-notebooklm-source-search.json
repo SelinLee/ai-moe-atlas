@@ -1,0 +1,121 @@
+{
+  "scope": "The pinned GitHub trees list no standalone image in the checked raster and vector formats. This check does not identify images inside packages or generated at runtime.",
+  "projectTrees": [
+    {
+      "recordId": "zcode-persona-modes-gijinka",
+      "repo": "tzzzzzzzx/zcode-persona-modes",
+      "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+      "url": "https://api.github.com/repos/tzzzzzzzx/zcode-persona-modes/git/trees/084fce319f06847b2e62a118ba1906604bc8821c",
+      "sha256": "e21b1759d66e355048345bb83e3beea96d7e63bdf099500ab221b8af88371d63",
+      "treeEntries": 28,
+      "checkedAt": "2026-12-27T06:58:39.293Z",
+      "stillImagePaths": [],
+      "catalogedEvidence": {
+        "path": "content/research/2026-12-16/zcode-persona-modes-browseable-character-files.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cfffd357d2ff290a19c00c8dd5450563993ccb3310390f808f84df6d6c83f8a"
+      }
+    },
+    {
+      "recordId": "c-ling-dsh-plugin-pet",
+      "repo": "c-ling/dsh-plugin-pet",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "url": "https://api.github.com/repos/c-ling/dsh-plugin-pet/git/trees/1032489eca0b6df577d9c97b09f60d118458692c",
+      "sha256": "9e63a5970995b2f3ae8eac393627338dc577f29b94cf630c9c42fc090e70a743",
+      "treeEntries": 22,
+      "checkedAt": "2026-12-27T06:58:39.294Z",
+      "stillImagePaths": [],
+      "catalogedEvidence": {
+        "path": "content/research/2026-12-15/c-ling-dsh-plugin-pet-v3-release.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "4e5db35d6d6e24b3df26cc4a4f8a7315ebb770ab58f6da6e1fd3c406da30cfad"
+      }
+    },
+    {
+      "recordId": "polaris-codex-pet",
+      "repo": "POLARIS0824/Codex-Pet",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "url": "https://api.github.com/repos/POLARIS0824/Codex-Pet/git/trees/84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "sha256": "9773cf564bd9b0210f9cd54cb266c85f50e4e3c8b8e45daa1bfff8f60b63befd",
+      "treeEntries": 60,
+      "checkedAt": "2026-12-27T06:58:39.294Z",
+      "stillImagePaths": [],
+      "catalogedEvidence": {
+        "path": "content/research/2026-12-16/polaris-codex-pet-state-templates.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "c63b6eaa9a2e0a54914daeb19614098c5b1b8b18024d742778311cac2118eaf9"
+      }
+    },
+    {
+      "recordId": "ikentrock-deskpet-cross-platform",
+      "repo": "ikentrock/deskpet",
+      "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+      "url": "https://api.github.com/repos/ikentrock/deskpet/git/trees/12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+      "sha256": "f5e5176e1b954af0ed18822afc0ffed1b931c292e9d9db7012d3847219fe61ef",
+      "treeEntries": 30,
+      "checkedAt": "2026-12-27T06:58:39.294Z",
+      "stillImagePaths": [],
+      "catalogedEvidence": {
+        "path": "content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "629af93caeefc5739b00b4c76e60e0d0612cd136d7291c848140fd39b72bfe2d"
+      }
+    },
+    {
+      "recordId": "allen-jmc-comfypet",
+      "repo": "allen-Jmc/comfypet-jmcai-Dist",
+      "commit": "3e7233a592e4c4649be5f4f27fb8606f2759e56d",
+      "url": "https://api.github.com/repos/allen-Jmc/comfypet-jmcai-Dist/git/trees/3e7233a592e4c4649be5f4f27fb8606f2759e56d",
+      "sha256": "8a2385ff8b393736fa08cb45288121724cc4a2a2ce42d8fd39acc72054164c79",
+      "treeEntries": 1,
+      "checkedAt": "2026-12-27T06:58:39.295Z",
+      "stillImagePaths": [],
+      "catalogedEvidence": {
+        "path": "content/research/2026-12-19/allen-jmc-comfypet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "774198e7247f20006f2355ab0ec52ea216bc011f2f94ee58b5a6cdfb0ba73a2f"
+      }
+    }
+  ],
+  "notebookLm": {
+    "searchMethod": "isolated-headless-google-chrome",
+    "queries": [
+      {
+        "provider": "note",
+        "url": "https://note.com/api/v3/searches?context=note&size=12&start=0&q=NotebookLM%20%E6%93%AC%E4%BA%BA%E5%8C%96",
+        "httpStatus": 403,
+        "observedAt": "2026-12-27T06:56:44.647Z",
+        "sha256": "b4f85fa3865631b95de82b7d02f5afc48611c8c4c78d34874bc86b0f24c31819",
+        "resultCount": 0
+      },
+      {
+        "provider": "note",
+        "url": "https://note.com/api/v3/searches?context=note&size=12&start=0&q=Gemini%20Notebook%20%E6%93%AC%E4%BA%BA%E5%8C%96",
+        "httpStatus": 403,
+        "observedAt": "2026-12-27T06:56:44.903Z",
+        "sha256": "59110481b97b201a71b6358a35eca1b626fd204a2932e87500bae6546e9a7f28",
+        "resultCount": 0
+      },
+      {
+        "provider": "bilibili",
+        "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&page=1&keyword=NotebookLM%20%E6%8B%9F%E4%BA%BA",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:56:45.416Z",
+        "sha256": "6c7184f6124f2fc5343c5fbbd85a9544428814dcb0941ef7388e6f34c5770604",
+        "code": 0,
+        "resultCount": 20
+      },
+      {
+        "provider": "bilibili",
+        "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&page=1&keyword=NotebookLM%20%E5%A8%98",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:56:45.777Z",
+        "sha256": "7438d415867a6f1c767bbef319a429e4e2a0889b9197940a0a868192d4c44f3f",
+        "code": 0,
+        "resultCount": 20
+      }
+    ],
+    "earlierAuthorRightsReview": "content/research/2026-12-26/notebook-creator-sources.json",
+    "decision": "The public search did not add artwork with permission for in-site display."
+  }
+}

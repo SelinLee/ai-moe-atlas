@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 补齐 38 首歌曲的录音声明和 Copilot 历史配图
+
+为《极乐净土》《灼烧不落之翼》《NIGHT DANCER》等 38 首已收录歌曲补齐发行版 ℗ 声明。逐一核对发行编号、音轨编号和位置，确认大陆区发行页，记录原作和发行的对应关系。歌曲目录已有 133 首附录音声明，另有七首的大陆区同版发行仍待核。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [发行核验](../content/research/2026-12-27/apple-japanese-editions-verified-mainland-track-notices.json)
+
+GitHub Copilot 旧版吉祥物条目补上 2023 年设计大会的官方插画入口。两张原件均与留档 SHA-256 一致，品牌指南标明旧形象已于 2026 年初退役。另查五个互动项目的固定版文件树，未找到独立的静态图或动图文件。NotebookLM 暂未核到可供站内展示的授权，原图仍可从作者页面查看。 [Copilot 历史条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#github-copilot-retired-mascot-original) · [图件缺口核验](../content/research/2026-12-27/selected-image-gaps-and-notebooklm-source-search.json)
+
 ### 2026-12-27 · 补齐四组作者合集和 56 条二创的出处
 
 把 18 条已有投稿关联到《这是啥龙》《GPT作品》《AI娘STG》和《AI娘吃瓜与整活剧场》。按 B 站官方顺序保留 78 个节目链接，核对四张合集封面及 SHA-256。剧场的四条 AI 快讯保留在作者合集内。 [这是啥龙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-what-dragon-playlist) · [GPT作品](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-frost-gpt-works-playlist) · [AI娘STG](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-ai-girls-stg-playlist) · [AI 娘剧场](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-ai-girls-theater-playlist)

@@ -655,6 +655,7 @@ for (const cover of uploadCovers.githubCovers) {
 }
 
 const publisherArticleImageOrigins = new Map([
+  ['https://blog.github.com', ['https://blog.github.com']],
   ['https://news.microsoft.com', ['https://news.microsoft.com', 'https://sourceemea.thesourcemediaassets.com']],
   ['https://www.minimax.io', ['https://file.cdn.minimax.io']],
   ['https://www.krea.ai', ['https://s.krea.ai']],
@@ -1259,11 +1260,27 @@ async function matchesProjectPublication(cover, record) {
 
   if (['publisher-article-image','publisher-release-cover','publisher-model-preview'].includes(cover.sourceKind)) {
     const direct=cover.sourceRole==='source-publication' && cover.sourceUrl===record.url;
+    const historical=cover.sourceKind==='publisher-article-image' && cover.sourceRole==='historical-character-publication' &&
+      record.publisher==='GitHub' && record.url==='https://brand.github.com/brand-identity/copilot';
     const launch=cover.sourceRole==='official-launch-publication' &&
       URL.parse(record.url)?.origin==='https://support.microsoft.com' &&
       URL.parse(cover.sourceUrl)?.origin==='https://news.microsoft.com' && record.publisher==='Microsoft';
     const labelRelease=cover.sourceKind==='publisher-release-cover' && cover.sourceRole==='label-release';
-    if (!direct && !launch && !labelRelease) return false;
+    if (!direct && !historical && !launch && !labelRelease) return false;
+    if (historical) {
+      const retained=await readEvidence(record.evidence,resourceRoot);
+      const article=retained.historicalPublication;
+      const original=article?.artwork?.find(file=>file.url===cover.imageUrl);
+      const {document,image,declaration,brand}=source;
+      if (article?.section!==cover.sourceUrl || document.finalUrl!==article.section || document.canonical!==article.url ||
+          document.title!==article.title || document.anchor!==true ||
+          !original || !['sha256','bytes','width','height'].every(key=>original[key]===image[key]) ||
+          declaration?.kind!=='body-image' || declaration.observedSrc!==cover.imageUrl ||
+          !/^https:\/\/blog\.github\.com\/wp-content\/uploads\/2023\/07\/[\w-]+\.png$/.test(cover.imageUrl) ||
+          image.finalUrl!==cover.imageUrl || image.mime!=='image/png' ||
+          brand?.url!==retained.brandGuide?.section || brand.httpStatus!==200 ||
+          brand.retired!==retained.brandGuide.retired || !digestPattern.test(brand.sha256)) return false;
+    }
     if (launch) {
       const retained=await readEvidence(record.evidence,resourceRoot);
       const original=uploadCovers.projectExternalPreviews.find(row=>row.publication===cover.sourceUrl &&

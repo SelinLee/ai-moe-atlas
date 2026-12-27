@@ -112,7 +112,8 @@ const coverLabels = new Map<string, CoverLabel>([
     .map(cover => [cover.publication, 'characterSheet'] as const),
   ...evidence.githubCovers.filter(cover => 'kind' in cover && cover.kind === 'source-artwork')
     .map(cover => [cover.publication, 'sourceArtwork'] as const),
-  ...evidence.projectExternalPreviews.map(cover => [cover.publication, projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
+  ...evidence.projectExternalPreviews.map(cover => [cover.publication, cover.sourceRole === 'historical-character-publication'
+    ? 'archiveImage' : projectPreviewLabels[cover.sourceKind as keyof typeof projectPreviewLabels]] as const),
   ...evidence.characterCovers.map(cover => [cover.publication, characterCoverLabels[cover.kind as keyof typeof characterCoverLabels]] as const),
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),

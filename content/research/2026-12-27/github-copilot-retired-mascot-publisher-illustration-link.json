@@ -1,0 +1,67 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Two historical illustration files match the earlier official article capture. A link to the original is supplied for historical reference. GitHub’s current guide retires the design and directs readers to its current brand assets.",
+  "sources": [
+    {
+      "id": "github-copilot-retired-mascot-original",
+      "publication": "https://brand.github.com/brand-identity/copilot",
+      "sourceUrl": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences",
+      "publisher": "GitHub",
+      "kind": "publisher-article-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-19/github-copilot-retired-mascot-historical-artwork.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "296de1a3cf5628620fd7287044084353d95f09bd5c72a39cd542fb876a141687"
+      },
+      "document": {
+        "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences",
+        "finalUrl": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/#designing-for-joyful-developer-experiences",
+        "canonical": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/",
+        "httpStatus": 200,
+        "title": "Exploring developer happiness, inclusion, and productivity at GitHub’s Design Conference",
+        "observedAt": "2026-12-27T06:57:04.218Z",
+        "sha256": "dda30416698fd3e44b9e5497768a712a013fc0fa318037b5d030d111c4dcc675",
+        "anchor": true
+      },
+      "brand": {
+        "url": "https://brand.github.com/brand-identity/copilot#deprecated-copilot-mascot",
+        "httpStatus": 200,
+        "sha256": "31326d2160fac18560f168cd7bac6c30fc215d26a21d0fa9a03986fcd0ea1dfa",
+        "observedAt": "2026-12-27T06:57:05.435Z",
+        "retired": "early 2026"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png",
+        "observedSrc": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png"
+      },
+      "image": {
+        "url": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png",
+        "finalUrl": "https://blog.github.com/wp-content/uploads/2023/07/253059544-ee940c1a-e582-42d2-9ce2-03f6277400b5-1.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:57:07.843Z",
+        "sha256": "5f5216c115999d1d2ee2f106e49c9a4496cdca27cf0d5697d48f3f49aaf44854",
+        "bytes": 2685565,
+        "width": 2500,
+        "height": 2500,
+        "format": "png",
+        "mime": "image/png",
+        "subject": "Mona and Copilot filter notifications."
+      },
+      "relatedHistoricalImage": {
+        "url": "https://blog.github.com/wp-content/uploads/2023/07/253059568-8b6581da-0f60-49e4-930d-4da6139a332d.png",
+        "finalUrl": "https://blog.github.com/wp-content/uploads/2023/07/253059568-8b6581da-0f60-49e4-930d-4da6139a332d.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:57:08.368Z",
+        "sha256": "d76db360cd6095ef2150a767e242d3b2c6799f04d556c626dfca8ea879afb543",
+        "bytes": 2445545,
+        "width": 2500,
+        "height": 2500,
+        "format": "png",
+        "mime": "image/png",
+        "subject": "Hubot, Mona and Copilot complete a task list."
+      }
+    }
+  ]
+}
