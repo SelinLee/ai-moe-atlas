@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 补齐 28 首已收录歌曲的发行版录音声明
+
+为《夜に駆ける》《兔子洞》、K/DA 的《MORE》《反方向的钟》等 28 首歌曲补齐对应单曲、专辑或原声带的 ℗ 声明。按曲名、表演者、音轨和发行 ID 核对，并在独立无头 Chrome 中验证大陆区发行页。歌曲目录已有 95 首附录音声明。另有五首的大陆区同版发行入口待核，《PLASTIC LOVE》查到的声明针对合辑。[歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [发行版与核验记录](../content/research/2026-12-27/apple-original-track-recording-notices.json)
+
 ### 2026-12-27 · 双曜、Gemini Flash 与 AnimaVN 鲸鱼娘的出处配图
 
 为三个已收录条目补齐配图入口。双曜连接作者固定版 README 的第二版全身立绘。Gemini Flash 连接 Pixiv 发布的预览图，按账号 ID 129846508 确认当前昵称与原署名的对应。AnimaVN 鲸鱼娘表情包连接固定版角色卡头像及署名文件。三处均核对 SHA-256，原件和授权范围见各条目。[双曜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yujianjuzi-shuangyao-originals) · [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-flash-pixiv-edition) · [鲸鱼娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#animavn-deepseek-maid-sticker-set)

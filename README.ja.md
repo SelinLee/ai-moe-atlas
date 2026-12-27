@@ -109,6 +109,8 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 <!-- song-ranking:end -->
 
+リリース別の原盤権表示 · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/ja/songs/#racing-into-the-night) · [K/DA「MORE」](https://selinlee.github.io/ai-moe-atlas/ja/songs/#more) · [反方向的鐘](https://selinlee.github.io/ai-moe-atlas/ja/songs/#counterclockwise-clock)
+
 </details>
 
 <details>

@@ -2307,6 +2307,22 @@ for(const song of songs){
       !Number.isFinite(Date.parse(response.observedAt))) {
      throw new Error(`Recording rights differ from the retained release: ${song.id}`);
    }
+   const page=entry.checkedPage;
+   if(page) {
+     const final=URL.parse(page.finalUrl);
+     const local=entry.localCatalogMatch;
+     const catalog=snapshot.responses.find(row=>row.url===local?.metadataSource);
+     if(page.url!==rights.source || page.httpStatus!==200 ||
+        final?.origin!=='https://music.apple.com' ||
+        !/^\/[a-z]{2}\/album\//.test(final.pathname) || final.pathname.split('/').at(-1)!==String(release.id) ||
+        !page.title?.includes(release.title) || !digestPattern.test(page.htmlSha256) ||
+        !Number.isFinite(Date.parse(page.observedAt)) ||
+        (local && (local.releaseId!==release.id || !catalog?.releaseIds?.includes(release.id) ||
+          (local.trackId!==undefined && local.trackId!==track.id) ||
+          (local.trackPosition!==undefined && local.trackPosition!==track.position)))) {
+       throw new Error(`Recording source page differs from its cataloged release: ${song.id}`);
+     }
+   }
  }
  if(!song.versions.length||new Set(song.versions.map(version=>version.id)).size!==song.versions.length||
    song.versions.some(version=>!matchesSongVersion(version,song)))throw new Error(`Invalid song versions: ${song.id}`);

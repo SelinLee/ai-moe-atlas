@@ -109,6 +109,8 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 
 <!-- song-ranking:end -->
 
+Recording notices by release · [Racing into the Night](https://selinlee.github.io/ai-moe-atlas/en/songs/#racing-into-the-night) · [K/DA’s MORE](https://selinlee.github.io/ai-moe-atlas/en/songs/#more) · [Counterclockwise Clock](https://selinlee.github.io/ai-moe-atlas/en/songs/#counterclockwise-clock)
+
 </details>
 
 <details>

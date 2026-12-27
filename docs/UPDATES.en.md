@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Recording notices for 28 cataloged songs
+
+Added edition-specific ℗ notices for 28 tracks, including Racing into the Night, Rabbit Hole, K/DA’s MORE and Counterclockwise Clock. Matched title, performer, track and release ID, and opened each corresponding mainland China release page in isolated headless Chrome. The song directory now has 95 recording notices. Five regional release links still need confirmation. The notice found for PLASTIC LOVE applies to the compilation. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Release evidence](../content/research/2026-12-27/apple-original-track-recording-notices.json)
+
 ### 2026-12-27 · Source artwork for Shuangyao, Gemini Flash and AnimaVN’s Whale Girl
 
 Added image links to three existing entries. Shuangyao links to the creator’s second-edition full-body illustration from the pinned README. Gemini Flash links to the Pixiv preview, with user ID 129846508 confirming the current display name belongs to the originally credited account. AnimaVN’s Whale Girl expression pack links to the pinned character-card avatar and credits. Verified SHA-256 for all three files. Each entry gives its source and artwork terms. [Shuangyao](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yujianjuzi-shuangyao-originals) · [Gemini Flash](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-flash-pixiv-edition) · [Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#animavn-deepseek-maid-sticker-set)

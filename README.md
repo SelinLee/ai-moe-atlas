@@ -109,6 +109,8 @@
 
 <!-- song-ranking:end -->
 
+发行版录音声明示例 · [夜に駆ける](https://selinlee.github.io/ai-moe-atlas/zh/songs/#racing-into-the-night) · [K/DA《MORE》](https://selinlee.github.io/ai-moe-atlas/zh/songs/#more) · [反方向的钟](https://selinlee.github.io/ai-moe-atlas/zh/songs/#counterclockwise-clock)
+
 </details>
 
 <details>
