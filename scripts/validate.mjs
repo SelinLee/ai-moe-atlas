@@ -673,6 +673,7 @@ const publisherArticleImageOrigins = new Map([
   ['https://majotabi.jp', ['https://majotabi.jp']],
   ['https://chaim-videogames.itch.io', ['https://img.itch.zone']],
   ['https://aihikiyose.com', ['https://static.readdy.ai']],
+  ['https://aimbti.art', ['https://aimbti.art']],
   ['https://www.cho-kaguyahime.com', ['https://www.cho-kaguyahime.com']],
   ['https://manosaba.com', ['https://storage.googleapis.com']],
   ['https://xn--pssy23gqgbz2d718b.com', ['https://img.xn--pssy23gqgbz2d718b.com']],
@@ -1317,6 +1318,15 @@ async function matchesProjectPublication(cover, record) {
           roster.bytes!==cover.bytes || roster.width!==cover.width || roster.height!==cover.height ||
           declaration?.kind!=='body-image' || declaration.alt!==roster.name ||
           declaration.observedSrc!==cover.imageUrl || source.image.finalUrl!==cover.imageUrl) return false;
+    }
+    if (page?.origin==='https://aimbti.art') {
+      const earlier=await readEvidence(record.evidence,resourceRoot);
+      const file=earlier.files?.find(entry=>entry.source===cover.imageUrl);
+      if (!direct || !['/','/cute'].includes(page.pathname) || page.search || page.hash!=='#originals' ||
+          earlier.url!==record.url || earlier.publisher!==record.publisher || earlier.htmlSha256!==cover.sourceSha256 ||
+          !file || file.originalLink?.url!==cover.imageUrl ||
+          !['bytes','width','height'].every(key=>file[key]===cover[key]) || file.sourceSha256!==cover.sha256 ||
+          declaration?.kind!=='body-image' || declaration.alt!==file.description) return false;
     }
     if (cover.sourceKind==='publisher-model-preview') {
       const earlier=await readEvidence(record.evidence,resourceRoot);

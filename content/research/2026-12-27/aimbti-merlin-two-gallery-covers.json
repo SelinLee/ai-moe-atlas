@@ -1,0 +1,78 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "aimbti-merlin-classic-design-gallery",
+      "publication": "https://aimbti.art/#originals",
+      "sourceUrl": "https://aimbti.art/#originals",
+      "publisher": "导演梅林君",
+      "kind": "publisher-article-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/aimbti-merlin-classic-design-gallery.json",
+        "sha256": "a1c0a5548588f62c9a40ef5bd6d4775bd3782e3288e102e7a4019c1682085e3c",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://aimbti.art/#originals",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:27:49.189Z",
+        "sha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696",
+        "title": "AI × MBTI · 有梗版"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+        "observedSrc": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+        "alt": "NotebookLM INTP 有梗版角色设定图"
+      },
+      "image": {
+        "url": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+        "finalUrl": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:28:00.316Z",
+        "sha256": "c3ac9eb13a85adc8c6e3ac3e7e1a033026fedbe0b016e26132825bf5fca3bcdc",
+        "bytes": 1892232,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp"
+      }
+    },
+    {
+      "id": "aimbti-merlin-chibi-design-gallery",
+      "publication": "https://aimbti.art/cute#originals",
+      "sourceUrl": "https://aimbti.art/cute#originals",
+      "publisher": "导演梅林君",
+      "kind": "publisher-article-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/aimbti-merlin-chibi-design-gallery.json",
+        "sha256": "331c0eb7a38698a882bd18188be5557c75fab78ff30e6d92f474145647608c58",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://aimbti.art/cute#originals",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:28:02.397Z",
+        "sha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c",
+        "title": "AI × MBTI · 萌版人设"
+      },
+      "declaration": {
+        "kind": "body-image",
+        "url": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+        "observedSrc": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+        "alt": "NotebookLM INTP 萌版人设图"
+      },
+      "image": {
+        "url": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+        "finalUrl": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:28:10.181Z",
+        "sha256": "cfdc3300f0046828bc4842c69301f17d692b00d541a25c37b71649fdeffd7511",
+        "bytes": 2014526,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp"
+      }
+    }
+  ]
+}

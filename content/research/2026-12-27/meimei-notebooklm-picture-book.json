@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+  "publisher": "MeiMei",
+  "publisherUrl": "https://note.com/happy_bibi88",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T05:28:52.628Z",
+  "publishedAt": "2026-09-02T11:48:10.000+09:00",
+  "htmlSha256": "b670fc7db0453b10789f425969da1d07bfccbcc556269247f579941890150fe8",
+  "title": "画像とプロンプトだけで絵本を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】　｜MeiMei",
+  "cover": {
+    "image": {
+      "url": "https://assets.st-note.com/production/uploads/images/309508477/rectangle_large_type_2_6b8f1786244b6dfc0f052b38a956272e.png",
+      "httpStatus": 200,
+      "sha256": "bc6451cf5fb572dec95e51c50d5e1c07cb76dbe4aec23d59b3f343172e01fd10",
+      "bytes": 280988,
+      "width": 1672,
+      "height": 875,
+      "format": "webp",
+      "observedAt": "2026-12-27T05:29:26.181Z"
+    }
+  },
+  "referencedArtworkEvidence": {
+    "path": "content/research/2026-12-26/notebook-creator-sources.json",
+    "sha256": "c9a72851b5abfa8289ccc5c2789c1764f3a332f2ad3a44d21b39b24be56454d4"
+  },
+  "images": [
+    {
+      "key": "mei-notebook-picture-book-1",
+      "position": 1,
+      "source": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png",
+      "sha256": "18d2f70a0ff9cd7240d995ddd35727c922b88a38c92a3751037574b5fed7ae76",
+      "width": 2528,
+      "height": 1684,
+      "bytes": 1988967,
+      "anchor": "63a1c371-4dc2-4d32-a62b-bf1fe06b7157"
+    }
+  ],
+  "creatorAttachment": {
+    "publication": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+    "link": "https://note.com/api/v2/attachments/download/05e5222013c09504201ee4b89386c3b3",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:29:11.056Z",
+    "mime": "application/pdf",
+    "filename": "パーカー坊や　追いかけっこ　＠MeiMei.pdf",
+    "bytes": 13624522,
+    "sha256": "e91317ebc5a69508ade8060140752cdb26b4a651be108951e3414271ebffd1dc",
+    "pages": 10,
+    "pdfVersion": "1.4"
+  },
+  "scope": "Creator’s public post, original header and the already verified NotebookLM artwork were matched. The picture-book post includes an author-provided PDF attachment; the catalog links to the creator rather than hosting a copy."
+}

@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · AI × MBTI 双版原图、NotebookLM 绘本与旧封面复查
+
+接入导演梅林君的《AI × MBTI》有梗版和萌版设定集，两版各 24 张。逐张核对作者页面的原图链接、尺寸和 SHA-256，其中 NotebookLM、Cursor、Suno 和 Midjourney 的 8 张图与已收录原件一致。目录提供作者原图链接，独立转载和头像制作许可仍待核。[有梗版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [萌版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aimbti-merlin-chibi-design-gallery)
+
+补齐 MeiMei 的《AI 三剑客》原设与 NotebookLM 绘本制作记录。两篇均附原帖封面和已核验的馆长原图，绘本条目可打开作者发布的 10 页 PDF。[三剑客原设](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#meimei-ai-trio-original-designs) · [绘本制作记录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#meimei-notebooklm-picture-book)
+
+按原 BV 号复查 24 条待补封面的投稿，含《Glass and Slow》早期版和《后会友期》翻唱版，平台本轮均未返回原封面。累计点赞榜仍有 3,163 条、42 条待核，本轮无到期复查。[旧封面复查](../content/research/2026-12-27/december-27-unavailable-cover-recheck.json)
+
 ### 2026-12-27 · 四组作者合集、64 条二创与小白龙桌宠
 
 从作者空间与《AI 娘周刊》核对 64 条二创的原投稿、封面和累计点赞。联合投稿按 B 站接口区分主投稿人和协作者；《大肥鱼带克劳德小姐回顾 APEC》补上其注明的 Creeper-北极之光原作。完整点赞榜现有 3,163 条，42 条待核，本轮无到期复查。[完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [累计点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)

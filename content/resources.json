@@ -267680,6 +267680,488 @@
           "url": "https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/assets/turnarounds/aba.png"
         }
       ]
+    },
+    {
+      "category": "sources",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "id": "aimbti-merlin-classic-design-gallery",
+      "title": {
+        "zh": "导演梅林君 · AI × MBTI 有梗版设定集",
+        "en": "Merlin · AI × MBTI Character Concept Gallery",
+        "ja": "导演梅林君 · AI × MBTI コンセプト画集"
+      },
+      "url": "https://aimbti.art/#originals",
+      "publisher": "导演梅林君",
+      "summary": {
+        "zh": "作者按 16 位主阵容和 8 位补充角色发布此版设定集。每张图附主立绘、服装转面、表情、道具和配色。",
+        "en": "The artist groups this edition into a cast of 16 and eight additional characters. Each sheet includes a main illustration, outfit views, expressions, props and colors.",
+        "ja": "この版は主役16人と追加8人で構成。各設定画には立ち絵、衣装の別角度、表情、小物、配色を掲載。"
+      },
+      "rights": {
+        "zh": "目录链接作者原文和原图。作者提供的保存入口适用于查看原件，图件的转载、头像制作与再次打包许可仍待逐件核对。",
+        "en": "The catalog links to the creator’s publication and files. The original access is provided by the creator. Republication, avatar crops and redistribution require separate verification.",
+        "ja": "作者の投稿と原画へのリンクを掲載。原画は作者の公開先で閲覧できる。転載、アイコン制作、再配布の許可は作品ごとに確認が必要。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/aimbti-merlin-classic-design-gallery.json",
+        "sha256": "a1c0a5548588f62c9a40ef5bd6d4775bd3782e3288e102e7a4019c1682085e3c",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T05:27:49.189Z",
+        "httpStatus": 200,
+        "scope": "The creator’s gallery and its original-image links were checked in isolated headless Chrome. All 24 original responses were hashed. The creator page offers access to these files; permission for republication or avatar crops has not been established."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "导演梅林君",
+          "url": "https://xhslink.cn/o/6r4hDyhaJOV"
+        },
+        {
+          "role": "creator-alternate-edition",
+          "title": "导演梅林君 · 萌版",
+          "url": "https://aimbti.art/cute#originals"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "01 · ChatGPT ENFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/01-chatgpt-ENFJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "02 · DeepSeek INTP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/02-deepseek-INTP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "03 · 豆包 / DOUBAO ESFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/03-doubao-ESFJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "04 · Gemini ENFP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/04-gemini-ENFP-meme.webp?v=d70203c93761"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "05 · Grok ENTP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/05-grok-ENTP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "06 · Claude INFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/06-claude-INFJ-meme.webp?v=86c069cdad0b"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "07 · Kimi INTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/07-kimi-INTJ-meme.webp?v=73c1ef234e36"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "08 · QWEN 千问 ENTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/08-qwen-ENTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "09 · MiniMax ISTP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/09-minimax-ISTP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "10 · HUNYUAN 混元 ISFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/10-hunyuan-ISFJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "11 · ERNIE 文心 ISTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/11-wenxin-ISTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "12 · SPARK 讯飞星火 ESTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/12-spark-ESTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "13 · JIMENG 即梦 ESTP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/13-jimeng-ESTP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "14 · KLING 可灵 ESFP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/14-kling-ESFP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "15 · Midjourney ISFP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/15-midjourney-ISFP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "16 · Suno INFP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/16-suno-INFP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "17 · Apple Intelligence / 苹果智能 ISTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/17-apple-intelligence-ISTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "18 · Microsoft Copilot / 微软 ESFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/18-copilot-ESFJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "19 · Perplexity ISTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/19-perplexity-ISTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "20 · Meta AI ESFP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/20-meta-ai-ESFP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "21 · 腾讯元宝 / YUANBAO ENFJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/21-yuanbao-ENFJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "22 · Cursor INTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/22-cursor-INTJ-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "23 · NotebookLM INTP 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/23-notebooklm-INTP-meme.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "24 · Manus ENTJ 有梗版角色设定图",
+          "url": "https://aimbti.art/characters/24-manus-ENTJ-meme.webp"
+        }
+      ]
+    },
+    {
+      "category": "sources",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "id": "aimbti-merlin-chibi-design-gallery",
+      "title": {
+        "zh": "导演梅林君 · AI × MBTI 萌版设定集",
+        "en": "Merlin · AI × MBTI Chibi Character Gallery",
+        "ja": "导演梅林君 · AI × MBTI ちびキャラクター画集"
+      },
+      "url": "https://aimbti.art/cute#originals",
+      "publisher": "导演梅林君",
+      "summary": {
+        "zh": "作者按 16 位主阵容和 8 位补充角色发布此版设定集。每张图附主立绘、服装转面、表情、道具和配色。",
+        "en": "The artist groups this edition into a cast of 16 and eight additional characters. Each sheet includes a main illustration, outfit views, expressions, props and colors.",
+        "ja": "この版は主役16人と追加8人で構成。各設定画には立ち絵、衣装の別角度、表情、小物、配色を掲載。"
+      },
+      "rights": {
+        "zh": "目录链接作者原文和原图。作者提供的保存入口适用于查看原件，图件的转载、头像制作与再次打包许可仍待逐件核对。",
+        "en": "The catalog links to the creator’s publication and files. The original access is provided by the creator. Republication, avatar crops and redistribution require separate verification.",
+        "ja": "作者の投稿と原画へのリンクを掲載。原画は作者の公開先で閲覧できる。転載、アイコン制作、再配布の許可は作品ごとに確認が必要。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/aimbti-merlin-chibi-design-gallery.json",
+        "sha256": "331c0eb7a38698a882bd18188be5557c75fab78ff30e6d92f474145647608c58",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T05:28:02.397Z",
+        "httpStatus": 200,
+        "scope": "The creator’s gallery and its original-image links were checked in isolated headless Chrome. All 24 original responses were hashed. The creator page offers access to these files; permission for republication or avatar crops has not been established."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "导演梅林君",
+          "url": "https://xhslink.cn/o/6r4hDyhaJOV"
+        },
+        {
+          "role": "creator-alternate-edition",
+          "title": "导演梅林君 · 有梗版",
+          "url": "https://aimbti.art/#originals"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "01 · ChatGPT ENFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/01-chatgpt-ENFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "02 · DeepSeek INTP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/02-deepseek-INTP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "03 · 豆包 / DOUBAO ESFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/03-doubao-ESFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "04 · Gemini ENFP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/04-gemini-ENFP-cute.webp?v=bd869aa8f173"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "05 · Grok ENTP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/05-grok-ENTP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "06 · Claude INFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/06-claude-INFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "07 · Kimi INTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/07-kimi-INTJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "08 · QWEN 千问 ENTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/08-qwen-ENTJ-cute.webp?v=9a6679d4db6e"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "09 · MiniMax ISTP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/09-minimax-ISTP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "10 · HUNYUAN 混元 ISFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/10-hunyuan-ISFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "11 · ERNIE 文心 ISTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/11-wenxin-ISTJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "12 · SPARK 讯飞星火 ESTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/12-spark-ESTJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "13 · JIMENG 即梦 ESTP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/13-jimeng-ESTP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "14 · KLING 可灵 ESFP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/14-kling-ESFP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "15 · Midjourney ISFP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/15-midjourney-ISFP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "16 · Suno INFP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/16-suno-INFP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "17 · Apple Intelligence / 苹果智能 ISTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/17-apple-intelligence-ISTJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "18 · Microsoft Copilot / 微软 ESFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/18-copilot-ESFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "19 · Perplexity ISTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/19-perplexity-ISTJ-cute.webp?v=6baa59183a0b"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "20 · Meta AI ESFP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/20-meta-ai-ESFP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "21 · 腾讯元宝 / YUANBAO ENFJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/21-yuanbao-ENFJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "22 · Cursor INTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/22-cursor-INTJ-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "23 · NotebookLM INTP 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/23-notebooklm-INTP-cute.webp"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "24 · Manus ENTJ 萌版人设图",
+          "url": "https://aimbti.art/cute/characters/24-manus-ENTJ-cute.webp?v=3ab50873a6a2"
+        }
+      ]
+    },
+    {
+      "category": "sources",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-05-22",
+      "publicationDateBasis": "note-publication-time",
+      "id": "meimei-ai-trio-original-designs",
+      "url": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "title": {
+        "zh": "MeiMei · AI 三剑客与 NotebookLM 馆长原设",
+        "en": "MeiMei · AI Trio and NotebookLM Librarian Designs",
+        "ja": "MeiMei · AI 三銃士と NotebookLM 館長の設定"
+      },
+      "sourceTitle": "AI三銃士｜ChatGPT・Gemini・NotebookLMをガチで擬人化してみた",
+      "publisher": "MeiMei",
+      "summary": {
+        "zh": "作者公开 ChatGPT、Gemini 与 NotebookLM 三剑客的 Q 版和等身设定，说明 NotebookLM 馆长戴深色眼镜的设计缘由。",
+        "en": "MeiMei shares chibi and full-height designs for ChatGPT, Gemini and NotebookLM and explains the librarian’s dark glasses.",
+        "ja": "MeiMei が ChatGPT、Gemini、NotebookLM のちび版と等身大の設定を公開。図書館長の色の濃い眼鏡の由来も説明する。"
+      },
+      "rights": {
+        "zh": "目录链接作者原文和原图。作者提供的保存入口适用于查看原件，图件的转载、头像制作与再次打包许可仍待逐件核对。",
+        "en": "The catalog links to the creator’s publication and files. The original access is provided by the creator. Republication, avatar crops and redistribution require separate verification.",
+        "ja": "作者の投稿と原画へのリンクを掲載。原画は作者の公開先で閲覧できる。転載、アイコン制作、再配布の許可は作品ごとに確認が必要。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/meimei-ai-trio-original-designs.json",
+        "sha256": "5dc312bb01e8fa4758b53c12342df31c745f179156095ffa89e0274fcd437865",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T05:28:52.564Z",
+        "httpStatus": 200,
+        "scope": "Creator’s public post, original header and the already verified NotebookLM artwork were matched. The picture-book post includes an author-provided PDF attachment; the catalog links to the creator rather than hosting a copy."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "MeiMei",
+          "url": "https://note.com/happy_bibi88"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "MeiMei · NotebookLM で制作した絵本と館長の挿絵",
+          "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56"
+        },
+        {
+          "role": "related-character-edition",
+          "title": "导演梅林君 · AI × MBTI",
+          "url": "https://aimbti.art/#originals"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "MeiMei · 06",
+          "url": "https://assets.st-note.com/img/1779385810-A9R3XtkmSVqEPeOGh5CsM1Wf.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "MeiMei · 07",
+          "url": "https://assets.st-note.com/img/1779386014-qyEInmj8rD2iB741NUAgXF3M.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "MeiMei · 08",
+          "url": "https://assets.st-note.com/img/1779386146-CDuYOEQ9mdNy4xFZjSvK5LhB.png"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "MeiMei · 11",
+          "url": "https://assets.st-note.com/img/1779386335-7VHsUPr94c1CFDGqzBRbKa5Y.png"
+        }
+      ]
+    },
+    {
+      "category": "sources",
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-09-02",
+      "publicationDateBasis": "note-publication-time",
+      "id": "meimei-notebooklm-picture-book",
+      "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+      "title": {
+        "zh": "MeiMei · NotebookLM 制作绘本与馆长配图",
+        "en": "MeiMei · NotebookLM Picture Book and Librarian Illustration",
+        "ja": "MeiMei · NotebookLM で制作した絵本と館長の挿絵"
+      },
+      "sourceTitle": "画像とプロンプトだけで絵本を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】　",
+      "publisher": "MeiMei",
+      "summary": {
+        "zh": "作者记录用 Gemini Notebook 制作「连帽衫男孩追逐记」绘本的过程。同篇发表十页 PDF 和 NotebookLM 馆长配图。",
+        "en": "MeiMei documents making The Hoodie Boy’s Chase in Gemini Notebook. The post includes a ten-page picture book and an illustration of the NotebookLM librarian.",
+        "ja": "Gemini Notebook で「パーカー坊や　追いかけっこ」を作った記録。10ページの絵本 PDF と NotebookLM 館長の挿絵を掲載。"
+      },
+      "rights": {
+        "zh": "目录链接作者原文和原图。作者提供的保存入口适用于查看原件，图件的转载、头像制作与再次打包许可仍待逐件核对。",
+        "en": "The catalog links to the creator’s publication and files. The original access is provided by the creator. Republication, avatar crops and redistribution require separate verification.",
+        "ja": "作者の投稿と原画へのリンクを掲載。原画は作者の公開先で閲覧できる。転載、アイコン制作、再配布の許可は作品ごとに確認が必要。"
+      },
+      "evidence": {
+        "path": "content/research/2026-12-27/meimei-notebooklm-picture-book.json",
+        "sha256": "be0e951e370858d8471af9a10e2ccd07187399c621ab85040a7a0a21cc19d472",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T05:28:52.628Z",
+        "httpStatus": 200,
+        "scope": "Creator’s public post, original header and the already verified NotebookLM artwork were matched. The picture-book post includes an author-provided PDF attachment; the catalog links to the creator rather than hosting a copy."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "MeiMei",
+          "url": "https://note.com/happy_bibi88"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "MeiMei · AI 三銃士と NotebookLM 館長の設定",
+          "url": "https://note.com/happy_bibi88/n/n3c1f66e31095"
+        },
+        {
+          "role": "related-character-edition",
+          "title": "导演梅林君 · AI × MBTI",
+          "url": "https://aimbti.art/#originals"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "MeiMei · 01",
+          "url": "https://assets.st-note.com/img/1788403270-P4cMDSFiyeEjUvCw1QINVGKZ.png"
+        },
+        {
+          "role": "creator-published-attachment",
+          "title": "パーカー坊や　追いかけっこ　＠MeiMei.pdf",
+          "url": "https://note.com/api/v2/attachments/download/05e5222013c09504201ee4b89386c3b3"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

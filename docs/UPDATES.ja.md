@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · AI × MBTI の2版、NotebookLM の絵本、未確認カバーの再確認
+
+导演梅林君の「AI × MBTI」コンセプト版とちび版を追加。各24枚について作者の原画リンク、寸法、SHA-256 を確認した。NotebookLM、Cursor、Suno、Midjourney の8枚は収録済みの原本と一致した。作者の原画に案内し、転載やアイコン制作の許可は確認待ち。[コンセプト版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [ちび版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aimbti-merlin-chibi-design-gallery)
+
+MeiMei の「AI 三銃士」の設定と NotebookLM での絵本制作記録を収録。元記事のカバーと確認済みの図書館長の原画を掲載し、絵本の作者公開 PDF（全10ページ）へ案内する。[三銃士の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#meimei-ai-trio-original-designs) · [絵本の制作記録](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#meimei-notebooklm-picture-book)
+
+「Glass and Slow」の初期版と「后会友期」のカバーを含む24本を元の BV ID で再確認した。今回も Bilibili から元カバーを取得できなかった。「いいね」のランキングは3,163件、確認待ちは42件。定期確認の対象はなかった。[カバーの再確認記録](../content/research/2026-12-27/december-27-unavailable-cover-recheck.json)
+
 ### 2026-12-27 · 作者の合集4件、二次創作64本、小白竜のデスクトップペット
 
 作者のページと『AI 娘週刊』から二次創作64本の元投稿、カバー、累計「いいね」を照合。共同投稿は Bilibili の表記に沿って主投稿者と共同制作者を記載した。中国能源報の APEC 動画には、引用された Creeper-北极之光 のキャラクター紹介を追加。ランキングは3,163件、確認待ちは42件。定期確認の対象はなかった。[全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [「いいね」の記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)

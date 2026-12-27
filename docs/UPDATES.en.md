@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Two AI × MBTI galleries, a NotebookLM picture book and cover rechecks
+
+Added the two AI × MBTI galleries by 导演梅林君, with 24 original sheets each. Verified the author’s links, dimensions and SHA-256 for all 48 sheets. Eight sheets for NotebookLM, Cursor, Suno and Midjourney match the originals already cataloged. The atlas links to the creator’s files. Permission for republication or avatar crops awaits confirmation. [Concept gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aimbti-merlin-classic-design-gallery) · [Chibi gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aimbti-merlin-chibi-design-gallery)
+
+Added MeiMei’s original AI Trio designs and NotebookLM picture-book post, with their cover links and the verified librarian illustrations. The book entry links to the creator’s ten-page PDF. [AI Trio designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#meimei-ai-trio-original-designs) · [Picture book](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#meimei-notebooklm-picture-book)
+
+Rechecked 24 Bilibili uploads with pending covers by their original BV IDs, including the earlier Glass and Slow and the Hou Hui You Qi cover. Bilibili still returned no original cover for these uploads. The likes chart has 3,163 ranked entries and 42 pending. No scheduled likes reviews were due. [Cover recheck](../content/research/2026-12-27/december-27-unavailable-cover-recheck.json)
+
 ### 2026-12-27 · Four creator playlists, 64 fan works and WhiteDragonPet
 
 Verified the original uploads, covers and cumulative likes of 64 fan works found through creator profiles and AI Girls Weekly. Joint uploads credit the uploader and collaborators as listed by Bilibili. China Energy News’s APEC video links to the design showcase it cites by Creeper-北极之光. The full chart has 3,163 ranked entries and 42 pending. No scheduled reviews were due. [Full likes chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)
