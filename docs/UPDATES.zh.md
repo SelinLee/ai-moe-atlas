@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 角色图集的逐图原帖与使用范围
+
+为 13 项已收录的多图发布补上 120 个原图入口，按原帖顺序核对了 120 张图件的尺寸和 SHA-256。其中 79 张与此前存档的字节一致。 Gemini Pro 和 Flash 的 Pixiv 图集共 13 张，直接打开原图 URL 返回 403，目录链接作者图集，并标明 Flash 双人画是第 6 张。 [第二批 AI 娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bili-update) · [灿灿的角色图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini 表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮的混元设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aliang-hunyuan-chibi-design) · [逐图核验记录](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)
+
+Xx勿忘xX 的 Gemini 图集标明第 5 张惊讶表情是作者欢迎使用的版本。阿亮的 CC BY-NC-SA 4.0 声明对应自设混元娘，第 17 张为已逐图确认的混元设定。其他图件仍按各自出处核对使用条件。点赞榜本轮无到期项。
+
 ### 2026-12-27 · 上线录音声明、发行封面和作者原帖补记
 
 为《只对你有感觉》《新宝岛》《I Can’t Wait》等 32 首已收录歌曲补齐对应发行版的 ℗ 声明，逐条核对发行和音轨编号。18 首提供大陆区同版入口及已核对 SHA-256 的 18 张发行封面，另 14 首提供对应地区的官方发行目录。歌曲目录已有 166 首附录音声明。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [录音与封面证据](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)

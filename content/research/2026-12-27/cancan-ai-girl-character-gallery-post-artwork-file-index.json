@@ -1,0 +1,199 @@
+{
+  "url": "https://www.bilibili.com/opus/1259662694779191301",
+  "publisher": "灿灿同学",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-07T16:24:17.257Z",
+  "scope": "Creator’s public Bilibili article and labeled cast checked in isolated headless Chrome.",
+  "sourcePageSha256": "eb2d38cfa092bc30d225e1e883f5d5909f375ae14516a5a14d028ef8c6519f92",
+  "articleId": "cv53461899",
+  "opusId": "1259662694779191301",
+  "findings": {
+    "designCredit": "Publisher credits most designs to ZipZipPipe and identifies GPT-assisted adaptations",
+    "examples": [
+      "Kimi",
+      "Grok",
+      "GLM",
+      "Seed",
+      "MiMo",
+      "MiniMax"
+    ]
+  },
+  "priorEvidence": {
+    "path": "content/research/2026-11-07/cancan-ai-girl-character-gallery.json",
+    "sha256": "aa28b06b0d71d4805382320475b16a4137dfe75b24d0c0d847918a7dfb41bf69",
+    "kind": "browser-metadata-extract"
+  },
+  "previousArtworkEvidence": {
+    "path": "content/research/2026-11-08/cancan-ai-cast-reference.json",
+    "sha256": "3dc308947869020dc2f90cac163e6ff5b6b60bb7ff75ea2667cd5dd01afc9c1b",
+    "kind": "browser-metadata-extract"
+  },
+  "postArtworkReview": {
+    "publication": "https://www.bilibili.com/opus/1259662694779191301",
+    "publisher": "灿灿同学",
+    "platform": "bilibili",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:13:46.380Z",
+    "documentSha256": "397165e0c72fa19f7a4a9b6420932188bada2448d006863453b450d272652cef",
+    "title": "视频中用到的Ai娘形象 - 哔哩哔哩",
+    "identity": {
+      "publisher": "灿灿同学",
+      "earlierCover": {
+        "url": "https://i0.hdslb.com/bfs/new_dyn/c4b0409296a30b89821f0c8ba2d4be5a22777215.png",
+        "sha256": "7ece0960f8aae820762a81ab6e9d66e2725f2db796286ce858b2b8360c2eef99",
+        "position": 1,
+        "authorId": 22777215
+      },
+      "matchedEarlierImages": 1
+    },
+    "declaredPositions": 11,
+    "files": [
+      {
+        "position": 1,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/c4b0409296a30b89821f0c8ba2d4be5a22777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/c4b0409296a30b89821f0c8ba2d4be5a22777215.png@1192w",
+        "sha256": "7ece0960f8aae820762a81ab6e9d66e2725f2db796286ce858b2b8360c2eef99",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1743719,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:14:57.225Z",
+        "linked": true,
+        "retainedSha256": "7ece0960f8aae820762a81ab6e9d66e2725f2db796286ce858b2b8360c2eef99"
+      },
+      {
+        "position": 2,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/2ea426410e378bee2cda2fd8ab9292dc22777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/2ea426410e378bee2cda2fd8ab9292dc22777215.png@1192w",
+        "sha256": "73cfc91dc669b68ef5b1e702c78a1c3c5747824c8ce8143902cd140c3dc5a60a",
+        "width": 941,
+        "height": 1672,
+        "bytes": 2194773,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:14:58.030Z",
+        "linked": true
+      },
+      {
+        "position": 3,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/1c34c7222d79dfb3880201b0150903a622777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/1c34c7222d79dfb3880201b0150903a622777215.png@1192w_1788h",
+        "sha256": "b33809f41f099673c6a30b92d43a76e6bdf6c60ac96288c6a1b01d796b758a0d",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 2144355,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:14:57.876Z",
+        "linked": true
+      },
+      {
+        "position": 4,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/a7e36167ef5190840654647ce7b644a522777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/a7e36167ef5190840654647ce7b644a522777215.png@1192w",
+        "sha256": "98b46ab8ea07a2ce665f3995a30df84a86905f3befbae2ac52e235b4daa6d2aa",
+        "width": 941,
+        "height": 1672,
+        "bytes": 2197307,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:14:57.934Z",
+        "linked": true
+      },
+      {
+        "position": 5,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/9aea696da56f40f196237329458e5fb722777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/9aea696da56f40f196237329458e5fb722777215.png@1192w",
+        "sha256": "7e7c797b719662e7cfce233f02ce333b70f4453d9b68f7e9cddad12152344976",
+        "width": 941,
+        "height": 1672,
+        "bytes": 2083197,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:04.736Z",
+        "linked": true
+      },
+      {
+        "position": 6,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/e3dae1ff2ec8548ec5abf2e85089206822777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/e3dae1ff2ec8548ec5abf2e85089206822777215.png@1192w",
+        "sha256": "e2731e71dad69f43d01cf3d9d9e26225b188fc5384e030a565a740d6c5f4cee6",
+        "width": 940,
+        "height": 1672,
+        "bytes": 1963648,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:03.999Z",
+        "linked": true
+      },
+      {
+        "position": 7,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/4fb49691f4359e13ab508983db64d9d422777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/4fb49691f4359e13ab508983db64d9d422777215.png@1192w",
+        "sha256": "f6e95b9efcb6d49b2eb1a8b411f88d68a654a272e5ab6700b25f094049b7d163",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1951345,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:03.791Z",
+        "linked": true
+      },
+      {
+        "position": 8,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/a27b2413e3c23987ce314376e16bf45a22777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/a27b2413e3c23987ce314376e16bf45a22777215.png@1192w",
+        "sha256": "c5fdb28a8ddb17617955bfc30e88c9fabc65c5a987d1494ee04bb432179b5272",
+        "width": 941,
+        "height": 1672,
+        "bytes": 2222173,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:04.492Z",
+        "linked": true
+      },
+      {
+        "position": 9,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/0369bf3ff251fe81089508870e1a953922777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/0369bf3ff251fe81089508870e1a953922777215.png@1192w",
+        "sha256": "0db669155ae4baa7424e669b64c6ca92c7dd7d7ef027859769b5b991ea075b93",
+        "width": 937,
+        "height": 1678,
+        "bytes": 1527311,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:12.075Z",
+        "linked": true
+      },
+      {
+        "position": 10,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/7defb41e3595e40546afb14ca84cb23d22777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/7defb41e3595e40546afb14ca84cb23d22777215.png@1192w",
+        "sha256": "72ae804fbfabeac35f429a701c459fdb9dbd12502c77c68abd3c7b1543d7a0bb",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1487395,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:12.199Z",
+        "linked": true
+      },
+      {
+        "position": 11,
+        "url": "https://i0.hdslb.com/bfs/new_dyn/b54118b8f306b9ede2176052b9e18ee022777215.png",
+        "declared": "//i0.hdslb.com/bfs/new_dyn/b54118b8f306b9ede2176052b9e18ee022777215.png@1192w",
+        "sha256": "dd8646335503716c20a578f1f09c0d0f512f6c559bc33c7128f1fb15a526e922",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1584405,
+        "format": "png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T10:15:12.247Z",
+        "linked": true
+      }
+    ],
+    "gaps": [],
+    "scope": "Public images linked in original order, with the observed source bytes and attribution. A link does not assign a license to the image."
+  }
+}

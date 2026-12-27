@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · キャラクター作品集の画像別出典と利用条件
+
+収録済みの多画像投稿 13 件に原画像のリンクを 120 点追加。掲載順に 120 点の寸法と SHA-256 を確認し、うち 79 点は前回の記録と一致した。 Gemini Pro と Flash の Pixiv 原画像 13 点の直リンクは403を返したため、作者の作品ページへ案内する。Flash の二人絵は6枚目。 [AI 娘の第2弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bili-update) · [灿灿のキャラクター作品集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini の表情差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮の混元娘の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aliang-hunyuan-chibi-design) · [画像の確認記録](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)
+
+Xx勿忘xX は Gemini 作品集の5枚目、驚いた表情の利用を案内している。阿亮の CC BY-NC-SA 4.0 表示は自作の混元娘が対象で、17枚目を設定画として照合した。ほかの画像の利用条件は個別の出典で確認する。今回はいいね数の再確認期限に達した投稿なし。
+
 ### 2026-12-27 · 原盤権表示、配信ジャケットと作者の投稿情報を補記
 
 「只對你有感覺」「新宝島」「I Can’t Wait」など、収録済みの 32 曲に配信版の ℗ 表示を追加。配信版と収録曲の ID を照合した。18 曲には中国本土で同じ配信版を確認し、18 点の配信ジャケットの SHA-256 を記録。残り 14 曲は該当地域の公式配信カタログに案内する。原盤権表示付きの曲は計 166 曲。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [配信版とカバーの確認記録](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Ordered image sources and artwork terms for character galleries
+
+Added 120 image links across 13 existing posts. Verified the dimensions and SHA-256 of 120 files in the original post order, with 79 files matching earlier receipts byte for byte. The direct URLs for 13 images in the Gemini Pro and Flash Pixiv galleries returned 403. The directory links the galleries and identifies the Flash duo illustration as figure 6. [Second AI Girls set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bili-update) · [Cancan’s character gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini reactions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮’s Hunyuan design](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aliang-hunyuan-chibi-design) · [Image verification log](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)
+
+Xx勿忘xX invites use of the fifth image in the Gemini gallery, the surprised reaction. 阿亮’s CC BY-NC-SA 4.0 statement applies to their Hunyuan Girl design, identified in figure 17. Check the source of each other image for its own terms. No like counts were due for review.
+
 ### 2026-12-27 · Recording notices, release covers and original-upload credits
 
 Added the release-specific ℗ notice for 32 existing songs, including Only Have Feelings for You, Shin Takara Jima and I Can’t Wait. Each entry identifies the release and track IDs. 18 songs link to the same edition in the mainland storefront, with 18 release covers checked by SHA-256. The other 14 songs link to the official catalog for their editions. The song directory now has 166 recording notices. [Song directory](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Recording and artwork evidence](../content/research/2026-12-27/verified-recording-editions-and-release-artwork-december-27.json)

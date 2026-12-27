@@ -1,0 +1,364 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "totals": {
+    "posts": 13,
+    "checkedPosts": 15,
+    "images": 120,
+    "newLinks": 120,
+    "unchangedFiles": 79,
+    "pending": 13,
+    "pixiv": 2
+  },
+  "publications": [
+    {
+      "id": "bili-update",
+      "publication": "https://www.bilibili.com/opus/1236803362705375305",
+      "publisher": "ZipZipPipe",
+      "platform": "bilibili",
+      "positions": 9,
+      "verified": 9,
+      "links": 9,
+      "unchangedFiles": 9,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/bili-update-post-artwork-file-index.json",
+        "sha256": "4fd95a24b681ffd9e72a64ccd7677538ba6e8e6563986d73921d218c0c4691f9",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "zipzippipe-opencode-gallery",
+      "publication": "https://www.bilibili.com/opus/1233069202138464289",
+      "publisher": "ZipZipPipe",
+      "platform": "bilibili",
+      "positions": 9,
+      "verified": 9,
+      "links": 9,
+      "unchangedFiles": 2,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/zipzippipe-opencode-gallery-post-artwork-file-index.json",
+        "sha256": "810c20dafd785b84a94ad8bbf56a8fcff22d317d4906ad5f80ea4266287ac69a",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "shi-moss-image-design",
+      "publication": "https://www.bilibili.com/opus/1265454286364475399",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 13,
+      "verified": 13,
+      "links": 13,
+      "unchangedFiles": 13,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/shi-moss-image-design-post-artwork-file-index.json",
+        "sha256": "b2467637fdbb463897776cadffb9eb223513923a4c980398f24df5ddb17240c6",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "shi-diandian-design",
+      "publication": "https://www.bilibili.com/opus/1262407612636332038",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 13,
+      "verified": 13,
+      "links": 13,
+      "unchangedFiles": 13,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/shi-diandian-design-post-artwork-file-index.json",
+        "sha256": "0b40c7ca358abfc045df0ab160cb52e672034f0c95ff8187f85712560673adfa",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "shi-ant-ling-design",
+      "publication": "https://www.bilibili.com/opus/1258423639675502601",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 9,
+      "verified": 9,
+      "links": 9,
+      "unchangedFiles": 9,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/shi-ant-ling-design-post-artwork-file-index.json",
+        "sha256": "0c71967bc3aeb23ca2c974c33274b7a0f749b8d77ec4e412a7a31ebeb1aa529b",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "shi-unisound-u2-design",
+      "publication": "https://www.bilibili.com/opus/1257685897406578689",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 9,
+      "verified": 9,
+      "links": 9,
+      "unchangedFiles": 9,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/shi-unisound-u2-design-post-artwork-file-index.json",
+        "sha256": "d92683ec42b08a9f01b4d42f46fb3739f45fe0616de5e0f19d8b56ed07c669df",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "shi-longcat-revised-design",
+      "publication": "https://www.bilibili.com/opus/1262838853165645826",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 13,
+      "verified": 13,
+      "links": 13,
+      "unchangedFiles": 13,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/shi-longcat-revised-design-post-artwork-file-index.json",
+        "sha256": "76f2f235b3ed7b9f1b84e739672a3b4b1deaa2a0a123a2b7238ab4def2c5cbef",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "zipzippipe-white-dragon-turnarounds",
+      "publication": "https://www.bilibili.com/opus/1238613841710940181",
+      "publisher": "ZipZipPipe",
+      "platform": "bilibili",
+      "positions": 3,
+      "verified": 3,
+      "links": 3,
+      "unchangedFiles": 3,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/zipzippipe-white-dragon-turnarounds-post-artwork-file-index.json",
+        "sha256": "11bf267cd6a8870d0f5fba09274c7a06ac5e731295ed69362795174d08ba1c2c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "aliang-hunyuan-chibi-design",
+      "publication": "https://www.bilibili.com/opus/1270053526331981826",
+      "publisher": "阿亮今年必发财",
+      "platform": "bilibili",
+      "positions": 20,
+      "verified": 20,
+      "links": 20,
+      "unchangedFiles": 2,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/aliang-hunyuan-chibi-design-post-artwork-file-index.json",
+        "sha256": "70eda28f00335da73e9064cf10bf1872476c64aff203c0cf56c24b960834c223",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "fuh-stepfun-original",
+      "publication": "https://www.bilibili.com/opus/1250303372583501829",
+      "publisher": "甶丶",
+      "platform": "bilibili",
+      "positions": 3,
+      "verified": 3,
+      "links": 3,
+      "unchangedFiles": 3,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/fuh-stepfun-original-post-artwork-file-index.json",
+        "sha256": "263b708e3fea828bb6b0ba8f548fb8ddb95e49bb8cc0aa7898b0517801145176",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "zipzippipe-gitlab-girl-character-art",
+      "publication": "https://www.bilibili.com/opus/1237770103999692803",
+      "publisher": "ZipZipPipe",
+      "platform": "bilibili",
+      "positions": 3,
+      "verified": 3,
+      "links": 3,
+      "unchangedFiles": 1,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/zipzippipe-gitlab-girl-character-art-post-artwork-file-index.json",
+        "sha256": "85f0ef344bafb8a4fe87fe4d38f069cc43f8b59056633ff61243132c5e7060b2",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "qinv-gemini-pro-pixiv-source",
+      "publication": "https://www.pixiv.net/artworks/150323370",
+      "publisher": "我已经有杰米奈了",
+      "platform": "pixiv",
+      "positions": 7,
+      "verified": 0,
+      "links": 0,
+      "unchangedFiles": 0,
+      "documentSha256": "df59ebfee65b27a152538236a3761ac3884bb78730d71b44df5428c79e5cf899",
+      "observedAt": "2026-12-27T10:12:53.983Z",
+      "gaps": [
+        {
+          "position": 1,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p0.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.008Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 2,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p1.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.012Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 3,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p2.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.015Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 4,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p3.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.012Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 5,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p4.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.557Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 6,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p5.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.542Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 7,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/23/21/150323370_p6.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.564Z",
+          "reason": "Original image did not return as a public link."
+        }
+      ]
+    },
+    {
+      "id": "qinv-gemini-flash-pixiv-edition",
+      "publication": "https://www.pixiv.net/artworks/150323953",
+      "publisher": "我已经有杰米奈了",
+      "platform": "pixiv",
+      "positions": 6,
+      "verified": 0,
+      "links": 0,
+      "unchangedFiles": 0,
+      "documentSha256": "7298efb375c59f8b4a3aaae7a109995b03e9306c841740665e25601d6a0bc0d4",
+      "observedAt": "2026-12-27T10:12:59.380Z",
+      "gaps": [
+        {
+          "position": 1,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p0.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:38.540Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 2,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p1.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:39.094Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 3,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p2.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:39.093Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 4,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p3.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:39.074Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 5,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p4.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:39.076Z",
+          "reason": "Original image did not return as a public link."
+        },
+        {
+          "position": 6,
+          "url": "https://i.pximg.net/img-original/img/2026/10/01/17/44/41/150323953_p5.jpg",
+          "httpStatus": 403,
+          "observedAt": "2026-12-27T10:16:40.052Z",
+          "reason": "Original image did not return as a public link."
+        }
+      ]
+    },
+    {
+      "id": "cancan-ai-girl-character-gallery",
+      "publication": "https://www.bilibili.com/opus/1259662694779191301",
+      "publisher": "灿灿同学",
+      "platform": "bilibili",
+      "positions": 11,
+      "verified": 11,
+      "links": 11,
+      "unchangedFiles": 1,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/cancan-ai-girl-character-gallery-post-artwork-file-index.json",
+        "sha256": "86bd38d4ee811cecdeca0266b14543c85971a8db7173f8af35713837c3ff3595",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "xxwuwang-gemini-expressions",
+      "publication": "https://www.bilibili.com/opus/1264669110489317411",
+      "publisher": "Xx勿忘xX",
+      "platform": "bilibili",
+      "positions": 5,
+      "verified": 5,
+      "links": 5,
+      "unchangedFiles": 1,
+      "gaps": [],
+      "evidence": {
+        "path": "content/research/2026-12-27/xxwuwang-gemini-expressions-post-artwork-file-index.json",
+        "sha256": "292b1a619382a7f0cc139db0b1ee5b0f89095a1686d6f2093f2addb70842fe71",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "pixiv": [
+    {
+      "id": "qinv-gemini-pro-pixiv-source",
+      "publication": "https://www.pixiv.net/artworks/150323370",
+      "evidence": {
+        "path": "content/research/2026-12-27/qinv-gemini-pro-pixiv-source-gallery-access-recheck.json",
+        "sha256": "fdd32686c6aa0de7895de4526c197a88d16291f347b3a20f0c78031f6c2ad8e8",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "id": "qinv-gemini-flash-pixiv-edition",
+      "publication": "https://www.pixiv.net/artworks/150323953",
+      "evidence": {
+        "path": "content/research/2026-12-27/qinv-gemini-flash-pixiv-edition-gallery-access-recheck.json",
+        "sha256": "7d2a2029d2164958c0ed61206d14b15257566b8aa982475c242eb719a03c9b44",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ],
+  "pendingSources": [],
+  "scope": "Checked existing multi-image posts against verified author pages and file identities. New links follow public post order. No article license is inferred for the whole collection."
+}

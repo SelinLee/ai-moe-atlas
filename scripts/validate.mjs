@@ -148,6 +148,29 @@ for (const frame of uploadCovers.bilibiliFirstFrames) {
   coverPublications.add(frame.publication);
 }
 const bilibiliPostImage=/^https:\/\/i\d+\.hdslb\.com\/bfs\/(?:new_dyn|album|article)\/[a-zA-Z0-9_.-]+\.(png|jpe?g|webp)$/;
+for (const record of resources.records) {
+  const links=record.relations.filter(link=>link.role==='creator-post-image');
+  if(!links.length) continue;
+  const source=await readEvidence(record.evidence,resourceRoot);
+  const review=source.postArtworkReview;
+  const files=review?.files?.filter(file=>file.linked) ?? [];
+  if(record.category!=='sources' || !/^https:\/\/www\.bilibili\.com\/opus\/\d+$/.test(record.url) ||
+     review?.publication!==record.url || review.httpStatus!==200 ||
+     review.publisher!==record.publisher || !digestPattern.test(review.documentSha256) ||
+     !Number.isFinite(Date.parse(review.observedAt)) || files.length!==links.length) {
+    throw new Error('Invalid image source review: '+record.id);
+  }
+  let previousPosition=0;
+  for(const [index,file] of files.entries()) {
+    if(!bilibiliPostImage.test(file.url) || file.url!==links[index].url || file.httpStatus!==200 ||
+       !Number.isSafeInteger(file.position) || file.position<=previousPosition || !digestPattern.test(file.sha256) ||
+       ![file.bytes,file.width,file.height].every(value=>Number.isSafeInteger(value)&&value>0) ||
+       !(Date.parse(file.observedAt)>=Date.parse(review.observedAt))) {
+      throw new Error('Image source link differs from the reviewed file: '+record.id);
+    }
+    previousPosition=file.position;
+  }
+}
 for (const cover of uploadCovers.bilibiliPostImages) {
   const record=recordsByUrl.get(cover.publication);
   const linked=cover.sourceUrl!==undefined;
