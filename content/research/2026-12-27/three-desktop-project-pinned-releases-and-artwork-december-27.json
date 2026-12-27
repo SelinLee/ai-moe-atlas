@@ -1,0 +1,519 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+  "scope": "Verified the public release pages, tag commits, pinned author documentation and selected artwork files. Package hashes for all three projects come from publisher metadata. The dsh-TUI SHA256SUMS text matches that release metadata. This record distinguishes artwork provenance from program terms.",
+  "projects": [
+    {
+      "id": "deepy",
+      "repository": "ccch1mneyyy/dsh-TUI",
+      "version": "v0.22.0",
+      "releaseUrl": "https://github.com/ccch1mneyyy/dsh-TUI/releases/tag/v0.22.0",
+      "publishedAt": "2026-12-26T21:15:26Z",
+      "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+      "tagObject": {
+        "sha": "463cb5e6620d929c82517617827911b51ef9f3c3",
+        "type": "tag",
+        "url": "https://api.github.com/repos/ccch1mneyyy/dsh-TUI/git/tags/463cb5e6620d929c82517617827911b51ef9f3c3"
+      },
+      "metadataApi": "https://api.github.com/repos/ccch1mneyyy/dsh-TUI/releases/498867123",
+      "metadataSha256": "5b75674fd732e1fb3d84c317464f8e8715ea53b183430548034dea889d8bbb22",
+      "metadataFields": "tag_name,published_at,assets",
+      "releasePage": {
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/tag/v0.22.0",
+        "finalUrl": "https://github.com/ccch1mneyyy/dsh-TUI/releases/tag/v0.22.0",
+        "httpStatus": 200,
+        "title": "Release v0.22.0 · ccch1mneyyy/dsh-TUI · GitHub",
+        "heading": [
+          "Repository navigation",
+          "v0.22.0",
+          "\n        Choose a tag to compare\n      ",
+          "Sorry, something went wrong.",
+          "Sorry, something went wrong."
+        ],
+        "accessedAt": "2026-12-27T11:35:46.081Z",
+        "htmlSha256": "d40ca0d23f7b30f9efb885b3c665460b0ce136d34f748479bd35c759bf87183e"
+      },
+      "files": [
+        {
+          "path": "README_ZH.md",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:39.946Z",
+          "bytes": 11643,
+          "sourceSha256": "0a9dc30bf3906a31cc16f09ad5185c6f83fbb2f1c71cde56dccf54b6dd86ab15",
+          "gitBlobSha": "30ab465c22dd3844a1bb9e6a1902d3a8b71a3412"
+        },
+        {
+          "path": "README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/README.md",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/README.md",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:39.839Z",
+          "bytes": 12008,
+          "sourceSha256": "dfa8477cc6943923314ee558086b23c70c7cd75b3c395da3696711714809cebb",
+          "gitBlobSha": "915c624a9ea0d7b7a21b659aafd425834debbd0e"
+        },
+        {
+          "path": "LICENSE",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/LICENSE",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/LICENSE",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "github-contents-api",
+          "accessedAt": "2026-12-27T11:35:41.970Z",
+          "bytes": 1079,
+          "sourceSha256": "54f2c59427af6a22111dade86a39605a17826a7d44e98801c42e3ab21889f884",
+          "gitBlobSha": "5a7e549dc5458fb1621fe8b5419a2581671baf89"
+        },
+        {
+          "path": "THIRD_PARTY_LICENSES",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/THIRD_PARTY_LICENSES",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/THIRD_PARTY_LICENSES",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:39.925Z",
+          "bytes": 4221,
+          "sourceSha256": "b3c6ec38d2eaf7335be54160330e785110a4a0434d7a4f66781a0d0192ad4b1e",
+          "gitBlobSha": "5dcfcabb97073c474c12ed7ac417552a0a76ce07"
+        },
+        {
+          "path": "assets/deepy/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/assets/deepy/README.md",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/assets/deepy/README.md",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:43.612Z",
+          "bytes": 2754,
+          "sourceSha256": "a40c6e4182b35822757637f44a8c70d573078fe89796fe5dc01d4eda09bc1b81",
+          "gitBlobSha": "15ecc4e08bc0e6e152ad6b096df6077c14b20b49"
+        },
+        {
+          "path": "assets/deepy/frames.json",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/assets/deepy/frames.json",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/assets/deepy/frames.json",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "github-contents-api",
+          "accessedAt": "2026-12-27T11:35:46.154Z",
+          "bytes": 274236,
+          "sourceSha256": "48fecd5f89e8e565e306e179c8c8db9749bcf3b5e99569de4e83b315f49c2d14",
+          "gitBlobSha": "fd291c8991ee19c96ef8c60b29c07653fe42eb52"
+        },
+        {
+          "path": "assets/whaleGirl/README.md",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/assets/whaleGirl/README.md",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/assets/whaleGirl/README.md",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:43.684Z",
+          "bytes": 1050,
+          "sourceSha256": "110562c81665b06518232db7a6351cbba21be35d6e3f7c243150d77b03d274e4",
+          "gitBlobSha": "6b1b9d876da8a2639c59fb114fe2de61439f35c1"
+        },
+        {
+          "path": "assets/whaleGirl/frames.json",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/assets/whaleGirl/frames.json",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/assets/whaleGirl/frames.json",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "github-contents-api",
+          "accessedAt": "2026-12-27T11:35:46.156Z",
+          "bytes": 367622,
+          "sourceSha256": "375d8791d4d3fe5b7a62a58c19d5452982c38ed0b4899580f9891133241ab94a",
+          "gitBlobSha": "02ea971bba07211e7e636f200c857a46d03cf119"
+        },
+        {
+          "path": "docs/assets/readme/preview-zh.svg",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/preview-zh.svg",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/preview-zh.svg",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:47.337Z",
+          "bytes": 336899,
+          "sourceSha256": "67548a24cfe16cdef7054f9115d2183ab5af8ae0ebf63a4005b03e3b8f5cf420",
+          "gitBlobSha": "1f33747b45602516060040f7ad8e1fa8b8ad9782",
+          "width": 908,
+          "height": 756,
+          "format": "svg"
+        },
+        {
+          "path": "docs/assets/readme/hero-zh-light.webp",
+          "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/hero-zh-light.webp",
+          "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/hero-zh-light.webp",
+          "sourceSha256": "9a9789848e93fae605f06220380823840ae53153a2d368c365645ca05d271bb2",
+          "gitBlobSha": "4e8e186db705d81b9ca38c46d2ec1e822bcc4b99",
+          "httpStatus": 200,
+          "transport": "github-git-blob",
+          "bytes": 192472,
+          "width": 2400,
+          "height": 1260,
+          "format": "webp",
+          "directVerified": true,
+          "accessedAt": "2026-12-27T11:37:32.392Z"
+        }
+      ],
+      "assets": [
+        {
+          "name": "dsh-tui-setup-win-x64.exe",
+          "id": 948748548,
+          "bytes": 312887736,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-setup-win-x64.exe",
+          "digest": "sha256:8e9291f4d3da63a99b1da512a0bc818e27be17293eba4944f1a0969d010a2d91"
+        },
+        {
+          "name": "dsh-tui-setup.zip",
+          "id": 948748542,
+          "bytes": 8591,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-setup.zip",
+          "digest": "sha256:cf2be16f337ea204b3d30e020dc8241b72152caf72809af26e5b48149761842c"
+        },
+        {
+          "name": "dsh-tui-standalone-darwin-arm64.tar.gz",
+          "id": 948748538,
+          "bytes": 595870630,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-standalone-darwin-arm64.tar.gz",
+          "digest": "sha256:25ba62c7b1f3178bc7dd5cafb191166a42c528fdff5d413b85474fd16ea06d13"
+        },
+        {
+          "name": "dsh-tui-standalone-darwin-x64.tar.gz",
+          "id": 948748544,
+          "bytes": 597053646,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-standalone-darwin-x64.tar.gz",
+          "digest": "sha256:8bae9e233628d9e30b66b478b21208b6b12b240d84e1c201b425989a81d2c741"
+        },
+        {
+          "name": "dsh-tui-standalone-linux-arm64.tar.gz",
+          "id": 948748599,
+          "bytes": 599319992,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-standalone-linux-arm64.tar.gz",
+          "digest": "sha256:6caa67d537393e6d17e6d16b5721415e7606aa946729b5a0067585bf6a372b0d"
+        },
+        {
+          "name": "dsh-tui-standalone-linux-x64.tar.gz",
+          "id": 948748622,
+          "bytes": 599785473,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-standalone-linux-x64.tar.gz",
+          "digest": "sha256:ddd831837877a6d9b4b6b76371d23e1d85fab375c149f5e0c69c0ec2085fe625"
+        },
+        {
+          "name": "dsh-tui-standalone-win-x64.zip",
+          "id": 948750087,
+          "bytes": 607269630,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/dsh-tui-standalone-win-x64.zip",
+          "digest": "sha256:99437077a3ea728be45162c3fbc7062ab2f9bdff839d6a8b33f60ad22fe7cae6"
+        },
+        {
+          "name": "SHA256SUMS",
+          "id": 948748541,
+          "bytes": 687,
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/SHA256SUMS",
+          "digest": "sha256:ee26be85df77904582721dd9ed3a31a3148862b960db5004f8e601e41476bda8"
+        }
+      ],
+      "previousEvidence": {
+        "path": "content/research/2026-11-27/dsh-tui-deepy-pixel-whale.json",
+        "sha256": "d77453d4e3ff12f139916b4ae5e2c99c6282f62afa996ba7789f21fae46a9d3c",
+        "kind": "browser-metadata-extract"
+      },
+      "releaseChecksums": {
+        "publishedText": "https://github.com/ccch1mneyyy/dsh-TUI/releases/download/v0.22.0/SHA256SUMS",
+        "sha256": "ee26be85df77904582721dd9ed3a31a3148862b960db5004f8e601e41476bda8",
+        "bytes": 687,
+        "packageEntries": 7,
+        "assetDigestsMatch": true
+      },
+      "appearance": {
+        "deepy": {
+          "frameSize": [
+            42,
+            30
+          ],
+          "animations": 20
+        },
+        "whaleGirl": {
+          "animations": 22
+        },
+        "olderPreviewMatches": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/preview-zh.svg",
+        "readmeCoverDeclaration": {
+          "line": 8,
+          "text": "<img src=\"docs/assets/readme/hero-zh-light.webp\" alt=\"dsh-TUI：让 DeepSeek Harness 在终端里更好用\" width=\"100%\">"
+        }
+      }
+    },
+    {
+      "id": "copiwaifu",
+      "repository": "Panzer-Jack/Copiwaifu",
+      "version": "app-v1.3.0",
+      "releaseUrl": "https://github.com/Panzer-Jack/Copiwaifu/releases/tag/app-v1.3.0",
+      "publishedAt": "2026-11-13T05:23:31Z",
+      "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+      "tagObject": {
+        "sha": "c785b3aa067a2b243c13e4271438901bb6aa5e08",
+        "type": "tag",
+        "url": "https://api.github.com/repos/Panzer-Jack/Copiwaifu/git/tags/c785b3aa067a2b243c13e4271438901bb6aa5e08"
+      },
+      "metadataApi": "https://api.github.com/repos/Panzer-Jack/Copiwaifu/releases/443848659",
+      "metadataSha256": "18b78b3d866c1a5efe1fed9469a809120d0636320788e4705845bb5d873e6f4e",
+      "metadataFields": "tag_name,published_at,assets",
+      "releasePage": {
+        "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/tag/app-v1.3.0",
+        "finalUrl": "https://github.com/Panzer-Jack/Copiwaifu/releases/tag/app-v1.3.0",
+        "httpStatus": 200,
+        "title": "Release App v1.3.0 · Panzer-Jack/Copiwaifu · GitHub",
+        "heading": [
+          "Repository navigation",
+          "App v1.3.0",
+          "\n        Choose a tag to compare\n      ",
+          "Sorry, something went wrong.",
+          "Sorry, something went wrong."
+        ],
+        "accessedAt": "2026-12-27T11:35:50.371Z",
+        "htmlSha256": "e401f002b1b25b1c3f0e30aa242ff6d84813b2e4ff56ebd75bb703eb2010ab3b"
+      },
+      "files": [
+        {
+          "path": "README.zh-CN.md",
+          "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md",
+          "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+          "httpStatus": 200,
+          "transport": "github-contents-api",
+          "accessedAt": "2026-12-27T11:35:52.407Z",
+          "bytes": 7519,
+          "sourceSha256": "88f163cc2dea3d53b2a6d30693ddbdfa545f5a6a875d56723fe9be079beb40e7",
+          "gitBlobSha": "54de5042abc01dba14416579ae3f3ff8b65eb5b6"
+        },
+        {
+          "path": "LICENSE",
+          "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/LICENSE",
+          "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:49.875Z",
+          "bytes": 1073,
+          "sourceSha256": "c779812be49f00a72391924a29cce4c89ecb3f305802bfc34ccf7398031f58d2",
+          "gitBlobSha": "1f1415aac6c9991441fd8ed11ecc599aeee8e7cf"
+        },
+        {
+          "path": "public/Core/LICENSE.md",
+          "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/public/Core/LICENSE.md",
+          "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:49.974Z",
+          "bytes": 520,
+          "sourceSha256": "b81e37048010ef1d336106151201a0323c3309cae44aecdedf57831fe88fa991",
+          "gitBlobSha": "4139d4f3b286105705790e02aba8539fc6150020"
+        },
+        {
+          "path": "docs/src/assets/images/main.png",
+          "rawUrl": "https://raw.githubusercontent.com/Panzer-Jack/Copiwaifu/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/assets/images/main.png",
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/docs/src/assets/images/main.png",
+          "commit": "ce56b4cdae67e6a31e02ba4cb2e0159121664bd5",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:51.771Z",
+          "bytes": 3147790,
+          "sourceSha256": "0be12bda497e4ccf949518b4d19b19db617df27da7f0f4a447ab93335df67da3",
+          "gitBlobSha": "93941bc06b343f71f8b3f1fb860661ab7974ff68",
+          "width": 2046,
+          "height": 1117,
+          "format": "png"
+        }
+      ],
+      "assets": [
+        {
+          "name": "copiwaifu_1.3.0_aarch64.dmg",
+          "id": 742419944,
+          "bytes": 20033847,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_aarch64.dmg",
+          "digest": "sha256:3fdd9791c192c05f9a76ae68f65c063b63bc4f6570e3104b01836d7ec2c5ea1e"
+        },
+        {
+          "name": "copiwaifu_1.3.0_x64-setup.exe",
+          "id": 742426652,
+          "bytes": 18036020,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_x64-setup.exe",
+          "digest": "sha256:e2827b3cabd7bd77410fde504b7a4c4f89ade13ff27a54452c25b27ef4d3f75d"
+        },
+        {
+          "name": "copiwaifu_1.3.0_x64-setup.exe.sig",
+          "id": 742426767,
+          "bytes": 440,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_x64-setup.exe.sig",
+          "digest": "sha256:fa186dd0a5369f844fcdaa8f7a4243a91df1cb0e2e25611c574fc68f83a78b76"
+        },
+        {
+          "name": "copiwaifu_1.3.0_x64.dmg",
+          "id": 742423303,
+          "bytes": 20144585,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_x64.dmg",
+          "digest": "sha256:67af165fad0a75287e8ea33ee21f4cb2d8e5613f7aebb69437ea69d2282e6ca9"
+        },
+        {
+          "name": "copiwaifu_1.3.0_x64_en-US.msi",
+          "id": 742426563,
+          "bytes": 19841024,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_x64_en-US.msi",
+          "digest": "sha256:b406b5143800acb8a4f72f25f598cc8660239b32f14f44ea722743b1234fb943"
+        },
+        {
+          "name": "copiwaifu_1.3.0_x64_en-US.msi.sig",
+          "id": 742426629,
+          "bytes": 440,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_1.3.0_x64_en-US.msi.sig",
+          "digest": "sha256:177d7d1dc5078b4fed2ff5911c474750f95e8ec1a6e2c8a53d64f0cbcc0179bd"
+        },
+        {
+          "name": "copiwaifu_aarch64.app.tar.gz",
+          "id": 742420020,
+          "bytes": 20034091,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_aarch64.app.tar.gz",
+          "digest": "sha256:77094fe48c5907480e9e16b039f59d042706ee20a5193cd9cec286a8cf27ad0f"
+        },
+        {
+          "name": "copiwaifu_aarch64.app.tar.gz.sig",
+          "id": 742420072,
+          "bytes": 428,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_aarch64.app.tar.gz.sig",
+          "digest": "sha256:3c3adf726bb1c562ebad464d037b3a47a6b1314372e8d45bb4b2751671702d32"
+        },
+        {
+          "name": "copiwaifu_x64.app.tar.gz",
+          "id": 742423409,
+          "bytes": 20081746,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_x64.app.tar.gz",
+          "digest": "sha256:91f1cb261507e9eb8935573049882d9c42d9f74aa27d7f557891c43693754381"
+        },
+        {
+          "name": "copiwaifu_x64.app.tar.gz.sig",
+          "id": 742423527,
+          "bytes": 428,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/copiwaifu_x64.app.tar.gz.sig",
+          "digest": "sha256:a08254f5a863e175b5c247724c49262be5f4f5ef07bcf124167e93888102043a"
+        },
+        {
+          "name": "latest.json",
+          "id": 742431059,
+          "bytes": 4656,
+          "url": "https://github.com/Panzer-Jack/Copiwaifu/releases/download/app-v1.3.0/latest.json",
+          "digest": "sha256:0c2fd23811adc948fd390c0128f8b379079e207d1d2bdde8bb5ce235d6224b85"
+        }
+      ],
+      "previousEvidence": {
+        "path": "content/research/2026-12-27/copiwaifu-yulia-website-artwork-and-terms.json",
+        "sha256": "efeab4bb48020f0fea37e7180930c5090834a00ea645edbb86610ff5dd4060d2",
+        "kind": "browser-metadata-extract"
+      },
+      "licenseDeclaration": [
+        {
+          "line": 166,
+          "text": "本项目使用 MIT License，见 [LICENSE](LICENSE)。"
+        },
+        {
+          "line": 168,
+          "text": "仓库内附带的 Live2D Cubism Core 文件使用其各自的许可证，见 [public/Core/LICENSE.md](public/Core/LICENSE.md) 和 [public/Core/README.md](public/Core/README.md)。"
+        }
+      ]
+    },
+    {
+      "id": "kimi",
+      "repository": "izayoi-sanson/Kimi-musume-pet",
+      "version": "v0.0.2",
+      "releaseUrl": "https://github.com/izayoi-sanson/Kimi-musume-pet/releases/tag/v0.0.2",
+      "publishedAt": "2026-12-18T12:27:11Z",
+      "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+      "tagObject": {
+        "sha": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+        "type": "commit",
+        "url": "https://api.github.com/repos/izayoi-sanson/Kimi-musume-pet/git/commits/c38e55efb8a4d31a75997600d31f7e9f14a82fea"
+      },
+      "metadataApi": "https://api.github.com/repos/izayoi-sanson/Kimi-musume-pet/releases/487859300",
+      "metadataSha256": "c250a8d4db7e759ebe9529e224adbd6c63c2c09a14451debc55f95db5585dd6e",
+      "metadataFields": "tag_name,published_at,assets",
+      "releasePage": {
+        "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/releases/tag/v0.0.2",
+        "finalUrl": "https://github.com/izayoi-sanson/Kimi-musume-pet/releases/tag/v0.0.2",
+        "httpStatus": 200,
+        "title": "Release v0.0.2 · izayoi-sanson/Kimi-musume-pet · GitHub",
+        "heading": [
+          "Repository navigation",
+          "v0.0.2",
+          "\n        Choose a tag to compare\n      ",
+          "Sorry, something went wrong.",
+          "Sorry, something went wrong."
+        ],
+        "accessedAt": "2026-12-27T11:35:53.924Z",
+        "htmlSha256": "3bcb7d0c24affb60ccbcacf34153ac655253a7481ddd985d1dea80749646f580"
+      },
+      "files": [
+        {
+          "path": "README.md",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:53.671Z",
+          "bytes": 13308,
+          "sourceSha256": "a29599e27f53247c237dc578fbc7f5c45fd87b59397e5a6739d9486abd98153b",
+          "gitBlobSha": "47a41302dca5afb56587215bde6458371066f5db"
+        },
+        {
+          "path": "01-idle-static.png",
+          "rawUrl": "https://raw.githubusercontent.com/izayoi-sanson/Kimi-musume-pet/c38e55efb8a4d31a75997600d31f7e9f14a82fea/01-idle-static.png",
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/01-idle-static.png",
+          "commit": "c38e55efb8a4d31a75997600d31f7e9f14a82fea",
+          "httpStatus": 200,
+          "transport": "isolated-headless-google-chrome",
+          "accessedAt": "2026-12-27T11:35:53.740Z",
+          "bytes": 117159,
+          "sourceSha256": "5d637fc3620608c3cf96be8e0c421f8b7f5263ec01c4488ef0628751f0ebadbb",
+          "gitBlobSha": "41ed881ee1f54e8db13a45d9ca5fb586b7336a08",
+          "width": 256,
+          "height": 288,
+          "format": "png"
+        }
+      ],
+      "assets": [
+        {
+          "name": "kimi-work-musumePet-Agent-V0.0.2-2026.12.18.zip",
+          "id": 900997943,
+          "bytes": 11798739,
+          "url": "https://github.com/izayoi-sanson/Kimi-musume-pet/releases/download/v0.0.2/kimi-work-musumePet-Agent-V0.0.2-2026.12.18.zip",
+          "digest": "sha256:8cbb23c7370a914c291b9b4fb839328c00e4e5f8a35a2e64281015651bdf2c48"
+        }
+      ],
+      "previousEvidence": {
+        "path": "content/research/2026-12-01/kimi-work-musume-pet.json",
+        "sha256": "9f49bbd99f9c33408906e27b3a8a1b7b8cadce75096eef96394297391e12a765",
+        "kind": "browser-metadata-extract"
+      },
+      "licenseDeclaration": [
+        {
+          "line": 256,
+          "text": "插件清单当前声明代码许可为 **MIT**。该许可不自动覆盖角色美术、参考素材、Kimi 名称及相关标识。"
+        },
+        {
+          "line": 258,
+          "text": "`aboutme-pets` 的 README 说明，其 Kimi 基础立绘来自 `lokicorvus/crosspet`，相关角色立绘采用 **CC BY-NC-SA 4.0**；公开分发时应保留署名，遵守非商业性使用和相同方式共享要求。鲸鱼娘表情包等其他参考素材的权利仍归各自作者或权利人，公开使用前应确认其授权边界。"
+        }
+      ]
+    }
+  ],
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T11:35:39.946Z"
+}

@@ -78,20 +78,41 @@ export async function readPendingAnimationCandidates(registry, root) {
 
 export async function readInteractiveStars(registry, root) {
   const snapshot = await readEvidence(registry.interactiveStarEvidence, root);
-  if (snapshot.method !== 'GitHub REST repository metadata' || snapshot.field !== 'stargazers_count' || !Array.isArray(snapshot.records)) {
+  const graphql = snapshot.method === 'GitHub GraphQL repository metadata';
+  const rest = snapshot.method === 'GitHub REST repository metadata';
+  if ((!graphql && !rest) || snapshot.field !== (graphql ? 'stargazerCount' : 'stargazers_count') || !Array.isArray(snapshot.records)) {
     throw new Error('Invalid interactive Star snapshot');
+  }
+  const responses = new Map();
+  if (graphql) {
+    if (!Array.isArray(snapshot.responses) || !snapshot.responses.length || !Number.isSafeInteger(snapshot.checkedCount) || snapshot.checkedCount < 1) {
+      throw new Error('Missing interactive Star query evidence');
+    }
+    for (const response of snapshot.responses) {
+      if (response.source !== 'https://api.github.com/graphql' || !/^[a-f0-9]{64}$/.test(response.responseSha256) ||
+          !/^[a-f0-9]{64}$/.test(response.querySha256) || !Number.isFinite(Date.parse(response.observedAt)) ||
+          !Number.isSafeInteger(response.requested) || response.requested < 1 || responses.has(response.responseSha256)) {
+        throw new Error('Invalid interactive Star query evidence');
+      }
+      responses.set(response.responseSha256, response.observedAt);
+    }
   }
   const projects = new Map(registry.records.filter(record => record.category === 'interactive').map(record => [record.id, record]));
   const ids = new Set();
   const repositories = new Set();
   const repoPattern = /^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/;
   let previous;
+  let checked = 0;
   for (const row of snapshot.records) {
     const project = projects.get(row.id);
     if (!project || ids.has(row.id) || !repoPattern.test(row.repository) ||
       row.url !== `https://github.com/${row.repository}` || row.sourceUrl !== `https://api.github.com/repos/${row.repository}` ||
       !Number.isSafeInteger(row.stars) || row.stars < 0 || typeof row.archived !== 'boolean' || !Number.isFinite(Date.parse(row.observedAt))) {
       throw new Error(`Invalid interactive Star observation: ${row.id}`);
+    }
+    if (graphql && row.responseSha256 !== undefined) {
+      if (responses.get(row.responseSha256) !== row.observedAt) throw new Error(`Interactive Star observation has no matching query: ${row.id}`);
+      checked++;
     }
     const repository = row.repository.toLowerCase();
     const projectUrl = new URL(project.url);
@@ -113,6 +134,7 @@ export async function readInteractiveStars(registry, root) {
     repositories.add(repository);
     previous = row;
   }
+  if (graphql && checked !== snapshot.checkedCount) throw new Error('Interactive Star query coverage differs from the recorded count');
   return snapshot.records;
 }
 

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 三项桌宠发行、dsh-TUI 配图与 GitHub Star 复查
+
+补上 dsh-TUI v0.22.0、Copiwaifu v1.3.0 和 Kimi Work 娘 v0.0.2 的作者发行页。核对固定 Git 标签及发布方公布的安装包校验值。dsh-TUI 的 2400 × 1260 发布配图已核对 SHA-256，Deepy 的 20 组像素动作和鲸娘的 22 组转换动作保留逐件出处。程序和美术许可分别记录。 [Deepy](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work 娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kimi-work-musume-pet) · [发布配图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dsh-tui-v0220-pinned-release) · [发行核验](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)
+
+复查完整桌宠 Star 榜的 283 项，更新 280 项。以固定版 README 的 SHA-256 核对 6 个仓库的新地址。3 个 GitHub 原入口返回 404，继续保留上次有效观测。本轮 B 站点赞榜无到期项。 [桌宠 Star 榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive) · [Star 观测](../content/research/2026-12-27/github-interactive-stars-december-27-full-recheck-and-repository-moves.json)
+
 ### 2026-12-27 · 《Daisy Crown》原投稿封面恢复与 11 首歌曲的发行核验
 
 按原 BV 号复查 26 条待补封面的投稿。星落落_oi 的《Daisy Crown》翻唱恢复返回 1280 × 720 原封面，图片 SHA-256 已核对。简介补录 Neuron（Empty old City）的作曲署名和黑金雨的作词署名。此次官方累计点赞为 480，覆盖此前的 474 赞快照。其余 25 条仍待补。点赞榜本轮无到期项。 [原投稿条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1pgam69enl) · [歌曲版本](https://selinlee.github.io/ai-moe-atlas/zh/songs/#daisy-crown) · [封面与旧投稿复查](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)

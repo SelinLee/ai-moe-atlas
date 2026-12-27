@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Three desktop releases, the dsh-TUI preview and GitHub Stars
+
+Added the author releases for dsh-TUI v0.22.0, Copiwaifu v1.3.0 and Kimi Work Girl v0.0.2. Matched their pinned Git tags and recorded the publishers’ package checksums. Verified the 2400 × 1260 dsh-TUI preview’s SHA-256. The 20 Deepy pixel animations and 22 converted Whale Girl animations retain their source links. The program and artwork terms are documented separately. [Deepy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work Girl](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kimi-work-musume-pet) · [Release preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dsh-tui-v0220-pinned-release) · [Release evidence](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)
+
+Rechecked all 283 entries in the desktop GitHub Star ranking and refreshed 280. Verified six repository moves against the SHA-256 hashes of their pinned READMEs. Three original GitHub addresses returned 404, so their latest verified observations remain. No Bilibili like reviews were due. [Desktop Star ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Star evidence](../content/research/2026-12-27/github-interactive-stars-december-27-full-recheck-and-repository-moves.json)
+
 ### 2026-12-27 · Daisy Crown’s restored cover and 11 recording editions
 
 Rechecked 26 uploads with missing covers. Bilibili again returned the original 1280 × 720 cover for 星落落_oi’s Daisy Crown cover, and its SHA-256 was verified. The upload credits Neuron (Empty old City) for composition and 黑金雨 for lyrics. The new official observation is 480 cumulative likes, up from 474. The other 25 original covers remain pending. No scheduled like reviews were due. [Upload record](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1pgam69enl) · [Song versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#daisy-crown) · [Cover recheck](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)

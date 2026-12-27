@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · デスクトップペット3件のリリースと GitHub Star の再確認
+
+dsh-TUI v0.22.0、Copiwaifu v1.3.0、Kimi Work 娘 v0.0.2 の作者リリースを追加しました。Git の固定タグと配布元が提示したハッシュを照合しました。dsh-TUI の 2400 × 1260 の公開画像は SHA-256 を確認済みです。Deepy のピクセル動作20組と、クジラ娘の変換動作22組は各素材の出典を辿れます。プログラムと画像の利用条件は個別に記録しました。 [Deepy](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work 娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kimi-work-musume-pet) · [公開画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dsh-tui-v0220-pinned-release) · [リリースの照合](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)
+
+デスクトップペットの Star ランキング全283件を再確認し、280件を更新しました。移転した6件は固定版 README の SHA-256 で新しいリポジトリを照合しました。元の GitHub URL が404を返した3件は前回の確認値を保持しています。今回は Bilibili の「いいね」の定期再確認対象がありません。 [Star ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [Star 取得記録](../content/research/2026-12-27/github-interactive-stars-december-27-full-recheck-and-repository-moves.json)
+
 ### 2026-12-27 · 「Daisy Crown」の投稿カバー復旧と11曲の配信版の確認
 
 カバー確認待ちの26投稿を元の BV 番号で再確認しました。星落落_oi の「Daisy Crown」カバー投稿は、1280 × 720 の元カバーを再取得でき、SHA-256 を照合しました。投稿説明にある作曲 Neuron（Empty old City）と作詞 黑金雨のクレジットを追記しました。累計いいね数は前回の474件から、今回の公式確認で480件となりました。残る25件の元カバーは確認待ちです。今回は定期再確認の対象はありません。 [元投稿の項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1pgam69enl) · [楽曲の各版](https://selinlee.github.io/ai-moe-atlas/ja/songs/#daisy-crown) · [照合記録](../content/research/2026-12-27/daisy-crown-original-upload-cover-and-older-gaps.json)

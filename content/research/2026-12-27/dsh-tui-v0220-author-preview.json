@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publication": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json",
+    "sha256": "b90e87dcc15b9b4f00e8da3a1eee6ae8f9065af4f5ae62cabdbefd9f5ca7f7fb",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README_ZH.md",
+    "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/README_ZH.md",
+    "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+    "httpStatus": 200,
+    "transport": "isolated-headless-google-chrome",
+    "accessedAt": "2026-12-27T11:35:39.946Z",
+    "bytes": 11643,
+    "sourceSha256": "0a9dc30bf3906a31cc16f09ad5185c6f83fbb2f1c71cde56dccf54b6dd86ab15",
+    "gitBlobSha": "30ab465c22dd3844a1bb9e6a1902d3a8b71a3412",
+    "sha256": "0a9dc30bf3906a31cc16f09ad5185c6f83fbb2f1c71cde56dccf54b6dd86ab15"
+  },
+  "declaration": {
+    "line": 8,
+    "text": "<img src=\"docs/assets/readme/hero-zh-light.webp\" alt=\"dsh-TUI：让 DeepSeek Harness 在终端里更好用\" width=\"100%\">"
+  },
+  "image": {
+    "path": "docs/assets/readme/hero-zh-light.webp",
+    "commit": "d70ad449d2719243f839190960641cd5d729b2d7",
+    "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/hero-zh-light.webp",
+    "rawUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/d70ad449d2719243f839190960641cd5d729b2d7/docs/assets/readme/hero-zh-light.webp",
+    "sourceSha256": "9a9789848e93fae605f06220380823840ae53153a2d368c365645ca05d271bb2",
+    "gitBlobSha": "4e8e186db705d81b9ca38c46d2ec1e822bcc4b99",
+    "httpStatus": 200,
+    "transport": "github-git-blob",
+    "bytes": 192472,
+    "width": 2400,
+    "height": 1260,
+    "format": "webp",
+    "directVerified": true,
+    "accessedAt": "2026-12-27T11:37:32.392Z"
+  }
+}
