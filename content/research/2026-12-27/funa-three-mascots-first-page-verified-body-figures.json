@@ -1,0 +1,77 @@
+{
+  "url": "https://note.com/funa04/n/n9a4f74d11481",
+  "accessedAt": "2026-11-28T16:08:33.274Z",
+  "httpStatus": 200,
+  "publishedAt": "2026-05-02T16:00:00.000+09:00",
+  "title": "GPT Images2.0で1P漫画を作ってみた！ | 作成したキャラと向き合った話",
+  "creator": "https://note.com/funa04",
+  "htmlSha256": "a40fd7e054623f7313057f28469544330b7d45b4f9ad62f425c0c11bd36ec0f3",
+  "scope": "Creator-published source checked in isolated headless Chrome. Selected original artwork files were retained unchanged and hashed.",
+  "artwork": [
+    {
+      "index": 2,
+      "url": "https://assets.st-note.com/img/1777659119-fqGhQV10Mc7UeyE5P86gsak2.png",
+      "sha256": "fbf93b4a5e1816110d62dcb9f544e3ee55c1d8c470e5ea96e7703ae00d7002ae",
+      "bytes": 1112207,
+      "width": 1024,
+      "height": 1536,
+      "format": "png",
+      "accessedAt": "2026-11-28T16:11:27.849Z",
+      "creatorCaption": "よろしくお願いします！"
+    }
+  ],
+  "relations": [
+    {
+      "role": "creator-profile",
+      "title": "ふな",
+      "url": "https://note.com/funa04"
+    },
+    {
+      "role": "related-character-design",
+      "title": "ふな · 星野栞 · original character sheet",
+      "url": "https://note.com/funa04/n/n27b1a4b1b021"
+    },
+    {
+      "role": "related-creator-series",
+      "title": "ふな · Shiori and Funa’s four-panel comic",
+      "url": "https://note.com/funa04/n/n3e6e70a25037"
+    }
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-29/funa-three-mascots-first-page.json",
+    "sha256": "a6d99016ad510c13173e15f7174ca2aaf7ff6abcde4b114ac86dc36326a098c8",
+    "kind": "browser-metadata-extract"
+  },
+  "figureReview": {
+    "id": "funa-three-mascots-first-page",
+    "publication": "https://note.com/funa04/n/n9a4f74d11481",
+    "canonical": "https://note.com/funa04/n/n9a4f74d11481",
+    "publisher": "ふな",
+    "title": "GPT Images2.0で1P漫画を作ってみた！ | 作成したキャラと向き合った話｜ふな",
+    "publicationHttpStatus": 200,
+    "publicationObservedAt": "2026-12-27T07:51:53.119Z",
+    "publicationHtmlSha256": "1156c2cf9065a2b23200387c0abfd7ecdd4d06b89c336dd91ab36a091b1cc24a",
+    "declaredCount": 1,
+    "figures": [
+      {
+        "url": "https://assets.st-note.com/img/1777659119-fqGhQV10Mc7UeyE5P86gsak2.png",
+        "publishedUrl": "https://assets.st-note.com/img/1777659119-fqGhQV10Mc7UeyE5P86gsak2.png?width=1200",
+        "position": 1,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T07:53:02.103Z",
+        "sha256": "88208804b3e3ea379a9e4c569cc4b3f8982d540a5fa0f407b73890b04d22b1e2",
+        "bytes": 459550,
+        "width": 1024,
+        "height": 1536,
+        "format": "webp",
+        "mime": "image/webp"
+      }
+    ],
+    "omittedDecorations": [],
+    "duplicateFigures": [],
+    "preservedByOtherLinks": [],
+    "gaps": [],
+    "scope": "Images declared in the public article body, linked at their original positions. File sizes and digests identify the image responses verified in Chrome. Illustration links carry no separate republication or adaptation grant."
+  }
+}

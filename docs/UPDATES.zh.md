@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 补齐 39 篇已收录漫画的正文配图出处
+
+复核 40 篇已收录的 note 作者文章和 605 个图片响应，记录尺寸、SHA-256 和原文顺序，净增 410 个正文配图链接。カワムラ的吉田三人组乙女游戏风立绘从 6 个配图入口补到 28 个，ゆい的四格漫画补上 9 个。しずく的文章仅收录公开试读中的 1 张配图。
+
+配图沿用出处外链，转载和改编授权仍待核。点赞榜本轮没有到期复查条目。 [吉田三人组](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-ai-trio-otome-designs) · [ゆい的四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#yui-ai-partner-fourth-panel-comic) · [しずく的公开试读](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#shizuku-ao-and-sui-comic) · [核验记录](../content/research/2026-12-27/note-comics-body-figure-index-december-27.json)
+
 ### 2026-12-27 · 《AI GIRLS》圣诞篇、Gemini 番外与作者合集
 
 补入萤火之森QWQ 的主合集第 65 条《圣诞快乐》，以及 Gemini 番外的前六条。按 B 站作者公布的顺序列出主线 65 条与番外 12 条，原有章节入口可继续使用。两张合集封面和七张新增投稿封面均核对尺寸与 SHA-256。 [主合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini 番外](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [合集及封面核验](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)

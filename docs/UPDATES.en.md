@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Illustration sources for 39 cataloged comics
+
+Checked 40 cataloged note creator posts and 605 image responses. Recorded dimensions, SHA-256 and publication order, and added 410 illustration links. Kawamura’s Yoshida trio designs now link to 28 images, up from six. Yui’s four-panel comic has nine figure links. Shizuku’s entry links to the one illustration visible in the public excerpt.
+
+The catalog links to the source files. Republication and adaptation permissions remain unverified. No likes snapshots were due for review in this batch. [Yoshida trio designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-ai-trio-otome-designs) · [Yui’s four-panel comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#yui-ai-partner-fourth-panel-comic) · [Shizuku’s public excerpt](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#shizuku-ao-and-sui-comic) · [Verification records](../content/research/2026-12-27/note-comics-body-figure-index-december-27.json)
+
 ### 2026-12-27 · AI GIRLS Christmas episode, Gemini side stories and creator playlists
 
 Added 萤火之森QWQ’s Christmas story, the 65th main-series upload, and the first six Gemini side stories. The 65 main entries and 12 side stories follow Bilibili’s creator playlist order, and existing episode links still resolve. Dimensions and SHA-256 were verified for two playlist covers and seven upload covers. [Main playlist](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini side stories](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [Playlist and cover evidence](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)

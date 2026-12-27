@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 収録済み漫画39記事の本文画像の出典を追加
+
+収録済みの note 作者記事40件と画像レスポンス605件を確認し、寸法、SHA-256、掲載順を記録して、本文画像へのリンク410件を追加。カワムラのヨシダ3人組の乙女ゲーム風立ち絵は6件から28件に、ゆいの4コマ漫画は9件を追加。しずくの記事は無料公開部分の画像1点を収録した。
+
+画像は出典への外部リンクで案内する。転載・翻案の許諾は引き続き確認中。今回は「いいね」数の再確認期限に達した作品はなかった。 [ヨシダ3人組](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-ai-trio-otome-designs) · [ゆいの4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#yui-ai-partner-fourth-panel-comic) · [しずくの無料公開部分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#shizuku-ao-and-sui-comic) · [確認記録](../content/research/2026-12-27/note-comics-body-figure-index-december-27.json)
+
 ### 2026-12-27 · 「AI GIRLS」のクリスマス回、Gemini 番外編と作者合集
 
 萤火之森QWQ の本編65本目「圣诞快乐」と、Gemini 番外編の最初の6本を収録した。本編65本と番外編12本を Bilibili の作者合集順に並べ、既存の各話リンクも引き続き利用できる。合集カバー2点と追加投稿のカバー7点について、画像サイズと SHA-256 を確認した。 [本編合集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-firefly-main-playlist) · [Gemini 番外編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#ai-girls-firefly-gemini-playlist) · [合集カバーの確認記録](../content/research/2026-12-27/firefly-ai-girls-two-official-playlist-covers.json)

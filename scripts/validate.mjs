@@ -182,14 +182,14 @@ for (const cover of uploadCovers.bilibiliPostImages) {
 
 const notePublication = /^(https:\/\/note\.com\/[a-zA-Z0-9_]+)\/n\/n[0-9a-f]+$/;
 const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/rectangle_large_type_2_[0-9a-f]+\.(jpe?g|png|webp)$/;
-const noteFigureImage = /^https:\/\/assets\.st-note\.com\/img\/\d+-[A-Za-z0-9_-]+\.(jpe?g|png|webp)$/;
+const noteFigureImage = /^https:\/\/assets\.st-note\.com\/img\/\d+-[A-Za-z0-9_-]+\.(jpe?g|png|webp|gif)$/;
 for (const cover of uploadCovers.noteCovers) {
   const record=recordsByUrl.get(cover.publication);
   const [imagePath, imageQuery]=cover.imageUrl.split('?');
   const articleUrl=record?.promptLanguage==='ja' ? cover.publication.split('#')[0] : cover.publication;
   const responsive=cover.kind==='responsive-header';
   const validImage=cover.kind==='article-figure'
-    ? noteFigureImage.test(cover.imageUrl) && cover.declaredImage?.split('?')[0]===cover.imageUrl
+    ? noteFigureImage.test(cover.imageUrl) && !cover.imageUrl.endsWith('.gif') && cover.declaredImage?.split('?')[0]===cover.imageUrl
     : noteImage.test(imagePath) && cover.shareImage?.split('?')[0]===imagePath &&
       cover.headerImage?.split('?')[0]===imagePath &&
       (responsive ? /^width=[1-9]\d{0,3}$/.test(imageQuery) && cover.imageUrl===`${imagePath}?${imageQuery}` :

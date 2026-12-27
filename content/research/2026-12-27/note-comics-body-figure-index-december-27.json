@@ -1,0 +1,564 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "count": {
+    "articles": 39,
+    "linked": 416,
+    "newLinks": 410,
+    "verifiedResponses": 605,
+    "unconfirmed": 0,
+    "publicationsWithoutLinks": 1,
+    "unrecovered": 0
+  },
+  "earlierPartialArticle": "kawamura-ai-trio-otome-designs",
+  "scope": "Records article body links by source. Decorative dividers and duplicate image bytes are excluded from the displayed links.",
+  "publications": [
+    {
+      "id": "kawamura-muse-debut-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n1e94e8d36d28",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-muse-debut-comic-verified-body-figures.json",
+        "sha256": "127813f117aefaa9871a8b72756b5f3bd16bca2ea5279a9da9a6ee760973b42a",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 14,
+      "newLinks": 14,
+      "checked": 23,
+      "gapCount": 0
+    },
+    {
+      "id": "hanamori-claude-image-factory-comic",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n76eb790ab315",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-claude-image-factory-comic-verified-body-figures.json",
+        "sha256": "8b778123f6503060610db73d22394e253898b88bf6d2ed794357cdc7546e85bc",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 7,
+      "newLinks": 7,
+      "checked": 7,
+      "gapCount": 0
+    },
+    {
+      "id": "hanamori-chatty-image-generation-comic",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n2bb30f283321",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-chatty-image-generation-comic-verified-body-figures.json",
+        "sha256": "0937bcff6d16a915b73c7d2001d32d97142374b28ac205277fa06ab7e1372345",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 4,
+      "newLinks": 4,
+      "checked": 4,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-childrens-day-library",
+      "publication": "https://note.com/chatgpt_ysd/n/n46733edd2340",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-childrens-day-library-verified-body-figures.json",
+        "sha256": "1b5b2aebfa8f01637d2d6c2fcf5d41e1b5259294129b3144bd649dc44b14367a",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 18,
+      "newLinks": 18,
+      "checked": 22,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-creator-field-trip",
+      "publication": "https://note.com/chatgpt_ysd/n/n607436a7e823",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-creator-field-trip-verified-body-figures.json",
+        "sha256": "2a1419e93fbd2d8581d3b43f2be1f182c6927499b88864a98461e627fd704dc2",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 22,
+      "newLinks": 22,
+      "checked": 30,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-three-models-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/nb9c16440b423",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-three-models-comic-verified-body-figures.json",
+        "sha256": "7cf8f6e9075a72e2161d46575ae565c4918aeab1953e6c2354af947bd6be2e74",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 10,
+      "newLinks": 10,
+      "checked": 21,
+      "gapCount": 0
+    },
+    {
+      "id": "links-lt-monday-bar-kawamura-collab",
+      "publication": "https://note.com/links_lt/n/nec93e5c844bc",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-monday-bar-kawamura-collab-verified-body-figures.json",
+        "sha256": "10b0b1e969822fb6dd580671ce3b1cd2a4a42d06b3ed75ddc350ea4f3572384b",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 4,
+      "newLinks": 4,
+      "checked": 4,
+      "gapCount": 0
+    },
+    {
+      "id": "links-lt-axis-four-mv-production-comic",
+      "publication": "https://note.com/links_lt/n/n25cbb716aaab",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-axis-four-mv-production-comic-verified-body-figures.json",
+        "sha256": "e2a42b9b1b0c2fbb1648f00d5203ca25ae7f29e81cece29fdcbe32abd06c0549",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 12,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-fumie-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n5a8ff2cb9f54",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-fumie-comic-verified-body-figures.json",
+        "sha256": "64083b9a3d8d283e16138ef3ac58f7641a10923889c7f6049cb5f8d87c8d912e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 15,
+      "newLinks": 15,
+      "checked": 15,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-emotions-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n520253865a69",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-emotions-comic-verified-body-figures.json",
+        "sha256": "9b6f0ddef0b74b156ad80e04fe4ebba3d33781e194c001817cea8945b6c1546e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 14,
+      "gapCount": 0
+    },
+    {
+      "id": "chansuke-claude-gemini-editorial-meeting",
+      "publication": "https://note.com/chansuke098/n/nb19c6ecab6dd",
+      "publisher": "ちゃんすけ",
+      "proof": {
+        "path": "content/research/2026-12-27/chansuke-claude-gemini-editorial-meeting-verified-body-figures.json",
+        "sha256": "2d71a70698359a0915ff6bdb3199eaeb258d4bfc464f5e8a2cb144aca5047e0e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 6,
+      "newLinks": 6,
+      "checked": 6,
+      "gapCount": 0
+    },
+    {
+      "id": "nenkoro-sora-first-comic",
+      "publication": "https://note.com/nenkoro_life/n/n055d268c466d",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-first-comic-verified-body-figures.json",
+        "sha256": "b6f11db85900e57aeacafdc8d040afe4ce84f6ce11021e897b66ba26ac5a84f2",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 8,
+      "newLinks": 8,
+      "checked": 8,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-ai-trio-otome-designs",
+      "publication": "https://note.com/chatgpt_ysd/n/n02210a09c2d6",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-ai-trio-otome-designs-verified-body-figures.json",
+        "sha256": "178444e736df3f7e0e38230bd6361941400b29a5b75fd17a201a1175c3f2a4ce",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 28,
+      "newLinks": 22,
+      "checked": 32,
+      "gapCount": 0
+    },
+    {
+      "id": "funa-three-mascots-first-page",
+      "publication": "https://note.com/funa04/n/n9a4f74d11481",
+      "publisher": "ふな",
+      "proof": {
+        "path": "content/research/2026-12-27/funa-three-mascots-first-page-verified-body-figures.json",
+        "sha256": "243c7506d0fef403fc915df41e9581e99f8521d298cc61993c5364bcad356f10",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "newLinks": 1,
+      "checked": 1,
+      "gapCount": 0
+    },
+    {
+      "id": "funa-shiori-chibi-four-panels",
+      "publication": "https://note.com/funa04/n/n3e6e70a25037",
+      "publisher": "ふな",
+      "proof": {
+        "path": "content/research/2026-12-27/funa-shiori-chibi-four-panels-verified-body-figures.json",
+        "sha256": "20e89c6229d9743683e0fa5e71e55c014e0178733ef3c57f3d27d8b9169d3f28",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 3,
+      "newLinks": 3,
+      "checked": 3,
+      "gapCount": 0
+    },
+    {
+      "id": "ai-creative-club-appliance-four-panels",
+      "publication": "https://note.com/ai_creative_club/n/n756e1429b619",
+      "publisher": "🐱にゃー（部長）",
+      "proof": {
+        "path": "content/research/2026-12-27/ai-creative-club-appliance-four-panels-verified-body-figures.json",
+        "sha256": "5f68754f304d450f8e52748dc8b57a0b8aaaf2445a70194f0ea2ed52332f12d7",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "newLinks": 5,
+      "checked": 5,
+      "gapCount": 0
+    },
+    {
+      "id": "my-standard-four-manga-versions",
+      "publication": "https://note.com/my_standard_jp/n/n012413b0c29d",
+      "publisher": "マイスタ編集部",
+      "proof": {
+        "path": "content/research/2026-12-27/my-standard-four-manga-versions-verified-body-figures.json",
+        "sha256": "996294209fb1c94d03eaf4249229dda4034438a7a8b3ab726aedbef39b948ad1",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 16,
+      "newLinks": 16,
+      "checked": 16,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-ai-trio-halloween-costumes",
+      "publication": "https://note.com/chatgpt_ysd/n/n2a82b1ac4cae",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-ai-trio-halloween-costumes-verified-body-figures.json",
+        "sha256": "9379ebde055e07dce49b6b7ccd184059f36e7b221b63aedfd7b934e0e9f5e8a9",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 31,
+      "newLinks": 31,
+      "checked": 37,
+      "gapCount": 0
+    },
+    {
+      "id": "hanamori-chappy-lettered-background-comic",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n5f8daf56f242",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-chappy-lettered-background-comic-verified-body-figures.json",
+        "sha256": "735dd35a4e3eccc0a8f7002de4a8b2181cb7b8e354e8f99c4da17be6f6e9fddb",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "newLinks": 2,
+      "checked": 2,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-ai-comments-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n59dd5be7150b",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-ai-comments-comic-verified-body-figures.json",
+        "sha256": "ed7b494011618afb7b5d44db3049af54c06e98d3c926ab174b15f547682d507d",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 22,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-pig-and-wolf-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n760e52099935",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-pig-and-wolf-comic-verified-body-figures.json",
+        "sha256": "5f2e5622c894ee529153adcb7acd3625287776afdef19f082099ebf21bccdff5",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 11,
+      "newLinks": 11,
+      "checked": 22,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-gemini-self-determination-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/na1af2456310d",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-gemini-self-determination-comic-verified-body-figures.json",
+        "sha256": "afbf965bc6d495137d371c61b5dd4a5bd4963a0ab6f4ebf5c81368e9d6906be9",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 11,
+      "newLinks": 11,
+      "checked": 15,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-recurring-gags",
+      "publication": "https://note.com/chatgpt_ysd/n/n908b3998cc4a",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-recurring-gags-verified-body-figures.json",
+        "sha256": "e4978047527bd6cc88e301a4d63c129c88a2ebdbe2d18a8496ad3acd4441a43c",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 10,
+      "newLinks": 10,
+      "checked": 17,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-ai-news-comic-gemini-notebook",
+      "publication": "https://note.com/chatgpt_ysd/n/ncb625eac5e2c",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-ai-news-comic-gemini-notebook-verified-body-figures.json",
+        "sha256": "770493d12aefd35ff3be32785c4cb9e0c188d500cc32f460d335b06c77f64f62",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 18,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-purpose-of-writing-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n95dc65ed57ba",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-purpose-of-writing-comic-verified-body-figures.json",
+        "sha256": "4d47bb9f8b1e583a032b0b13f812ac6fefa6e8ead316f8955d47e79d275ef43e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 14,
+      "newLinks": 14,
+      "checked": 25,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-bl-news-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n4b4d46a2922f",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-bl-news-comic-verified-body-figures.json",
+        "sha256": "ce54610804ccf2244ab6238ab7ffda5100484da5731fcf884f1b0502cc188b74",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 24,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-tv-drama-sketch-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n1f0232a0302d",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-tv-drama-sketch-comic-verified-body-figures.json",
+        "sha256": "189d2ff97846b8390e2b836708eee98fd8ce206d8174ff0ea272eb91535f8334",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 20,
+      "newLinks": 20,
+      "checked": 34,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-astra-first-love-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/n52bec7948b58",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-astra-first-love-comic-verified-body-figures.json",
+        "sha256": "399c39cc53a27bf6f27b1a73134af3727c6eee7740679ba4b1e0cdde3b96affb",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "newLinks": 9,
+      "checked": 17,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-breakup-data-comic",
+      "publication": "https://note.com/chatgpt_ysd/n/ndeccca7aa326",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-breakup-data-comic-verified-body-figures.json",
+        "sha256": "cd6a53cdfcf7e95c844f49be1ecf816c48404e820f6f32fa79011ae22d7b6708",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "newLinks": 12,
+      "checked": 25,
+      "gapCount": 0
+    },
+    {
+      "id": "hanamori-chappy-careful-bridge-comic",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n4ed184a5a92e",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-chappy-careful-bridge-comic-verified-body-figures.json",
+        "sha256": "9d99e7f96058cf241b1ead9feb93e419c8cb37b53947a27a6c0eaee4995b0f24",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "newLinks": 5,
+      "checked": 5,
+      "gapCount": 0
+    },
+    {
+      "id": "hanamori-first-claude-teacher-comic",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n040a454d1e96",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-first-claude-teacher-comic-verified-body-figures.json",
+        "sha256": "2f1cbe834acec108926f61a38f5357a9daa2ddd704344e3ed1e29b0e03913d62",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "newLinks": 1,
+      "checked": 1,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-ai-era-spider-thread",
+      "publication": "https://note.com/chatgpt_ysd/n/nd1d13a4a2b3c",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-ai-era-spider-thread-verified-body-figures.json",
+        "sha256": "abe878917e6b677b29a58bbf4f4775316ef975d9f0674b9c7ae400c5e75513d3",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 10,
+      "newLinks": 10,
+      "checked": 21,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-christmas-adaptation",
+      "publication": "https://note.com/chatgpt_ysd/n/nfea52d4424b9",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-christmas-adaptation-verified-body-figures.json",
+        "sha256": "0016cee91f3cb92557df9a3f702f6bb5f3fb73acffb025b9bf32c5beb5ff8d0c",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 24,
+      "newLinks": 24,
+      "checked": 41,
+      "gapCount": 0
+    },
+    {
+      "id": "nenkoro-sora-unemployment-special",
+      "publication": "https://note.com/nenkoro_life/n/nafdf4605b200",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-unemployment-special-verified-body-figures.json",
+        "sha256": "a88c101df2c0b4cb88ebb79719e6203f9d1202d2b85ae6e00c51631344f999a3",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 6,
+      "newLinks": 6,
+      "checked": 6,
+      "gapCount": 0
+    },
+    {
+      "id": "nenkoro-sora-unemployment-diary-three",
+      "publication": "https://note.com/nenkoro_life/n/n40f8b1bded16",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-unemployment-diary-three-verified-body-figures.json",
+        "sha256": "5a154201797d84deb4f15426c52be60c66585a111bb5958ca44e0087b428eb9a",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "newLinks": 1,
+      "checked": 1,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-ship-of-theseus",
+      "publication": "https://note.com/chatgpt_ysd/n/ncb87ded4e197",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-ship-of-theseus-verified-body-figures.json",
+        "sha256": "fed6285fddf6819229436d2cfab6f33cdca798c729f65e9dfe0137901b399201",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "newLinks": 9,
+      "checked": 21,
+      "gapCount": 0
+    },
+    {
+      "id": "kawamura-yoshida-neighborhood-changes",
+      "publication": "https://note.com/chatgpt_ysd/n/nc4fe7e8c2552",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-neighborhood-changes-verified-body-figures.json",
+        "sha256": "2aafabcd200d1e6d329040e852da9aeadcb50e9098f7f449805bd29657c5a0fd",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "newLinks": 9,
+      "checked": 18,
+      "gapCount": 0
+    },
+    {
+      "id": "yui-ai-partner-fourth-panel-comic",
+      "publication": "https://note.com/tofana0911/n/nb89d9401e102",
+      "publisher": "ゆい",
+      "proof": {
+        "path": "content/research/2026-12-27/yui-ai-partner-fourth-panel-comic-verified-body-figures.json",
+        "sha256": "9274aec56bf2641f491d8b27e12f4ed051aabe0a9d61ab97bc3a0b5866778dcb",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "newLinks": 9,
+      "checked": 9,
+      "gapCount": 0
+    },
+    {
+      "id": "shizuku-ao-and-sui-comic",
+      "publication": "https://note.com/shizuku_aiteam/n/nd878d8f4f0a2",
+      "publisher": "しずく",
+      "proof": {
+        "path": "content/research/2026-12-27/shizuku-ao-and-sui-comic-verified-body-figures.json",
+        "sha256": "dfa630444c7c786fde5aea417d7dadb5ae72f0f5aeef13d118639a8fb57a1e79",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "newLinks": 1,
+      "checked": 1,
+      "gapCount": 0
+    }
+  ],
+  "publicArticleChecksPending": []
+}
