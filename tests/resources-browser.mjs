@@ -621,6 +621,10 @@ try{
   const pendingArchiveRow=archive.locator('li').filter({has:page.locator(`a[href$="${pendingArchiveRoute}"]`)});
   assert.ok((await pendingArchiveRow.locator('code').innerText()).includes(registry.pendingAnimationEvidence.sha256));
   if(currentSnapshot.scope)assert.equal(await pendingArchiveRow.getAttribute('data-capture-scope'),currentSnapshot.scope);
+  await page.setViewportSize({width:320,height:844});
+  await page.goto(`${origin}/${lang}/songs/#gokuraku-jodo`);
+  await page.evaluate(()=>document.fonts.ready);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${lang}/songs overflows 320px`);
   for(const width of [390,768]){
    await page.setViewportSize({width,height:844});
    for(const route of ['', 'songs/', 'resources/?category=personas','resources/?category=animation&type=mv','resources/?category=interactive',...Object.keys(collections).map(category=>`resources/?category=${category}`)]){

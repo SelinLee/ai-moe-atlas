@@ -258895,6 +258895,57 @@
           "kind": "browser-metadata-extract"
         }
       }
+    },
+    {
+      "id": "qin-tianzhu-wedding-ai-girls",
+      "category": "sources",
+      "publisher": "秦天柱",
+      "url": "https://github.com/lmy414/ai-girl-stickers/issues/150",
+      "title": {
+        "zh": "秦天柱 · 婚纱 AI 娘图集",
+        "en": "Qin Tianzhu · AI Girls in Wedding Dresses",
+        "ja": "秦天柱 · AI 娘のウェディングドレス画集"
+      },
+      "sourceTitle": "婚纱AI娘",
+      "summary": {
+        "zh": "秦天柱以 AI 娘常服特征设计婚纱。作者投稿附件含 11 张 1024 × 1024 PNG，逐件核对了文件名、角色和 SHA-256。",
+        "en": "Qin Tianzhu adapts the everyday designs of the AI Girls into wedding dresses. The submission contains eleven 1,024 × 1,024 PNGs with verified filenames, characters and SHA-256 hashes.",
+        "ja": "秦天柱が AI 娘の普段着をもとにウェディングドレスを制作した。投稿に含まれる 1024 × 1024 の PNG 11点について、ファイル名・キャラクター・SHA-256 を確認した。"
+      },
+      "rights": {
+        "zh": "作者同意接收项目核实后收录。本站提供作者投稿链接。逐件转载和上游角色使用条件待核。",
+        "en": "The artist consents to listing by the receiving project after review. The atlas links to the author’s submission. Republication and upstream character terms remain pending.",
+        "ja": "作者は受入プロジェクトによる確認後の掲載に同意している。図鑑は作者投稿に案内する。転載と原案キャラクターの利用条件は確認待ち。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-25",
+      "publicationDateBasis": "github-issue-created",
+      "evidence": {
+        "path": "content/research/2026-12-27/qin-tianzhu-wedding-ai-girls.json",
+        "sha256": "c21fe3251361bd2aabb1e60345e234dee83e73fc14e47a0ab9e5d067a393b3e0",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-27T03:54:27.460Z",
+        "httpStatus": 200,
+        "scope": "The rendered GitHub submission and exact image archive were checked, including the submitter’s credit, recipient acknowledgment and every PNG SHA-256."
+      },
+      "relations": [
+        {
+          "role": "submitter-profile",
+          "title": "秦天柱 · GitHub",
+          "url": "https://github.com/wam531255025"
+        },
+        {
+          "role": "archive-review-acknowledgment",
+          "title": "lmy414 · 投稿回执 / Submission acknowledgment / 投稿受付",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/150#issuecomment-8050358388"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

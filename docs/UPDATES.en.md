@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Eight recording notices and Qin Tianzhu’s wedding illustrations
+
+Added official release links and recording copyright notices for eight songs, including Silhouette Dance, Kawaikute Gomen, Phony and LOSER. Each entry matches the artist, vocal version and track position. The original publication and its cover remain available. [Release verification](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)
+
+Added the source for Qin Tianzhu’s AI Girls in Wedding Dresses. The submission contains eleven 1,024 × 1,024 PNGs. Verified SHA-256 for the attachment and each original image. The receiving project acknowledged the submission. Artwork republication and upstream character terms remain pending. [Creator submission](https://github.com/lmy414/ai-girl-stickers/issues/150) · [Image verification](../content/research/2026-12-27/qin-tianzhu-wedding-ai-girls.json)
+
+Searched seven uploads with pending covers by their original titles and creators, including episodes two and three of Cyber AI Girls Adventure. No alternative publisher upload could be verified. Their existing cover statuses remain in the catalog. No likes observations were due for review, and the full chart lists 3,073 uploads. [Search review](../content/research/2026-12-27/bilibili-pending-creator-search.json)
+
 ### 2026-12-27 · Silicon Valley Park portrait and three original shorts
 
 Linked the original pixel portrait of Whale Girl from 鸭朔也’s Little Model Brawl: Silicon Valley Park. Verified the 720 × 672 vector canvas, pinned revision and SHA-256. The artist’s artwork notes specify CC BY-NC-SA 4.0 for the Whale Girl adaptations. The entry credits 上善无形’s original, ZipZipPipe’s maid design and 鸭朔也’s game artwork. [Game entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#truthenforcer-silicon-valley-park) · [Image verification](../content/research/2026-12-27/silicon-valley-park-whale-portrait.json)

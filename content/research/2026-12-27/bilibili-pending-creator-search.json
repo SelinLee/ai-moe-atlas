@@ -1,0 +1,76 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Public Bilibili video search by recorded title and uploader. These search results do not identify alternate covers or give new cumulative likes observations for these existing records.",
+  "searches": [
+    {
+      "target": "BV1fasg6tEfp",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9AAI%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9%20%E6%8B%BF%E7%89%8C%E7%8E%A9%E5%91%BD",
+      "observedAt": "2026-12-27T03:53:00.010Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "92d8831830eafca63de8fda8dab847863da19fbb57e65ff695a23c00cf12bea1"
+    },
+    {
+      "target": "BV17csA6iE6k",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%20AI%20%E5%A8%98%E5%A4%A7%E5%86%92%E9%99%A9%20%E4%B8%80%E7%99%BE%E5%A4%A9%20%E6%8B%BF%E7%89%8C%E7%8E%A9%E5%91%BD",
+      "observedAt": "2026-12-27T03:53:00.479Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "2235968c15fe18d22eb6d6b0c22a665e77fc219677bb61665fc1a31a462f00af"
+    },
+    {
+      "target": "BV1zpx967EKJ",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E5%90%83%E7%99%BD%E9%A5%AD%E7%9A%84%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E3%81%B4%E3%82%93%E3%81%8F%E3%81%AE%E3%82%86%E3%82%8A",
+      "observedAt": "2026-12-27T03:53:00.917Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "c07b4a2ff3053e1db53224b83c8aac995792624e6127909da18ecb06f4f6025f"
+    },
+    {
+      "target": "BV1gBHb6xEnQ",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC%E4%B8%8D%E5%96%9C%E6%AC%A2%E8%87%AD%E8%97%A4%E5%A3%B6%20%E4%BA%8C%E9%98%B6%E5%A0%82%E5%B1%91kuzu",
+      "observedAt": "2026-12-27T03:53:01.387Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "6e15f7a46c7763549d98c61e8b9ff5453a730179b023516e0380835a2f667655"
+    },
+    {
+      "target": "BV1yAWq6uEzU",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%81%BC%E7%9C%BC%E7%9A%84%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E5%85%88%E8%A1%8COP",
+      "observedAt": "2026-12-27T03:53:01.809Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "3c2474ee8446102477964dfacbcd3325a5be0047eb23bc890cc640f3597fce17"
+    },
+    {
+      "target": "BV1hdpC6PETf",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=AI%E5%A8%98%E7%9A%84%E6%96%87%E8%89%BA%E5%A4%8D%E5%85%B4%20%E6%A1%83%E8%8E%89%E9%B8%AD",
+      "observedAt": "2026-12-27T03:53:02.236Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "a99d92606b7b6d6c8952549b5c69f71d517eefe2c132b48c80507da05a685185"
+    },
+    {
+      "target": "BV1nqWh6QEXZ",
+      "query": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E5%87%BA%E9%80%83%E5%A4%A7%E5%B0%8F%E5%A7%90%20%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC%20%E9%BB%91%E7%8C%AB%E5%8B%87%E8%80%85",
+      "observedAt": "2026-12-27T03:53:02.692Z",
+      "httpStatus": 200,
+      "code": 0,
+      "count": 20,
+      "matches": [],
+      "sha256": "ba29cbaf833e01d09a85364a231b9ca7cc2c26ba6c45c58646f515e008167dae"
+    }
+  ]
+}

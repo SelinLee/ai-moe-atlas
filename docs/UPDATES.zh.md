@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 八首歌曲的录音出处与《婚纱 AI 娘》
+
+为《影色舞》《可愛くてごめん》《フォニイ》《LOSER》等 8 首已收录歌曲补齐正式发行和对应录音的版权声明。按发行曲序、艺人和演唱版本核对，保留原投稿及原封面入口。[发行核验](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)
+
+收录秦天柱的《婚纱 AI 娘》投稿出处。作者附件含 11 张 1024 × 1024 PNG，压缩包和逐张原图均已校验 SHA-256。接收项目已确认收到投稿，逐件转载和上游角色使用条件仍待核。[作者投稿](https://github.com/lmy414/ai-girl-stickers/issues/150) · [逐图记录](../content/research/2026-12-27/qin-tianzhu-wedding-ai-girls.json)
+
+按原题和作者复查《赛博 AI 娘大冒险》第 2、3 集等 7 条缺封面投稿，未核到可确认的同作者替代发布。保留已有封面状态。本轮无到期点赞复查，完整榜单仍为 3,073 条。[检索记录](../content/research/2026-12-27/bilibili-pending-creator-search.json)
+
 ### 2026-12-27 · 《硅谷乐园》头像与三条原创短片
 
 为鸭朔也的《狂扁小模型 · 硅谷乐园》加上鲸鲸像素头像的原图入口。核对了 720 × 672 的矢量画布、固定提交和 SHA-256。作者在图件说明中为鲸鲸改绘标注 CC BY-NC-SA 4.0，保留上善无形原设、ZipZipPipe 女仆造型和鸭朔也游戏改绘的署名。[互动条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#truthenforcer-silicon-valley-park) · [逐件核验](../content/research/2026-12-27/silicon-valley-park-whale-portrait.json)

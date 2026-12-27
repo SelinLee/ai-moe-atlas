@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 楽曲8曲の原盤情報と AI 娘のウェディングドレス画集
+
+「影色舞」「可愛くてごめん」「フォニイ」「LOSER」など、収録済みの8曲に正式な配信情報と原盤の権利表記を追加した。アーティスト、歌唱の版、曲順を照合し、元投稿とカバーへのリンクも掲載している。[配信情報の確認記録](../content/research/2026-12-27/apple-recording-rights-japanese-fan-song-sources.json)
+
+秦天柱による AI 娘のウェディングドレス画集の出典を掲載した。投稿には 1024 × 1024 の PNG が11点含まれ、添付ファイルと各原画の SHA-256 を照合した。受入プロジェクトによる投稿の受領を確認。転載と原案キャラクターの利用条件は確認待ち。[作者の投稿](https://github.com/lmy414/ai-girl-stickers/issues/150) · [原画の確認記録](../content/research/2026-12-27/qin-tianzhu-wedding-ai-girls.json)
+
+「サイバー AI 娘大冒険」の第2・3話など、カバー確認待ちの7本を元タイトルと投稿者で検索した。同じ投稿者による別の公開版は確認できず、既存のカバー確認状況を掲載している。「いいね」の定期確認対象はなく、ランキング全体は3,073件。[検索の確認記録](../content/research/2026-12-27/bilibili-pending-creator-search.json)
+
 ### 2026-12-27 · シリコンバレー・パークの原画と短編3本
 
 鸭朔也の「シリコンバレー・パーク · 小型モデル大乱闘」に、クジラ娘のドット絵アイコン原画へのリンクを追加した。720 × 672 のベクター画布、固定コミット、SHA-256 を照合した。作者の説明ではクジラ娘の改変イラストは CC BY-NC-SA 4.0。原案の上善无形、メイド姿をデザインした ZipZipPipe、ゲーム用に描き直した 鸭朔也 のクレジットを掲載した。[ゲームの項目](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#truthenforcer-silicon-valley-park) · [原画の確認記録](../content/research/2026-12-27/silicon-valley-park-whale-portrait.json)

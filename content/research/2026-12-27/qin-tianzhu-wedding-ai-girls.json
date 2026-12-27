@@ -1,0 +1,170 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://github.com/lmy414/ai-girl-stickers/issues/150",
+  "publisher": "秦天柱",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-27T03:54:27.460Z",
+  "submission": {
+    "repository": "lmy414/ai-girl-stickers",
+    "number": 150,
+    "source": "rendered public creator submission",
+    "account": "wam531255025",
+    "accountUrl": "https://github.com/wam531255025",
+    "publication": "https://github.com/lmy414/ai-girl-stickers/issues/150",
+    "creditedName": "秦天柱",
+    "title": "婚纱AI娘",
+    "createdAt": "2026-12-24T17:11:25Z",
+    "bodySha256": "5d5b6b838b963c2d6ebdd995191c0638b44938365f1f0fa99d7b117e278615fb",
+    "renderedHtmlSha256": "f94930559a180cca5bf85dac516343a48668c32c830771b6cf134a1090976c9f"
+  },
+  "reviewAcknowledgment": {
+    "url": "https://github.com/lmy414/ai-girl-stickers/issues/150#issuecomment-8050358388",
+    "account": "lmy414",
+    "observedAt": "2026-12-27T03:53:05.089Z",
+    "createdAt": "2026-12-25T00:08:01Z",
+    "bodySha256": "914afe12673e7425706780132cf2823a2827dff7a6ff2b3b8dd4c7845cec2925",
+    "status": "received-awaiting-archive-maintainer-review"
+  },
+  "archive": {
+    "url": "https://github.com/user-attachments/files/36816389/default.zip",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T03:54:27.460Z",
+    "sha256": "2ffbbdc91363397968fa53fbb3a19188f2464517a1eaeb8cfff0d770551b7c67",
+    "bytes": 17578441,
+    "listingMethod": "HTTP range of the ZIP central directory, verified against the entire image-only archive",
+    "files": [
+      {
+        "path": "婚纱claude.png",
+        "directory": false,
+        "compressedBytes": 1671915,
+        "bytes": 1678296,
+        "sha256": "18722b796e230b1e5131059e47618de88aeeb714771ed4a021dbfbcbffbe3e71",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "claude"
+      },
+      {
+        "path": "婚纱deepseek.png",
+        "directory": false,
+        "compressedBytes": 1485001,
+        "bytes": 1491413,
+        "sha256": "3bc446ccb23fcfb15cb5ef92c61d8c726a3e8d9610b74aca6e12ba1f23475ebb",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "deepseek"
+      },
+      {
+        "path": "婚纱gemini.png",
+        "directory": false,
+        "compressedBytes": 1633202,
+        "bytes": 1639631,
+        "sha256": "ffa3c6f199221ebae36a93a86d59e918231d83347891d0a4b7ad66e2e21fb07f",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "gemini"
+      },
+      {
+        "path": "婚纱glm.png",
+        "directory": false,
+        "compressedBytes": 1650347,
+        "bytes": 1656871,
+        "sha256": "9ce507a5245b314b49fb46bcaef58eebe9e4584ffc9bfc1945dcdcf7ddf98514",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "glm"
+      },
+      {
+        "path": "婚纱gpt.png",
+        "directory": false,
+        "compressedBytes": 1454475,
+        "bytes": 1461051,
+        "sha256": "e72e9bd85397b32beb80ef36e626e4502da76f58f599b1e46b6c43c038d6eb3b",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "chatgpt"
+      },
+      {
+        "path": "婚纱grok.png",
+        "directory": false,
+        "compressedBytes": 1802988,
+        "bytes": 1809345,
+        "sha256": "5f9dbac7f34e10749396e264e3428b6acb24690bb2c93b1a2700a0b60e26426f",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "grok"
+      },
+      {
+        "path": "婚纱kimi.png",
+        "directory": false,
+        "compressedBytes": 1576508,
+        "bytes": 1582932,
+        "sha256": "4fb46325607f0b5677f8e06f96f3f55d7f491fd21c2725afe02be7fbfe339270",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "kimi"
+      },
+      {
+        "path": "婚纱mimo.png",
+        "directory": false,
+        "compressedBytes": 1712301,
+        "bytes": 1718699,
+        "sha256": "c026ccb26b6d2db5f0f48f8e2f4625529e093ac9f661bfed3024dfb399848b7a",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "mimo"
+      },
+      {
+        "path": "婚纱minimax.png",
+        "directory": false,
+        "compressedBytes": 1310411,
+        "bytes": 1316886,
+        "sha256": "89ebc6bcf3056191cb07cdfed45362659d220f9c711e8f488522da96b9b72f84",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "minimax"
+      },
+      {
+        "path": "婚纱qwen.png",
+        "directory": false,
+        "compressedBytes": 1530255,
+        "bytes": 1536755,
+        "sha256": "9b43028f2d6ca70c675ad6e42c93ad30c5b11683a795840b72a3218d8d7b6a3e",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "qwen"
+      },
+      {
+        "path": "婚纱seed.png",
+        "directory": false,
+        "compressedBytes": 1748978,
+        "bytes": 1755145,
+        "sha256": "fa6bb9ea224437bf58922da8b87f63db050e12b8cb1a8bbcb87df9d3da88fc13",
+        "width": 1024,
+        "height": 1024,
+        "format": "png",
+        "family": "doubao"
+      }
+    ]
+  },
+  "terms": {
+    "source": "https://github.com/lmy414/ai-girl-stickers/issues/150",
+    "confirmed": "Author submission and consent for listing by the receiving project.",
+    "atlasUse": "external-link-only",
+    "scope": "The form names the receiving archive. It does not name a license for reuse of the illustrations or resolve each upstream character design."
+  },
+  "duplicateCheck": {
+    "method": "exact SHA-256 against cataloged evidence and public artwork manifests",
+    "exactMatches": 0
+  }
+}

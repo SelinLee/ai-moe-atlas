@@ -1,0 +1,506 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "metric": "recording-rights-notice",
+  "usage": "external-link-only",
+  "scope": "The Japanese iTunes catalog supplied the matching track identities and recording copyright notices. The regional Apple Music pages were matched by the same release IDs and confirmed to open directly. The original song publications and covers remain unchanged.",
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T03:54:21.220Z",
+      "responseSha256": "58eee3a3fd4fd2510c33e1b4ec838de8934d5ac094f0d776c160882a11707e93",
+      "releaseIds": [
+        1894442105,
+        1804857018,
+        1638048826,
+        1783599950,
+        1537279544,
+        1715782982,
+        1688513135,
+        1868853807
+      ]
+    },
+    {
+      "url": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T04:00:21.719Z",
+      "responseSha256": "ff4b6b8b1519c5ebb0f482ec027740f09cf7b223bab9fba1886b86329912e85d",
+      "releaseIds": [
+        1894442105,
+        1804857018,
+        1638048826,
+        1783599950,
+        1537279544,
+        1715782982,
+        1688513135,
+        1868853807
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "mimukauwa-nice-try",
+      "originalSource": "https://www.youtube.com/watch?v=Ljr2wMSBHqU",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%81%BF%E3%82%80%E3%81%8B%E3%82%A5%E3%82%8F%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4+%E3%81%AC%E3%81%AC%E3%81%AC%E3%81%AC%E3%81%AC%E3%81%AC%E3%81%AC%E3%81%AC",
+        "sha256": "29e2f2e379d5c9427e96e43596cad17b6262eb6d20a9a798b220618f4ef0c65c",
+        "observedAt": "2026-12-27T03:53:33.925Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1894442105,
+          "title": "Mimukauwa Nice Try (feat. HATSUNE MIKU) - Single",
+          "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+          "url": "https://music.apple.com/jp/album/mimukauwa-nice-try-feat-hatsune-miku-single/1894442105",
+          "releasedAt": "2024-12-10T08:00:00Z",
+          "copyright": "℗ 2024 nunununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununu"
+        },
+        "track": {
+          "id": 1894442108,
+          "releaseId": 1894442105,
+          "position": 1,
+          "title": "み む かゥ わ ナ イ ス ト ラ イ (feat. 初音ミク)",
+          "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+          "url": "https://music.apple.com/jp/album/%E3%81%BF-%E3%82%80-%E3%81%8B%E3%82%A5-%E3%82%8F-%E3%83%8A-%E3%82%A4-%E3%82%B9-%E3%83%88-%E3%83%A9-%E3%82%A4-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1894442105?i=1894442108&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1894442105
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/mimukauwa-nice-try-feat-hatsune-miku-single/1894442105",
+        "finalUrl": "https://music.apple.com/cn/album/mimukauwa-nice-try-feat-hatsune-miku-single/1894442105",
+        "title": "‎《Mimukauwa Nice Try (feat. HATSUNE MIKU) - Single》- ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:22.819Z",
+        "htmlSha256": "3fc49ef2e38f9711a8a7c55cecfa33578858843f944e271e4c394016df36797a"
+      },
+      "release": {
+        "id": 1894442105,
+        "title": "Mimukauwa Nice Try (feat. HATSUNE MIKU) - Single",
+        "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+        "url": "https://music.apple.com/cn/album/mimukauwa-nice-try-feat-hatsune-miku-single/1894442105",
+        "releasedAt": "2024-12-10T08:00:00Z",
+        "copyright": "℗ 2024 nunununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununu"
+      },
+      "track": {
+        "id": 1894442108,
+        "releaseId": 1894442105,
+        "position": 1,
+        "title": "み む かゥ わ ナ イ ス ト ラ イ (feat. 初音ミク)",
+        "artist": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+        "url": "https://music.apple.com/jp/album/%E3%81%BF-%E3%82%80-%E3%81%8B%E3%82%A5-%E3%82%8F-%E3%83%8A-%E3%82%A4-%E3%82%B9-%E3%83%88-%E3%83%A9-%E3%82%A4-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1894442105?i=1894442108&uo=4"
+      },
+      "notice": "℗ 2024 nunununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununununu"
+    },
+    {
+      "songId": "confess-to-the-sister",
+      "originalSource": "https://www.nicovideo.jp/watch/sm44678491",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AB%E6%87%BA%E6%82%94%E3%82%92+%E5%BB%83%E5%8E%9F%E3%83%A1%E3%83%A2%E3%83%AA",
+        "sha256": "39793fee410bf1a018e51ef7c332dd881637cd4bf29970360fda1434ac32f54d",
+        "observedAt": "2026-12-27T03:53:33.961Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1804857018,
+          "title": "Confession to Sister (feat. KASANE TETO) - Single",
+          "artist": "廃原メモリ",
+          "url": "https://music.apple.com/jp/album/confession-to-sister-feat-kasane-teto-single/1804857018",
+          "releasedAt": "2025-03-27T07:00:00Z",
+          "copyright": "℗ 2025 Haibara Memory"
+        },
+        "track": {
+          "id": 1804857450,
+          "releaseId": 1804857018,
+          "position": 1,
+          "title": "シスターに懺悔を (feat. 重音テト)",
+          "artist": "廃原メモリ",
+          "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AB%E6%87%BA%E6%82%94%E3%82%92-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1804857018?i=1804857450&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1804857018
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/confession-to-sister-feat-kasane-teto-single/1804857018",
+        "finalUrl": "https://music.apple.com/cn/album/confession-to-sister-feat-kasane-teto-single/1804857018",
+        "title": "‎《Confession to Sister (feat. KASANE TETO) - Single》- 廃原メモリ的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:23.400Z",
+        "htmlSha256": "b432e48a8276884c32a484412b39129f7d31f1feeadeef3c7ceb9766bcf4441e"
+      },
+      "release": {
+        "id": 1804857018,
+        "title": "Confession to Sister (feat. KASANE TETO) - Single",
+        "artist": "廃原メモリ",
+        "url": "https://music.apple.com/cn/album/confession-to-sister-feat-kasane-teto-single/1804857018",
+        "releasedAt": "2025-03-27T07:00:00Z",
+        "copyright": "℗ 2025 Haibara Memory"
+      },
+      "track": {
+        "id": 1804857450,
+        "releaseId": 1804857018,
+        "position": 1,
+        "title": "シスターに懺悔を (feat. 重音テト)",
+        "artist": "廃原メモリ",
+        "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AB%E6%87%BA%E6%82%94%E3%82%92-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1804857018?i=1804857450&uo=4"
+      },
+      "notice": "℗ 2025 Haibara Memory"
+    },
+    {
+      "songId": "kawaikute-gomen",
+      "originalSource": "https://www.youtube.com/watch?v=a3FgmTfvJhA",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93+HoneyWorks+%E3%81%8B%E3%81%B4",
+        "sha256": "d7f6cae542553db762e86efece0d0557f486498ba803c896ac01946a9d5a4827",
+        "observedAt": "2026-12-27T03:53:34.413Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1638048826,
+          "title": "告白実行委員会 -FLYING SONGS- 恋してる",
+          "artist": "HoneyWorks",
+          "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A-flying-songs-%E6%81%8B%E3%81%97%E3%81%A6%E3%82%8B/1638048826",
+          "releasedAt": "2022-08-28T07:00:00Z",
+          "copyright": "℗ 2022 HoneyWorks"
+        },
+        "track": {
+          "id": 1638049033,
+          "releaseId": 1638048826,
+          "position": 7,
+          "title": "可愛くてごめん (feat. かぴ)",
+          "artist": "HoneyWorks",
+          "url": "https://music.apple.com/jp/album/%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93-feat-%E3%81%8B%E3%81%B4/1638048826?i=1638049033&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1638048826
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A-flying-songs-%E6%81%8B%E3%81%97%E3%81%A6%E3%82%8B/1638048826",
+        "finalUrl": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A-flying-songs-%E6%81%8B%E3%81%97%E3%81%A6%E3%82%8B/1638048826",
+        "title": "‎《告白実行委員会 -FLYING SONGS- 恋してる》- HoneyWorks的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:22.946Z",
+        "htmlSha256": "f9db80d2e200f4374130b0467c7adb87a28f96e568f5a7d2b644a7e5480fd792"
+      },
+      "release": {
+        "id": 1638048826,
+        "title": "告白実行委員会 -FLYING SONGS- 恋してる",
+        "artist": "HoneyWorks",
+        "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A-flying-songs-%E6%81%8B%E3%81%97%E3%81%A6%E3%82%8B/1638048826",
+        "releasedAt": "2022-08-28T07:00:00Z",
+        "copyright": "℗ 2022 HoneyWorks"
+      },
+      "track": {
+        "id": 1638049033,
+        "releaseId": 1638048826,
+        "position": 7,
+        "title": "可愛くてごめん (feat. かぴ)",
+        "artist": "HoneyWorks",
+        "url": "https://music.apple.com/jp/album/%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93-feat-%E3%81%8B%E3%81%B4/1638048826?i=1638049033&uo=4"
+      },
+      "notice": "℗ 2022 HoneyWorks"
+    },
+    {
+      "songId": "silhouette-dance",
+      "originalSource": "https://www.bilibili.com/video/BV1gP411u7kS/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%BD%B1%E8%89%B2%E8%88%9E+MyGO",
+        "sha256": "f9df5a85a03120342b62b9462e2b0746e191dd4120bbee8cfc068511cd899cbe",
+        "observedAt": "2026-12-27T03:53:34.377Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1783599950,
+          "title": "影色舞 - Single",
+          "artist": "MyGO!!!!!",
+          "url": "https://music.apple.com/jp/album/%E5%BD%B1%E8%89%B2%E8%88%9E-single/1783599950",
+          "releasedAt": "2022-11-23T08:00:00Z",
+          "copyright": "℗ 2022 Bushiroad Music"
+        },
+        "track": {
+          "id": 1783599951,
+          "releaseId": 1783599950,
+          "position": 1,
+          "title": "影色舞",
+          "artist": "MyGO!!!!!",
+          "url": "https://music.apple.com/jp/album/%E5%BD%B1%E8%89%B2%E8%88%9E/1783599950?i=1783599951&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1783599950
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/%E5%BD%B1%E8%89%B2%E8%88%9E-single/1783599950",
+        "finalUrl": "https://music.apple.com/cn/album/%E5%BD%B1%E8%89%B2%E8%88%9E-single/1783599950",
+        "title": "‎《影色舞 - Single》- MyGO!!!!!的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:24.678Z",
+        "htmlSha256": "f8ba09a512d2d3a3a72adc204419b410bb4eeb7e1232ecdb962360e69cd81d74"
+      },
+      "release": {
+        "id": 1783599950,
+        "title": "影色舞 - Single",
+        "artist": "MyGO!!!!!",
+        "url": "https://music.apple.com/cn/album/%E5%BD%B1%E8%89%B2%E8%88%9E-single/1783599950",
+        "releasedAt": "2022-11-23T08:00:00Z",
+        "copyright": "℗ 2022 Bushiroad Music"
+      },
+      "track": {
+        "id": 1783599951,
+        "releaseId": 1783599950,
+        "position": 1,
+        "title": "影色舞",
+        "artist": "MyGO!!!!!",
+        "url": "https://music.apple.com/jp/album/%E5%BD%B1%E8%89%B2%E8%88%9E/1783599950?i=1783599951&uo=4"
+      },
+      "notice": "℗ 2022 Bushiroad Music"
+    },
+    {
+      "songId": "loser-kenshi-yonezu",
+      "originalSource": "https://reissuerecords.net/discography/loser-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=LOSER+%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB",
+        "sha256": "7a1aff0e15ecdb0217d9c1db51626a2d5f6351e5e41574dfc9e3032706b29bdb",
+        "observedAt": "2026-12-27T03:53:34.460Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1537279544,
+          "title": "LOSER / ナンバーナイン - Single",
+          "artist": "米津玄師",
+          "url": "https://music.apple.com/jp/album/loser-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3-single/1537279544",
+          "releasedAt": "2016-09-28T07:00:00Z",
+          "copyright": "℗ 2016 Sony Music Labels Inc."
+        },
+        "track": {
+          "id": 1537279545,
+          "releaseId": 1537279544,
+          "position": 1,
+          "title": "LOSER",
+          "artist": "米津玄師",
+          "url": "https://music.apple.com/jp/album/loser/1537279544?i=1537279545&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1537279544
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/loser-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3-single/1537279544",
+        "finalUrl": "https://music.apple.com/cn/album/loser-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3-single/1537279544",
+        "title": "‎《LOSER / ナンバーナイン - Single》- 米津玄师的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:24.741Z",
+        "htmlSha256": "4f0c559b332eae6424f3aedf003ccd8762899748be99253dd3370c8ae389be93"
+      },
+      "release": {
+        "id": 1537279544,
+        "title": "LOSER / ナンバーナイン - Single",
+        "artist": "米津玄师",
+        "url": "https://music.apple.com/cn/album/loser-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%B3-single/1537279544",
+        "releasedAt": "2016-09-28T07:00:00Z",
+        "copyright": "℗ 2016 Sony Music Labels Inc."
+      },
+      "track": {
+        "id": 1537279545,
+        "releaseId": 1537279544,
+        "position": 1,
+        "title": "LOSER",
+        "artist": "米津玄師",
+        "url": "https://music.apple.com/jp/album/loser/1537279544?i=1537279545&uo=4"
+      },
+      "notice": "℗ 2016 Sony Music Labels Inc."
+    },
+    {
+      "songId": "powerful-wind-slicked-back-hair",
+      "originalSource": "https://www.youtube.com/watch?v=D6DVTLvOupE",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%BC%B7%E9%A2%A8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF+Yukopi",
+        "sha256": "e163b3a101b76b0715ee846e67aef3934aa2309d842f03ab95c1cd1a9ed47d63",
+        "observedAt": "2026-12-27T03:53:34.919Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1715782982,
+          "title": "アルバム1号",
+          "artist": "ゆこぴ",
+          "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A01%E5%8F%B7/1715782982",
+          "releasedAt": "2023-11-29T08:00:00Z",
+          "copyright": "℗ ゆこぴ"
+        },
+        "track": {
+          "id": 1715782987,
+          "releaseId": 1715782982,
+          "position": 1,
+          "title": "強風オールバック",
+          "artist": "ゆこぴ",
+          "url": "https://music.apple.com/jp/album/%E5%BC%B7%E9%A2%A8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF/1715782982?i=1715782987&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1715782982
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A01%E5%8F%B7/1715782982",
+        "finalUrl": "https://music.apple.com/cn/album/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A01%E5%8F%B7/1715782982",
+        "title": "‎《アルバム1号》- Yukopi的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:24.735Z",
+        "htmlSha256": "ea5075f98b217671c921c4e522ff35943d417bddee17478fa9fb2a5b5ee27d6e"
+      },
+      "release": {
+        "id": 1715782982,
+        "title": "アルバム1号",
+        "artist": "Yukopi",
+        "url": "https://music.apple.com/cn/album/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A01%E5%8F%B7/1715782982",
+        "releasedAt": "2023-11-29T08:00:00Z",
+        "copyright": "℗ ゆこぴ"
+      },
+      "track": {
+        "id": 1715782987,
+        "releaseId": 1715782982,
+        "position": 1,
+        "title": "強風オールバック",
+        "artist": "ゆこぴ",
+        "url": "https://music.apple.com/jp/album/%E5%BC%B7%E9%A2%A8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%90%E3%83%83%E3%82%AF/1715782982?i=1715782987&uo=4"
+      },
+      "notice": "℗ ゆこぴ"
+    },
+    {
+      "songId": "phony",
+      "originalSource": "https://www.nicovideo.jp/watch/sm38833751",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E3%83%95%E3%82%A9%E3%83%8B%E3%82%A4+%E3%83%84%E3%83%9F%E3%82%AD+%E5%8F%AF%E4%B8%8D",
+        "sha256": "dbea12806874cbaa24f0aadf3e7ecb44d33e35310aec23bccaedac1addf30858",
+        "observedAt": "2026-12-27T03:53:34.906Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1688513135,
+          "title": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
+          "artist": "Various Artists",
+          "url": "https://music.apple.com/jp/album/kaf-you-kafu-compilation-album-%E3%82%B7%E3%83%B3%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC/1688513135",
+          "releasedAt": "2021-12-18T08:00:00Z",
+          "copyright": "℗ KAMITSUBAKI RECORD"
+        },
+        "track": {
+          "id": 1688513140,
+          "releaseId": 1688513135,
+          "position": 5,
+          "title": "フォニイ (feat. 可不)",
+          "artist": "ツミキ",
+          "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%8B%E3%82%A4-feat-%E5%8F%AF%E4%B8%8D/1688513135?i=1688513140&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1688513135
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/kaf-you-kafu-compilation-album-%E3%82%B7%E3%83%B3%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC/1688513135",
+        "finalUrl": "https://music.apple.com/cn/album/kaf-you-kafu-compilation-album-%E3%82%B7%E3%83%B3%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC/1688513135",
+        "title": "‎《KAF+YOU KAFU COMPILATION ALBUM シンメトリー》- 群星的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:25.899Z",
+        "htmlSha256": "178a6ed7df60e5c6789fa5eea06caaa4b72d3a51d04579a3d025c0541f9cf618"
+      },
+      "release": {
+        "id": 1688513135,
+        "title": "KAF+YOU KAFU COMPILATION ALBUM シンメトリー",
+        "artist": "群星",
+        "url": "https://music.apple.com/cn/album/kaf-you-kafu-compilation-album-%E3%82%B7%E3%83%B3%E3%83%A1%E3%83%88%E3%83%AA%E3%83%BC/1688513135",
+        "releasedAt": "2021-12-18T08:00:00Z",
+        "copyright": "℗ KAMITSUBAKI RECORD"
+      },
+      "track": {
+        "id": 1688513140,
+        "releaseId": 1688513135,
+        "position": 5,
+        "title": "フォニイ (feat. 可不)",
+        "artist": "ツミキ",
+        "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%8B%E3%82%A4-feat-%E5%8F%AF%E4%B8%8D/1688513135?i=1688513140&uo=4"
+      },
+      "notice": "℗ KAMITSUBAKI RECORD"
+    },
+    {
+      "songId": "usotsuki-macaron",
+      "originalSource": "https://www.bilibili.com/video/BV19A8R69EYk/",
+      "metadataSource": "https://itunes.apple.com/lookup?id=1894442105%2C1804857018%2C1638048826%2C1783599950%2C1537279544%2C1715782982%2C1688513135%2C1868853807&country=jp&entity=song",
+      "discovery": {
+        "url": "https://itunes.apple.com/search?country=jp&entity=song&limit=10&term=%E5%98%98%E3%81%A4%E3%81%8D%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3+%E6%9A%B4%E9%A3%B2%E6%9A%B4%E9%A3%9FP",
+        "sha256": "876f6dcf9fc4345897477de59a3e07894dc55cbeded5ab9cd178653251136a66",
+        "observedAt": "2026-12-27T03:53:35.849Z",
+        "httpStatus": 200
+      },
+      "originalCatalogMatch": {
+        "release": {
+          "id": 1868853807,
+          "title": "Liar Macaron (feat. KASANE TETO) - Single",
+          "artist": "暴飲暴食P",
+          "url": "https://music.apple.com/jp/album/liar-macaron-feat-kasane-teto-single/1868853807",
+          "releasedAt": "2026-01-28T08:00:00Z",
+          "copyright": "℗ 2026 PANDA MUSIC"
+        },
+        "track": {
+          "id": 1868853969,
+          "releaseId": 1868853807,
+          "position": 1,
+          "title": "うそつきマカロン (feat. 重音テト)",
+          "artist": "暴飲暴食P",
+          "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9D%E3%81%A4%E3%81%8D%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1868853807?i=1868853969&uo=4"
+        }
+      },
+      "localCatalogMatch": {
+        "metadataSource": "https://itunes.apple.com/lookup?id=1894442105,1804857018,1638048826,1783599950,1537279544,1715782982,1688513135,1868853807&country=cn&entity=song",
+        "releaseId": 1868853807
+      },
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/liar-macaron-feat-kasane-teto-single/1868853807",
+        "finalUrl": "https://music.apple.com/cn/album/liar-macaron-feat-kasane-teto-single/1868853807",
+        "title": "‎《Liar Macaron (feat. KASANE TETO) - Single》- 暴飲暴食P的专辑 - Apple Music",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T04:00:25.571Z",
+        "htmlSha256": "7b807115a89f97f52ad75f4ea25c3db5de16baadee48052d81f9ad61a632bdc1"
+      },
+      "release": {
+        "id": 1868853807,
+        "title": "Liar Macaron (feat. KASANE TETO) - Single",
+        "artist": "暴飲暴食P",
+        "url": "https://music.apple.com/cn/album/liar-macaron-feat-kasane-teto-single/1868853807",
+        "releasedAt": "2026-01-28T08:00:00Z",
+        "copyright": "℗ 2026 PANDA MUSIC"
+      },
+      "track": {
+        "id": 1868853969,
+        "releaseId": 1868853807,
+        "position": 1,
+        "title": "うそつきマカロン (feat. 重音テト)",
+        "artist": "暴飲暴食P",
+        "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9D%E3%81%A4%E3%81%8D%E3%83%9E%E3%82%AB%E3%83%AD%E3%83%B3-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1868853807?i=1868853969&uo=4"
+      },
+      "notice": "℗ 2026 PANDA MUSIC"
+    }
+  ]
+}
