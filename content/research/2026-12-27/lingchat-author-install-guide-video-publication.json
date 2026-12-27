@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1PoRRBNEuG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PoRRBNEuG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:44.031Z",
+  "sourceSha256": "39854f8dd9a8a4bc6235b02854ccb346f58c76b48e7461efc61e5c7ad4e6965e",
+  "descriptionSha256": "64c770029392ae61dda87c09a88c858c4deabe22f18cc2c0f953f05dc167c7ac",
+  "metadata": {
+    "bvid": "BV1PoRRBNEuG",
+    "title": "手把手教你如何领取一只可自定义的AI伴侣回家~⭐",
+    "owner": {
+      "mid": 175560946,
+      "name": "Noi_钦灵"
+    },
+    "pubdate": 1778341758,
+    "duration": 792
+  },
+  "cover": {
+    "url": "https://i2.hdslb.com/bfs/archive/ee09ca285511c26ab088ec2c24151bf975e9cfd5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:44.230Z",
+    "sha256": "524dbfaa71977d5637ddcfbea526d6c374f6c71d0d4ba3e12286fd35917199d0",
+    "width": 1196,
+    "height": 673,
+    "format": "jpeg",
+    "bytes": 122501
+  },
+  "declaredImage": "http://i2.hdslb.com/bfs/archive/ee09ca285511c26ab088ec2c24151bf975e9cfd5.jpg",
+  "citedBy": [
+    "BV19zgK6KE8X"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

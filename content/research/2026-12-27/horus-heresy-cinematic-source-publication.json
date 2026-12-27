@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Uq4y1v76N/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uq4y1v76N",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:44.392Z",
+  "sourceSha256": "4c9d8851317d76c1ceeaef8aec2a9ffe9b0458b1568a7c133b280a21e2d8833c",
+  "descriptionSha256": "a841055ea6459217a8bd0171675c55d583b658b5a724c0dbf3747a1090d6c935",
+  "metadata": {
+    "bvid": "BV1Uq4y1v76N",
+    "title": "《战锤：荷鲁斯之乱》电影式预告片",
+    "owner": {
+      "mid": 52323675,
+      "name": "Warhammer战锤"
+    },
+    "pubdate": 1648091756,
+    "duration": 131
+  },
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/bcdd9343b58b87fea6734d75cad561a4b3f085ef.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:44.566Z",
+    "sha256": "63a783ddabc78829b079336d0a65932b78451b5f7e83d579f318b1c32de23c53",
+    "width": 1728,
+    "height": 1080,
+    "format": "jpeg",
+    "bytes": 104666
+  },
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/bcdd9343b58b87fea6734d75cad561a4b3f085ef.jpg",
+  "citedBy": [
+    "BV1gm4a6yEor"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

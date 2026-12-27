@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Jb411U7u2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Jb411U7u2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:43.286Z",
+  "sourceSha256": "4a8fd928da4c8903473b88601db903f5a0851699ada32f6b49c9342169eebdbb",
+  "descriptionSha256": "fe5cdbeffd1c2708021b2c1f4893386427d3f1e2bedec4a9843fb4132d3a8d91",
+  "metadata": {
+    "bvid": "BV1Jb411U7u2",
+    "title": "洛天依，原创《勾指起誓》",
+    "owner": {
+      "mid": 3379951,
+      "name": "ilem"
+    },
+    "pubdate": 1550066980,
+    "duration": 184
+  },
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/7591c89704b448cd94a0cf749e65a39833c68d4f.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:43.545Z",
+    "sha256": "35bce207ed4a0546d45c4ed07aced8847520e4058a50f37c22b582e31757a82a",
+    "width": 352,
+    "height": 220,
+    "format": "png",
+    "bytes": 42722
+  },
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/7591c89704b448cd94a0cf749e65a39833c68d4f.png",
+  "citedBy": [
+    "BV1xh4M6MEWj"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

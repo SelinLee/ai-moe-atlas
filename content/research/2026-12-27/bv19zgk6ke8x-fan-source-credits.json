@@ -1,0 +1,89 @@
+{
+  "url": "https://www.bilibili.com/video/BV19zgK6KE8X/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19zgK6KE8X",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-27T12:13:30.155Z",
+  "scope": "Official view data identifies upload, publisher, publication time and cumulative likes. Attribution is based on the creator description.",
+  "metadata": {
+    "bvid": "BV19zgK6KE8X",
+    "title": "全自动Gal生成器把大肥鱼的表情包做成可玩羁绊剧情？【B站AI创造公开赛】",
+    "owner": {
+      "mid": 175560946,
+      "name": "Noi_钦灵"
+    },
+    "pubdate": 1786710212,
+    "duration": 518
+  },
+  "sourceLinks": [
+    {
+      "role": "project-release",
+      "title": "LingChat · v0.5.0",
+      "url": "https://github.com/SlimeBoyOwO/LingChat/releases/tag/v0.5.0"
+    }
+  ],
+  "descriptionSha256": "6c079a7e4ba06a8cdc6d63ce9117e4201b5b2b9adc0e5f233815d723457ff683",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-27/bv19zgk6ke8x.json",
+    "sha256": "74234950e1ba4856cb9d6c9f4488909c31ac14d1f0d8df12dc55fc87b470ef67",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV19zgK6KE8X",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV19zgK6KE8X",
+    "title": "全自动Gal生成器把大肥鱼的表情包做成可玩羁绊剧情？【B站AI创造公开赛】",
+    "publisher": "Noi_钦灵",
+    "publisherId": 175560946,
+    "observedAt": "2026-12-27T10:31:10.140Z",
+    "responseSha256": "842691d810d5f99b14c7c99306832bdf3b26eae34c32ef485b9df1e7760778a1",
+    "descriptionSha256": "6c079a7e4ba06a8cdc6d63ce9117e4201b5b2b9adc0e5f233815d723457ff683",
+    "contextResponseSha256": "f40fca7159b33364ec75b646dcc867c35e7c99e45d8817f1ed5089a6a774979f",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-voice-model",
+          "title": "Sorin_可凛_屑 · Sorin 的女仆语音模型发布",
+          "url": "https://www.bilibili.com/video/BV1ozLE6pE3k/"
+        },
+        "method": "source linked by the uploader",
+        "declaration": "DeepSeek语音模型来源：BV1ozLE6pE3k",
+        "evidence": {
+          "path": "content/research/2026-12-27/sorin-maid-voice-model-source-publication.json",
+          "sha256": "a785486cdf5c8776c5dcbf13ce9ec34ceb7d6501a3cd0d8d06164877369f6000",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      {
+        "relation": {
+          "role": "related-creator-demonstration",
+          "title": "Noi_钦灵 · LingChat · 自定义角色与基础对话演示",
+          "url": "https://www.bilibili.com/video/BV1hW3LzGEz7/"
+        },
+        "method": "source linked by the uploader",
+        "declaration": "https://www.bilibili.com/video/BV1hW3LzGEz7/",
+        "evidence": {
+          "path": "content/research/2026-12-27/lingchat-custom-character-story-demo-publication.json",
+          "sha256": "7cda52ff19a1a95654226d2568cb993cdd326034ad6e88f80fb0e1b1309cb3a5",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      {
+        "relation": {
+          "role": "creator-install-guide",
+          "title": "Noi_钦灵 · LingChat · 作者安装教程",
+          "url": "https://www.bilibili.com/video/BV1PoRRBNEuG/"
+        },
+        "method": "source linked by the uploader",
+        "declaration": "https://www.bilibili.com/video/BV1PoRRBNEuG/",
+        "evidence": {
+          "path": "content/research/2026-12-27/lingchat-author-install-guide-video-publication.json",
+          "sha256": "377b2bfaba02841b2b452ef1899e57e904cfbb09997cae19b985ac405e23ebe8",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    ]
+  }
+}

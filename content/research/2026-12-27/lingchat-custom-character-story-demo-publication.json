@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hW3LzGEz7/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hW3LzGEz7",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:44.077Z",
+  "sourceSha256": "c70dac06e220150999e2274d7eebbe164c570afdd4f7a9d8d06a47e9f666bf0f",
+  "descriptionSha256": "13eaef82146a523c366a307dee2d76a2338845b5aa4942eab31499fcdfaabf8f",
+  "metadata": {
+    "bvid": "BV1hW3LzGEz7",
+    "title": "【开源】可攻略任意角色的AI引擎Galgame游戏！",
+    "owner": {
+      "mid": 175560946,
+      "name": "Noi_钦灵"
+    },
+    "pubdate": 1751612080,
+    "duration": 407
+  },
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/e6e16cc574baa5c53a32f5b6855607e779ebab11.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:44.278Z",
+    "sha256": "409fe5b70bd55405ee83ef22115108baa0f89990e0c18213e338027f17ca9ffe",
+    "width": 1200,
+    "height": 675,
+    "format": "jpeg",
+    "bytes": 165912
+  },
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/e6e16cc574baa5c53a32f5b6855607e779ebab11.jpg",
+  "citedBy": [
+    "BV19zgK6KE8X"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

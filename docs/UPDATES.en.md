@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Sources for popular fan works, song links and the LingChat release
+
+Checked public upload metadata for 104 existing entries and added 22 design, animation, voice or workflow links to 17 videos. Added 8 cited publications and projects with 7 new cover links. [Luo Tianyi’s Pinky Promise original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas original project](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#civ-atlas-author-world-simulation-source)
+
+Work details now lead back to the song directory for all 487 cataloged version relationships. 45 gained a direct link to the original song. The LingChat entry links the v0.5.0 release, the installation guide and the custom-character demo, and records the publisher’s SHA-256 values for the Windows and Android installers. No like counts were due for review. [Song directory](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [LingChat](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#lingchat-interactive-story-companion) · [Source and cover evidence](../content/research/2026-12-27/fan-work-source-credits-and-upstream-covers-december-27.json)
+
 ### 2026-12-27 · Ordered image sources and artwork terms for character galleries
 
 Added 120 image links across 13 existing posts. Verified the dimensions and SHA-256 of 120 files in the original post order, with 79 files matching earlier receipts byte for byte. The direct URLs for 13 images in the Gemini Pro and Flash Pixiv galleries returned 403. The directory links the galleries and identifies the Flash duo illustration as figure 6. [Second AI Girls set](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bili-update) · [Cancan’s character gallery](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini reactions](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮’s Hunyuan design](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#aliang-hunyuan-chibi-design) · [Image verification log](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)

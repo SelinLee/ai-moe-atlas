@@ -1,0 +1,54 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-11-22T14:57:57.671Z",
+  "url": "https://www.bilibili.com/video/BV1oRWv6REmJ/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oRWv6REmJ",
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1oRWv6REmJ",
+    "title": "【文明与地图】12个大模型在文明中轮回，大肥鱼强势回归",
+    "owner": {
+      "name": "再改需求是修勾",
+      "mid": 19929260
+    },
+    "pubdate": 1794542602,
+    "duration": 1668
+  },
+  "descriptionSha256": "6b3c03d57600aaeb266fd685116d28dbffe128f1fa928fb642b224ffa443099f",
+  "uploaderCredits": [],
+  "linkedVideos": [],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-22/bv1orwv6remj.json",
+    "sha256": "386bfa697fd08e0de3f0dd1b2d5681a5daf35d99d1edf78e55baf2fe7c949c67",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1oRWv6REmJ",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1oRWv6REmJ",
+    "title": "【文明与地图】12个大模型在文明中轮回，大肥鱼强势回归",
+    "publisher": "再改需求是修勾",
+    "publisherId": 19929260,
+    "observedAt": "2026-12-27T10:31:14.143Z",
+    "responseSha256": "16c0ba96049a5d7d10bad914bca1ebdb867c9c4c4b4adc3839d2f8d6179e8789",
+    "descriptionSha256": "6b3c03d57600aaeb266fd685116d28dbffe128f1fa928fb642b224ffa443099f",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-source-project",
+          "title": "guaner-334 · Civ Atlas · 文明模拟引擎原始项目",
+          "url": "https://github.com/guaner-334/civ-atlas/blob/cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce/README.md"
+        },
+        "method": "source linked by the uploader",
+        "declaration": "https://github.com/guaner-334/civ-atlas",
+        "evidence": {
+          "path": "content/research/2026-12-27/civ-atlas-author-world-simulation-source-publication.json",
+          "sha256": "166cec7870870881917c254a6931a051c50e22a1c78c87a642ed962c40fa83ac",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    ]
+  }
+}

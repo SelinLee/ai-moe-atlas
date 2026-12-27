@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 高赞二创的引用出处、歌曲入口和 LingChat 发行
+
+核对 104 条已收录投稿的公开元数据，为 17 条补齐 22 个角色原设、动画、配音或工作流链接。接入 8 条被引用的原作及项目出处，新增 7 个封面链接。 [《勾指起誓》洛天依原曲](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas 原始项目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#civ-atlas-author-world-simulation-source)
+
+已建档的 487 条歌曲版本关系可从作品详情返回歌曲页。其中 45 条补上直达原曲出处的链接。LingChat 补上 v0.5.0 的发行、安装教程和自定义角色演示，记录发行方公布的 Windows 与 Android 安装包 SHA-256。本轮点赞榜无到期复查项。 [歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [LingChat](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#lingchat-interactive-story-companion) · [出处与封面核验](../content/research/2026-12-27/fan-work-source-credits-and-upstream-covers-december-27.json)
+
 ### 2026-12-27 · 角色图集的逐图原帖与使用范围
 
 为 13 项已收录的多图发布补上 120 个原图入口，按原帖顺序核对了 120 张图件的尺寸和 SHA-256。其中 79 张与此前存档的字节一致。 Gemini Pro 和 Flash 的 Pixiv 图集共 13 张，直接打开原图 URL 返回 403，目录链接作者图集，并标明 Flash 双人画是第 6 张。 [第二批 AI 娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bili-update) · [灿灿的角色图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini 表情](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮的混元设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#aliang-hunyuan-chibi-design) · [逐图核验记录](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)

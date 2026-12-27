@@ -1,0 +1,61 @@
+{
+  "url": "https://www.bilibili.com/video/BV1pueU6cEfg/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pueU6cEfg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-28T15:05:37.706Z",
+  "scope": "Bilibili view metadata verifies publication, uploader and cumulative likes. Attribution follows the original submission description.",
+  "metadata": {
+    "bvid": "BV1pueU6cEfg",
+    "title": "大肥鱼Let me go 首支mv！出道进度（1/10）",
+    "owner": {
+      "name": "星落落_oi",
+      "mid": 30584746
+    },
+    "pubdate": 1789725283,
+    "duration": 219
+  },
+  "descriptionSha256": "37459ba379d0f36c3273f2fc2ecb60335e5b81def58b02734d24e39cbf102247",
+  "sourceLinks": [
+    {
+      "role": "uploader-profile",
+      "title": "星落落_oi",
+      "url": "https://space.bilibili.com/30584746"
+    },
+    {
+      "role": "music-original",
+      "title": "星落落_oi · Let Me Go",
+      "url": "https://www.bilibili.com/video/BV13SYr6dEiQ/"
+    }
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-28/bv1pueu6cefg.json",
+    "sha256": "84467ebc539db20a3d08a64fa561befb2a59f7ce8a33e0be8a99552e926ad551",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1pueU6cEfg",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1pueU6cEfg",
+    "title": "大肥鱼Let me go 首支mv！出道进度（1/10）",
+    "publisher": "星落落_oi",
+    "publisherId": 30584746,
+    "observedAt": "2026-12-27T10:31:09.235Z",
+    "responseSha256": "f950733af7fa5afd5a73f4b323ca0ec553d974ba758151c8d5151bd3feeaeb1d",
+    "descriptionSha256": "37459ba379d0f36c3273f2fc2ecb60335e5b81def58b02734d24e39cbf102247",
+    "contextResponseSha256": "c4581a77061da4201b465b4488a42e0e4a9d11b87af3ec878a8b55b879b9b26d",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-animation-support",
+          "title": "一依_oi",
+          "url": "https://space.bilibili.com/27926763"
+        },
+        "method": "structured uploader mention",
+        "declaration": "动画支持：@一依_oi"
+      }
+    ]
+  }
+}

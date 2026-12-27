@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publication": "https://github.com/guaner-334/civ-atlas/blob/cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-27/civ-atlas-author-world-simulation-source-publication.json",
+    "sha256": "166cec7870870881917c254a6931a051c50e22a1c78c87a642ed962c40fa83ac",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "url": "https://github.com/guaner-334/civ-atlas/blob/cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/guaner-334/civ-atlas/cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce/README.md",
+    "commit": "cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce",
+    "httpStatus": 200,
+    "path": "README.md",
+    "sha256": "29d10304236eba05153a5349c7d615f7e56d7d3eae78223a7c1ef3aea14d7ede",
+    "gitBlobSha": "64402c63b3906c14444c39ab793b9076fc71ffa8"
+  },
+  "declaration": {
+    "line": 15,
+    "text": "![种子 2024 推演结束时的政区图：左侧是国家列表和最近大事，底部是时间轴](.github/readme/seed2024.jpg)"
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/guaner-334/civ-atlas/cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce/.github/readme/seed2024.jpg",
+    "path": ".github/readme/seed2024.jpg",
+    "commit": "cc91447623dfed9abe23dbcc0edee0bbb1fdd9ce",
+    "httpStatus": 200,
+    "sha256": "56c49e324adf9e6a0f41f7ba5666406fad69fcffdee097179fe229fdfd0b190a",
+    "gitBlobSha": "8ac374cb83d89c261196c17532bad28bfc14febc",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "bytes": 278813,
+    "observedAt": "2026-12-27T10:34:18.323Z"
+  }
+}

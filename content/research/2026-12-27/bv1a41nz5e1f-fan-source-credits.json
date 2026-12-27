@@ -1,0 +1,82 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1a41nz5E1F/",
+  "bvid": "BV1a41nz5E1F",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1a41nz5E1F",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:57.146Z",
+  "sourceSha256": "b50375ad0f2e08d9c384eb37c3f8b4584d21b1f652114ab2d13a5ab840a7cb48",
+  "descriptionSha256": "41e1bf8f89888bde2f86e6fe33fda5b54aa0d47a9f19444b6ced9ae258b529e3",
+  "metadata": {
+    "bvid": "BV1a41nz5E1F",
+    "title": "大肥鱼：“这只猫，以后归我骑了”",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1795739400,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747582195011300/lists/9672298?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+      "observedAt": "2026-12-27T05:12:20.530Z",
+      "sourceSha256": "d100e9fb644dfb2f137cc99f9b1969cb17b1feab9f6913ac8f0d43f782da718a",
+      "publisher": "Yukyra",
+      "publisherId": 3747582195011300,
+      "seasonId": 9672298,
+      "position": 1,
+      "title": "大肥鱼：“这只猫，以后归我骑了”"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1b2b5124c00dd76391cbe2f3026d39b55eb2458c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:57.284Z",
+    "sha256": "45c1ac2d2e80977b00e0e891f84fa1ffbb37d2225a54ef0f976ca09725620b04",
+    "bytes": 131214,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata.",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-27/bv1a41nz5e1f.json",
+    "sha256": "bd1ad7c1f4b3ca013eb014bfa3e36f2a27e3301f09fa1be08e484444c0f1fcc0",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1a41nz5E1F",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1a41nz5E1F",
+    "title": "大肥鱼：“这只猫，以后归我骑了”",
+    "publisher": "Yukyra",
+    "publisherId": 3747582195011300,
+    "observedAt": "2026-12-27T10:30:50.984Z",
+    "responseSha256": "7a6f4e4f8ba1e7e7a84c2097ff90734a23fb9722fe9cc1e6514f1994f5bc9b95",
+    "descriptionSha256": "41e1bf8f89888bde2f86e6fe33fda5b54aa0d47a9f19444b6ced9ae258b529e3",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
+        },
+        "method": "structured uploader mention",
+        "declaration": "形象来源于：@Y悠嗖O  @这个刀子真甜"
+      }
+    ]
+  }
+}

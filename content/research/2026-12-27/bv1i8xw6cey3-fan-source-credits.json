@@ -1,0 +1,57 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-11-20T13:56:27.730Z",
+  "url": "https://www.bilibili.com/video/BV1i8xW6cEY3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1i8xW6cEY3",
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1i8xW6cEY3",
+    "title": "【电影级Claude二创】克劳德的救赎【AI全民制作人|Anthropic】",
+    "owner": {
+      "name": "布衣愚者",
+      "mid": 362809
+    },
+    "pubdate": 1793494190,
+    "duration": 1118
+  },
+  "descriptionSha256": "185aaf4c6ddd173d0eedb32d35893fdf9168583116f812a7834e3fc495fff238",
+  "uploaderCredits": [
+    "ZipZipPipe",
+    "Seedance"
+  ],
+  "linkedVideos": [],
+  "previousEvidence": {
+    "path": "content/research/2026-11-07/weekly-003.json",
+    "sha256": "6722725ef7bb50f914cd0efb4af550082c7932ff7e6f35b5b949372e61c97305",
+    "kind": "browser-metadata-extract"
+  },
+  "earlierEvidence": {
+    "path": "content/research/2026-11-20/bv1i8xw6cey3.json",
+    "sha256": "6fb498702c43cad83febe1d07989c4badb982891eec43668891ba02dea07900a",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1i8xW6cEY3",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1i8xW6cEY3",
+    "title": "【电影级Claude二创】克劳德的救赎【AI全民制作人|Anthropic】",
+    "publisher": "布衣愚者",
+    "publisherId": 362809,
+    "observedAt": "2026-12-27T10:31:29.923Z",
+    "responseSha256": "2f82bb6365ca277622ef25f4aae7983f81bef2407d1719ab050d8bfab72c1c64",
+    "descriptionSha256": "185aaf4c6ddd173d0eedb32d35893fdf9168583116f812a7834e3fc495fff238",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        "method": "structured uploader mention",
+        "declaration": "人设： @ZipZipPipe"
+      }
+    ]
+  }
+}

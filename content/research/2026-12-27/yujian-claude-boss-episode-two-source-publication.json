@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vwWS6tExY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vwWS6tExY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:44.810Z",
+  "sourceSha256": "4bb2272485930ebb7434110e0ec53a9bb45db474e6f302fc52ee9b8853501fa3",
+  "descriptionSha256": "5a849c2310c71b4a4e9ef490ef5d15936bf36e59726073d47f0bae4660333c16",
+  "metadata": {
+    "bvid": "BV1vwWS6tExY",
+    "title": "＂一觉醒来  Claude成我老板了？＂第二集【AI全民制作人】",
+    "owner": {
+      "mid": 340584229,
+      "name": "柚笺Reverie"
+    },
+    "pubdate": 1794411265,
+    "duration": 132
+  },
+  "cover": {
+    "url": "https://i1.hdslb.com/bfs/archive/26a8dbfc28f31c4787addcb8a7da546d5684a445.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:45.164Z",
+    "sha256": "6577169ac1cf1992ea8c815856d37939fd4aeb2cf53bf5b6b75ca828b6a6bb26",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 452909
+  },
+  "declaredImage": "http://i1.hdslb.com/bfs/archive/26a8dbfc28f31c4787addcb8a7da546d5684a445.jpg",
+  "citedBy": [
+    "BV1ucxy6rE5X"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

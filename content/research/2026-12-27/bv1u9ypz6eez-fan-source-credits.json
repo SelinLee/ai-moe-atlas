@@ -1,0 +1,52 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-11-20T15:07:24.524Z",
+  "url": "https://www.bilibili.com/video/BV1U9ypz6EEz/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1U9ypz6EEz",
+  "code": 0,
+  "metadata": {
+    "bvid": "BV1U9ypz6EEz",
+    "title": "一口气看完《带着AI穿越2018》第一季合集！带着蓝色大肥鱼等AI娘穿越2018！",
+    "owner": {
+      "name": "卜肉熊brx",
+      "mid": 173561378
+    },
+    "pubdate": 1795171675,
+    "duration": 2123
+  },
+  "descriptionSha256": "538ad17f7a1ecc27a0b20aa364bc0570d2e3592403c1e19c86970ff28548ed60",
+  "uploaderCredits": [
+    "ZipZipPipe",
+    "Updream"
+  ],
+  "linkedVideos": [],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-20/bv1u9ypz6eez.json",
+    "sha256": "dc912aa1e94bee2288acc5a1f150aef705c5b2d06ac5b23e97a8f60ecf1da1c2",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1U9ypz6EEz",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1U9ypz6EEz",
+    "title": "【带着AI穿越2018】一口气看完第一季合集！带着蓝色大肥鱼等AI娘穿越2018！",
+    "publisher": "卜肉熊brx",
+    "publisherId": 173561378,
+    "observedAt": "2026-12-27T10:31:35.651Z",
+    "responseSha256": "bdd096103541ce30f66c05e269f10ea63232f6244b24c758b1345eb3de884b67",
+    "descriptionSha256": "538ad17f7a1ecc27a0b20aa364bc0570d2e3592403c1e19c86970ff28548ed60",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        "method": "structured uploader mention",
+        "declaration": "AI娘形象来源于@ZipZipPipe  大佬，感谢z圣开源。"
+      }
+    ]
+  }
+}

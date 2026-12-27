@@ -25,6 +25,14 @@ import { albumByResource, albumAnchor, galleryLink, galleryLabel } from '../lib/
 const { lang, page } = Astro.props as { lang: Locale; page: number };
 const s = resourceText[lang], ws = whaleText(lang), wu = whaleLinks(lang), reading = readingText(lang);
 const catVersions = new Set(songs.find(song => song.id === 'humans-are-cats')?.versions.map(row => row.id));
+const songsByVersion = new Map<string, (typeof songs)[number][]>();
+for (const song of songs) {
+  for (const { id } of song.versions) {
+    const linkedSongs = songsByVersion.get(id) ?? [];
+    linkedSongs.push(song);
+    songsByVersion.set(id, linkedSongs);
+  }
+}
 const { archiveByPath, refreshFailures, interactiveRanks, revision, ordered } = await resourceEvidence();
 const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pendingAnimation.endpointRestricted : s.pendingAnimation.sourceUnavailable;
 ---
@@ -43,6 +51,10 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
     const stars=interactiveRanks.get(r.id);
     const sticker=stickerEntries.get(r.id);
     const connection=workById.get(r.id);
+    const relatedSongs=songsByVersion.get(r.id) ?? [];
+    const songCatalogLinks=relatedSongs.filter(song=>song.id!==connection?.song);
+    const knownReferences=new Set([r.url,...r.relations.map(link=>link.url)].map(url=>url.replace(/\/$/, '')));
+    const songOrigins=relatedSongs.filter(song=>!knownReferences.has(song.original.url.replace(/\/$/, '')));
     const relatedMemes=memesByResource.get(r.id);
     const edition=byEarlierRecord.get(r.id) ?? byLineup.get(r.url);
     const rig=rigEntries.get(r.id);
@@ -93,9 +105,10 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
       {connection.via && <a href={wu.work(connection.via)}>{work(connection.via).record.title[lang]} →</a>}
       {connection.song && <a href={wu.song(connection.song)}>{ws.song} →</a>}
     </div>}
-    {(catVersions.has(r.id)||relatedMemes?.length) && <p class="reading-record-links">
+    {(catVersions.has(r.id)||relatedMemes?.length||songCatalogLinks.length>0) && <p class="reading-record-links">
       {catVersions.has(r.id) && <a class="text-link" href={path(`${lang}/${catSongRoute}#${r.id}`)}>{reading.song} →</a>}
       {relatedMemes?.map(meme=><a class="text-link" href={path(`${lang}/${memeRoute(meme.id)}#${r.id}`)}>{meme.title[lang]} →</a>)}
+      {songCatalogLinks.map(song=><a class="text-link" data-catalog-song={song.id} href={wu.song(song.id)}>{song.title[lang]} · {ws.song} →</a>)}
     </p>}
     {sticker&&<ul class="sticker-tags">{[...sticker.characters,...stickerTags(lang)].map(tag=><li>{tag}</li>)}</ul>}
     {comic?.adaptation&&<p><a class="text-link" data-comic-adaptation href={path(`${lang}/resources/?category=animation#${comic.adaptation}`)}>{s.comicAdaptation} ↗</a></p>}
@@ -106,7 +119,10 @@ const sourceStatus = (status: number) => [412, 429].includes(status) ? s.pending
       <p>{r.category==='personas'?s.persona.scope:r.verification?.result==='index-verified'?s.indexScope:r.verification?s.scope:s.inherited}</p>
       {r.addedAt&&<p>{s.added} · <time datetime={r.addedAt}>{r.addedAt}</time></p>}
       <h3>{s.rights}</h3><p>{r.rights[lang]}</p>
-      {r.relations.length>0&&<><h3>{s.relations}</h3><ul>{r.relations.map(link=><li><a class="text-link" href={relatedDownload(link)} target="_blank" rel="noopener noreferrer">{link.title} ↗</a></li>)}</ul></>}
+      {(r.relations.length>0||songOrigins.length>0)&&<><h3>{s.relations}</h3><ul>
+        {r.relations.map(link=><li><a class="text-link" href={relatedDownload(link)} target="_blank" rel="noopener noreferrer">{link.title} ↗</a></li>)}
+        {songOrigins.map(song=><li><a class="text-link" data-catalog-song-original={song.id} href={song.original.url} target="_blank" rel="noopener noreferrer">{s.songs.original} · {song.original.credit} · {song.title[lang]} ↗</a></li>)}
+      </ul></>}
     </details>
     <UploadCoverLink publication={r.url} lang={lang}/>
     <a class="text-link resource-original" href={r.url} target="_blank" rel="noopener noreferrer">{resourceAction(r, lang)} ↗</a>

@@ -1,0 +1,48 @@
+{
+  "url": "https://www.bilibili.com/video/BV191Yr6bEYy/",
+  "publisher": "黑猫勇者",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV191Yr6bEYy",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-07T16:25:58.354Z",
+  "scope": "Official video metadata and uploader description checked. No video downloaded or frame-by-frame review.",
+  "metadata": {
+    "bvid": "BV191Yr6bEYy",
+    "title": "【1月新番/DS×claude】我怎么可能成为你的蒸馏模型，不行不行！（※不是不可能！？）",
+    "owner": {
+      "name": "黑猫勇者",
+      "mid": 69180811
+    },
+    "pubdate": 1789354800
+  },
+  "credits": [],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-08/bv191yr6beyy.json",
+    "sha256": "d6b73a339f5231c5916d5ff7d0e1373e3ad21afbe2b58c5f6e8e638d9292ae8c",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV191Yr6bEYy",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV191Yr6bEYy",
+    "title": "【1月新番/DS×claude】我怎么可能成为你的蒸馏模型，不行不行！（※不是不可能！？）",
+    "publisher": "黑猫勇者",
+    "publisherId": 69180811,
+    "observedAt": "2026-12-27T10:31:04.630Z",
+    "responseSha256": "1fde6240f6cb2e6dbf0cee5fe3fcaffb251f50229a729e48ae47977a2967fb40",
+    "descriptionSha256": "912ca5e4ab67b1c231a1f00058cfd608e009372131f2f2f02f159ffd83273535",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-concept-guidance",
+          "title": "夏娜酱Virtual",
+          "url": "https://space.bilibili.com/3706975460264357"
+        },
+        "method": "structured uploader mention",
+        "declaration": "感谢@夏娜酱Virtual  的思路指导。"
+      }
+    ]
+  }
+}

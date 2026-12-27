@@ -1,0 +1,51 @@
+{
+  "url": "https://www.bilibili.com/video/BV1CCxf6MEeu/",
+  "publisher": "小陈的脚凑凑的",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CCxf6MEeu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-11-07T14:19:25.606Z",
+  "scope": "Official video metadata and uploader description checked. No video downloaded or frame-by-frame review.",
+  "metadata": {
+    "bvid": "BV1CCxf6MEeu",
+    "title": "“我点的外卖为啥在你俩手上”",
+    "owner": {
+      "name": "小陈的脚凑凑的",
+      "mid": 71923484
+    },
+    "pubdate": 1793835743
+  },
+  "credits": [],
+  "uploaderCharacterReferences": [
+    "唐可可为什么是神 (小陈)"
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-07/bv1ccxf6meeu.json",
+    "sha256": "b7a18adb736661b1168f0892a4bee2f72ce056bf4390914c2d6dbc498bc00dba",
+    "kind": "browser-metadata-extract"
+  },
+  "authorCreditReview": {
+    "method": "isolated-headless-google-chrome",
+    "url": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1CCxf6MEeu",
+    "httpStatus": 200,
+    "code": 0,
+    "bvid": "BV1CCxf6MEeu",
+    "title": "“我点的外卖为啥在你俩手上”",
+    "publisher": "小陈的脚凑凑的",
+    "publisherId": 71923484,
+    "observedAt": "2026-12-27T10:30:50.050Z",
+    "responseSha256": "8936eff203ca354845f0e1db246948f04a8d6d99ee7faf091280fe2f86038561",
+    "descriptionSha256": "76b398b3bc0c21b0ff43060394bcf6a7be5c0eafb8d6bdd95edffd8feae8d4ca",
+    "credits": [
+      {
+        "relation": {
+          "role": "credited-character-reference",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        },
+        "method": "structured uploader mention",
+        "declaration": "小陈形象来源：@唐可可为什么是神"
+      }
+    ]
+  }
+}

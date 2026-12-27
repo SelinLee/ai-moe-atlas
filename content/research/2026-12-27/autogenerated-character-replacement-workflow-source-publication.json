@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HT1XzEEbF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HT1XzEEbF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T10:32:44.437Z",
+  "sourceSha256": "caf8bc031192194f896d34f9e6cfebed9479d671bb35a855b417e6a1e1970854",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1HT1XzEEbF",
+    "title": "【minimaxH3】自动化实现人物替换自由！",
+    "owner": {
+      "mid": 404213114,
+      "name": "秋日的落单"
+    },
+    "pubdate": 1796043218,
+    "duration": 271
+  },
+  "cover": {
+    "url": "https://i0.hdslb.com/bfs/archive/26253cc1e2cf20960832ae059e9d2ca8f0abce99.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T10:32:44.687Z",
+    "sha256": "086c0d1fc179f08cce497a798d2d689e498536b646b4e69f33a4e9c644011809",
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg",
+    "bytes": 328171
+  },
+  "declaredImage": "http://i0.hdslb.com/bfs/archive/26253cc1e2cf20960832ae059e9d2ca8f0abce99.jpg",
+  "citedBy": [
+    "BV19jkXz8EL7"
+  ],
+  "scope": "Public source identity and original upload image. Terms for media and derivatives remain with each rights holder."
+}

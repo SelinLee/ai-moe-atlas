@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 人気二次創作の出典、楽曲リンク、LingChat の配布情報
+
+収録済み 104 件の投稿メタデータを照合し、17 件に原案・映像・音声・制作手順のリンクを 22 件追加した。引用元の作品とプロジェクト 8 件を収録し、カバーリンクを 7 件追加した。 [洛天依の「勾指起誓」原曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas の原プロジェクト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#civ-atlas-author-world-simulation-source)
+
+一覧にある楽曲バージョン 487 件の関連付けから、作品詳細を経由して楽曲ページへ戻れる。このうち 45 件には原曲リンクも補った。LingChat には v0.5.0 の配布先、導入ガイド、キャラクター設定の実演を追加し、配布元が公開した Windows・Android 用インストーラーの SHA-256 を記録した。今回はいいね数の再確認期限に達した投稿なし。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [LingChat](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#lingchat-interactive-story-companion) · [出典とカバーの確認記録](../content/research/2026-12-27/fan-work-source-credits-and-upstream-covers-december-27.json)
+
 ### 2026-12-27 · キャラクター作品集の画像別出典と利用条件
 
 収録済みの多画像投稿 13 件に原画像のリンクを 120 点追加。掲載順に 120 点の寸法と SHA-256 を確認し、うち 79 点は前回の記録と一致した。 Gemini Pro と Flash の Pixiv 原画像 13 点の直リンクは403を返したため、作者の作品ページへ案内する。Flash の二人絵は6枚目。 [AI 娘の第2弾](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bili-update) · [灿灿のキャラクター作品集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#cancan-ai-girl-character-gallery) · [Gemini の表情差分](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=stickers#xxwuwang-gemini-expressions) · [阿亮の混元娘の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#aliang-hunyuan-chibi-design) · [画像の確認記録](../content/research/2026-12-27/creator-post-artwork-file-index-december-27.json)
