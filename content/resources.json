@@ -269248,8 +269248,850 @@
           "role": "credited-character-origin",
           "title": "上善无形 · 溟月",
           "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "creator-character-model",
+          "title": "GPT 白龙娘 · Pearl 模型",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gpt/README.md"
+        },
+        {
+          "role": "creator-character-model",
+          "title": "DeepSeek 鲸鱼女仆 · VTube Studio 模型",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md"
+        },
+        {
+          "role": "creator-character-model",
+          "title": "Gemini 星星猫 · VTube Studio 模型",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gemini/README.md"
+        },
+        {
+          "role": "creator-character-model",
+          "title": "Claude 大小姐 · VTube Studio 模型",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/claude/README.md"
         }
       ]
+    },
+    {
+      "id": "beyondctx-gpt-live2d-model",
+      "category": "sources",
+      "publisher": "beyondctx2009",
+      "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gpt/README.md",
+      "title": {
+        "zh": "GPT 白龙娘 · Pearl 模型",
+        "en": "GPT White Dragon · Pearl Model",
+        "ja": "GPT 白竜娘 · Pearl モデル"
+      },
+      "summary": {
+        "zh": "v1.1.0 发行中的白龙娘模型。制作方注明参考白衣成年版三视图，并重绘为白色服装。固定版角色页提供动态预览。",
+        "en": "The white dragon model in release v1.1.0. The publisher cites the adult white-outfit turnaround and describes a redesign in a single white outfit. The pinned character page provides an animated preview.",
+        "ja": "v1.1.0 の白竜娘モデル。作者は白衣の成体版三面図を参考に、白い衣装に描き直したと説明しています。固定版のキャラクターページにプレビューがあります。"
+      },
+      "rights": {
+        "zh": "项目方为自己可授权的模型改绘列出 CC BY-NC-SA 4.0，用于非商业分享。原设归 ZipZipPipe，发布者为 beyondctx2009。原帖中的使用说明需按所指原画核对。",
+        "en": "The project lists CC BY-NC-SA 4.0 for model adaptations it can license, for noncommercial sharing. ZipZipPipe is credited for the design and beyondctx2009 for the release. The linked source’s artwork terms should be read for the named image.",
+        "ja": "配布者は許諾可能なモデルの改変部分を CC BY-NC-SA 4.0 で公開。原案は ZipZipPipe、配布は beyondctx2009。元投稿の条件は該当する原画ごとに確認できます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "evidence": {
+        "path": "content/research/2026-12-27/beyondctx-gpt-live2d-model.json",
+        "sha256": "05cd6a0983457bfa17b1cfd352938924432e070c5880279677c27713537bf598",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:56.797Z",
+        "scope": "The pinned model description, visual preview, text credits, GitHub release asset metadata and byte-identical upstream reference were checked in their original publications."
+      },
+      "relations": [
+        {
+          "role": "creator-model-release",
+          "title": "beyondctx2009 · v1.1.0",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/tag/v1.1.0"
+        },
+        {
+          "role": "creator-model-archive",
+          "title": "GPT-WhiteDragonPearl-v3.7.zip",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/download/v1.1.0/GPT-WhiteDragonPearl-v3.7.zip"
+        },
+        {
+          "role": "creator-model-credits",
+          "title": "beyondctx2009 · CREDITS.md",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/CREDITS.md"
+        },
+        {
+          "role": "credited-original-post",
+          "title": "ZipZipPipe · Bilibili #1",
+          "url": "https://www.bilibili.com/opus/1238613841710940181"
+        },
+        {
+          "role": "credited-original-file",
+          "title": "ZipZipPipe · Original reference image",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/84e0a7294b0defd91ead0616531454394168597.png"
+        },
+        {
+          "role": "source-archive-copy",
+          "title": "lmy414 · Pinned archive copy",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/75ffc6e72a7ab74a3c25c46ad1e13fff8096580c/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/02_GPT%E5%A8%98_%E7%99%BD%E9%BE%99%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E4%B8%89%E8%A7%86%E5%9B%BE_%E7%99%BD_%E6%88%90%E5%B9%B4_GPT%E5%A8%98.png"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · Artwork terms",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "beyondctx-deepseek-live2d-model",
+      "category": "sources",
+      "publisher": "beyondctx2009",
+      "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+      "title": {
+        "zh": "DeepSeek 鲸鱼女仆 · VTube Studio 模型",
+        "en": "DeepSeek Whale Maid · VTube Studio Model",
+        "ja": "DeepSeek クジラメイド · VTube Studio モデル"
+      },
+      "summary": {
+        "zh": "v1.1.0 发行中的鲸鱼女仆模型。参考图与 ZipZipPipe 的 B 站第 1 张原图字节一致，固定版角色页附动态预览。",
+        "en": "The whale maid model in release v1.1.0. Its reference matches the original first Bilibili image by ZipZipPipe byte for byte. The pinned character page provides an animated preview.",
+        "ja": "v1.1.0 のクジラメイドモデル。参考図は ZipZipPipe の Bilibili 投稿1枚目の原画と同一です。固定版のキャラクターページにプレビューがあります。"
+      },
+      "rights": {
+        "zh": "项目方为自己可授权的模型改绘列出 CC BY-NC-SA 4.0，用于非商业分享。原设归 ZipZipPipe，发布者为 beyondctx2009。原帖中的使用说明需按所指原画核对。 上善无形的鲸鱼娘原型及 ZipZipPipe 针对该形象的声明指向 CC BY-NC-SA 4.0，署名应同时保留两位作者。",
+        "en": "The project lists CC BY-NC-SA 4.0 for model adaptations it can license, for noncommercial sharing. ZipZipPipe is credited for the design and beyondctx2009 for the release. The linked source’s artwork terms should be read for the named image. 上善无形’s Whale Girl design and ZipZipPipe’s statement for that character cite CC BY-NC-SA 4.0. Keep both credits.",
+        "ja": "配布者は許諾可能なモデルの改変部分を CC BY-NC-SA 4.0 で公開。原案は ZipZipPipe、配布は beyondctx2009。元投稿の条件は該当する原画ごとに確認できます。 上善无形によるクジラ娘原案と、該当する ZipZipPipe の声明は CC BY-NC-SA 4.0 を指定。両者のクレジットを残してください。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "evidence": {
+        "path": "content/research/2026-12-27/beyondctx-deepseek-live2d-model.json",
+        "sha256": "f0ab56ed9747a12c5881477f379a6483c3615729f75f26ce7058f2c7b1f60c88",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:57.474Z",
+        "scope": "The pinned model description, visual preview, text credits, GitHub release asset metadata and byte-identical upstream reference were checked in their original publications."
+      },
+      "relations": [
+        {
+          "role": "creator-model-release",
+          "title": "beyondctx2009 · v1.1.0",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/tag/v1.1.0"
+        },
+        {
+          "role": "creator-model-archive",
+          "title": "DeepSeek-WhaleMaidV2-v3.1.1.zip",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/download/v1.1.0/DeepSeek-WhaleMaidV2-v3.1.1.zip"
+        },
+        {
+          "role": "creator-model-credits",
+          "title": "beyondctx2009 · CREDITS.md",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/CREDITS.md"
+        },
+        {
+          "role": "credited-original-post",
+          "title": "ZipZipPipe · Bilibili #1",
+          "url": "https://www.bilibili.com/opus/1233069202138464289"
+        },
+        {
+          "role": "credited-original-file",
+          "title": "ZipZipPipe · Original reference image",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1d6f202c991dbfb75b57fd68732d75e84168597.png"
+        },
+        {
+          "role": "source-archive-copy",
+          "title": "lmy414 · Pinned archive copy",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/75ffc6e72a7ab74a3c25c46ad1e13fff8096580c/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/03_DeepSeek%E5%A8%98_%E9%B2%B8%E9%B1%BC%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E9%B2%B8%E9%B1%BC%E5%A5%B3%E4%BB%86.png"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · Artwork terms",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
+        },
+        {
+          "role": "upstream-character-origin",
+          "title": "上善无形 · 溟月",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        }
+      ]
+    },
+    {
+      "id": "beyondctx-gemini-live2d-model",
+      "category": "sources",
+      "publisher": "beyondctx2009",
+      "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gemini/README.md",
+      "title": {
+        "zh": "Gemini 星星猫 · VTube Studio 模型",
+        "en": "Gemini Star Cat · VTube Studio Model",
+        "ja": "Gemini 星猫 · VTube Studio モデル"
+      },
+      "summary": {
+        "zh": "v1.1.0 发行中的星星猫模型。制作方注明参考四角星猫耳立绘，对应 ZipZipPipe 的 B 站第 5 张原图。",
+        "en": "The Star Cat model in release v1.1.0. The publisher credits the four-pointed star-ear portrait, which matches ZipZipPipe’s fifth Bilibili image.",
+        "ja": "v1.1.0 の星猫モデル。公開者が出典とする四芒星の猫耳立ち絵は、ZipZipPipe の Bilibili 投稿5枚目の原画と一致します。"
+      },
+      "rights": {
+        "zh": "项目方为自己可授权的模型改绘列出 CC BY-NC-SA 4.0，用于非商业分享。原设归 ZipZipPipe，发布者为 beyondctx2009。原帖中的使用说明需按所指原画核对。",
+        "en": "The project lists CC BY-NC-SA 4.0 for model adaptations it can license, for noncommercial sharing. ZipZipPipe is credited for the design and beyondctx2009 for the release. The linked source’s artwork terms should be read for the named image.",
+        "ja": "配布者は許諾可能なモデルの改変部分を CC BY-NC-SA 4.0 で公開。原案は ZipZipPipe、配布は beyondctx2009。元投稿の条件は該当する原画ごとに確認できます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "evidence": {
+        "path": "content/research/2026-12-27/beyondctx-gemini-live2d-model.json",
+        "sha256": "8735fe2a864e39c4ec584c924042a4db6adb56c615c151de19229bc4547aaa18",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:59.506Z",
+        "scope": "The pinned model description, visual preview, text credits, GitHub release asset metadata and byte-identical upstream reference were checked in their original publications."
+      },
+      "relations": [
+        {
+          "role": "creator-model-release",
+          "title": "beyondctx2009 · v1.1.0",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/tag/v1.1.0"
+        },
+        {
+          "role": "creator-model-archive",
+          "title": "Gemini-StarCatV23-v3.1.zip",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/download/v1.1.0/Gemini-StarCatV23-v3.1.zip"
+        },
+        {
+          "role": "creator-model-credits",
+          "title": "beyondctx2009 · CREDITS.md",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/CREDITS.md"
+        },
+        {
+          "role": "credited-original-post",
+          "title": "ZipZipPipe · Bilibili #5",
+          "url": "https://www.bilibili.com/opus/1233069202138464289"
+        },
+        {
+          "role": "credited-original-file",
+          "title": "ZipZipPipe · Original reference image",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/52eda1bac50135bd7aeae392c30cd6b24168597.jpg"
+        },
+        {
+          "role": "source-archive-copy",
+          "title": "lmy414 · Pinned archive copy",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/75ffc6e72a7ab74a3c25c46ad1e13fff8096580c/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/10_Gemini%E5%A8%98/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E5%9B%9B%E8%A7%92%E6%98%9F%E7%8C%AB%E8%80%B3.jpg"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · Artwork terms",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "beyondctx-claude-live2d-model",
+      "category": "sources",
+      "publisher": "beyondctx2009",
+      "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/claude/README.md",
+      "title": {
+        "zh": "Claude 大小姐 · VTube Studio 模型",
+        "en": "Claude Lady · VTube Studio Model",
+        "ja": "Claude お嬢様 · VTube Studio モデル"
+      },
+      "summary": {
+        "zh": "v1.1.0 发行中的 Claude 大小姐模型。持书立绘对应 ZipZipPipe 的 B 站第 6 张原图，角色页有动态预览与操作说明。",
+        "en": "The Claude Lady model in release v1.1.0. Its book-holding reference matches ZipZipPipe’s sixth Bilibili image. The character page has an animated preview and controls.",
+        "ja": "v1.1.0 の Claude お嬢様モデル。本を持った参考図は ZipZipPipe の Bilibili 投稿6枚目と一致します。キャラクターページにプレビューと操作説明があります。"
+      },
+      "rights": {
+        "zh": "项目方为自己可授权的模型改绘列出 CC BY-NC-SA 4.0，用于非商业分享。原设归 ZipZipPipe，发布者为 beyondctx2009。原帖中的使用说明需按所指原画核对。",
+        "en": "The project lists CC BY-NC-SA 4.0 for model adaptations it can license, for noncommercial sharing. ZipZipPipe is credited for the design and beyondctx2009 for the release. The linked source’s artwork terms should be read for the named image.",
+        "ja": "配布者は許諾可能なモデルの改変部分を CC BY-NC-SA 4.0 で公開。原案は ZipZipPipe、配布は beyondctx2009。元投稿の条件は該当する原画ごとに確認できます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": null,
+      "publicationDateBasis": null,
+      "evidence": {
+        "path": "content/research/2026-12-27/beyondctx-claude-live2d-model.json",
+        "sha256": "93b37ff30a3380b3ef34426caa5eb7a47bebfc1041b897494ff032419c544fee",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:27:02.198Z",
+        "scope": "The pinned model description, visual preview, text credits, GitHub release asset metadata and byte-identical upstream reference were checked in their original publications."
+      },
+      "relations": [
+        {
+          "role": "creator-model-release",
+          "title": "beyondctx2009 · v1.1.0",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/tag/v1.1.0"
+        },
+        {
+          "role": "creator-model-archive",
+          "title": "Claude-LadyClaudeV23-v3.1.zip",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/releases/download/v1.1.0/Claude-LadyClaudeV23-v3.1.zip"
+        },
+        {
+          "role": "creator-model-credits",
+          "title": "beyondctx2009 · CREDITS.md",
+          "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/CREDITS.md"
+        },
+        {
+          "role": "credited-original-post",
+          "title": "ZipZipPipe · Bilibili #6",
+          "url": "https://www.bilibili.com/opus/1233069202138464289"
+        },
+        {
+          "role": "credited-original-file",
+          "title": "ZipZipPipe · Original reference image",
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6736ad7d38500b04446144110a4451644168597.jpg"
+        },
+        {
+          "role": "source-archive-copy",
+          "title": "lmy414 · Pinned archive copy",
+          "url": "https://github.com/lmy414/ai-chan-sheets/blob/75ffc6e72a7ab74a3c25c46ad1e13fff8096580c/%E5%8F%82%E8%80%83%E5%8E%9F%E5%9B%BE/11_Claude%E5%A8%98_Anthropic/%E5%8E%9F%E5%9B%BE_%E7%AB%8B%E7%BB%98_%E6%A9%98%E5%8F%91%E6%8C%81%E4%B9%A6.jpg"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "ZipZipPipe · Artwork terms",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "bv1t2s7zbeec",
+      "bvid": "BV1t2S7zBEec",
+      "url": "https://www.bilibili.com/video/BV1t2S7zBEec/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "千霜捏",
+      "title": {
+        "zh": "GPT 龙娘 · 为什么不是重置卡",
+        "en": "GPT Dragon Girl · Where’s the Reset Card?",
+        "ja": "GPT 竜娘 · リセットカードじゃないの？"
+      },
+      "sourceTitle": "GPT龙娘：为什么不是重置卡！？",
+      "summary": {
+        "zh": "千霜捏的《这是啥龙》合集短片，围绕圣诞福利和重置卡展开。",
+        "en": "A short in 千霜捏’s dragon series about a Christmas perk and a reset card.",
+        "ja": "千霜捏の竜娘シリーズ。クリスマスの特典とリセットカードをめぐる短編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-26T10:25:01.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1t2s7zbeec.json",
+        "sha256": "46c72f20840cab33f6fbdcdb4eb0f8685e050d5f89abf81177e8382c3e6737a7",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "千霜捏",
+          "url": "https://space.bilibili.com/241650180"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "这是啥龙",
+          "url": "https://space.bilibili.com/241650180/lists/9517249?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:18.859Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 175,
+        "observedAt": "2026-12-27T06:26:18.859Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t2S7zBEec",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1qws7zweyr",
+      "bvid": "BV1qWS7zWEyR",
+      "url": "https://www.bilibili.com/video/BV1qWS7zWEyR/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "AAA严酷的监工",
+      "title": {
+        "zh": "GPT 白龙娘 · 把猫娘的回答发给她之后",
+        "en": "GPT White Dragon · After You Paste Gemini’s Answer",
+        "ja": "GPT 白竜娘 · Gemini の回答を送ってみたら"
+      },
+      "sourceTitle": "当你背着主推AI偷偷找别的AI……GPT白龙娘黑化查岗！",
+      "summary": {
+        "zh": "GPT 白龙娘与 Gemini 四角星猫耳娘的同人短片，简介列出 Anima、MiniMax 与 Remotion 的制作署名。",
+        "en": "A fan short featuring GPT White Dragon and Gemini Star-Eared Cat Girl. The uploader names Anima, MiniMax and Remotion in the production credits.",
+        "ja": "GPT 白竜娘と Gemini の四芒星猫耳娘が登場する短編。投稿者は制作に Anima、MiniMax、Remotion を記載。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-26T11:26:53.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1qws7zweyr.json",
+        "sha256": "71153547376a0a13e2ca8bc7b6676ffadf681c05684c618d9ba0bddb66eb77b5",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "AAA严酷的监工",
+          "url": "https://space.bilibili.com/20180305"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:18.822Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 27,
+        "observedAt": "2026-12-27T06:26:18.822Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qWS7zWEyR",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1bu23zweyg",
+      "bvid": "BV1BU23zwEYG",
+      "url": "https://www.bilibili.com/video/BV1BU23zwEYG/",
+      "category": "animation",
+      "subtype": "mv",
+      "publisher": "霜林羽雪_official",
+      "title": {
+        "zh": "GPT 龙娘 · world.execute(me); · 06 号电台",
+        "en": "GPT Dragon Girl · world.execute(me); · Radio 06",
+        "ja": "GPT 竜娘 · world.execute(me); · 06号ラジオ"
+      },
+      "sourceTitle": "【GPT龙娘】world.execute(me);｜我能模拟整个世界，却等不到你的回音",
+      "summary": {
+        "zh": "海上电台题材的同人 MV。投稿简介署名原曲与词曲为 Mili，并注明使用 GPT 银龙娘声线转换和 ZipZipPipe 形象参考。",
+        "en": "A fan MV set at an offshore radio station. The uploader credits Mili for the song, a GPT Dragon Girl voice conversion and ZipZipPipe for the character reference.",
+        "ja": "海上のラジオ局を舞台にしたファンMV。Mili の原曲を使用し、GPT 竜娘の歌声変換と ZipZipPipe のキャラクター参照を明記。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-27T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1bu23zweyg.json",
+        "sha256": "a056c449254e4086f710524eb883eb8acf5c57985d25594be6b1b2444f17318b",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "霜林羽雪_official",
+          "url": "https://space.bilibili.com/489711715"
+        },
+        {
+          "role": "original-song",
+          "title": "Mili · world.execute(me);",
+          "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "GPT作品",
+          "url": "https://space.bilibili.com/489711715/lists/9838863?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:20.306Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 8,
+        "observedAt": "2026-12-27T06:26:20.306Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BU23zwEYG",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1wqsezee1p",
+      "bvid": "BV1wqSEzeE1p",
+      "url": "https://www.bilibili.com/video/BV1wqSEzeE1p/",
+      "category": "animation",
+      "subtype": "game",
+      "publisher": "KONOMOTO梦乐社",
+      "title": {
+        "zh": "AI 娘 STG · 第六面 ChatGPT 演示",
+        "en": "AI Girls STG · ChatGPT Stage 6 Showcase",
+        "ja": "AI 娘 STG · 第6面 ChatGPT のデモ"
+      },
+      "sourceTitle": "什么？我把AI娘做进了东方里面？【6面ChatGPT展示】",
+      "summary": {
+        "zh": "KONOMOTO 梦乐社展示自制弹幕游戏的第六面和 ChatGPT 角色，列入作者的《AI 娘 STG》合集。",
+        "en": "KONOMOTO shows the ChatGPT character and stage six of its fan-made bullet-hell game in the AI Girls STG playlist.",
+        "ja": "KONOMOTO の同人弾幕ゲームの第6面と ChatGPT のキャラクターを紹介。「AI娘STG」合集の一編。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-26T17:07:21.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1wqsezee1p.json",
+        "sha256": "777823ab82441ec674c5d7a8b7365cd28bcd70d22b2f6325fc91e3d162137704",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "KONOMOTO梦乐社",
+          "url": "https://space.bilibili.com/1865600047"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "AI娘STG",
+          "url": "https://space.bilibili.com/1865600047/lists/9786843?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:20.307Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 17,
+        "observedAt": "2026-12-27T06:26:20.307Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wqSEzeE1p",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1unstzyely",
+      "bvid": "BV1unSTzyELy",
+      "url": "https://www.bilibili.com/video/BV1unSTzyELy/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "穿睡衣的小白白",
+      "title": {
+        "zh": "GPT 白龙娘 · 红丝绒圣诞短片",
+        "en": "GPT White Dragon · Red Velvet Christmas Short",
+        "ja": "GPT 白竜娘 · 赤いベルベットのクリスマス短編"
+      },
+      "sourceTitle": "GPT白龙娘的预制圣诞视频！红丝绒白毛绒一镜到底【AI娘】",
+      "summary": {
+        "zh": "穿睡衣的小白白制作的圣诞舞蹈短片。简介署名 ZipZipPipe，列出小鹿库库的动作与节奏参考。",
+        "en": "A Christmas dance short by 穿睡衣的小白白. The description credits ZipZipPipe and links 小鹿库库’s motion and rhythm reference.",
+        "ja": "穿睡衣的小白白のクリスマスダンス短編。ZipZipPipe を表記し、小鹿库库の動きとリズムを参照。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-26T10:50:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1unstzyely.json",
+        "sha256": "e2c2032696a89c16584c9758d3e709f98b37afdb3eef92f82b4d80236e0c052f",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "穿睡衣的小白白",
+          "url": "https://space.bilibili.com/10706217"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · AI娘化",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "movement-reference",
+          "title": "小鹿库库 · 动作参考",
+          "url": "https://www.bilibili.com/video/BV1NkUHYYEiY/"
+        },
+        {
+          "role": "creator-playlist",
+          "title": "AI娘吃瓜与整活剧场",
+          "url": "https://space.bilibili.com/10706217/lists/9523631?type=season"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:21.802Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 21,
+        "observedAt": "2026-12-27T06:26:21.802Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1xl23z9emr",
+      "bvid": "BV1XL23z9Emr",
+      "url": "https://www.bilibili.com/video/BV1XL23z9Emr/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "林小野Lin1_9e97",
+      "title": {
+        "zh": "在对话框另一边 · 第 1 集",
+        "en": "Beyond the Chatbox · Episode 1",
+        "ja": "対話欄の向こう側 · 第1話"
+      },
+      "sourceTitle": "【AI娘番剧】有没有那种 说完还能接着聊的晚安｜在对话框另一边 EP.01",
+      "summary": {
+        "zh": "林小野的 AI 娘动画系列第一集，讲互道晚安后仍想继续的聊天。",
+        "en": "The first episode of 林小野’s AI Girl series follows a conversation that resumes after goodnight.",
+        "ja": "林小野の AI 娘アニメの第1話。おやすみを伝えた後も続く会話を描く。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-27T02:00:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1xl23z9emr.json",
+        "sha256": "3195d1921d3ad47b92f7bfbd9c3f064471ca33934f14c7ee7ef5f75331ea9865",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "林小野Lin1_9e97",
+          "url": "https://space.bilibili.com/24170331"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:21.713Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 33,
+        "observedAt": "2026-12-27T06:26:21.713Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XL23z9Emr",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1k22vz3ekd",
+      "bvid": "BV1k22Vz3EKd",
+      "url": "https://www.bilibili.com/video/BV1k22Vz3EKd/",
+      "category": "animation",
+      "subtype": "commentary",
+      "publisher": "wou沃",
+      "title": {
+        "zh": "AI 娘圈的二游式观察",
+        "en": "AI Girl Fandom Through a Gacha Game Lens",
+        "ja": "ソーシャルゲームになぞらえた AI 娘界隈の観察"
+      },
+      "sourceTitle": "我看这AI娘圈就是个巨大的二游圈啊！",
+      "summary": {
+        "zh": "wou 沃用五位 AI 娘谈社群短片、设定和讨论方式，按作者分类收为评论视频。",
+        "en": "wou uses five AI Girls for a commentary video about the fandom’s shorts, designs and debates.",
+        "ja": "wou 沃が5人の AI 娘を通じ、界隈の短編、設定、議論を紹介するコメント動画。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-27T00:22:47.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1k22vz3ekd.json",
+        "sha256": "f70f36c6b3f8136a3a17c40b7b18313a49b79bb9e3819a79b5897b4e6d09c7b2",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "wou沃",
+          "url": "https://space.bilibili.com/183827903"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:23.300Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 11,
+        "observedAt": "2026-12-27T06:26:23.300Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k22Vz3EKd",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    },
+    {
+      "id": "bv1emymzeehu",
+      "bvid": "BV1EmyMzEEhu",
+      "url": "https://www.bilibili.com/video/BV1EmyMzEEhu/",
+      "category": "animation",
+      "subtype": "story",
+      "publisher": "依凡不想熬夜喵",
+      "title": {
+        "zh": "请选择你的 AI 娘",
+        "en": "Pick Your AI Girl",
+        "ja": "好きな AI 娘を選んでください"
+      },
+      "sourceTitle": "请选择你的AI娘",
+      "summary": {
+        "zh": "依凡不想熬夜喵的木偶动画，把 ChatGPT、Claude、Gemini 与 Grok 排在四个位置。作者在简介中给出原设参考。",
+        "en": "A puppet-animation short by 依凡不想熬夜喵 presenting ChatGPT, Claude, Gemini and Grok in four positions. The uploader names the character reference in the description.",
+        "ja": "依凡不想熬夜喵による人形アニメ。ChatGPT、Claude、Gemini、Grok の4人を並べ、原案の参照先を記載。"
+      },
+      "rights": {
+        "zh": "提供作者原帖、平台封面与署名出处。原设、美术和音乐分别按相应权利人的使用条件核对。",
+        "en": "Links to the uploader’s post, platform cover and credits. Artwork, music and character designs follow their respective rights holders’ terms.",
+        "ja": "元投稿、プラットフォームのカバー、クレジットに案内。画像、楽曲、設定の利用条件は各権利者の説明を参照。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-13",
+      "publicationDateBasis": "bilibili-pubdate",
+      "publishedAt": "2026-12-12T23:35:00.000Z",
+      "evidence": {
+        "path": "content/research/2026-12-27/bv1emymzeehu.json",
+        "sha256": "69e5ed347b4d69341049782f9069698374f090170f283518bc1808256cc86264",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "uploader-profile",
+          "title": "依凡不想熬夜喵",
+          "url": "https://space.bilibili.com/507554827"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe · 大AI和小AI们",
+          "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T06:26:23.281Z",
+        "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+      },
+      "likes": {
+        "count": 821,
+        "observedAt": "2026-12-27T06:26:23.281Z",
+        "sourceUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EmyMzEEhu",
+        "evidence": {
+          "path": "content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json",
+          "sha256": "67143d7bdc4770ec3d99984bb98d02e2f28435a58a52bbd0e404163752d98d35",
+          "kind": "browser-metadata-extract"
+        }
+      }
     }
   ],
   "interactiveStarEvidence": {

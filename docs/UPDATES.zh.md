@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 初华·姬披缇、四套 Live2D 单模型与八条二创
+
+为赛博天使 GPT 娘建立角色页，逐张列出六张 6230 × 8493 透明原画和 SHA-256。虚妄喵与《叛逆神魂》开发组为原创图件声明 CC BY 4.0。画面中的第三方品牌元素另有权利范围，角色页链接作者原件及对应条件。[初华·姬披缇](https://selinlee.github.io/ai-moe-atlas/zh/characters/godmew-cyber-angels-jipiti/#creator-gallery)
+
+把 beyondctx2009 的四套 VTube Studio 模型逐件接入模型目录与对应角色页。核对固定版预览、发行方公布的 ZIP 校验值，以及参考图与 ZipZipPipe 原帖的字节一致性。DeepSeek 原型与对应声明有公开许可，另三幅上游原画的改绘许可仍待逐件核对。[Live2D 模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs&type=live2d) · [四套模型合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#beyondctx-ai-chan-four-live2d-models)
+
+收录《在对话框另一边》第 1 集、《请选择你的 AI 娘》等八条二创，逐条核对官方累计点赞、观测时刻与封面。《world.execute(me);》06 号电台版关联 Mili 原曲及 ZipZipPipe 的形象参考。完整点赞榜增至 3,171 条。[点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json) · [歌曲各版](https://selinlee.github.io/ai-moe-atlas/zh/songs/#world-execute-me)
+
 ### 2026-12-27 · 八张角色对照图与五项作者发布
 
 为甶丶的 Gemini v1.58、Claude v1.59 和 GPT v1.61 图集补上 8 个可独立检索的条目。收录 Gemini 四张家族图、Claude 六人图，以及 GPT 的 Terra 双态、Astra 与 Sol 各三代对照。核对固定提交、Git 对象、尺寸和 SHA-256，并从早期版本互链至新图，保留 ZipZipPipe 原设与甶丶衍生绘制的署名。[Gemini 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-gemini/#related-revision) · [Claude 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-claude/#related-revision) · [GPT 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/#related-revision)

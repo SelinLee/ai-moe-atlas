@@ -1,0 +1,182 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "beyondctx-gpt-live2d-model",
+      "publication": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gpt/README.md",
+      "publisher": "beyondctx2009",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/beyondctx-gpt-live2d-model.json",
+        "sha256": "05cd6a0983457bfa17b1cfd352938924432e070c5880279677c27713537bf598",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "characters/gpt/README.md",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gpt/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gpt/README.md",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "afadc470526b2aae05fb110d7016a2a4c58f11ef",
+        "sourceSha256": "b833c2da196dbb32eda42c1bd90244c1facd01d6ab0e9543ac61a223acdb931d",
+        "bytes": 2928,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:54.582Z",
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-27T06:26:54.582Z"
+      },
+      "image": {
+        "path": "docs/media/gpt.webp",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/gpt.webp",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/gpt.webp",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "92b0e21c7144a86fea404ae0c27d36a22ab53334",
+        "sourceSha256": "6f1e5ceb0266e1b983fa7ce671c72888cf3cf5f32b727395179df22e16fea110",
+        "bytes": 1587394,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:56.797Z",
+        "transport": "isolated-headless-google-chrome",
+        "width": 380,
+        "height": 380,
+        "frames": 94,
+        "format": "webp",
+        "accessedAt": "2026-12-27T06:26:56.797Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![GPT 娘 · 白龙 动态预览](../../docs/media/gpt.webp)"
+      }
+    },
+    {
+      "id": "beyondctx-deepseek-live2d-model",
+      "publication": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+      "publisher": "beyondctx2009",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/beyondctx-deepseek-live2d-model.json",
+        "sha256": "f0ab56ed9747a12c5881477f379a6483c3615729f75f26ce7058f2c7b1f60c88",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "characters/deepseek/README.md",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "3d1393d98f13c0fad25b40424de38eee64416035",
+        "sourceSha256": "d8eeb24e401ee43757a0238961cbe74f54e1f00f661575a73941cd7bfd4b8e01",
+        "bytes": 2940,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:57.380Z",
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-27T06:26:57.380Z"
+      },
+      "image": {
+        "path": "docs/media/deepseek.webp",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/deepseek.webp",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/deepseek.webp",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "9ba67a9b88cc0b085c7f63df07e6a354e8447a1c",
+        "sourceSha256": "d2b11d821defe78c83c8d0570d0dd6b44bdf8192c7236d95999d4b8e5855472c",
+        "bytes": 1267618,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:57.474Z",
+        "transport": "isolated-headless-google-chrome",
+        "width": 380,
+        "height": 380,
+        "frames": 115,
+        "format": "webp",
+        "accessedAt": "2026-12-27T06:26:57.474Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![DeepSeek 娘 · 鲸鱼女仆 动态预览](../../docs/media/deepseek.webp)"
+      }
+    },
+    {
+      "id": "beyondctx-gemini-live2d-model",
+      "publication": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gemini/README.md",
+      "publisher": "beyondctx2009",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/beyondctx-gemini-live2d-model.json",
+        "sha256": "8735fe2a864e39c4ec584c924042a4db6adb56c615c151de19229bc4547aaa18",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "characters/gemini/README.md",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gemini/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/gemini/README.md",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "5766bbff90e1e36f8587c9058c456a186b431b33",
+        "sourceSha256": "77ed2af5f6301874f4ae41729d06fd20021cf9c594083967d92da14442984af1",
+        "bytes": 2905,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:59.214Z",
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-27T06:26:59.214Z"
+      },
+      "image": {
+        "path": "docs/media/gemini.webp",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/gemini.webp",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/gemini.webp",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "5f8e788a59178a36087f2b529ac985a79b7f90eb",
+        "sourceSha256": "1181440d3b338568d26773363781ed272118ec384ef2f84aa80c9a208ef925f5",
+        "bytes": 1238462,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:26:59.506Z",
+        "transport": "isolated-headless-google-chrome",
+        "width": 380,
+        "height": 380,
+        "frames": 80,
+        "format": "webp",
+        "accessedAt": "2026-12-27T06:26:59.506Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![Gemini 娘 · 星星猫 动态预览](../../docs/media/gemini.webp)"
+      }
+    },
+    {
+      "id": "beyondctx-claude-live2d-model",
+      "publication": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/claude/README.md",
+      "publisher": "beyondctx2009",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/beyondctx-claude-live2d-model.json",
+        "sha256": "93b37ff30a3380b3ef34426caa5eb7a47bebfc1041b897494ff032419c544fee",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "characters/claude/README.md",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/claude/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/claude/README.md",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "4c095efd11266f005dd5702d037550deafa07265",
+        "sourceSha256": "a83978064d32b6134d306ec9204c1bb21bee65e792703a1bc29b3592bddfe12f",
+        "bytes": 3077,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:27:01.099Z",
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-27T06:27:01.099Z"
+      },
+      "image": {
+        "path": "docs/media/claude.webp",
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/claude.webp",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/claude.webp",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3",
+        "gitBlobSha": "363aa994ca1f3e069df056737284cb2c47769d6c",
+        "sourceSha256": "b5582faa4833caccc8c6a57925bf2c1e385f18b73ddf8417c0f42552e8fa20b2",
+        "bytes": 1521388,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:27:02.198Z",
+        "transport": "isolated-headless-google-chrome",
+        "width": 380,
+        "height": 380,
+        "frames": 107,
+        "format": "webp",
+        "accessedAt": "2026-12-27T06:27:02.198Z"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![Claude 娘 · 大小姐 动态预览](../../docs/media/claude.webp)"
+      }
+    }
+  ]
+}

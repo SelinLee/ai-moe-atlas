@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1k22Vz3EKd/",
+  "bvid": "BV1k22Vz3EKd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k22Vz3EKd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:23.300Z",
+  "sourceSha256": "133bc73f9d0d5f15c1bf7e017d8a5bcf024a3ae621d44ea15381be7846178d37",
+  "descriptionSha256": "d754ac4ab1f38dd7dbb7b8f3af75f1752fe5b9a5319e7931e35bdd03f5344f06",
+  "metadata": {
+    "bvid": "BV1k22Vz3EKd",
+    "title": "我看这AI娘圈就是个巨大的二游圈啊！",
+    "owner": {
+      "mid": 183827903,
+      "name": "wou沃",
+      "face": "https://i2.hdslb.com/bfs/face/4c7dd84f2d2cda4a91266e7015eab88cadd37c44.jpg"
+    },
+    "pubdate": 1798330967,
+    "duration": 324
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "wou沃",
+      "mid": 183827903,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GODMEW%20GPT%E5%A8%98",
+      "responseSha256": "d279449dde576938fd5dd0a8325ac5c769b1d385b951383b5faf3dfd52e43989",
+      "observedAt": "2026-12-27T06:24:34.550Z",
+      "title": "我看这AI娘圈就是个巨大的二游圈啊！"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/520b27720a46d9f5f9034b792e12d8de6e9dc84f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:23.447Z",
+    "sha256": "73adf3d44792469da8c335d4254d0e0c547e3db9a6dbba2fbd39989ce19acb1a",
+    "bytes": 304156,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

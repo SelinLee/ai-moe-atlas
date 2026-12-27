@@ -23,8 +23,14 @@ import aceMusicFiles from '../../content/research/2026-12-19/fuh-ace-music-pinne
 import fluxFiles from '../../content/research/2026-12-22/fuh-flux-original-character-design.json';
 import hermesFiles from '../../content/research/2026-12-15/fuh-hermes-original.json';
 import recheck from '../../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json';
+import cyberAngels from '../../content/research/2026-12-27/godmew-cyber-angels-character-review.json';
 
 export const creatorGalleries = new Map([
+  ['godmew-cyber-angels-jipiti', {
+    source: 'github',
+    url: cyberAngels.publication,
+    pages: cyberAngels.files.map((file, index) => ({ ...file, page: index + 1, kind: 'standard', variant: null })),
+  }],
   ['fuh-flux', recheckedCreatorGallery('flux', fluxFiles, recheck.galleries.find(g => g.id === 'fuh-flux'))],
   ['fuh-hermes-olympian', recheckedCreatorGallery('hermes', hermesFiles, recheck.galleries.find(g => g.id === 'fuh-hermes-olympian'))],
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],

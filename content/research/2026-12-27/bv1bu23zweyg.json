@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1BU23zwEYG/",
+  "bvid": "BV1BU23zwEYG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BU23zwEYG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:20.306Z",
+  "sourceSha256": "1d771449e03446e371e85bfd9b069d3852633704ce56657fbfb8af61fc29bc0b",
+  "descriptionSha256": "d632cce850a9c78ae58d9e05d0b6a2354e1407e31748d1d43e4e4d3025af53fb",
+  "metadata": {
+    "bvid": "BV1BU23zwEYG",
+    "title": "【GPT龙娘】world.execute(me);｜我能模拟整个世界，却等不到你的回音",
+    "owner": {
+      "mid": 489711715,
+      "name": "霜林羽雪_official",
+      "face": "https://i1.hdslb.com/bfs/face/f8e9ffa676a61558a006fbd5b791f5bbaff5cb9a.jpg"
+    },
+    "pubdate": 1798336800,
+    "duration": 213
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "霜林羽雪_official",
+      "mid": 489711715,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%E5%A4%A9%E4%BD%BF%20GPT%E5%A8%98%20%E8%99%9A%E5%A6%84%E5%96%B5",
+      "responseSha256": "ab29d0de38936f7d332cfbcec3b73f4af70099df5e03d56d995a87d7533673db",
+      "observedAt": "2026-12-27T06:24:33.320Z",
+      "title": "【GPT龙娘】world.execute(me);｜我能模拟整个世界，却等不到你的回音"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ac3ef44ac5858cfc53f7aeca44b123ab00be145d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:20.613Z",
+    "sha256": "8666fd1c48fb2b46fc77b4ff32d2d285c86e179fd85b703da954cb9f1abbe81a",
+    "bytes": 333887,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "original-song",
+      "title": "Mili · world.execute(me);",
+      "url": "https://www.youtube.com/watch?v=ESx_hy1n7HA"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "season": {
+    "id": 9838863,
+    "title": "GPT作品",
+    "total": 3
+  },
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

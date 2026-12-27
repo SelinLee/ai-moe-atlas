@@ -15,6 +15,7 @@ import UploadCoverLink from '../../../components/UploadCoverLink.astro';
 import ReviewedOriginals from '../../../components/ReviewedOriginals.astro';
 import { originalReviews } from '../../../lib/creator-originals';
 import CreatorGallery from '../../../components/CreatorGallery.astro';
+import { creatorGalleries } from '../../../lib/creator-galleries';
 import ArtistEditions from '../../../components/ArtistEditions.astro';
 import { designEditions, designLabels } from '../../../lib/artist-editions';
 import ExpressionGrid from '../../../components/ExpressionGrid.astro';
@@ -66,6 +67,7 @@ const variant=familyEdition?.portraits.find(p=>c.id===familyEdition.characterId+
  </a>}
  {deepseek&&<a class="back-link family-link" href={wu.family}>{ws.family} →</a>}
  {designSet && <a class="back-link" href="#creator-gallery">{designLabels[lang].title} · {designSet.files.length} ↓</a>}
+ {!designSet && !originalReview && !sources && creatorGalleries.has(c.id) && <a class="back-link" href="#creator-gallery">{originalLink} ↓</a>}
  {galleryPages && <span>{galleryLabel[lang]} · Pixiv {galleryPages.map((anchor,i) =>
    <>{i>0 && ' / '}<a class="back-link" data-pixiv-index href={galleryLink(lang,anchor)}>#{anchor.split('-').at(-1)} →</a></>
  )}</span>}

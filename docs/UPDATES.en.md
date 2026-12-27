@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Jipiti, four individual Live2D models and eight fan works
+
+Added a character page for Cyber Angels’ GPT Girl with all six 6230 × 8493 transparent originals and their SHA-256 hashes. 虚妄喵 and the RebellionGODSOUL team specify CC BY 4.0 for their original artwork. Third-party brand elements have separate terms, and the page links to the publisher’s originals and terms. [Jipiti](https://selinlee.github.io/ai-moe-atlas/en/characters/godmew-cyber-angels-jipiti/#creator-gallery)
+
+Added separate model entries and character links for beyondctx2009’s four VTube Studio releases. Verified the pinned preview images, retained the publisher’s ZIP checksums and matched the reference images to ZipZipPipe’s original uploads byte for byte. The DeepSeek design has a public license statement. Adaptation permission still needs separate verification for the other three underlying illustrations. [Live2D models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs&type=live2d) · [Four-model collection](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#beyondctx-ai-chan-four-live2d-models)
+
+Added eight fan works with official cumulative likes, observation times and upload covers. They include Beyond the Chatbox episode 1 and Pick Your AI Girl. The Radio 06 version of world.execute(me); links to Mili’s song and ZipZipPipe’s character reference. The full likes ranking now has 3,171 entries. [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json) · [Song versions](https://selinlee.github.io/ai-moe-atlas/en/songs/#world-execute-me)
+
 ### 2026-12-27 · Eight character comparisons and five creator publications
 
 Added eight searchable entries from 甶丶’s Gemini v1.58, Claude v1.59 and GPT v1.61 galleries. They cover four Gemini group plates, six Claude designs, the two Terra forms and three generations each of Astra and Sol. Verified pinned commits, Git objects, dimensions and SHA-256 hashes. The catalog links earlier editions to the new entries and credits ZipZipPipe for the original designs and 甶丶 for the variant illustrations. [Gemini gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-gemini/#related-revision) · [Claude gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-claude/#related-revision) · [GPT gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/#related-revision)

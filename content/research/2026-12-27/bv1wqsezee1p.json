@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wqSEzeE1p/",
+  "bvid": "BV1wqSEzeE1p",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wqSEzeE1p",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:20.307Z",
+  "sourceSha256": "320e05d78b2d262fe44871b3188ef8a07c862b9b372b0135c81d6737a6a9fdee",
+  "descriptionSha256": "c050e3cc824a0f977b1d83057ae947e5caa66ac8c1e0186c9b8a7add2402fbf3",
+  "metadata": {
+    "bvid": "BV1wqSEzeE1p",
+    "title": "什么？我把AI娘做进了东方里面？【6面ChatGPT展示】",
+    "owner": {
+      "mid": 1865600047,
+      "name": "KONOMOTO梦乐社",
+      "face": "https://i1.hdslb.com/bfs/face/883200242e0c62612c91872c52a833274e8c5bbb.jpg"
+    },
+    "pubdate": 1798304841,
+    "duration": 474
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "KONOMOTO梦乐社",
+      "mid": 1865600047,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%E5%A4%A9%E4%BD%BF%20GPT%E5%A8%98%20%E8%99%9A%E5%A6%84%E5%96%B5",
+      "responseSha256": "ab29d0de38936f7d332cfbcec3b73f4af70099df5e03d56d995a87d7533673db",
+      "observedAt": "2026-12-27T06:24:33.320Z",
+      "title": "什么？我把AI娘做进了东方里面？【6面ChatGPT展示】"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fe5f8513c66981faa77cb3b2fed9e2968699f7d2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:20.515Z",
+    "sha256": "55cf4e9f4234956aa22b40bfa8b72c733d2d6176457d786529080e1364859637",
+    "bytes": 175787,
+    "width": 1399,
+    "height": 787,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "total": 6
+  },
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

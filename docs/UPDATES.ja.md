@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 初華ジピティ、Live2D モデル4体と二次創作8本
+
+サイバーエンジェルの GPT 娘にキャラクターページを追加し、6230 × 8493 の透過原画6点と SHA-256 を掲載。虚妄喵と『叛逆神魂』開発チームは独自の原画に CC BY 4.0 を指定している。第三者のブランド要素には別の条件が適用されるため、作者の原画と条件に案内する。 [初華ジピティ](https://selinlee.github.io/ai-moe-atlas/ja/characters/godmew-cyber-angels-jipiti/#creator-gallery)
+
+beyondctx2009 の VTube Studio 用4モデルに個別項目を設け、対応するキャラクターページにもリンクした。固定版のプレビューを確認し、公開者が示す ZIP のハッシュ値を記録。参照画は ZipZipPipe の元投稿の画像とバイト単位で一致した。DeepSeek の原案には公開された許諾があり、ほか3点の原画の改変許諾は個別に確認待ち。 [Live2D モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs&type=live2d) · [4モデルの合集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#beyondctx-ai-chan-four-live2d-models)
+
+「対話欄の向こう側」第1話、「好きな AI 娘を選んでください」など二次創作8本を追加し、公式の累計いいね数、確認時刻、カバーを記録。world.execute(me); の06号ラジオ版には Mili の原曲と ZipZipPipe のキャラクター出典を関連付けた。ランキングは計3,171件。 [いいね確認記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-chatbox-and-dragon.json) · [楽曲の各バージョン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#world-execute-me)
+
 ### 2026-12-27 · キャラクター比較図8点と作者公開の5件
 
 甶丶の Gemini v1.58、Claude v1.59、GPT v1.61 の画集から、8点を個別に検索できる項目として追加。Gemini の集合図4点、Claude の6形態、GPT の Terra 2形態、Astra と Sol 各3世代の比較図を収録した。固定コミット、Git オブジェクト、寸法、SHA-256 を確認し、以前の版から新しい比較図に案内する。原案の ZipZipPipe と二次創作の甶丶を表記。 [Gemini 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-gemini/#related-revision) · [Claude 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-claude/#related-revision) · [GPT 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/#related-revision)

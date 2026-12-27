@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1EmyMzEEhu/",
+  "bvid": "BV1EmyMzEEhu",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EmyMzEEhu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:23.281Z",
+  "sourceSha256": "b84f9b2269304268515d07364fb11a1a69f492f38278f042ede041d18669f175",
+  "descriptionSha256": "4aed1e17c5d0a73675777ea1827f136e30e9a2f3884901c5e3be4d6841f8f184",
+  "metadata": {
+    "bvid": "BV1EmyMzEEhu",
+    "title": "请选择你的AI娘",
+    "owner": {
+      "mid": 507554827,
+      "name": "依凡不想熬夜喵",
+      "face": "https://i1.hdslb.com/bfs/face/c79a5af66d1019f865bb6306c9cca94182aea3ee.jpg"
+    },
+    "pubdate": 1797118500,
+    "duration": 17
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "依凡不想熬夜喵",
+      "mid": 507554827,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E6%B7%B7%E6%B2%8C%E4%B9%8B%E7%A5%9E%E8%99%9A%E5%A6%84%E5%96%B5%20GPT%E5%A8%98",
+      "responseSha256": "756039ab3771724ac3c6e3303967ca8e29a15d0230bdcbd4e28036a12c625235",
+      "observedAt": "2026-12-27T06:24:36.642Z",
+      "title": "请选择你的AI娘"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/cb90e0baf51850037c3426c46e19dd6a4444a278.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:23.415Z",
+    "sha256": "8f1dcb7d1a0d724274d939de8793cd209d6d756879c58f32dacad7ff0202738b",
+    "bytes": 433045,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · 大AI和小AI们",
+      "url": "https://www.bilibili.com/video/BV1tE9XBbErS/"
+    }
+  ],
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

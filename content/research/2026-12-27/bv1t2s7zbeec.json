@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1t2S7zBEec/",
+  "bvid": "BV1t2S7zBEec",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t2S7zBEec",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:18.859Z",
+  "sourceSha256": "ad2ca8f898f7af8cdd2f4d65ec38269a43370dd72e9e3f07d074fadfd6c20627",
+  "descriptionSha256": "96166c6f386238ed5f22e856b7fd37150ee54815e884ef9bb2b2e9d149288c3b",
+  "metadata": {
+    "bvid": "BV1t2S7zBEec",
+    "title": "GPT龙娘：为什么不是重置卡！？",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1798280701,
+    "duration": 143
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "千霜捏",
+      "mid": 241650180,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%E5%A4%A9%E4%BD%BF%20GPT%E5%A8%98%20%E8%99%9A%E5%A6%84%E5%96%B5",
+      "responseSha256": "ab29d0de38936f7d332cfbcec3b73f4af70099df5e03d56d995a87d7533673db",
+      "observedAt": "2026-12-27T06:24:33.320Z",
+      "title": "GPT龙娘：为什么不是重置卡！？"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ce6d00a363d0395f5720f039dff10e35f3d5cb41.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:19.207Z",
+    "sha256": "d474fd32c04fd689c9ff4162a48e08224082a2ad06d6e1de9d3a58e3764b3a7c",
+    "bytes": 251451,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

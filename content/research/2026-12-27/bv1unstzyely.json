@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1unSTzyELy/",
+  "bvid": "BV1unSTzyELy",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:21.802Z",
+  "sourceSha256": "327658e68814273b64d71fcd2fd68a057c41a3d4b338f856d4be7b0495190f2d",
+  "descriptionSha256": "ffc706995af23fad503d51aa5422c98140399d42407b31b1b9ee006376fdba96",
+  "metadata": {
+    "bvid": "BV1unSTzyELy",
+    "title": "GPT白龙娘的预制圣诞视频！红丝绒白毛绒一镜到底【AI娘】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1798282200,
+    "duration": 12
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "穿睡衣的小白白",
+      "mid": 10706217,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%E5%A4%A9%E4%BD%BF%20GPT%E5%A8%98%20%E8%99%9A%E5%A6%84%E5%96%B5",
+      "responseSha256": "ab29d0de38936f7d332cfbcec3b73f4af70099df5e03d56d995a87d7533673db",
+      "observedAt": "2026-12-27T06:24:33.320Z",
+      "title": "GPT白龙娘的预制圣诞视频！红丝绒白毛绒一镜到底【AI娘】"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5beac85092a678c8f7545e4ab0a774ffd1a3e2a2.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:22.172Z",
+    "sha256": "4b70bb384f9d4952225cd473dd58b540f424307cb906e48b80673b7f6d2c4aa1",
+    "bytes": 3007915,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "movement-reference",
+      "title": "小鹿库库 · 动作参考",
+      "url": "https://www.bilibili.com/video/BV1NkUHYYEiY/"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

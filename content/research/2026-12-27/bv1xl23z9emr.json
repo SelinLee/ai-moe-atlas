@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1XL23z9Emr/",
+  "bvid": "BV1XL23z9Emr",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XL23z9Emr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:21.713Z",
+  "sourceSha256": "9f73bee7bc5c0707a55cad41c5b4255af8fd806ec5677b316eef748ad7a3fd2a",
+  "descriptionSha256": "cda7149fad7013e109f6bffdb4c1b589bec674be0b9b50c56832c2f757d6ff01",
+  "metadata": {
+    "bvid": "BV1XL23z9Emr",
+    "title": "【AI娘番剧】有没有那种 说完还能接着聊的晚安｜在对话框另一边 EP.01",
+    "owner": {
+      "mid": 24170331,
+      "name": "林小野Lin1_9e97",
+      "face": "https://i0.hdslb.com/bfs/face/4d94174094be1fb4c95dab3b1bf0676b3e1c4748.jpg"
+    },
+    "pubdate": 1798336800,
+    "duration": 501
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "林小野Lin1_9e97",
+      "mid": 24170331,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=GODMEW%20GPT%E5%A8%98",
+      "responseSha256": "d279449dde576938fd5dd0a8325ac5c769b1d385b951383b5faf3dfd52e43989",
+      "observedAt": "2026-12-27T06:24:34.550Z",
+      "title": "【AI娘番剧】有没有那种 说完还能接着聊的晚安｜在对话框另一边 EP.01"
+    }
+  ],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/180da50ccbb9100e4f2b7a41c330e9e88516f689.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:22.100Z",
+    "sha256": "2d4df2a51deb824da6e71bc506d35701f1053ce91006b5138a4da3388e560fa7",
+    "bytes": 227207,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}

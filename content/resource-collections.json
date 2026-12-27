@@ -604,8 +604,24 @@
       "format": "2.5d"
     },
     {
-      "id": "beyondctx-ai-chan-four-live2d-models",
-      "format": "live2d"
+      "id": "beyondctx-gpt-live2d-model",
+      "format": "live2d",
+      "characterId": "zipzippipe-chatgpt"
+    },
+    {
+      "id": "beyondctx-deepseek-live2d-model",
+      "format": "live2d",
+      "characterId": "zipzippipe-deepseek"
+    },
+    {
+      "id": "beyondctx-gemini-live2d-model",
+      "format": "live2d",
+      "characterId": "zipzippipe-gemini"
+    },
+    {
+      "id": "beyondctx-claude-live2d-model",
+      "format": "live2d",
+      "characterId": "zipzippipe-claude"
     }
   ],
   "comics": [

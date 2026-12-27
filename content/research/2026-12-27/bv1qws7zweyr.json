@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qWS7zWEyR/",
+  "bvid": "BV1qWS7zWEyR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qWS7zWEyR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:26:18.822Z",
+  "sourceSha256": "7fbd4ceef23a8c0dafa6629607133eefadb49684c0f218c068ea256a8880128a",
+  "descriptionSha256": "533cc91d074a3de69e044984ff288702652c9ec46a66d1f0c630117106239943",
+  "metadata": {
+    "bvid": "BV1qWS7zWEyR",
+    "title": "当你背着主推AI偷偷找别的AI……GPT白龙娘黑化查岗！",
+    "owner": {
+      "mid": 20180305,
+      "name": "AAA严酷的监工",
+      "face": "https://i1.hdslb.com/bfs/face/489fccce30ee49c4573b224a95f1a2d29c91e8ba.jpg"
+    },
+    "pubdate": 1798284413,
+    "duration": 16
+  },
+  "discovery": [
+    {
+      "method": "keyword-search",
+      "publisher": "AAA严酷的监工",
+      "mid": 20180305,
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%B5%9B%E5%8D%9A%E5%A4%A9%E4%BD%BF%20GPT%E5%A8%98%20%E8%99%9A%E5%A6%84%E5%96%B5",
+      "responseSha256": "ab29d0de38936f7d332cfbcec3b73f4af70099df5e03d56d995a87d7533673db",
+      "observedAt": "2026-12-27T06:24:33.320Z",
+      "title": "当你背着主推AI偷偷找别的AI……GPT白龙娘黑化查岗！"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/5e04900968b0f71462088f662a35be51f91fb6fa.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:26:18.981Z",
+    "sha256": "a1f37429bdba891ba3dd5ca4f861618ec58b2303ffe0b85b8dbe47eac80de24e",
+    "bytes": 84535,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Identity, official cumulative likes and the uploader’s declared cover checked through public Bilibili metadata and a verified still response."
+}
