@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · ByteDance Seed v1.63 原图与三姐妹全家福
+
+为已收录的甶丶版 Seed 补上作者 v1.63 的封面、出处和逐件授权线索。新增 Seedream、Seedance 各一张 1344 × 1792 立绘，以及一张 3840 × 2240 全家福。14 张旧图的 Git 对象一致，17 张图的 SHA-256 均与作者清单一致。CC BY-NC-SA 4.0 涵盖作者可许可的内容，品牌和其他第三方权利需按权利人的条件另行核对。本轮 B 站点赞榜无到期项。 [新增立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-bytedance-seed/#creator-file-15) · [原作与封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-bytedance-seed-v163-original) · [逐图核验](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)
+
 ### 2026-12-27 · 三项桌宠发行、dsh-TUI 配图与 GitHub Star 复查
 
 补上 dsh-TUI v0.22.0、Copiwaifu v1.3.0 和 Kimi Work 娘 v0.0.2 的作者发行页。核对固定 Git 标签及发布方公布的安装包校验值。dsh-TUI 的 2400 × 1260 发布配图已核对 SHA-256，Deepy 的 20 组像素动作和鲸娘的 22 组转换动作保留逐件出处。程序和美术许可分别记录。 [Deepy](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work 娘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#kimi-work-musume-pet) · [发布配图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dsh-tui-v0220-pinned-release) · [发行核验](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)

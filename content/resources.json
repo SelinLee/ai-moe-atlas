@@ -285545,6 +285545,11 @@
           "role": "creator-file",
           "title": "seed 头像 b",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E8%A7%92%E8%89%B2/seed/05_%E5%A4%B4%E5%83%8F/seed%20%E5%A4%B4%E5%83%8F%20b.png"
+        },
+        {
+          "role": "subsequent-creator-revision",
+          "title": "ByteDance Seed · v1.63",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md"
         }
       ]
     },
@@ -285621,6 +285626,87 @@
           "role": "upstream-artwork-terms",
           "title": "Whale Girl · Asset notes",
           "url": "https://github.com/ccch1mneyyy/dsh-TUI/blob/d70ad449d2719243f839190960641cd5d729b2d7/assets/whaleGirl/README.md"
+        }
+      ]
+    },
+    {
+      "id": "fuh-bytedance-seed-v163-original",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+      "title": {
+        "zh": "ByteDance Seed 三姐妹 · 甶丶 v1.63",
+        "en": "ByteDance Seed Sisters · 甶丶 v1.63",
+        "ja": "ByteDance Seed 三姉妹 · 甶丶 v1.63"
+      },
+      "sourceTitle": "ByteDance Seed 娘角色设定 · v1.63",
+      "summary": {
+        "zh": "甶丶在 ByteDance Seed 娘设定 v1.63 加入多模态姐妹 Seedream 与 Seedance。新版本有两张 1344 × 1792 的单人立绘和一张 3840 × 2240 的三姐妹全家福。",
+        "en": "In v1.63 of their ByteDance Seed fan design, 甶丶 introduces the multimodal sisters Seedream and Seedance. The release adds two 1344 × 1792 portraits and a 3840 × 2240 family portrait.",
+        "ja": "甶丶による ByteDance Seed のファン設定 v1.63 に、マルチモーダルの姉妹 Seedream と Seedance が加わりました。1344 × 1792 の立ち絵2点と 3840 × 2240 の三姉妹の集合絵が追加されています。"
+      },
+      "rights": {
+        "zh": "原设与图件署名甶丶。作者对有权许可的部分采用 CC BY-NC-SA 4.0，品牌名称、标识及其他第三方权利按权利人条件另行核对。图鉴提供作者固定原图的链接。",
+        "en": "Credit 甶丶 for the design and artwork. The artist applies CC BY-NC-SA 4.0 to the rights they hold. Brand names, marks and other third-party rights have separate terms. The atlas links to the artist’s pinned files.",
+        "ja": "原案と絵のクレジットは甶丶。作者が許諾できる範囲は CC BY-NC-SA 4.0 です。ブランド名やマークなど第三者の権利は、権利者の条件を別途確認してください。図鑑には作者の固定版へのリンクを掲載しています。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-27",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "creator-changelog",
+      "evidence": {
+        "path": "content/research/2026-12-27/fuh-bytedance-seed-v163-original.json",
+        "sha256": "d5a5241598727961e3e0e68ec544a7cf311d8c01fbce45e844846f8ee28eee0d",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-27T11:55:11.903Z",
+        "scope": "Verified three new PNG responses in isolated headless Chrome. The other fourteen files match v1.62 byte-for-byte by pinned Git blob. All seventeen hashes and sizes agree with the current publisher inventory and SHA-256 list."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Pixiv",
+          "url": "https://www.pixiv.net/users/72492206"
+        },
+        {
+          "role": "creator-revision",
+          "title": "v1.63 · 2026-12-27",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/b79534c0670e3302b45d9a59864a47238c3b9f23"
+        },
+        {
+          "role": "artwork-credits",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L7"
+        },
+        {
+          "role": "license-scope",
+          "title": "版权与授权 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20"
+        },
+        {
+          "role": "earlier-creator-revision",
+          "title": "ByteDance Seed · v1.62",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "Seedream 单人立绘",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/07_%E5%90%8C%E6%BA%90%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A7%90%E5%A6%B9_Seedream%E4%B8%8ESeedance/seedream_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "Seedance 单人立绘",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/07_%E5%90%8C%E6%BA%90%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A7%90%E5%A6%B9_Seedream%E4%B8%8ESeedance/seedance_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ByteDance Seed 三姐妹全家福",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/07_%E5%90%8C%E6%BA%90%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A7%90%E5%A6%B9_Seedream%E4%B8%8ESeedance/%E9%A2%84%E8%A7%88_ByteDance_Seed%E4%B8%89%E5%A7%90%E5%A6%B9%E5%85%A8%E5%AE%B6%E7%A6%8F_1%E6%AF%941%E7%AD%89%E5%A4%B4%E9%AB%98.png"
         }
       ]
     }

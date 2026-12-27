@@ -76,7 +76,17 @@ export function pinnedCreatorGallery(name, archive, artworkNames = new Map()) {
   const kinds = [...variantKinds, 'notes', 'comparison'];
   items.sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant) ||
     kinds.indexOf(a.kind) - kinds.indexOf(b.kind));
-  const pages = items.map((item, i) => ({ ...item, page: i + 1 }));
+  const paths = new Set(archive.files.map(file => file.path));
+  const supplements = (archive.supplements ?? []).map(file => {
+    if (!verifiedFile(file) || paths.has(file.path) ||
+        !['related-portrait', 'family-comparison'].includes(file.kind) ||
+        !['zh', 'en', 'ja'].every(locale => typeof file.label?.[locale] === 'string' && file.label[locale].trim())) {
+      throw new Error('Unverified pinned gallery supplement: ' + file.path);
+    }
+    paths.add(file.path);
+    return { ...original(file), kind: file.kind, variant: null, label: file.label };
+  });
+  const pages = [...items, ...supplements].map((item, i) => ({ ...item, page: i + 1 }));
   const earlierFiles = archive.earlierFiles ?? [];
   const replaced = new Set();
   const earlier = earlierFiles.map(file => {

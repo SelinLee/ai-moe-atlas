@@ -13921,9 +13921,9 @@
       "ja": "豆包ファミリーに収録した、甶丶による ByteDance Seed のファン擬人化。"
     },
     "story": {
-      "zh": "甶丶将 Seed 底层模型拟人化，并在同一套故事中用「雷霆大豆包法相」对应豆包产品形象。v1.62 含奇幻、科幻两线的六张立绘、两张三视图、设定与成长对照、Q 版和头像共 14 张。",
-      "en": "甶丶 personifies the Seed model family and represents the Doubao product with a companion figure. The 14 files in v1.62 include six portraits, two turnarounds, a design sheet, a side-by-side growth chart, two chibis and two avatars.",
-      "ja": "甶丶が Seed のモデル群を擬人化し、豆包の製品イメージを別の相棒として描いた設定です。v1.62 は幻想・SF の2系統を収録し、立ち絵6点、三面図2点、設定画、成長比較図、ちびキャラとアイコン各2点の計14点です。"
+      "zh": "甶丶将 Seed 底层模型拟人化，并用「雷霆大豆包法相」对应豆包产品形象。v1.62 收录 Seed 的奇幻、科幻两线，v1.63 增加 Seedream 和 Seedance 两位姐妹。",
+      "en": "甶丶 personifies the Seed model family and represents the Doubao product with a companion figure. v1.62 explores Seed’s fantasy and sci-fi designs. v1.63 introduces the sisters Seedream and Seedance.",
+      "ja": "甶丶が Seed のモデル群を擬人化し、豆包の製品イメージを別の相棒として描いた設定です。v1.62 は Seed の幻想・SF の2系統を収録し、v1.63 で Seedream と Seedance の姉妹が加わりました。"
     },
     "features": {
       "zh": "奇幻与科幻两线各有小、中、大形态。两张三视图聚焦 Seed 本体；成长对照图并列六个形态。",
@@ -13955,11 +13955,19 @@
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "已核对固定版本的 14 张原图、设计署名和作品清单。v1.62 下架的旧豆包四档差分单独记入版本记录。",
-      "en": "All 14 originals, credits and the inventory match the pinned revision. The revision notes record the withdrawal of the older four-tier Doubao derivatives.",
-      "ja": "固定版の原画14点、作者クレジット、公開一覧を照合しました。旧豆包の4段階の差分が公開一覧から外れた経緯は、版の記録に残しています。"
+      "zh": "图集按作者 v1.63 排列。14 张 v1.62 图件与先前原图一致，另增 3 张姐妹设定图。17 张的 SHA-256 都与作者清单一致。v1.62 下架的旧版豆包差分可在版本记录中查到。",
+      "en": "The gallery follows the artist’s v1.63 release. All 14 v1.62 images are unchanged, and three new images depict the sisters. The SHA-256 of all 17 images matches the artist’s inventory. The edition history records the Doubao variants removed in v1.62.",
+      "ja": "図集は作者の v1.63 に準拠しています。v1.62 の14点は同一で、姉妹の設定画3点が加わりました。全17点の SHA-256 は作者の一覧と一致します。v1.62 で公開一覧から外れた旧豆包の差分は版の記録で確認できます。"
     },
     "observations": [
+      {
+        "title": "ByteDance Seed · v1.63",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/b79534c0670e3302b45d9a59864a47238c3b9f23",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-27",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "d5a5241598727961e3e0e68ec544a7cf311d8c01fbce45e844846f8ee28eee0d"
+      },
       {
         "title": "ByteDance Seed 娘 · v1.62",
         "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/fdcc93cbb0018bcd6d089f812a3fea032167135f",

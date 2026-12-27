@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · ByteDance Seed v1.63 の原画と三姉妹の集合絵
+
+収録済みの甶丶による Seed に、作者の v1.63 の表紙、公開元、利用条件を追記しました。Seedream と Seedance の立ち絵は各1点で 1344 × 1792、三姉妹の集合絵は 3840 × 2240 です。旧版14点の Git オブジェクトが同一であり、全17点の SHA-256 が作者の一覧と一致することを確認しました。CC BY-NC-SA 4.0 は作者が許諾できる範囲に適用されます。ブランドなどの第三者の権利は各権利者の条件をご確認ください。今回、再確認期限に達した Bilibili 投稿はありませんでした。 [追加の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-bytedance-seed/#creator-file-15) · [原作と表紙](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-bytedance-seed-v163-original) · [画像の照合](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)
+
 ### 2026-12-27 · デスクトップペット3件のリリースと GitHub Star の再確認
 
 dsh-TUI v0.22.0、Copiwaifu v1.3.0、Kimi Work 娘 v0.0.2 の作者リリースを追加しました。Git の固定タグと配布元が提示したハッシュを照合しました。dsh-TUI の 2400 × 1260 の公開画像は SHA-256 を確認済みです。Deepy のピクセル動作20組と、クジラ娘の変換動作22組は各素材の出典を辿れます。プログラムと画像の利用条件は個別に記録しました。 [Deepy](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work 娘](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#kimi-work-musume-pet) · [公開画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dsh-tui-v0220-pinned-release) · [リリースの照合](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)

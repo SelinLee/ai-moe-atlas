@@ -24,7 +24,7 @@ import fluxFiles from '../../content/research/2026-12-22/fuh-flux-original-chara
 import hermesFiles from '../../content/research/2026-12-15/fuh-hermes-original.json';
 import recheck from '../../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json';
 import cyberAngels from '../../content/research/2026-12-27/godmew-cyber-angels-character-review.json';
-import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-original.json';
+import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json';
 
 export const creatorGalleries = new Map([
   ['fuh-bytedance-seed', pinnedCreatorGallery('seed', seedFiles)],

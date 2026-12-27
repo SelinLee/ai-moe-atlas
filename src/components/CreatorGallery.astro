@@ -16,6 +16,7 @@ const labels = {
     earlier: '作者归档的旧版立绘', terms: '作者授权说明',
     fantasy: '奇幻', tech: '科技', standard: '标准立绘', small: '小形态立绘', large: '大形态立绘',
     hashes:'原文件校验值', views: '三视图', notes: '补充设定', chibi: 'Q 版', avatar: '头像', comparison: '双线三档成长对照',
+    'related-portrait': '同系列立绘', 'family-comparison': '家族合照',
   },
   en: {
     title: 'Originals in Pixiv page order', source: 'Artist’s gallery',
@@ -24,6 +25,7 @@ const labels = {
     earlier: 'Earlier portraits in the artist’s archive', terms: 'Artist’s usage terms',
     fantasy: 'Fantasy', tech: 'Tech', standard: 'Standard portrait', small: 'Small form', large: 'Large form',
     hashes:'Original file checksums', views: 'Turnaround', notes: 'Design notes', chibi: 'Chibi', avatar: 'Avatar', comparison: 'Three forms across both designs',
+    'related-portrait': 'Related portrait', 'family-comparison': 'Family portrait',
   },
   ja: {
     title: 'Pixiv の掲載順で原画を見る', source: '作者の作品ページ',
@@ -32,6 +34,7 @@ const labels = {
     earlier: '作者が保存した旧版の立ち絵', terms: '作者の利用条件',
     fantasy: 'ファンタジー', tech: 'テクノロジー', standard: '標準の立ち絵', small: '小型の立ち絵', large: '大型の立ち絵',
     hashes:'原本のハッシュ値', views: '三面図', notes: '補足設定', chibi: 'ちびキャラ', avatar: 'アイコン', comparison: '2系統・3段階の比較図',
+    'related-portrait': '同シリーズの立ち絵', 'family-comparison': 'キャラクター集合絵',
   },
 }[lang];
 type Page = { page: number; sha256: string; url: string; width: number; height: number; kind: keyof typeof labels; variant: 'fantasy' | 'tech' | null; label?: Record<Locale,string> };

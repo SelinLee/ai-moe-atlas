@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · ByteDance Seed v1.63 originals and family portrait
+
+Added the artist’s v1.63 cover, publication and artwork terms for 甶丶’s existing Seed entry. The release adds one 1344 × 1792 portrait each for Seedream and Seedance and a 3840 × 2240 family portrait. The 14 earlier Git blobs are identical, and the SHA-256 of all 17 images matches the artist’s inventory. CC BY-NC-SA 4.0 covers the artist’s rights. The terms of the corresponding rights holders apply to brands and other third-party material. No Bilibili ranking checks were due this batch. [New portraits](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-bytedance-seed/#creator-file-15) · [Original publication and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-bytedance-seed-v163-original) · [Image evidence](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)
+
 ### 2026-12-27 · Three desktop releases, the dsh-TUI preview and GitHub Stars
 
 Added the author releases for dsh-TUI v0.22.0, Copiwaifu v1.3.0 and Kimi Work Girl v0.0.2. Matched their pinned Git tags and recorded the publishers’ package checksums. Verified the 2400 × 1260 dsh-TUI preview’s SHA-256. The 20 Deepy pixel animations and 22 converted Whale Girl animations retain their source links. The program and artwork terms are documented separately. [Deepy](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#dsh-tui-deepy-pixel-whale) · [Copiwaifu](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#copiwaifu-live2d) · [Kimi Work Girl](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#kimi-work-musume-pet) · [Release preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dsh-tui-v0220-pinned-release) · [Release evidence](../content/research/2026-12-27/three-desktop-project-pinned-releases-and-artwork-december-27.json)

@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The artist lists the 3840 × 2240 family portrait in the v1.63 design notes. The cover opens the pinned original.",
+  "sources": [
+    {
+      "id": "fuh-bytedance-seed-v163-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/fuh-bytedance-seed-v163-original.json",
+        "sha256": "d5a5241598727961e3e0e68ec544a7cf311d8c01fbce45e844846f8ee28eee0d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/seed/设定.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+        "commit": "b79534c0670e3302b45d9a59864a47238c3b9f23",
+        "bytes": 10864,
+        "sourceSha256": "bf08b07f6b8b9ffae7e9ebae874e6849ffdcc3995f483e66a9eb399c485e5593",
+        "gitBlobSha": "663e5b13c29702b864c273966ada098c75bc6b0f",
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-27T11:55:11.903Z"
+      },
+      "image": {
+        "path": "角色/seed/07_同源多模态姐妹_Seedream与Seedance/预览_ByteDance_Seed三姐妹全家福_1比1等头高.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/07_%E5%90%8C%E6%BA%90%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A7%90%E5%A6%B9_Seedream%E4%B8%8ESeedance/%E9%A2%84%E8%A7%88_ByteDance_Seed%E4%B8%89%E5%A7%90%E5%A6%B9%E5%85%A8%E5%AE%B6%E7%A6%8F_1%E6%AF%941%E7%AD%89%E5%A4%B4%E9%AB%98.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b79534c0670e3302b45d9a59864a47238c3b9f23/%E8%A7%92%E8%89%B2/seed/07_%E5%90%8C%E6%BA%90%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A7%90%E5%A6%B9_Seedream%E4%B8%8ESeedance/%E9%A2%84%E8%A7%88_ByteDance_Seed%E4%B8%89%E5%A7%90%E5%A6%B9%E5%85%A8%E5%AE%B6%E7%A6%8F_1%E6%AF%941%E7%AD%89%E5%A4%B4%E9%AB%98.png",
+        "commit": "b79534c0670e3302b45d9a59864a47238c3b9f23",
+        "bytes": 3492260,
+        "sourceSha256": "9f15c28a3d43afb2fcdb293032f0d1dcc8638e0f8d294b1dda046b8e02509d04",
+        "gitBlobSha": "f574aab90be84a328f6e254af3ac8b1b9c01475c",
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-27T11:55:17.357Z",
+        "width": 3840,
+        "height": 2240,
+        "format": "png",
+        "kind": "family-comparison",
+        "label": {
+          "zh": "ByteDance Seed 三姐妹全家福",
+          "en": "ByteDance Seed family portrait",
+          "ja": "ByteDance Seed 三姉妹の集合絵"
+        }
+      },
+      "artworkRoster": {
+        "line": 64,
+        "text": "| 同源多模态姐妹（3 张） | `07_同源多模态姐妹_Seedream与Seedance/seedream_立绘.png`、`seedance_立绘.png`、`预览_ByteDance_Seed三姐妹全家福_1比1等头高.png` | 同宗暗茶栗棕基底的多模态亲妹妹 **Seedream（5.5 · 6.23H）** 与 **Seedance（2.5 · 6.31H）** 单形态主力立绘及三姐妹 1:1 全颅顶等头高全家福 |"
+      },
+      "artistEvidence": {
+        "line": 5,
+        "text": "- **角色设计 / 出品**：**@甶丶**（fú，pixiv `72492206`）"
+      },
+      "rightsEvidence": {
+        "line": 7,
+        "text": "- **授权协议**：CC BY-NC-SA 4.0（非官方同人拟人设计，所有角色均为成年虚构角色；未使用字节跳动官方原图或官方图标原件作为参考素材）"
+      }
+    }
+  ]
+}

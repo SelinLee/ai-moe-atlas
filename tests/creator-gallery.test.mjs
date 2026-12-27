@@ -20,6 +20,22 @@ test('the Seed gallery includes both turnarounds and the comparison sheet', asyn
   assert.throws(() => pinnedCreatorGallery('seed', archive), /Incomplete pinned gallery/);
 });
 
+test('Seed v1.63 appends three verified images without changing earlier anchors', async () => {
+  const earlier = await json('research/2026-12-27/fuh-bytedance-seed-original.json');
+  const current = await json('research/2026-12-27/fuh-bytedance-seed-v163-original.json');
+  const { pages } = pinnedCreatorGallery('seed', current);
+  const identity = ({page, kind, variant, sha256}) => ({page, kind, variant, sha256});
+  assert.equal(pages.length, 17);
+  assert.deepEqual(pages.slice(0, 14).map(identity), pinnedCreatorGallery('seed', earlier).pages.map(identity));
+  assert.deepEqual(pages.slice(14).map(page => [page.page, page.kind, page.width, page.height]), [
+    [15, 'related-portrait', 1344, 1792],
+    [16, 'related-portrait', 1344, 1792],
+    [17, 'family-comparison', 3840, 2240],
+  ]);
+  current.supplements.push(current.supplements[0]);
+  assert.throws(() => pinnedCreatorGallery('seed', current), /Unverified pinned gallery supplement/);
+});
+
 async function evidence(name) {
   const post = await json('research/2026-12-13/fuh-' + name + '-pixiv-github-comparison.json');
   const bytes = await read('research/2026-11-27/fuh-' + name + '-dual-forms-original.json');
