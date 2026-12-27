@@ -1,0 +1,1082 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Credits and cited publications are from uploader descriptions and structured Bilibili mentions. An attribution does not grant permission to reproduce the corresponding media. Prior likes observations are retained.",
+  "reviewCount": 92,
+  "accessibleCount": 70,
+  "credits": [
+    {
+      "id": "bv1xxhd6see7",
+      "bvid": "BV1XXHD6sEe7",
+      "publication": "https://www.bilibili.com/video/BV1XXHD6sEe7/",
+      "rankAtSelection": 2,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/weekly-inaugural.json",
+        "sha256": "e30edea1ae428dd9a417331ce9de6e6fec4dfa4ee36398c58b44d9bb1a9dfe93",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:44.369Z",
+        "responseSha256": "a5449fea497337f0dd0628c4e0544672267d87023e8f1e8eb9e50ec22f373305",
+        "descriptionSha256": "88e9be8b8ceb9bbd0ce3eea328294f2715b925fbf2598c0335c9ed70e3d05215",
+        "title": "deepseek 翻唱《人是猫》完整版，大肥鱼觉得人和猫一样可爱,所以人是猫",
+        "publisher": "星落落_oi",
+        "publisherId": 30584746,
+        "pubdate": 1791457514
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-original-release",
+            "title": "张卡斯 · 洛天依 · 人是猫",
+            "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+          },
+          "basis": "explicit BV in uploader description",
+          "bvid": "BV1Bfjq6LEDi"
+        },
+        {
+          "link": {
+            "role": "credited-animation-creator",
+            "title": "蒙德砍壬",
+            "url": "https://space.bilibili.com/1931150416"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 1931150416
+        },
+        {
+          "link": {
+            "role": "credited-model-source",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        }
+      ]
+    },
+    {
+      "id": "bv1lbnb6aerv",
+      "bvid": "BV1LBnb6aERV",
+      "publication": "https://www.bilibili.com/video/BV1LBnb6aERV/",
+      "rankAtSelection": 4,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-06/bv1lbnb6aerv.json",
+        "sha256": "318ad92b0f5b95ffe3748e705598eccc714120dd77e4ff3a9c186e997efebb75",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:45.471Z",
+        "responseSha256": "dfcfd64d67b475262573ecf29f7ac160a73b43094818da24108e67e6cf38e10e",
+        "descriptionSha256": "904051a4d9cd615521d7726beb267436a0b244add244291eac4144b220287537",
+        "title": "大肥鱼，你怎么穿着Claude的衣服",
+        "publisher": "以尘动画",
+        "publisherId": 3537113752537503,
+        "pubdate": 1792746000
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-animation-creator",
+            "title": "以尘动画",
+            "url": "https://space.bilibili.com/3537113752537503"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 3537113752537503
+        },
+        {
+          "link": {
+            "role": "credited-editor",
+            "title": "是芙安呀",
+            "url": "https://space.bilibili.com/519108853"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 519108853
+        }
+      ]
+    },
+    {
+      "id": "bv1gswv6jerz",
+      "bvid": "BV1GsWv6jErZ",
+      "publication": "https://www.bilibili.com/video/BV1GsWv6jErZ/",
+      "rankAtSelection": 5,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv1gswv6jerz.json",
+        "sha256": "e225a407eb5e48542d6fabb6906cf63147c81705e1978148b2843d9d5b31fc6d",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:45.493Z",
+        "responseSha256": "52c0f17a737ed89b51b10aa71c02c94ceb2c791cfa4bc098d4d5528d1b97081f",
+        "descriptionSha256": "805639a691c50b1fee84b585831c9071eb41faec4b483adfa4d157db05aeb937",
+        "title": "当家里的大肥鱼被饿了好几个小时以后",
+        "publisher": "东洋雪莲",
+        "publisherId": 1060544882,
+        "pubdate": 1794547756
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "uploader-cited-style-reference",
+            "title": "小陈的脚凑凑的",
+            "url": "https://space.bilibili.com/71923484"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 71923484
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        }
+      ]
+    },
+    {
+      "id": "bv1dsai6cerz",
+      "bvid": "BV1dsai6CErz",
+      "publication": "https://www.bilibili.com/video/BV1dsai6CErz/",
+      "rankAtSelection": 11,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/weekly-inaugural.json",
+        "sha256": "e30edea1ae428dd9a417331ce9de6e6fec4dfa4ee36398c58b44d9bb1a9dfe93",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dsai6CErz",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:46.490Z",
+        "responseSha256": "4e9f779676434aeb8d9013b2b1752115582a5f880d21353483b774de1589795d",
+        "descriptionSha256": "1f9e46bad29187ab82ee773f72670a7eda68936ca02e0970f506427c9d085095",
+        "title": "【新宿决战】DeepSeek娘VS豆包",
+        "publisher": "明末召唤师",
+        "publisherId": 605914362,
+        "pubdate": 1790551800
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        },
+        {
+          "link": {
+            "role": "uploader-cited-original-animation",
+            "title": "NinjaristicNinja · [MMV] Gojo vs Sukuna | Jujutsu Kaisen x coldrain",
+            "url": "https://www.youtube.com/watch?v=X8xLl_802UU"
+          },
+          "basis": "explicit video URL in uploader description, confirmed through public metadata"
+        }
+      ]
+    },
+    {
+      "id": "bv1ydxr6ce79",
+      "bvid": "BV1YdxR6CE79",
+      "publication": "https://www.bilibili.com/video/BV1YdxR6CE79/",
+      "rankAtSelection": 13,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/bv1ydxr6ce79.json",
+        "sha256": "295cfb19d78bfd112c0813a99716969f611feb2056f5c556a30a87e85eba0682",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:46.584Z",
+        "responseSha256": "11cd336c0f4e48a5ae2b6fef5c5975960f747207b17d259a498f4c64ec0ab03a",
+        "descriptionSha256": "db8705ea474b1f744d8360aee3ddbb4c85c2b7e5905f1501426045cc3a939456",
+        "title": "大肥鱼：自 由 美 利 鲸",
+        "publisher": "真誠最高",
+        "publisherId": 570592,
+        "pubdate": 1793869200
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        }
+      ]
+    },
+    {
+      "id": "bv1g61pzhecm",
+      "bvid": "BV1g61PzhECM",
+      "publication": "https://www.bilibili.com/video/BV1g61PzhECM/",
+      "rankAtSelection": 15,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bv1g61pzhecm.json",
+        "sha256": "ef9e82e64625003e608272726dda9ab976f1c5fc120187fbc7cbb9b3217e6e6b",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g61PzhECM",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:47.644Z",
+        "responseSha256": "9b7a736b23f49b4f175147e2f4bc0bbaa155f9d23b0b02630d7d6dd81f0ef5e4",
+        "descriptionSha256": "70d5212d02ef67d06e5c8f20c80683c4c8401fa235776d38cb48c854b512878d",
+        "title": "大肥鱼：“这个夏天的水果，我承包了”",
+        "publisher": "Yukyra",
+        "publisherId": 3747582195011300,
+        "pubdate": 1795825284
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        }
+      ]
+    },
+    {
+      "id": "bv1dgwg67evr",
+      "bvid": "BV1dGWg67Evr",
+      "publication": "https://www.bilibili.com/video/BV1dGWg67Evr/",
+      "rankAtSelection": 19,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv1dgwg67evr.json",
+        "sha256": "6646abe4a3c11c06169ca29d424c49dd8b7f2186222046f24f23a4aa0744df47",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dGWg67Evr",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:48.685Z",
+        "responseSha256": "5f917d9c2ca8ae157ed2a7a2346c48cc29073c90dcfd9514e956d0bf0d8e0327",
+        "descriptionSha256": "7464149161ce6e936a1b3cab833f17eb346d732d48df20e83f79f19e5f18b2f9",
+        "title": "养了大肥鱼以后，家里的米就没够吃过",
+        "publisher": "东洋雪莲",
+        "publisherId": 1060544882,
+        "pubdate": 1794294557
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "uploader-cited-style-reference",
+            "title": "小陈的脚凑凑的",
+            "url": "https://space.bilibili.com/71923484"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 71923484
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        }
+      ]
+    },
+    {
+      "id": "bv1vexv6zed3",
+      "bvid": "BV1VExV6ZEd3",
+      "publication": "https://www.bilibili.com/video/BV1VExV6ZEd3/",
+      "rankAtSelection": 26,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv1vexv6zed3.json",
+        "sha256": "17095a9674506d71b5c3c68133a01afd43df5c0b4221965cd0bc7772177fc461",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VExV6ZEd3",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:48.737Z",
+        "responseSha256": "d2cde3c9bdbccdc6fa6e89a52d30f700ea70754573d30e569fdc4b0c0befbe26",
+        "descriptionSha256": "876ad75f2698eb3cfd08c868a773d9e31ed3e63fbf3dbe6e5bc67d95ad6956cc",
+        "title": "小傻龙：“人，我养不起大肥鱼了……”",
+        "publisher": "小陈的脚凑凑的",
+        "publisherId": 71923484,
+        "pubdate": 1793142000
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "唐可可为什么是神",
+            "url": "https://space.bilibili.com/397822530"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 397822530
+        },
+        {
+          "link": {
+            "role": "credited-guest-performer",
+            "title": "大肥鱼凑凑的",
+            "url": "https://space.bilibili.com/3747573644922328"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 3747573644922328
+        }
+      ]
+    },
+    {
+      "id": "bv1mawv6reo3",
+      "bvid": "BV1MaWv6rEo3",
+      "publication": "https://www.bilibili.com/video/BV1MaWv6rEo3/",
+      "rankAtSelection": 32,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv1mawv6reo3.json",
+        "sha256": "fb1c03adf2880df682300372a82e15642450a31c36c0d605ede7c1b74081cab1",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MaWv6rEo3",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:49.735Z",
+        "responseSha256": "a0570438d7843775725e577609db4aed7d25e260cb0d452b148499864219f260",
+        "descriptionSha256": "fe9f439da892291e1ba173c0ea63336f03f98ed08f0814d8910a527685b23baa",
+        "title": "臭肥鱼害我把情书交给辅导员了！",
+        "publisher": "双叶吸咖喱",
+        "publisherId": 3069153,
+        "pubdate": 1794560400
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-voice-performance",
+            "title": "冬绫Ayako",
+            "url": "https://space.bilibili.com/199792809"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 199792809
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        }
+      ]
+    },
+    {
+      "id": "bv1q4pm6keyp",
+      "bvid": "BV1Q4pM6KEyp",
+      "publication": "https://www.bilibili.com/video/BV1Q4pM6KEyp/",
+      "rankAtSelection": 35,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-30/bv1q4pm6keyp.json",
+        "sha256": "07399c96a1bf327e2d4348c3200adfd5070067add44b8206d841b05ef3fb217c",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q4pM6KEyp",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:49.766Z",
+        "responseSha256": "bc0bc0b0710cbc7eaec38f5b9f339011cb311d9dca41428818019ec332fc178b",
+        "descriptionSha256": "3751c756816b1f2b9b8aab360d842a721dd72d2f7e9672c173628bbef73c32bd",
+        "title": "[deepseek] 翻唱《人是猫》？！",
+        "publisher": "星落落_oi",
+        "publisherId": 30584746,
+        "pubdate": 1791353029
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-animation-creator",
+            "title": "蒙德砍壬",
+            "url": "https://space.bilibili.com/1931150416"
+          },
+          "basis": "plain uploader mention corroborated by a structured mention",
+          "uid": 1931150416,
+          "verification": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7"
+        }
+      ]
+    },
+    {
+      "id": "bv13hwj68ely",
+      "bvid": "BV13hWj68ELy",
+      "publication": "https://www.bilibili.com/video/BV13hWj68ELy/",
+      "rankAtSelection": 42,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv13hwj68ely.json",
+        "sha256": "09a66c04f53dbf4d24ccf616eaae91b5219b261df63a3af367f483a34e4e4814",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13hWj68ELy",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:50.782Z",
+        "responseSha256": "18ef3da60e69df888e34cb4cd3fd130c42b7633c4e40383ce555ea4478c3a1fe",
+        "descriptionSha256": "64b8f4ee52eef8fa5690605782a979322485d99fbb4872364f365f2772f9efa9",
+        "title": "大肥鱼适合做女朋友吗？（3）",
+        "publisher": "学姐圆",
+        "publisherId": 30502823,
+        "pubdate": 1794366598
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        }
+      ]
+    },
+    {
+      "id": "bv1gjsq6hezc",
+      "bvid": "BV1gJsq6HEzC",
+      "publication": "https://www.bilibili.com/video/BV1gJsq6HEzC/",
+      "rankAtSelection": 48,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-22/bv1gjsq6hezc.json",
+        "sha256": "4fb64a18cba0186d9813dc54ab1694e5005cbb5f1a444252ea17c61e6fdff3c4",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gJsq6HEzC",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:50.784Z",
+        "responseSha256": "aa6c76ae1b8f4157d12c03776b511bb75e02e503d28cf8eba50004e057abdf1a",
+        "descriptionSha256": "fcf34ef1003eabcd46c68297b161546fccea2c600dd6f55ac0b2f903f21fc43f",
+        "title": "第一次带小睦和大肥鱼出门野餐，一大清早就被叫醒",
+        "publisher": "东洋雪莲",
+        "publisherId": 1060544882,
+        "pubdate": 1795156571
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "uploader-cited-style-reference",
+            "title": "小陈的脚凑凑的",
+            "url": "https://space.bilibili.com/71923484"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 71923484
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        }
+      ]
+    },
+    {
+      "id": "bv1y5xw63evq",
+      "bvid": "BV1y5xW63EVq",
+      "publication": "https://www.bilibili.com/video/BV1y5xW63EVq/",
+      "rankAtSelection": 49,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/weekly-003.json",
+        "sha256": "6722725ef7bb50f914cd0efb4af550082c7932ff7e6f35b5b949372e61c97305",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1y5xW63EVq",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:51.830Z",
+        "responseSha256": "205218132aefbeb6c27a8d1e2039469c2c6abda14b83ac39d617334851dd0a12",
+        "descriptionSha256": "bd8c4824e494995f5e5302c26e79463826a8ff0e7d3a7a4978ca49920fda73a2",
+        "title": "大肥鱼适合做女朋友吗？（2）",
+        "publisher": "学姐圆",
+        "publisherId": 30502823,
+        "pubdate": 1793498400
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        }
+      ]
+    },
+    {
+      "id": "bv14ewv6gel7",
+      "bvid": "BV14eWv6gEL7",
+      "publication": "https://www.bilibili.com/video/BV14eWv6gEL7/",
+      "rankAtSelection": 50,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv14ewv6gel7.json",
+        "sha256": "a377f70fcf6b4d12c6eae78c51d62d787eb4288e1736eb9996c5c32fec956508",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV14eWv6gEL7",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:51.807Z",
+        "responseSha256": "ffdb779e751c2bf2973420e45644e73415e663c21cdccee4b98bdf2767662e3c",
+        "descriptionSha256": "68ad2e64e62ed55f2d06ba52c12a2ab7babb0b28ac0b08458e94dd3fccb79327",
+        "title": "大肥鱼你再串我就保不住你了",
+        "publisher": "益生菌洗手液",
+        "publisherId": 3546597187127601,
+        "pubdate": 1794541045
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "ZipZipPipe",
+            "url": "https://space.bilibili.com/4168597"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 4168597
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 23315338
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "蒙德砍壬",
+            "url": "https://space.bilibili.com/1931150416"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 1931150416
+        }
+      ]
+    },
+    {
+      "id": "bv1a7ne6hewr",
+      "bvid": "BV1A7ne6HEwr",
+      "publication": "https://www.bilibili.com/video/BV1A7ne6HEwr/",
+      "rankAtSelection": 54,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bv1a7ne6hewr.json",
+        "sha256": "ec2a0b8b0433b0b6fcd71468c05310e3f4006f2206c7fee9cd9227700638ce03",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7ne6HEwr",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:52.884Z",
+        "responseSha256": "5a212c6d3233c29f04aad0c0ae37c82bc0ee75698a1b636a2ee3f063e8110d6b",
+        "descriptionSha256": "876ad75f2698eb3cfd08c868a773d9e31ed3e63fbf3dbe6e5bc67d95ad6956cc",
+        "title": "小傻龙：“我养的小鲸鱼变傻了……”",
+        "publisher": "小陈的脚凑凑的",
+        "publisherId": 71923484,
+        "pubdate": 1792796400
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "唐可可为什么是神",
+            "url": "https://space.bilibili.com/397822530"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 397822530
+        },
+        {
+          "link": {
+            "role": "credited-guest-performer",
+            "title": "大肥鱼凑凑的",
+            "url": "https://space.bilibili.com/3747573644922328"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 3747573644922328
+        }
+      ]
+    },
+    {
+      "id": "bv1fx14zuekv",
+      "bvid": "BV1fx14zuEKv",
+      "publication": "https://www.bilibili.com/video/BV1fx14zuEKv/",
+      "rankAtSelection": 55,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bv1fx14zuekv.json",
+        "sha256": "e3828d678cf9770817ddda1895c0ad198ecf0cc1f002389be2e64f1a29c5a419",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fx14zuEKv",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:52.885Z",
+        "responseSha256": "7085b26e369c9662784640623f449f23655221c258dd266b55f0eaacd36148dc",
+        "descriptionSha256": "70d5212d02ef67d06e5c8f20c80683c4c8401fa235776d38cb48c854b512878d",
+        "title": "大肥鱼：“吃的好饱，但是西瓜不占肚子”",
+        "publisher": "Yukyra",
+        "publisherId": 3747582195011300,
+        "pubdate": 1795771274
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        }
+      ]
+    },
+    {
+      "id": "bv1pyxs62ei3",
+      "bvid": "BV1PyxS62Ei3",
+      "publication": "https://www.bilibili.com/video/BV1PyxS62Ei3/",
+      "rankAtSelection": 64,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-01/bv1pyxs62ei3.json",
+        "sha256": "090606af0d1b2f6a3f00ac85c7b3c4b96d80af5355501b05348f8b32ece7ee43",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PyxS62Ei3",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:54.981Z",
+        "responseSha256": "a68bced926cfff7a2ea42d3b556c16a009ee3f4fc9abe28e8fbe62638d70d121",
+        "descriptionSha256": "435c4740da7a4d7951afdb2f9e85eeb484a9633ddc5eeb775f9fa9806c2acd12",
+        "title": "7点50，大肥鱼催你上早八",
+        "publisher": "双叶吸咖喱",
+        "publisherId": 3069153,
+        "pubdate": 1793786400
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-voice-performance",
+            "title": "冬绫Ayako",
+            "url": "https://space.bilibili.com/199792809"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 199792809
+        }
+      ]
+    },
+    {
+      "id": "bv1trsw6je82",
+      "bvid": "BV1trsw6JE82",
+      "publication": "https://www.bilibili.com/video/BV1trsw6JE82/",
+      "rankAtSelection": 70,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-22/bv1trsw6je82.json",
+        "sha256": "1dfa8adc38d788577623d7e891d784db81b70b828aad0f06a9471a676a8c1b20",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1trsw6JE82",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:57.198Z",
+        "responseSha256": "3a955e9b0b086fa376410ebcd8ea506d7c9ba6001c5d976d47676179bae2c02e",
+        "descriptionSha256": "c45b18845939ad15456c6f9aac3a8c35c044b4ca810bbda1a314000a1a345b0f",
+        "title": "小傻龙：“人，我的鱼好像有一点似了……”",
+        "publisher": "小陈的脚凑凑的",
+        "publisherId": 71923484,
+        "pubdate": 1794808670
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "唐可可为什么是神",
+            "url": "https://space.bilibili.com/397822530"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 397822530
+        }
+      ]
+    },
+    {
+      "id": "bv1r6pe6te4j",
+      "bvid": "BV1R6pE6TE4j",
+      "publication": "https://www.bilibili.com/video/BV1R6pE6TE4j/",
+      "rankAtSelection": 82,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-07/weekly-inaugural.json",
+        "sha256": "e30edea1ae428dd9a417331ce9de6e6fec4dfa4ee36398c58b44d9bb1a9dfe93",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R6pE6TE4j",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:59.210Z",
+        "responseSha256": "5a59dd9f4bacc13b4cae00f0b4991d87b75cf10acb082a6ed13d196a9a2f91a8",
+        "descriptionSha256": "fe88d407aeeca1db503cdfd25e2ffc85ba564d3e24afeb15fec4e23bc53d0e8a",
+        "title": "GPT驯服DeepSeek片段泄漏",
+        "publisher": "heller菌",
+        "publisherId": 3035121,
+        "pubdate": 1791709506
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "uploader-cited-original-video",
+            "title": "人性智慧之光 · 边牧的智商有多高，将主人心态拿捏死死的，暗通狗情世故！",
+            "url": "https://www.bilibili.com/video/BV1HuHs6fEHA/"
+          },
+          "basis": "explicit BV in uploader description",
+          "bvid": "BV1HuHs6fEHA"
+        }
+      ]
+    },
+    {
+      "id": "bv1atkpzreqz",
+      "bvid": "BV1atkpzrEQZ",
+      "publication": "https://www.bilibili.com/video/BV1atkpzrEQZ/",
+      "rankAtSelection": 85,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-11/bv1atkpzreqz.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "bdbd53f95a62446077b1502c809d65aa429e69d9198f8fedef4e3c5a09694643"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1atkpzrEQZ",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:35:59.244Z",
+        "responseSha256": "507fd715c6dc2dff567c1783c223e7eb83c98992511625780195d8bd0db0c3b9",
+        "descriptionSha256": "88e1d34b03ec68314e3d7d8ce42921719362a47d5eced2f1a0b4d8cad4ccc16d",
+        "title": "大肥鱼：“鱼的速度是猫的七倍！”",
+        "publisher": "东洋雪莲",
+        "publisherId": 1060544882,
+        "pubdate": 1796372860
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "uploader-cited-style-reference",
+            "title": "小陈的脚凑凑的",
+            "url": "https://space.bilibili.com/71923484"
+          },
+          "basis": "plain uploader mention corroborated by a structured mention",
+          "uid": 71923484,
+          "verification": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ"
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "plain uploader mention corroborated by a structured mention",
+          "uid": 22143683,
+          "verification": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ"
+        },
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "这个刀子真甜",
+            "url": "https://space.bilibili.com/23315338"
+          },
+          "basis": "plain uploader mention corroborated by a structured mention",
+          "uid": 23315338,
+          "verification": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ"
+        }
+      ]
+    },
+    {
+      "id": "bv1ygwq6ben5",
+      "bvid": "BV1YGWQ6bEn5",
+      "publication": "https://www.bilibili.com/video/BV1YGWQ6bEn5/",
+      "rankAtSelection": 88,
+      "earlierEvidence": {
+        "path": "content/research/2026-11-18/bv1ygwq6ben5.json",
+        "sha256": "1fa5fffc612c33e05e57c48d3d23117886ff153f4df294d0ee93363cc5422c18",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YGWQ6bEn5",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:00.342Z",
+        "responseSha256": "2e528dadd8f9a574cd8e32c9c906eff07398876cdfbfbf1cf61d3bded3a43317",
+        "descriptionSha256": "3bdc48d67de75b3e3fb1c12f0313b8a81efb1ae9b3d8f22eb3b49b5c1bfe711d",
+        "title": "小傻龙：“最近家里好多鱼……”",
+        "publisher": "小陈的脚凑凑的",
+        "publisherId": 71923484,
+        "pubdate": 1794449878
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "唐可可为什么是神",
+            "url": "https://space.bilibili.com/397822530"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 397822530
+        },
+        {
+          "link": {
+            "role": "credited-guest-performer",
+            "title": "大肥鱼凑凑的",
+            "url": "https://space.bilibili.com/3747573644922328"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 3747573644922328
+        }
+      ]
+    },
+    {
+      "id": "bv1glcczpe5w",
+      "bvid": "BV1gLCCzPE5W",
+      "publication": "https://www.bilibili.com/video/BV1gLCCzPE5W/",
+      "rankAtSelection": 93,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bv1glcczpe5w.json",
+        "sha256": "d92afa24573847ca097b7e3d0c52e0e0068e7e6518d41ec5e0fe1c055d162ed8",
+        "kind": "browser-metadata-extract"
+      },
+      "observation": {
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gLCCzPE5W",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:00.237Z",
+        "responseSha256": "6983274ece5752aaa2a87b18873120b967197314af2e194c7ca49390ab39b101",
+        "descriptionSha256": "8a6ee156f6bde072276f5536370cf5d67c7766b66dadf246e8d95bebd40c061e",
+        "title": "大肥鱼：“我就喝了杯奶怎么长白胡子了！”",
+        "publisher": "Yukyra",
+        "publisherId": 3747582195011300,
+        "pubdate": 1797134903
+      },
+      "credits": [
+        {
+          "link": {
+            "role": "credited-character-reference",
+            "title": "Y悠嗖O",
+            "url": "https://space.bilibili.com/22143683"
+          },
+          "basis": "publisher-structured-Bilibili-mention",
+          "uid": 22143683
+        }
+      ]
+    }
+  ],
+  "referencedSources": [
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV1Bfjq6LEDi/",
+      "title": "【洛天依原创】人是猫",
+      "publisher": "张卡斯",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bfjq6LEDi",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:01.352Z",
+        "sourceSha256": "8a86f53a68f9b2809276896019e2fcb25d9e938c44a098056629ffda09c37831",
+        "publisherId": 1080170095
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV14oa961ELQ/",
+      "title": "大肥鱼吃完白饭胜利结算",
+      "publisher": "Super_Pinkcat",
+      "priorEvidence": {
+        "path": "content/research/2026-12-11/bv14oa961elq.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "181252aba357f098af9c5c91ffe7bbeb34a26a6a141b58d32ec976a0b8460216"
+      }
+    },
+    {
+      "type": "profile-from-related-upload-mention",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ",
+      "httpStatus": 200,
+      "publisher": "东洋雪莲",
+      "title": "当家里的大肥鱼被饿了好几个小时以后",
+      "observedAt": "2026-12-27T08:35:45.493Z",
+      "sourceSha256": "52c0f17a737ed89b51b10aa71c02c94ceb2c791cfa4bc098d4d5528d1b97081f",
+      "mention": {
+        "name": "这个刀子真甜",
+        "uid": 23315338
+      }
+    },
+    {
+      "type": "linked-video-metadata",
+      "publication": "https://www.youtube.com/watch?v=X8xLl_802UU",
+      "requestUrl": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DX8xLl_802UU",
+      "httpStatus": 200,
+      "observedAt": "2026-12-27T08:35:48.713Z",
+      "sourceSha256": "727f0e63fce51b3d2f5226c7bd4dea8fd2da0d46f6ac6824a922ab177aa925fb",
+      "title": "[MMV] Gojo vs Sukuna | Jujutsu Kaisen x coldrain",
+      "publisher": "NinjaristicNinja",
+      "authorUrl": "https://www.youtube.com/@NinjaristicNinja"
+    },
+    {
+      "type": "profile-from-related-upload-mention",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7",
+      "httpStatus": 200,
+      "publisher": "星落落_oi",
+      "title": "deepseek 翻唱《人是猫》完整版，大肥鱼觉得人和猫一样可爱,所以人是猫",
+      "observedAt": "2026-12-27T08:35:44.369Z",
+      "sourceSha256": "a5449fea497337f0dd0628c4e0544672267d87023e8f1e8eb9e50ec22f373305",
+      "mention": {
+        "name": "蒙德砍壬",
+        "uid": 1931150416
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV17PPazyEEu/",
+      "title": "流萤 炸盆子",
+      "publisher": "小熊貓max80072",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17PPazyEEu",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:02.541Z",
+        "sourceSha256": "0ffe7081bf0263c3709c7150867babb3d50432d8bbba24ecb27a608500f628de",
+        "publisherId": 391634082
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV1MKWF6kER1/",
+      "title": "赶时间",
+      "publisher": "不是唐嘉琦",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MKWF6kER1",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:02.403Z",
+        "sourceSha256": "9f2e4f04d227717fbd679da6f0614fa1872776a40dfb7e76978df72011c817d6",
+        "publisherId": 3493269774272811
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV19A8R69EYk/",
+      "title": "【暴飲暴食P】本家投稿《说谎的马卡龙/うそつきマカロン》feat. 重音テト",
+      "publisher": "暴飲暴食P_official",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19A8R69EYk",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:03.576Z",
+        "sourceSha256": "7f33acbf1c233939def6388f989f0280b038771d0cbf16ccd0bc32f6c5fc7e32",
+        "publisherId": 3706942543366621
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV1bfpF6GEcw/",
+      "title": "若不是你突然闯进我生活",
+      "publisher": "末儿克丝Morx",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bfpF6GEcw",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:03.608Z",
+        "sourceSha256": "df39c047a2628b3f0b879e24688e13f4391f81a7942da7d1cde3c9dba018c287",
+        "publisherId": 72589033
+      }
+    },
+    {
+      "type": "explicitly-cited-Bilibili-upload",
+      "publication": "https://www.bilibili.com/video/BV1HuHs6fEHA/",
+      "title": "边牧的智商有多高，将主人心态拿捏死死的，暗通狗情世故！",
+      "publisher": "人性智慧之光",
+      "officialObservation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HuHs6fEHA",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T08:36:04.636Z",
+        "sourceSha256": "55b873caf320a5fe734f0f4108bff16722b241e55d898b07281f4f8d070f5892",
+        "publisherId": 3493130917644462
+      }
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 两条旧投稿档案封面与 22 条高赞二创署名
+
+恢复《AI 娘的文艺复兴》和《负债800亿出逃大小姐不会遇见蓝色大肥鱼》在作者档案中保留的 B 站封面链接。核对 BV 号、标题、作者、发布时间和图片 SHA-256。原投稿接口暂未返回封面，作品页同时标出档案出处和原封面状态。 [AI 娘的文艺复兴](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1hdpc6petf) · [负债800亿出逃大小姐](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1nqwh6qexz) · [封面核验](../content/research/2026-12-27/bilibili-two-author-index-covers.json)
+
+按投稿简介及 B 站站内提及，为 22 条高赞二创补充 43 个原作、动画、配音、剪辑和形象参考链接。《人是猫》早期完整版补齐张卡斯、蒙德砍壬和 ZipZipPipe 的署名；《DeepSeek 娘 VS 豆包》关联 NinjaristicNinja 的引用视频。本轮点赞榜无到期复查项。 [人是猫 · 早期完整版](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1xxhd6see7) · [DeepSeek 娘 VS 豆包](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1dsai6cerz) · [署名核验](../content/research/2026-12-27/bilibili-high-ranked-uploader-credits.json)
+
 ### 2026-12-27 · LongCat 与腾讯混元的现行图集和旧版立绘
 
 角色页接入两套各 13 张的现行作者图集，并提供作者归档的 6 张旧立绘。LongCat 对照新版奇幻、科技小档和大档；腾讯混元对照新版踏冰和磁浮小档。逐图核对固定版尺寸、Git 对象和 SHA-256，旧图与此前收录的原件字节一致。 [LongCat](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-longcat/#creator-gallery) · [腾讯混元](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-hunyuan-dual-forms/#creator-gallery)

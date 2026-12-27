@@ -1,0 +1,90 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "previousIndexEvidence": {
+    "path": "content/research/2026-12-26/bilibili-author-index-cover-followup.json",
+    "sha256": "37d1186f9b75b5975ba6acdd1882019d409e8a7813ac0fc647972b6cf84daead",
+    "kind": "browser-metadata-extract"
+  },
+  "scope": "The editorial author archive declares a Bilibili CDN image for the exact archived BV record. This evidence verifies the prior cover link, while the original upload’s current metadata remains unavailable. Rights for copying or display remain separately scoped.",
+  "sources": [
+    {
+      "id": "bv1hdpc6petf",
+      "bvid": "BV1hdpC6PETf",
+      "publication": "https://www.bilibili.com/video/BV1hdpC6PETf/",
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+      "publisher": "桃莉鸭",
+      "kind": "author-index-video-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-06/bv1hdpc6petf.json",
+        "sha256": "79a143056789864a2058606416dd43b9de67186013068570ddfe5513c822ddeb",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-1513368379",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T08:36:45.351Z",
+        "sha256": "b93f04ce3b3b56e0f863e891141896353faf7b0e5592fbb4b063691b4044efd7"
+      },
+      "declaration": {
+        "author": "桃莉鸭",
+        "authorProfile": "https://space.bilibili.com/1513368379",
+        "title": "ai娘的文艺复兴",
+        "target": "https://www.bilibili.com/video/BV1hdpC6PETf",
+        "coverTarget": "https://www.bilibili.com/video/BV1hdpC6PETf",
+        "coverUrl": "https://i1.hdslb.com/bfs/archive/5694a85f7bf682e2fe19022a055552caeab7a263.jpg",
+        "label": "在 B 站观看 · ai娘的文艺复兴",
+        "publicationTime": "2026-10-14T09:30:00.000Z"
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/5694a85f7bf682e2fe19022a055552caeab7a263.jpg",
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "bytes": 350903,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T08:36:48.577Z",
+        "sha256": "52863ba2d9ea312fa2f5f572267412283279915a9771b6469953e46fc871b781"
+      }
+    },
+    {
+      "id": "bv1nqwh6qexz",
+      "bvid": "BV1nqWh6QEXZ",
+      "publication": "https://www.bilibili.com/video/BV1nqWh6QEXZ/",
+      "sourceUrl": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+      "publisher": "黑猫勇者",
+      "kind": "author-index-video-image",
+      "earlierEvidence": {
+        "path": "content/research/2026-11-25/bv1nqwh6qexz.json",
+        "sha256": "dbaaa6e71529998fbe0b5824afaaa7c5915baf986444877c85ca6bc12f8ebb98",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://xn--pssy23gqgbz2d718b.com/creators/bilibili-69180811",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T08:36:45.327Z",
+        "sha256": "3a5760083c59fa58318a5e2059b2d8a521fb2f8653d1ec8f8985a1897418ca31"
+      },
+      "declaration": {
+        "author": "黑猫勇者",
+        "authorProfile": "https://space.bilibili.com/69180811",
+        "title": "《负债800亿出逃大小姐不会遇见蓝色大肥鱼》",
+        "target": "https://www.bilibili.com/video/BV1nqWh6QEXZ",
+        "coverTarget": "https://www.bilibili.com/video/BV1nqWh6QEXZ",
+        "coverUrl": "https://i2.hdslb.com/bfs/archive/48bb4123c274d87bbca376a491437e78894a27ea.jpg",
+        "label": "在 B 站观看 · 《负债800亿出逃大小姐不会遇见蓝色大肥鱼》",
+        "publicationTime": "2026-11-13T03:30:00.000Z"
+      },
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/48bb4123c274d87bbca376a491437e78894a27ea.jpg",
+        "width": 1280,
+        "height": 720,
+        "format": "jpeg",
+        "bytes": 129374,
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T08:36:48.496Z",
+        "sha256": "8de5fe231babf3d92fba5c336f892ea9d6d1201994784544c7d3c8d89dcbb61f"
+      }
+    }
+  ]
+}

@@ -785,9 +785,9 @@
       "url": "https://www.bilibili.com/video/BV1LBnb6aERV/",
       "publisher": "以尘动画",
       "summary": {
-        "zh": "鲸鱼娘与 Claude 换装短片；动画和剪辑分工按发布页记录，角色原设计署名待补。",
-        "en": "Whale-girl/Claude outfit-change short. Animation and editing credits follow the publication; original design credits remain incomplete.",
-        "ja": "クジラ娘とClaudeの着替え短編。アニメ・編集の担当は投稿に従い、原デザインのクレジットは確認待ち。"
+        "zh": "鲸鱼娘与 Claude 换装短片。原投稿注明以尘动画负责动画、是芙安呀负责剪辑。",
+        "en": "An outfit-change short featuring Whale Girl and Claude. The upload credits 以尘动画 for animation and 是芙安呀 for editing.",
+        "ja": "クジラ娘と Claude の着替え短編。投稿ではアニメを以尘动画、編集を是芙安呀と記載しています。"
       },
       "addedAt": "2026-11-06",
       "publicationDate": "2026-10-23",
@@ -809,6 +809,16 @@
           "role": "next-playlist-episode",
           "title": "→ 你的Claude（划掉/不是大肥鱼）已到账请查收 【bilibilionly同人扶持计划】",
           "url": "https://www.bilibili.com/video/BV1aU1kzzEPU/"
+        },
+        {
+          "role": "credited-animation-creator",
+          "title": "以尘动画",
+          "url": "https://space.bilibili.com/3537113752537503"
+        },
+        {
+          "role": "credited-editor",
+          "title": "是芙安呀",
+          "url": "https://space.bilibili.com/519108853"
         }
       ],
       "bvid": "BV1LBnb6aERV",
@@ -922,9 +932,9 @@
       "url": "https://www.bilibili.com/video/BV1dsai6CErz/",
       "publisher": "明末召唤师",
       "summary": {
-        "zh": "以 DeepSeek 娘与豆包对决为主题的剧情二创。",
-        "en": "A story short about a showdown between personified DeepSeek and Doubao.",
-        "ja": "DeepSeek 娘と豆包の対決を描く二次創作。"
+        "zh": "DeepSeek 娘与豆包对决的剧情二创。发布者链接 NinjaristicNinja 的《咒术回战》剪辑，并署名豆包之外的 AI 娘形象参考 ZipZipPipe。",
+        "en": "A fan-made showdown between DeepSeek Girl and Doubao. The uploader links NinjaristicNinja’s Jujutsu Kaisen edit and credits ZipZipPipe for the AI-girl designs other than Doubao.",
+        "ja": "DeepSeek 娘と豆包が対決する二次創作。投稿文は NinjaristicNinja の『呪術廻戦』の編集動画を案内し、豆包以外の AI 娘の参考元として ZipZipPipe を記載しています。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-09-28",
@@ -941,6 +951,16 @@
           "role": "secondary-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/inaugural-001/#work-BV1dsai6CErz"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "uploader-cited-original-animation",
+          "title": "NinjaristicNinja · [MMV] Gojo vs Sukuna | Jujutsu Kaisen x coldrain",
+          "url": "https://www.youtube.com/watch?v=X8xLl_802UU"
         }
       ],
       "verification": {
@@ -1124,9 +1144,9 @@
       "url": "https://www.bilibili.com/video/BV1XXHD6sEe7/",
       "publisher": "星落落_oi",
       "summary": {
-        "zh": "星落落_oi 发布的《人是猫》翻唱早期完整版。",
-        "en": "An earlier full cover of “Humans Are Cats” posted by 星落落_oi.",
-        "ja": "星落落_oi が投稿した「人是猫」の初期完全版。"
+        "zh": "星落落_oi 发布的《人是猫》早期完整版。简介注明原作张卡斯、动画蒙德砍壬及模型来源 ZipZipPipe，并链接原曲投稿。",
+        "en": "An earlier full cover of “Humans Are Cats” by 星落落_oi. The uploader credits 张卡斯 for the song, 蒙德砍壬 for animation and ZipZipPipe for the model, and links the original song upload.",
+        "ja": "星落落_oi による「人是猫」の初期完全版。投稿文は原曲の张卡斯、アニメの蒙德砍壬、モデル出典の ZipZipPipe を記し、原曲投稿を案内しています。"
       },
       "addedAt": "2026-11-07",
       "publicationDate": "2026-10-08",
@@ -1148,6 +1168,21 @@
           "role": "creator-playlist",
           "title": "作者合集「大肥鱼完整的一生 · 星落落」",
           "url": "https://space.bilibili.com/30584746/lists/8943838?type=season"
+        },
+        {
+          "role": "credited-original-release",
+          "title": "张卡斯 · 洛天依 · 人是猫",
+          "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "credited-animation-creator",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
+        },
+        {
+          "role": "credited-model-source",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
         }
       ],
       "verification": {
@@ -1325,6 +1360,11 @@
           "role": "secondary-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/inaugural-001/#work-BV1R6pE6TE4j"
+        },
+        {
+          "role": "uploader-cited-original-video",
+          "title": "人性智慧之光 · 边牧的智商有多高，将主人心态拿捏死死的，暗通狗情世故！",
+          "url": "https://www.bilibili.com/video/BV1HuHs6fEHA/"
         }
       ],
       "verification": {
@@ -1502,6 +1542,16 @@
           "role": "secondary-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/#work-BV1y5xW63EVq"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
         }
       ],
       "verification": {
@@ -3397,6 +3447,16 @@
           "role": "character-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
         }
       ],
       "verification": {
@@ -21973,6 +22033,16 @@
           "role": "design-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
         }
       ],
       "verification": {
@@ -22037,6 +22107,21 @@
           "role": "uploader-reference",
           "title": "BV1CCxf6MEeu",
           "url": "https://www.bilibili.com/video/BV1CCxf6MEeu/"
+        },
+        {
+          "role": "uploader-cited-style-reference",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
         }
       ],
       "verification": {
@@ -22096,6 +22181,21 @@
           "role": "discovery-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-004/#work-BV1GsWv6jErZ"
+        },
+        {
+          "role": "uploader-cited-style-reference",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
         }
       ],
       "verification": {
@@ -22160,6 +22260,16 @@
           "role": "design-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-voice-performance",
+          "title": "冬绫Ayako",
+          "url": "https://space.bilibili.com/199792809"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
         }
       ],
       "verification": {
@@ -22706,6 +22816,16 @@
           "role": "discovery-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-004/#work-BV1YGWQ6bEn5"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        },
+        {
+          "role": "credited-guest-performer",
+          "title": "大肥鱼凑凑的",
+          "url": "https://space.bilibili.com/3747573644922328"
         }
       ],
       "verification": {
@@ -23351,6 +23471,21 @@
           "role": "design-reference",
           "title": "ZipZipPipe · AI娘化",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "ZipZipPipe",
+          "url": "https://space.bilibili.com/4168597"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
         }
       ],
       "verification": {
@@ -23863,6 +23998,16 @@
           "role": "discovery-index",
           "title": "AI 娘周刊",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-003/#work-BV1VExV6ZEd3"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        },
+        {
+          "role": "credited-guest-performer",
+          "title": "大肥鱼凑凑的",
+          "url": "https://space.bilibili.com/3747573644922328"
         }
       ],
       "verification": {
@@ -51822,7 +51967,13 @@
         "sha256": "1dfa8adc38d788577623d7e891d784db81b70b828aad0f06a9471a676a8c1b20",
         "kind": "browser-metadata-extract"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "credited-character-reference",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -51876,7 +52027,23 @@
         "sha256": "4fb64a18cba0186d9813dc54ab1694e5005cbb5f1a444252ea17c61e6fdff3c4",
         "kind": "browser-metadata-extract"
       },
-      "relations": [],
+      "relations": [
+        {
+          "role": "uploader-cited-style-reference",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
+        }
+      ],
       "verification": {
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
@@ -173444,6 +173611,11 @@
           "role": "verified-song-release",
           "title": "张卡斯 · 洛天依 · 人是猫",
           "url": "https://www.bilibili.com/video/BV1Bfjq6LEDi/"
+        },
+        {
+          "role": "credited-animation-creator",
+          "title": "蒙德砍壬",
+          "url": "https://space.bilibili.com/1931150416"
         }
       ],
       "usage": "source-only",
@@ -192813,6 +192985,11 @@
           "role": "creator-playlist",
           "title": "双叶与鱼与大学生活",
           "url": "https://space.bilibili.com/3069153/lists/9491862?type=season"
+        },
+        {
+          "role": "credited-voice-performance",
+          "title": "冬绫Ayako",
+          "url": "https://space.bilibili.com/199792809"
         }
       ],
       "usage": "source-only",
@@ -197817,6 +197994,21 @@
           "role": "discovery-index",
           "title": "AI 娘周刊 · 7",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1atkpzrEQZ"
+        },
+        {
+          "role": "uploader-cited-style-reference",
+          "title": "小陈的脚凑凑的",
+          "url": "https://space.bilibili.com/71923484"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "这个刀子真甜",
+          "url": "https://space.bilibili.com/23315338"
         }
       ],
       "likes": {
@@ -267812,6 +268004,16 @@
           "role": "editorial-discovery",
           "title": "AI 娘周刊 · 小傻龙：“我养的小鲸鱼变傻了……”",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1A7ne6HEwr"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "唐可可为什么是神",
+          "url": "https://space.bilibili.com/397822530"
+        },
+        {
+          "role": "credited-guest-performer",
+          "title": "大肥鱼凑凑的",
+          "url": "https://space.bilibili.com/3747573644922328"
         }
       ],
       "verification": {
@@ -268808,6 +269010,11 @@
           "role": "editorial-discovery",
           "title": "AI 娘周刊 · 大肥鱼：“吃的好饱，但是西瓜不占肚子”",
           "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1fx14zuEKv"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
         }
       ],
       "verification": {
@@ -269355,6 +269562,11 @@
           "role": "credited-character-reference",
           "title": "这个刀子真甜",
           "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
         }
       ],
       "verification": {
@@ -269424,6 +269636,11 @@
           "role": "credited-character-reference",
           "title": "这个刀子真甜",
           "url": "https://space.bilibili.com/23315338"
+        },
+        {
+          "role": "credited-character-reference",
+          "title": "Y悠嗖O",
+          "url": "https://space.bilibili.com/22143683"
         }
       ],
       "verification": {

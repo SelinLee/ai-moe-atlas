@@ -62,6 +62,7 @@ const projectPreviewLabels = {
   'model-card-example': 'generatedArt',
   'pixiv-publisher-preview': 'pixivPreviewFile',
   'archive-publication-image': 'archiveImage',
+  'author-index-video-image': 'archiveImage',
   'weekly-editorial-image': 'archiveImage',
   'pinned-gallery-image': 'archiveImage',
   'direct-artwork-file': 'sourceArtwork',

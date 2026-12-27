@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Two archived upload covers and credits for 22 popular fan works
+
+Recovered the Bilibili CDN cover links retained in the uploader indexes for the AI Girl Renaissance and the escaped-heiress story by 黑猫勇者. Checked the BV IDs, titles, uploaders, times and image SHA-256. The original upload endpoints are still unavailable, so the entries show the archive sources alongside the current original-cover status. [AI Girl Renaissance](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1hdpc6petf) · [Escaped Heiress](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1nqwh6qexz) · [Cover verification](../content/research/2026-12-27/bilibili-two-author-index-covers.json)
+
+Added 43 links for original works, animation, voice acting, editing and design references across 22 popular fan works, using upload descriptions and Bilibili’s linked mentions. The early full cover of Humans Are Cats now credits 张卡斯, 蒙德砍壬 and ZipZipPipe. The DeepSeek Girl vs. Doubao entry links to the cited NinjaristicNinja edit. No likes snapshots were due for review. [Humans Are Cats · early full cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1xxhd6see7) · [DeepSeek Girl vs. Doubao](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1dsai6cerz) · [Credit verification](../content/research/2026-12-27/bilibili-high-ranked-uploader-credits.json)
+
 ### 2026-12-27 · Current galleries and earlier portraits for LongCat and Hunyuan
 
 Both character pages now link the 13-image current galleries and six portraits in the artist’s archive. LongCat compares the updated small and large forms of both designs. Hunyuan compares the new ice-skating and maglev small forms with their earlier art. Dimensions, Git blobs and SHA-256 were checked, and the archived images match the earlier originals byte for byte. [LongCat](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-longcat/#creator-gallery) · [Hunyuan](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-hunyuan-dual-forms/#creator-gallery)

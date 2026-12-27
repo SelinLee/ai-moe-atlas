@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 旧投稿カバーの出典2件と人気二次創作22本のクレジット
+
+「AI 娘のルネサンス」と黑猫勇者の借金を抱えた令嬢の作品について、作者別アーカイブに記録された Bilibili のカバー画像リンクを復元。BV 番号、タイトル、投稿者、公開時刻、画像の SHA-256 を照合しました。元投稿のカバーは現在取得できないため、作品ページでアーカイブ出典と元カバーの状態を確認できます。 [AI 娘のルネサンス](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1hdpc6petf) · [逃げ出した令嬢](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1nqwh6qexz) · [カバーの確認記録](../content/research/2026-12-27/bilibili-two-author-index-covers.json)
+
+投稿説明と Bilibili のメンションを照合し、人気二次創作22本に原作、アニメ、声、編集、キャラクターの参考元へのリンク43件を追加。「人是猫」の初期完全版に张卡斯、蒙德砍壬、ZipZipPipe のクレジットを、「DeepSeek 娘 VS 豆包」に NinjaristicNinja の参照動画を追加しました。今回「いいね」の再確認期限を迎えた作品はありません。 [人是猫 · 初期完全版](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1xxhd6see7) · [DeepSeek 娘 VS 豆包](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1dsai6cerz) · [クレジットの確認記録](../content/research/2026-12-27/bilibili-high-ranked-uploader-credits.json)
+
 ### 2026-12-27 · LongCat と騰訊混元の現行ギャラリーと旧版立ち絵
 
 両キャラクターの現行原画各13点と、作者が保存した旧版立ち絵計6点へのリンクを追加しました。LongCat は幻想・科学の小型と大型、混元はスケートと磁気浮上の小型を比較できます。固定版の寸法、Git オブジェクト、SHA-256 を確認し、旧版は以前の原画とバイト単位で一致しました。 [LongCat](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-longcat/#creator-gallery) · [騰訊混元](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-hunyuan-dual-forms/#creator-gallery)
