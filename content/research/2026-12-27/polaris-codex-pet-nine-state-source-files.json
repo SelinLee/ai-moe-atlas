@@ -1,0 +1,221 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "repository": "POLARIS0824/Codex-Pet",
+  "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+  "files": [
+    {
+      "path": "README.md",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:40:16.742Z",
+      "bytes": 12183,
+      "gitBlobSha": "735fa59bf73e1f495e88b339613c76af7a3fcfc7",
+      "sourceSha256": "4cbc12eda8d803c6bb4c4911f587bab92eeecc9e83e01c6b8368b8662d060d8b"
+    },
+    {
+      "path": "prompt/README.md",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-16T04:40:16.723Z",
+      "bytes": 7026,
+      "gitBlobSha": "c6338a5e3cdd7d9db9f995f69a4751b2d3a9e977",
+      "sourceSha256": "766df57b29af14a8f77252d1a9d1f55a4c78940859144f261a09c7b7c68bfc61"
+    }
+  ],
+  "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-16T04:40:16.742Z",
+  "scope": "Pinned top-level and prompt documentation identify a standalone compatible viewer, nine sprite states and an author-published generation template. The text documents those features.",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-16/polaris-codex-pet-state-templates.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "c63b6eaa9a2e0a54914daeb19614098c5b1b8b18024d742778311cac2118eaf9"
+  },
+  "sourceReview": {
+    "method": "isolated-headless-google-chrome",
+    "index": {
+      "path": "prompt/README.md",
+      "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/README.md",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "httpStatus": 200,
+      "sha256": "766df57b29af14a8f77252d1a9d1f55a4c78940859144f261a09c7b7c68bfc61",
+      "gitBlobSha": "c6338a5e3cdd7d9db9f995f69a4751b2d3a9e977",
+      "bytes": 7026,
+      "observedAt": "2026-12-27T08:08:28.516Z"
+    },
+    "base": {
+      "path": "prompt/base-pet.md",
+      "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/base-pet.md",
+      "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/base-pet.md",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "httpStatus": 200,
+      "sha256": "82e69d7d085b4603eba3fd0b28459618be120692a68445d64f4df1e610d9476d",
+      "gitBlobSha": "c83a553e2cd7ead7f4398608d6837aeaf6ab5db9",
+      "bytes": 540,
+      "observedAt": "2026-12-27T08:08:29.100Z"
+    },
+    "templates": [
+      {
+        "name": "idle",
+        "frames": 6,
+        "indexLine": 26,
+        "document": {
+          "path": "prompt/rows/idle.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/idle.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/idle.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "fc457f3fe661a6193816ac9a7ee472ea30307936820ba4ea4757967442134a2f",
+          "gitBlobSha": "377e74038569c5160d0c3146ddd06ef8bda918d4",
+          "bytes": 2158,
+          "observedAt": "2026-12-27T08:08:28.810Z"
+        }
+      },
+      {
+        "name": "running-right",
+        "frames": 8,
+        "indexLine": 27,
+        "document": {
+          "path": "prompt/rows/running-right.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-right.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-right.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "5a68fab3da11e84efb303b0cb4a6e05bc14f2e8a9228ad123148f041ad580744",
+          "gitBlobSha": "764d2df0ef80aa4a872ef23c6b99bd126f9a82ce",
+          "bytes": 1617,
+          "observedAt": "2026-12-27T08:08:29.216Z"
+        }
+      },
+      {
+        "name": "running-left",
+        "frames": 8,
+        "indexLine": 28,
+        "document": {
+          "path": "prompt/rows/running-left.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-left.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-left.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "14715b0cd6cc42b60de63ea76f7f477522b5327976c2d8b28ae86406e4f36088",
+          "gitBlobSha": "04c00ea58bbdd4f23c9024c8a70f19134759d6d5",
+          "bytes": 1612,
+          "observedAt": "2026-12-27T08:08:29.601Z"
+        }
+      },
+      {
+        "name": "waving",
+        "frames": 4,
+        "indexLine": 29,
+        "document": {
+          "path": "prompt/rows/waving.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waving.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waving.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "3b60f6c556e56a30eaec4d094ff75bdef37539a9a4498184c3627b75bd7d1615",
+          "gitBlobSha": "73935a7dc42e144a3f1ba5eaa0b4f48f4600b771",
+          "bytes": 1429,
+          "observedAt": "2026-12-27T08:08:29.470Z"
+        }
+      },
+      {
+        "name": "jumping",
+        "frames": 5,
+        "indexLine": 30,
+        "document": {
+          "path": "prompt/rows/jumping.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/jumping.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/jumping.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "dcecba42b4ea38d7c0a4a7226fbad9815e22a320dc44e9d348eff11068724a43",
+          "gitBlobSha": "4d54082e3e6c12ec2fbc9d2d3b0b727e2a6ca151",
+          "bytes": 1620,
+          "observedAt": "2026-12-27T08:08:29.273Z"
+        }
+      },
+      {
+        "name": "failed",
+        "frames": 8,
+        "indexLine": 31,
+        "document": {
+          "path": "prompt/rows/failed.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/failed.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/failed.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "aafe1dcc942e481be40845e78ffe3cda71d56a0737898d85a0a9e94d5834706d",
+          "gitBlobSha": "265a1496f66ff77b4051ae42a1ab657911534486",
+          "bytes": 1622,
+          "observedAt": "2026-12-27T08:08:28.840Z"
+        }
+      },
+      {
+        "name": "waiting",
+        "frames": 6,
+        "indexLine": 32,
+        "document": {
+          "path": "prompt/rows/waiting.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waiting.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waiting.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "3501c258932194701a1f6cfc145db964fd0478bb1422c49dca29cb651fb9a9d1",
+          "gitBlobSha": "ecb05c4f0539a0c0afddb478aa259f9bf2f97bd9",
+          "bytes": 1417,
+          "observedAt": "2026-12-27T08:08:29.737Z"
+        }
+      },
+      {
+        "name": "running",
+        "frames": 6,
+        "indexLine": 33,
+        "document": {
+          "path": "prompt/rows/running.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "0b7a45d376384f68d6fab7e66b1706895480e95ae2888111514f787f0c6db08a",
+          "gitBlobSha": "b91c6bde85c67a737a47c7e58861ba700479d99c",
+          "bytes": 1851,
+          "observedAt": "2026-12-27T08:08:29.248Z"
+        }
+      },
+      {
+        "name": "review",
+        "frames": 6,
+        "indexLine": 34,
+        "document": {
+          "path": "prompt/rows/review.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/review.md",
+          "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/review.md",
+          "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+          "httpStatus": 200,
+          "sha256": "f9f91dbff52dc0e671fe307ea677b2e2370244c27c35428eb1ed03ff6131a905",
+          "gitBlobSha": "08dc428b863ffff3655a97af9ef6e9efb84a67cc",
+          "bytes": 1506,
+          "observedAt": "2026-12-27T08:08:28.984Z"
+        }
+      }
+    ],
+    "project": {
+      "path": "README.md",
+      "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/POLARIS0824/Codex-Pet/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "httpStatus": 200,
+      "sha256": "4cbc12eda8d803c6bb4c4911f587bab92eeecc9e83e01c6b8368b8662d060d8b",
+      "gitBlobSha": "735fa59bf73e1f495e88b339613c76af7a3fcfc7",
+      "bytes": 12183,
+      "observedAt": "2026-12-27T08:08:28.880Z"
+    },
+    "scope": "Verified the pinned base prompt and the nine state prompt files against the publisher’s prompt index. The frame counts are the publisher’s template targets. The atlas links to the source text. No rights to third-party pet artwork are inferred."
+  }
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · デスクトップペット2件とキャラクターカード3件の個別出典
+
+DSH Plugin Pet v3.0.0 の内蔵デザイン14点について、ソース行、SVG の描画範囲、SHA-256 を記録しました。コードは MIT で、画像ごとの利用条件は確認中です。POLARIS Codex Pet は基本形と9状態のテンプレートの固定版を追加し、作者の一覧と各状態のフレーム数を照合しました。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#polaris-codex-pet)
+
+deslop の Claude、GPT、GLM の各カード末尾にある出典へのリンクを追加しました。Claude のカードから橙白の礼服の資料と MX1951 の黄色いドレスの元投稿、GPT のカードから参照作「琵琶行 AI 天団」を開けます。プロジェクトのライセンス、原案、二次創作はそれぞれの出典を案内します。 [Claude のカード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-claude-deslop) · [GPT のカード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-gpt-deslop) · [GLM のカード](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-glm-deslop)
+
 ### 2026-12-27 · 収録済み漫画39記事の本文画像の出典を追加
 
 収録済みの note 作者記事40件と画像レスポンス605件を確認し、寸法、SHA-256、掲載順を記録して、本文画像へのリンク410件を追加。カワムラのヨシダ3人組の乙女ゲーム風立ち絵は6件から28件に、ゆいの4コマ漫画は9件を追加。しずくの記事は無料公開部分の画像1点を収録した。

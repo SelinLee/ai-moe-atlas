@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 两款桌宠项目和三份角色卡的逐件出处
+
+为 DSH Plugin Pet v3.0.0 的 14 款内置形象逐件记录源码行、SVG 绘图范围和 SHA-256。代码有 MIT 许可，内置图片的单独使用条件仍待核。POLARIS Codex Pet 补上基础形象及九种状态模板的固定版链接，逐项比对作者列出的帧数。 [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#polaris-codex-pet)
+
+deslop 的 Claude、GPT 和 GLM 卡片新增原文末尾的出处入口。Claude 卡可直达橘白礼服档案与 MX1951 的黄裙组图原投稿，GPT 卡链接《琵琶行 AI 天团》。项目许可、角色原设与二创作品各有出处。 [Claude 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-claude-deslop) · [GPT 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-gpt-deslop) · [GLM 角色卡](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-glm-deslop)
+
 ### 2026-12-27 · 补齐 39 篇已收录漫画的正文配图出处
 
 复核 40 篇已收录的 note 作者文章和 605 个图片响应，记录尺寸、SHA-256 和原文顺序，净增 410 个正文配图链接。カワムラ的吉田三人组乙女游戏风立绘从 6 个配图入口补到 28 个，ゆい的四格漫画补上 9 个。しずく的文章仅收录公开试读中的 1 张配图。

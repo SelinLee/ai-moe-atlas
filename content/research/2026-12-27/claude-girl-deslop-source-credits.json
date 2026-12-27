@@ -1,0 +1,105 @@
+{
+  "httpStatus": 200,
+  "accessedAt": "2026-11-25T09:12:03.049Z",
+  "method": "isolated-headless-google-chrome",
+  "pinnedDocument": {
+    "path": "example/personas/claude-girl.md",
+    "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+    "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+    "sourceSha256": "0582ce82fdd923264751c95479fd89b1cd0950df00540c7aaa7499ba19a1eb6c",
+    "gitBlobSha": "6e0a91d879e7204bf9026a9f8f4b18795d1b294c",
+    "bytes": 4691,
+    "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+    "accessedAt": "2026-11-25T09:12:03.049Z"
+  },
+  "section": "身份 / 口癖 / 姿态",
+  "termsDocument": {
+    "path": "LICENSE",
+    "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/LICENSE",
+    "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/LICENSE",
+    "sourceSha256": "3b6ca685cc0254566fe11a0133cd264c06437f2d52bc18ad8fe1c55e863f283d",
+    "gitBlobSha": "3956ea55733a94c3240625b206d8128773842c04",
+    "bytes": 1074,
+    "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+    "accessedAt": "2026-11-25T09:12:01.538Z"
+  },
+  "contextDocuments": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/README.md",
+      "sourceSha256": "b08542ad8f9bf06dee48e8eacabc4108cbab5cb38ffc4e7bcbe0045e9ba1a509",
+      "gitBlobSha": "7b347719369bde9ef76137d14a7cd159ec8d9579",
+      "bytes": 3743,
+      "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+      "accessedAt": "2026-11-25T09:12:02.152Z"
+    }
+  ],
+  "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-11-25/persona-claude-deslop.json",
+    "sha256": "60034e22f5de8ad20b9077e0ee4ebc4185175ac6be41ef53505fd9ade02e2304",
+    "kind": "browser-metadata-extract"
+  },
+  "sourceReview": {
+    "method": "isolated-headless-google-chrome",
+    "document": {
+      "path": "example/personas/claude-girl.md",
+      "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+      "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md",
+      "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+      "httpStatus": 200,
+      "sha256": "0582ce82fdd923264751c95479fd89b1cd0950df00540c7aaa7499ba19a1eb6c",
+      "gitBlobSha": "6e0a91d879e7204bf9026a9f8f4b18795d1b294c",
+      "bytes": 4691,
+      "observedAt": "2026-12-27T08:08:30.276Z"
+    },
+    "project": {
+      "path": "README.md",
+      "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/README.md",
+      "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+      "httpStatus": 200,
+      "sha256": "b08542ad8f9bf06dee48e8eacabc4108cbab5cb38ffc4e7bcbe0045e9ba1a509",
+      "gitBlobSha": "7b347719369bde9ef76137d14a7cd159ec8d9579",
+      "bytes": 3743,
+      "observedAt": "2026-12-27T08:08:30.083Z"
+    },
+    "licenseDocument": {
+      "path": "LICENSE",
+      "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/Charliechen114514/deslop/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/LICENSE",
+      "commit": "70e6a9478baaa270f3c5ca3868e58502d32e6e8c",
+      "httpStatus": 200,
+      "sha256": "3b6ca685cc0254566fe11a0133cd264c06437f2d52bc18ad8fe1c55e863f283d",
+      "gitBlobSha": "3956ea55733a94c3240625b206d8128773842c04",
+      "bytes": 1074,
+      "observedAt": "2026-12-27T08:08:29.727Z"
+    },
+    "sourceNotes": {
+      "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md#L62-L64",
+      "firstLine": 62
+    },
+    "verifiedReferences": [
+      {
+        "id": "zipzippipe-claude-orange-dress-archive",
+        "reference": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+        "priorAtlasEvidence": {
+          "path": "content/research/2026-11-23/claude-orange-dress-source-chain.json",
+          "sha256": "58da1090f598ec69e4274e1c205cd1afaa1cb75b16c115927abb1329a407dd53",
+          "kind": "browser-metadata-extract"
+        }
+      },
+      {
+        "id": "mx1951-claude-submission",
+        "reference": "https://github.com/lmy414/ai-girl-stickers/issues/8",
+        "priorAtlasEvidence": {
+          "path": "content/research/2026-11-25/mx1951-issue-8-attachments-and-terms.json",
+          "sha256": "c36b00349698db4f00d734b78126404682a08d26d5f74664c5824452da14268f",
+          "kind": "browser-metadata-extract"
+        }
+      }
+    ],
+    "scope": "The pinned example’s own source notes name the credited community references. The project license and the terms of the cited designs and other media have separate scopes. Direct links point to source notes and already cataloged references."
+  }
+}

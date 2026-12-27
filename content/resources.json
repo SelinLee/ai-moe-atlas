@@ -63511,9 +63511,9 @@
         "ja": "答える前に少し考え、不確かなことは率直に伝える。本や文章の話では長広舌になる一方、褒められると小声でお礼を言う。納品原稿では口癖と顔文字を控える。"
       },
       "rights": {
-        "zh": "项目发布页列出 MIT 许可。本站索引该示例卡，角色参考与致谢见原文末尾。",
-        "en": "The project lists an MIT license. This entry links to the example card and its closing source notes.",
-        "ja": "プロジェクトの表記は MIT ライセンス。ここでは作例へのリンクを掲載。キャラクターの参照元とクレジットはカード末尾に記載。"
+        "zh": "项目说明列出 MIT 许可。卡末列出社区角色原设与参考作品，素材使用条件分别以各原发布为准。",
+        "en": "The project lists an MIT license. The example card credits community character designs and reference works, whose material follows the terms of each source.",
+        "ja": "プロジェクトは MIT ライセンスを掲示。作例カード末尾にコミュニティによる原案や参照作品が記載され、各素材には原典の利用条件が適用されます。"
       },
       "relations": [
         {
@@ -63535,6 +63535,21 @@
           "role": "persona-cited-community-gallery",
           "title": "蓝色大肥鱼 · Claude",
           "url": "https://xn--pssy23gqgbz2d718b.com/characters/claude"
+        },
+        {
+          "role": "creator-source-notes",
+          "title": "Charliechen114514/deslop · claude-girl.md · 来源",
+          "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/claude-girl.md#L62-L64"
+        },
+        {
+          "role": "cited-character-reference",
+          "title": "ZipZipPipe · Claude 橘白礼服 / Orange-and-white dress archive",
+          "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html"
+        },
+        {
+          "role": "cited-character-reference",
+          "title": "MX1951 · 原生家庭有些不好的Claude",
+          "url": "https://github.com/lmy414/ai-girl-stickers/issues/8"
         }
       ],
       "usage": "source-only",
@@ -63549,8 +63564,8 @@
         "scope": "Read the pinned prompt and terms in headless Chrome. Matched the response bytes to the Git blob before computing SHA-256."
       },
       "evidence": {
-        "path": "content/research/2026-11-25/persona-claude-deslop.json",
-        "sha256": "60034e22f5de8ad20b9077e0ee4ebc4185175ac6be41ef53505fd9ade02e2304",
+        "path": "content/research/2026-12-27/claude-girl-deslop-source-credits.json",
+        "sha256": "7c1818204f0bf9fedaee7a5c54d00c66de893697adda7dec8295560e3a63f735",
         "kind": "browser-metadata-extract"
       }
     },
@@ -63571,9 +63586,9 @@
         "ja": "物知りな先輩として語り、話が長くなると自分で要点に戻る。後輩の前では涼しい顔をして、裏ではコーヒーを片手に夜通し推敲する。"
       },
       "rights": {
-        "zh": "项目发布页列出 MIT 许可。本站索引该示例卡，角色参考与致谢见原文末尾。",
-        "en": "The project lists an MIT license. This entry links to the example card and its closing source notes.",
-        "ja": "プロジェクトの表記は MIT ライセンス。ここでは作例へのリンクを掲載。キャラクターの参照元とクレジットはカード末尾に記載。"
+        "zh": "项目说明列出 MIT 许可。卡末列出社区角色原设与参考作品，素材使用条件分别以各原发布为准。",
+        "en": "The project lists an MIT license. The example card credits community character designs and reference works, whose material follows the terms of each source.",
+        "ja": "プロジェクトは MIT ライセンスを掲示。作例カード末尾にコミュニティによる原案や参照作品が記載され、各素材には原典の利用条件が適用されます。"
       },
       "relations": [
         {
@@ -63590,6 +63605,16 @@
           "role": "character-design-reference",
           "title": "ZipZipPipe · GPT 龙娘 / GPT Dragon Girl",
           "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-source-notes",
+          "title": "Charliechen114514/deslop · gpt-girl.md · 来源",
+          "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/gpt-girl.md#L62-L64"
+        },
+        {
+          "role": "cited-character-reference",
+          "title": "大肥鱼祝运我 · 琵琶行 AI 天团",
+          "url": "https://www.bilibili.com/video/BV1RfHa6BEPB/"
         }
       ],
       "usage": "source-only",
@@ -63604,8 +63629,8 @@
         "scope": "Read the pinned prompt and terms in headless Chrome. Matched the response bytes to the Git blob before computing SHA-256."
       },
       "evidence": {
-        "path": "content/research/2026-11-25/persona-gpt-deslop.json",
-        "sha256": "02979d5ddc8100ab6aaf5f51511eaf206e47e8989d80968e0e79ec4a6c4fe612",
+        "path": "content/research/2026-12-27/gpt-girl-deslop-source-credits.json",
+        "sha256": "19740acaeb0b2b0d7af25df296a6fee25553eb3206a84c2514d25c717ae84c46",
         "kind": "browser-metadata-extract"
       }
     },
@@ -63626,9 +63651,9 @@
         "ja": "冒頭で執筆を GLM と明記。小雪は夜更かしに気づくとひと言だけ小言を言って水をくみに行く。相手を褒めるときは具体的に短く伝える。"
       },
       "rights": {
-        "zh": "项目发布页列出 MIT 许可。本站索引该示例卡，角色参考与致谢见原文末尾。",
-        "en": "The project lists an MIT license. This entry links to the example card and its closing source notes.",
-        "ja": "プロジェクトの表記は MIT ライセンス。ここでは作例へのリンクを掲載。キャラクターの参照元とクレジットはカード末尾に記載。"
+        "zh": "项目说明列出 MIT 许可。卡末列出社区角色原设与参考作品，素材使用条件分别以各原发布为准。",
+        "en": "The project lists an MIT license. The example card credits community character designs and reference works, whose material follows the terms of each source.",
+        "ja": "プロジェクトは MIT ライセンスを掲示。作例カード末尾にコミュニティによる原案や参照作品が記載され、各素材には原典の利用条件が適用されます。"
       },
       "relations": [
         {
@@ -63650,6 +63675,11 @@
           "role": "persona-cited-community-gallery",
           "title": "蓝色大肥鱼 · GLM",
           "url": "https://xn--pssy23gqgbz2d718b.com/characters/glm"
+        },
+        {
+          "role": "creator-source-notes",
+          "title": "Charliechen114514/deslop · fox-girl.md · 来源",
+          "url": "https://github.com/Charliechen114514/deslop/blob/70e6a9478baaa270f3c5ca3868e58502d32e6e8c/example/personas/fox-girl.md#L83-L85"
         }
       ],
       "usage": "source-only",
@@ -63664,8 +63694,8 @@
         "scope": "Read the pinned prompt and terms in headless Chrome. Matched the response bytes to the Git blob before computing SHA-256."
       },
       "evidence": {
-        "path": "content/research/2026-11-25/persona-glm-deslop.json",
-        "sha256": "a1858ff7c01b794b54c56535d5afe7ff70bb14a9e3e7d97d39797647e6c419c4",
+        "path": "content/research/2026-12-27/fox-girl-deslop-source-credits.json",
+        "sha256": "540a128a12b4b8d0a86f7439690e813a58ded5dabad32f21ec077fbfc4608ba2",
         "kind": "browser-metadata-extract"
       }
     },
@@ -93151,6 +93181,76 @@
           "role": "built-in-appearance-source",
           "title": "c-ling · Built-in pet SVG source",
           "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L119-L134"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Blob",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L120"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Cat",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L121"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Duck",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L122"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Robot",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L123"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Axolotl",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L124"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Ghost",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L125"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Panda",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L126"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Shiba",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L127"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Fox",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L128"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Bunny",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L129"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Penguin",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L130"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Frog",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L131"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Owl",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L132"
+        },
+        {
+          "role": "built-in-appearance-source",
+          "title": "c-ling · Slime",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/lib/client.js#L133"
         }
       ],
       "usage": "source-only",
@@ -93159,9 +93259,9 @@
       "publicationDate": "2026-08-14",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-12-15/c-ling-dsh-plugin-pet-v3-release.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "4e5db35d6d6e24b3df26cc4a4f8a7315ebb770ab58f6da6e1fd3c406da30cfad"
+        "path": "content/research/2026-12-27/c-ling-dsh-built-in-appearance-sources.json",
+        "sha256": "995236dd8c59075a168643851f151a48194fe34a8151e9ae25a702f8a6f384da",
+        "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",
@@ -93185,9 +93285,9 @@
         "ja": "独立したウィンドウで Codex ペットパックを読み込み、9種類の動作を再生。作者は基本画像と各状態の生成テンプレートを公開しています。"
       },
       "rights": {
-        "zh": "托盘图标取自用户选择的宠物图集静帧。图件使用条件以该宠物包作者的说明为准。",
-        "en": "The tray icon uses a still from the selected pet atlas. Artwork use follows the pet pack author’s terms.",
-        "ja": "トレイアイコンは選択したペットのアトラスの静止フレームを使用します。素材はペットパック作者の条件に従います。"
+        "zh": "托盘图标取自所选宠物图集的静帧，图件以宠物包作者条款为准。逐状态提示词提供固定版原文入口，模板再分发许可待核。",
+        "en": "The tray icon uses a frame from the selected atlas and follows the pet pack author’s terms. The state templates link to their pinned originals. Template redistribution terms remain unconfirmed.",
+        "ja": "トレイアイコンは選択したアトラスの静止フレームを使用し、素材はペットパック作者の条件に従います。各状態のテンプレートは固定版の原文を案内します。テンプレートの再配布条件は確認中です。"
       },
       "publisher": "POLARIS0824",
       "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
@@ -93201,6 +93301,56 @@
           "role": "tray-artwork-source",
           "title": "POLARIS0824 · Tray artwork source",
           "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/src/codex_pet/app.py#L826"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · base-pet.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/base-pet.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · idle.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/idle.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · running-right.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-right.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · running-left.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running-left.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · waving.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waving.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · jumping.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/jumping.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · failed.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/failed.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · waiting.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/waiting.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · running.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/running.md"
+        },
+        {
+          "role": "creator-animation-template",
+          "title": "POLARIS0824 · review.md",
+          "url": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/prompt/rows/review.md"
         }
       ],
       "usage": "source-only",
@@ -93209,9 +93359,9 @@
       "publicationDate": "2026-08-23",
       "publicationDateBasis": "github-repository-created",
       "evidence": {
-        "path": "content/research/2026-12-16/polaris-codex-pet-state-templates.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "c63b6eaa9a2e0a54914daeb19614098c5b1b8b18024d742778311cac2118eaf9"
+        "path": "content/research/2026-12-27/polaris-codex-pet-nine-state-source-files.json",
+        "sha256": "78e83442c1ce3fb20845c1b80db49a5eb221ee4dabc755208db1c70b0976835e",
+        "kind": "browser-metadata-extract"
       },
       "verification": {
         "result": "metadata-verified",

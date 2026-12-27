@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Individual sources for two desktop pet projects and three persona cards
+
+Recorded source lines, SVG view boxes and SHA-256 for the 14 built-in designs in DSH Plugin Pet v3.0.0. The code uses MIT. Separate artwork terms remain unconfirmed. Added pinned links for the POLARIS Codex Pet base template and all nine state templates, and checked their frame counts against the author’s index. [DSH Plugin Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#c-ling-dsh-plugin-pet) · [POLARIS Codex Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#polaris-codex-pet)
+
+Linked the original source notes for the deslop Claude, GPT and GLM cards. The Claude card also links to the orange-and-white dress archive and MX1951’s yellow-dress submission. The GPT card links to the cited Pipa Xing AI Ensemble upload. The project license, original designs and cited fan works keep their own source links. [Claude persona](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-claude-deslop) · [GPT persona](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-gpt-deslop) · [GLM persona](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-glm-deslop)
+
 ### 2026-12-27 · Illustration sources for 39 cataloged comics
 
 Checked 40 cataloged note creator posts and 605 image responses. Recorded dimensions, SHA-256 and publication order, and added 410 illustration links. Kawamura’s Yoshida trio designs now link to 28 images, up from six. Yui’s four-panel comic has nine figure links. Shizuku’s entry links to the one illustration visible in the public excerpt.
