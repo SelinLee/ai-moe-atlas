@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13Ny1zkEMv/",
+  "bvid": "BV13Ny1zkEMv",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13Ny1zkEMv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:52.083Z",
+  "sourceSha256": "c7a49206371551dc6069dbea967c8045f8fefd202fe7d8e99a798ab867f5adae",
+  "descriptionSha256": "f6c1ab98d1e530b61f56c4a6dd840bd7e0fa4d22cac7238fa150d9fedd13cb33",
+  "metadata": {
+    "bvid": "BV13Ny1zkEMv",
+    "title": "🐋：老霸道了",
+    "owner": {
+      "mid": 382809748,
+      "name": "滴滴打嘀嗒"
+    },
+    "pubdate": 1795663440,
+    "duration": 32
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV13Ny1zkEMv",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "🐋：老霸道了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/60f240b5d2bbb2879aa6c4b9763421332e5d3b75.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:52.123Z",
+    "sha256": "47fb561dce2e3c3d535d56d0859b4237001f971c297306835b32f5f5567852ca",
+    "bytes": 247687,
+    "width": 1536,
+    "height": 864,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9826309,
+    "title": "ai",
+    "total": 3
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

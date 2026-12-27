@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ZDxL6CEko/",
+  "bvid": "BV1ZDxL6CEko",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZDxL6CEko",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:44.747Z",
+  "sourceSha256": "e8262e32178fe8676986a0e199357d696144dc66938ffd6b70b7c182b728f213",
+  "descriptionSha256": "6ddac48e1c1b29a8b2d20db285b1308ba7eb5d26662ec746cf337ec478a2b860",
+  "metadata": {
+    "bvid": "BV1ZDxL6CEko",
+    "title": "那我坐上面当秤砣【AI全民制作人】",
+    "owner": {
+      "mid": 44748304,
+      "name": "冬冰"
+    },
+    "pubdate": 1793178659,
+    "duration": 200
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1ZDxL6CEko",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "那我坐上面当秤砣【AI全民制作人】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/550c7896a3872b2f42b4c16f8686db9cc99c88ad.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:44.807Z",
+    "sha256": "bdb1821ef2c92188c66e1d831e2a8d2812fbc8c3d751df145ea36b36c603f3c9",
+    "bytes": 153840,
+    "width": 1442,
+    "height": 811,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9475296,
+    "title": "去南极散热",
+    "total": 10
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

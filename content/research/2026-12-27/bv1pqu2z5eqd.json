@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1PqU2z5Eqd/",
+  "bvid": "BV1PqU2z5Eqd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1PqU2z5Eqd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:04.998Z",
+  "sourceSha256": "1e3301fb44a7200bd84bec7dd054209e4b596d1354a81370ecde05df0e5ad187",
+  "descriptionSha256": "0325be82f18405fbd0084f54bda6f43e466090c48a152c004c3e93d0fa8863ea",
+  "metadata": {
+    "bvid": "BV1PqU2z5Eqd",
+    "title": "大肥鱼观察日志：下雪与过冬【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797992949,
+    "duration": 91
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 14,
+      "title": "大肥鱼观察日志：下雪与过冬【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ee5a9e32067a2aed94181dc1a9a7ecb001219382.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:05.085Z",
+    "sha256": "a9db9ce4ff6dcbecee125863b680b55496f996d4687984614f4007de3f3d8a72",
+    "bytes": 333753,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

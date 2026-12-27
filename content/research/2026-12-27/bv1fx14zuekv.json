@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1fx14zuEKv/",
+  "bvid": "BV1fx14zuEKv",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fx14zuEKv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:52.074Z",
+  "sourceSha256": "a6dcfeb536ce2a4f2854104e1f90cb74a10e7c57e743beb10c75b1ead8ec0ca6",
+  "descriptionSha256": "70d5212d02ef67d06e5c8f20c80683c4c8401fa235776d38cb48c854b512878d",
+  "metadata": {
+    "bvid": "BV1fx14zuEKv",
+    "title": "大肥鱼：“吃的好饱，但是西瓜不占肚子”",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1795771274,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1fx14zuEKv",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "大肥鱼：“吃的好饱，但是西瓜不占肚子”"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/987e0aa8297511befe85cf5dce5563d1dd1dc6f6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:52.265Z",
+    "sha256": "6b8d8d5b5f06506ac84931560f2a523d7ad42c57481f7e26e5a8be29684a1a91",
+    "bytes": 183404,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

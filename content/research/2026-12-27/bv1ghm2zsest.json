@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Ghm2zsEST/",
+  "bvid": "BV1Ghm2zsEST",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ghm2zsEST",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:01.183Z",
+  "sourceSha256": "ed71885878065cd3adda7bee030f9be91bb5d4972974449e3133173bc5b3c6fd",
+  "descriptionSha256": "a18087e5bf9809f4c88c51d270ca0a280f405726390074938695744b8949ab53",
+  "metadata": {
+    "bvid": "BV1Ghm2zsEST",
+    "title": "大肥鱼观察日志：繁衍学说【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797395996,
+    "duration": 74
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 8,
+      "title": "大肥鱼观察日志：繁衍学说【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/fa5f6c087e3f5fa91fa97d7799bbb25f340f7b18.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:01.299Z",
+    "sha256": "6896722f8794762adbcd909a9dd91aeae3fb0576d72dea91bee40e4b6516a782",
+    "bytes": 593980,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

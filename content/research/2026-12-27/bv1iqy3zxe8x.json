@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1iqy3zXE8x/",
+  "bvid": "BV1iqy3zXE8x",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iqy3zXE8x",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:50.830Z",
+  "sourceSha256": "67972d55584810c51e48dc30b5e58bd2af7c2a4e714eb39d712d27ed57d5662d",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1iqy3zXE8x",
+    "title": "好吃到嗦尾巴۹( ÒہÓ )۶",
+    "owner": {
+      "mid": 3707046645992165,
+      "name": "AIGCー泠绡"
+    },
+    "pubdate": 1795320785,
+    "duration": 77
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1iqy3zXE8x",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "好吃到嗦尾巴۹( ÒہÓ )۶"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3f45cc711b8f896c60249c3e97d37183aca4c730.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:50.848Z",
+    "sha256": "55d6bc7cf263fdbd46e0da29b1f06c84305c851d3bb12512d64278137f5418eb",
+    "bytes": 87725,
+    "width": 857,
+    "height": 643,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

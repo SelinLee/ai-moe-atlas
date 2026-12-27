@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nJHK6gEtd/",
+  "bvid": "BV1nJHK6gEtd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nJHK6gEtd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:43.539Z",
+  "sourceSha256": "599cae236d652f75cbe3209d60275d552067f4fe431df724b77bdc43c768840b",
+  "descriptionSha256": "dd23e6bc6fb212606482f9da61b8897ab39396983ee296640a6fd6e874c00fdb",
+  "metadata": {
+    "bvid": "BV1nJHK6gEtd",
+    "title": "花4毛钱让1000个蓝色大肥鱼建造故宫",
+    "owner": {
+      "mid": 522322575,
+      "name": "点燃篝火的Anrry"
+    },
+    "pubdate": 1792839926,
+    "duration": 289
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1nJHK6gEtd",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "花4毛钱让1000个蓝色大肥鱼建造故宫"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/7ad9ded1198fb034f6392ba9c2106d385f36d50e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:43.587Z",
+    "sha256": "434fe06a8292dcadef22ef006996a25996a78effe12d77c11c9fca9961a6ed15",
+    "bytes": 316957,
+    "width": 1536,
+    "height": 864,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9201544,
+    "title": "我的AI帝国",
+    "total": 6
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KB2LzxEnk/",
+  "bvid": "BV1KB2LzxEnk",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KB2LzxEnk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:35.832Z",
+  "sourceSha256": "4885a6c19da58410c41947eac84a02df9e2e82fd22467360a8419e5e07bbd40b",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1KB2LzxEnk",
+    "title": "大肥鱼的摆摊被制裁，倒霉的还是我",
+    "owner": {
+      "mid": 3546584220437108,
+      "name": "北京圆脸"
+    },
+    "pubdate": 1798340838,
+    "duration": 16
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "北京圆脸",
+      "mid": "3546584220437108",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%8C%97%E4%BA%AC%E5%9C%86%E8%84%B8",
+      "responseSha256": "9ec70f05c7aed76b3068a4fe7791851d7c4f3175ddc6f9808e1387e0ed06acd0",
+      "observedAt": "2026-12-27T05:10:53.298Z",
+      "title": "大肥鱼的摆摊被制裁，倒霉的还是我"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6a190d9a20cace7df52ca46a4def5cd6afff3239.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:36.040Z",
+    "sha256": "f18ff10f3994f52ebf6b35e3d18edb13e4a7707280f4f7c00c105e4df0c5543a",
+    "bytes": 377157,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9234246,
+    "title": "蓝色大肥鱼合集",
+    "total": 34
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

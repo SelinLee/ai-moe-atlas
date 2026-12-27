@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kNS3zGEJN/",
+  "bvid": "BV1kNS3zGEJN",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kNS3zGEJN",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:34.293Z",
+  "sourceSha256": "31eb8e4cb4ebe602c31719c67c49b2ed7e43b1133788b67cc4a8298df25ab1de",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1kNS3zGEJN",
+    "title": "你不能骂 宇智波GPT  呀！",
+    "owner": {
+      "mid": 439027463,
+      "name": "鲫鱼炸炸炸"
+    },
+    "pubdate": 1798221833,
+    "duration": 31
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鲫鱼炸炸炸",
+      "mid": "439027463",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%AB%E9%B1%BC%E7%82%B8%E7%82%B8%E7%82%B8",
+      "responseSha256": "56188beaebcbbf86bd351efc1f26bcca89efe0118e28ae0a9ab5eaddc014eda3",
+      "observedAt": "2026-12-27T05:10:52.457Z",
+      "title": "你不能骂 宇智波GPT  呀！"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c19bb9e20676657fdc863d58acb3e6e21a3572af.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:34.504Z",
+    "sha256": "c38a8cd369c21e01c9ec5d861d8e42dd7db2e3785518c5b3865d7a5ba7faf843",
+    "bytes": 478118,
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1syCQzjELo/",
+  "bvid": "BV1syCQzjELo",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1syCQzjELo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:01.191Z",
+  "sourceSha256": "c689e8e9cc64de8b42150b8007f8b4295914aa48e4f52c5b8a2b0edf7eebbbba",
+  "descriptionSha256": "79a4034557df49328264786699f25f27abe449011a65114f6257ed81edb412c4",
+  "metadata": {
+    "bvid": "BV1syCQzjELo",
+    "title": "大肥鱼观察日志：午休行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797213763,
+    "duration": 91
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 7,
+      "title": "大肥鱼观察日志：午休行为"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1b28a24efc8b92b3f97742c78685cf665862e2ba.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:01.349Z",
+    "sha256": "2ed7b80deeb64031b526f9c592a1b339ca2e826fb4c1f2ddc0805e3d9dd93b0c",
+    "bytes": 657092,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

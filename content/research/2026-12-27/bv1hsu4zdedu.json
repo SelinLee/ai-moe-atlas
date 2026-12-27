@@ -1,0 +1,66 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1HsU4zDEdu/",
+  "bvid": "BV1HsU4zDEdu",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HsU4zDEdu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:38.586Z",
+  "sourceSha256": "eaaf5b36201777dd33f3287ec04f3f20101a50aab817e51a4484921fb23a25b7",
+  "descriptionSha256": "46bf80921f2399fbbae29a6dc247681a126d937766df4df8486609af76618be6",
+  "metadata": {
+    "bvid": "BV1HsU4zDEdu",
+    "title": "大肥鱼有的我也要！我把自己做成了 Codex 桌宠",
+    "owner": {
+      "mid": 141484084,
+      "name": "喵喵点点_"
+    },
+    "pubdate": 1797529801,
+    "duration": 131
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "喵喵点点_",
+      "mid": "141484084",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%96%B5%E5%96%B5%E7%82%B9%E7%82%B9_",
+      "responseSha256": "5718959cc05f9945e113be6efa6c010c6d487df28d47675160641fdbd70eb938",
+      "observedAt": "2026-12-27T05:10:54.235Z",
+      "title": "大肥鱼有的我也要！我把自己做成了 Codex 桌宠"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/60bac7345d7b61e11c1f16c985969cde4f1d3623.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:38.754Z",
+    "sha256": "e0027d8d3ada56a35d23c8cbccceded42b1821a81a68940b254a6d2a890f38a6",
+    "bytes": 519874,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "creator-project",
+      "title": "WhiteDragonPet · 作者仓库",
+      "url": "https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/README.md"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · GPT 白龙娘三视图",
+      "url": "https://www.bilibili.com/opus/1238613841710940181"
+    },
+    {
+      "role": "production-inspiration",
+      "title": "PC2005-cloud · dsh-pet",
+      "url": "https://github.com/PC2005-cloud/dsh-pet/blob/29a5af50f60a63caeeace66a514f47ed3198d0fa/README.md"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "冬冰 · 角色互动参考",
+      "url": "https://www.bilibili.com/video/BV1n819zHEzp/"
+    }
+  ],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

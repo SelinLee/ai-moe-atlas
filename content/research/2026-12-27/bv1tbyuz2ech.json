@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1tByUz2Ech/",
+  "bvid": "BV1tByUz2Ech",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tByUz2Ech",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:50.882Z",
+  "sourceSha256": "3e07d09fbe33fbf2da608d55cacb5491d4f0e8963d616ea34b93a12ee52c8cf7",
+  "descriptionSha256": "61ff16b586f1baf42018366066b54a881de298f6dc1b92b69abf80e895f00815",
+  "metadata": {
+    "bvid": "BV1tByUz2Ech",
+    "title": "百 变 小 鲸",
+    "owner": {
+      "mid": 1490736540,
+      "name": "鲸小咪mi"
+    },
+    "pubdate": 1795680859,
+    "duration": 183
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1tByUz2Ech",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "百 变 小 鲸"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/d7582facf89f781a38ea6d0b945647b72e7936b3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:50.940Z",
+    "sha256": "d41e191be131d63d163be0589581053a6d9aef78d8d5bda5418e3ace3bbf1eb2",
+    "bytes": 274445,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9630439,
+    "title": "鲸鲸小咪成长记",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

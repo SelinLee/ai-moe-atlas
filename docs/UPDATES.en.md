@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Four creator playlists, 64 fan works and WhiteDragonPet
+
+Verified the original uploads, covers and cumulative likes of 64 fan works found through creator profiles and AI Girls Weekly. Joint uploads credit the uploader and collaborators as listed by Bilibili. China Energy News’s APEC video links to the design showcase it cites by Creeper-北极之光. The full chart has 3,163 ranked entries and 42 pending. No scheduled reviews were due. [Full likes chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)
+
+Linked all 37 entries in creator order across Yukyra’s Fat Fish shorts, Wild Fat Fish Reserve, Oh Whale TV and AI Girls at University. The first three have creator playlist covers. AI Girls at University credits its first upload for the collection preview. [Wild Fat Fish Reserve](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#xiaoman-wild-fat-fish-reserve-playlist) · [AI Girls at University](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#internet-ai-girls-at-university-playlist)
+
+Linked 喵喵点点_’s original demo and the pinned WhiteDragonPet repository. Verified the publisher’s 140-frame demonstration GIF and the everyday and Aba turnarounds. MIT applies to the project code and changes that contributors can license. Upstream artwork and branding retain their own terms. [Desktop pet entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#hyhe-white-dragon-pet) · [Artwork and terms](../content/research/2026-12-27/white-dragon-pet-creator-sources.json)
+
 ### 2026-12-27 · Figures from 14 comic posts and four creator publications
 
 Added 127 verified figures in publication order from Tsukuyomi Academy volumes 2–9 and four side stories, Yoshida’s Christmas comic and Happy Pond episode 1. Each link opens the publisher’s image and has a record of the dimensions and SHA-256. Separate display, republication and adaptation terms await confirmation. [Tsukuyomi Academy, vol. 2](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#links-lt-tsukuyomi-02) · [Yoshida’s Christmas comic](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)

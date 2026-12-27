@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1czSNzdEc7/",
+  "bvid": "BV1czSNzdEc7",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1czSNzdEc7",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:03.690Z",
+  "sourceSha256": "b300bd7a091abbb0037c0293f1ac0906e05dcd955417da8bf6631a2532da1870",
+  "descriptionSha256": "cf92666218fe8d1c3a81d4f6cdbf2e2b845f5dc8fe96e6a9307c9ec53f3cdee8",
+  "metadata": {
+    "bvid": "BV1czSNzdEc7",
+    "title": "大肥鱼观察日志：个鲸卫生【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797911596,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 13,
+      "title": "大肥鱼观察日志：个鲸卫生【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/118fab5d0259ade17542042dd40abbd870214c47.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:03.860Z",
+    "sha256": "e2be3b15459d4514be87034a2df87c931abf870ff83d2a49ae1c702315eeead1",
+    "bytes": 779344,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WYSTzqEMU/",
+  "bvid": "BV1WYSTzqEMU",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:27.760Z",
+  "sourceSha256": "5064c4334d0439409067dacf52c9e499cf769571012b0b7ea3c2774ab42e0e90",
+  "descriptionSha256": "62b0affbdfff57068ae283f9fbe0210f7d1657d3595bbf31324b48311fda1b75",
+  "metadata": {
+    "bvid": "BV1WYSTzqEMU",
+    "title": "跟小睦和大肥鱼一起过圣诞~圣诞老人真的出现了！",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1798186483,
+    "duration": 97
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "Yukyra",
+      "mid": "3747582195011300",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=Yukyra",
+      "responseSha256": "04f7c299c190ff8834d2ec3fb0af3f6a843e3b41c641779d05e24c24e8cf6472",
+      "observedAt": "2026-12-27T05:10:47.284Z",
+      "title": "跟小睦和大肥鱼一起过圣诞~圣诞老人真的出现了！"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 1060544882,
+      "name": "东洋雪莲",
+      "role": "视频制作"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/154844ec9d1711b469075c84c332669fdca5f8cb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:27.876Z",
+    "sha256": "019d61cc693500c0ca4a4e7347164dba6f2c4b93435ce6394d2fb981b277163d",
+    "bytes": 111424,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

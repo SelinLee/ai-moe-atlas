@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yKyUzBEdr/",
+  "bvid": "BV1yKyUzBEdr",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yKyUzBEdr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:48.346Z",
+  "sourceSha256": "a38abca5699557025440e60ea1ddf401381c1592a7bb5d29d8ac0907205de6fb",
+  "descriptionSha256": "55b0d9f710354acf0bcea6ec48e6c71a4ca7c14a12628a9ecd3e44568d1183fc",
+  "metadata": {
+    "bvid": "BV1yKyUzBEdr",
+    "title": "下班去接女儿，发现鲸鲸已经成了小卖部的正式员工【AI整活放映厅】",
+    "owner": {
+      "mid": 570592,
+      "name": "真誠最高"
+    },
+    "pubdate": 1795686263,
+    "duration": 122
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1yKyUzBEdr",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "下班去接女儿，发现鲸鲸已经成了小卖部的正式员工【AI整活放映厅】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0c94f9c934c9d640da78610519defed4e1438e1c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:48.399Z",
+    "sha256": "6e8611719bb3eb4d9f210c9ce4f0e4c096cee580a2079bdbf7a48304cc9b2a95",
+    "bytes": 252110,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "total": 26
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

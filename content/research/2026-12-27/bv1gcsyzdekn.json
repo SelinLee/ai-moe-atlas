@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GCSYzdEKn/",
+  "bvid": "BV1GCSYzdEKn",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GCSYzdEKn",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:37.287Z",
+  "sourceSha256": "e967c0240a4e6619b0f31898efb1338b3d1118cde0615e6af35b9811d99f43aa",
+  "descriptionSha256": "694b3f45595af5ebc5d7985522d0b33b798a63cd0b9142258aaa610463c9ffb8",
+  "metadata": {
+    "bvid": "BV1GCSYzdEKn",
+    "title": "大肥鱼的圣诞节，先不整活了",
+    "owner": {
+      "mid": 3546584220437108,
+      "name": "北京圆脸"
+    },
+    "pubdate": 1798167817,
+    "duration": 17
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "北京圆脸",
+      "mid": "3546584220437108",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%8C%97%E4%BA%AC%E5%9C%86%E8%84%B8",
+      "responseSha256": "9ec70f05c7aed76b3068a4fe7791851d7c4f3175ddc6f9808e1387e0ed06acd0",
+      "observedAt": "2026-12-27T05:10:53.298Z",
+      "title": "大肥鱼的圣诞节，先不整活了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/26787cf23a85ded5419308deb5fee7d3ea9e5600.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:37.379Z",
+    "sha256": "679530e1a68c4c0a0cf8ca1bafac6ff2cd952683bc583d7697b3f525845cfa5a",
+    "bytes": 431331,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9234246,
+    "title": "蓝色大肥鱼合集",
+    "total": 34
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

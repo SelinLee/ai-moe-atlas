@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1z8k9z6En3/",
+  "bvid": "BV1z8k9z6En3",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1z8k9z6En3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:58.533Z",
+  "sourceSha256": "c1cb37514cecdb7d31554e54959ac3d5b4f84367061925d691d3a27a960fe0d5",
+  "descriptionSha256": "f34bf9b0da60c2ca9bfe61c19465e25e95c8f158cba0a8da349c07999d58ab74",
+  "metadata": {
+    "bvid": "BV1z8k9z6En3",
+    "title": "大肥鱼观察日志：夜间进食【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1796658775,
+    "duration": 62
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 1,
+      "title": "观察日志：大肥鱼的夜间进食"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/abeb2849a1a7a90d48f5cae76a44560d439b36b2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:58.682Z",
+    "sha256": "cbf28a0e89319b935e6e08ecb9fc0b01f1f724a9d6b948c9bd6fc46821ebdb38",
+    "bytes": 605930,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

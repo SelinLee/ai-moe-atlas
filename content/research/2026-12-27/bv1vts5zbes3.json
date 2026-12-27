@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VTS5zBES3/",
+  "bvid": "BV1VTS5zBES3",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VTS5zBES3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:30.465Z",
+  "sourceSha256": "8b1d809f456f97da9bbad5e330cf63f7d5fe10363f96fb512875991f9d9c0707",
+  "descriptionSha256": "19da4760610dd5d8e52bc4e0d2d712ed4b9f7e62f7c1639dd142409a5a745fa9",
+  "metadata": {
+    "bvid": "BV1VTS5zBES3",
+    "title": "鲸鲸来给你送饭啦！",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1798251642,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鱼女仆小满",
+      "mid": "3747574481685179",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B1%BC%E5%A5%B3%E4%BB%86%E5%B0%8F%E6%BB%A1",
+      "responseSha256": "fda929d836e8d3c771aad2c831b72fd6c6a1de3c7c98e52eab2c2ed60e5b88e8",
+      "observedAt": "2026-12-27T05:10:48.104Z",
+      "title": "鲸鲸来给你送饭啦！"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/76e2b74a50526c084518bd31894440beaf86dd86.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:30.736Z",
+    "sha256": "6716578217565455237d36aa55bf4de36eb65f910e0e13e06a2d377373a3a0bf",
+    "bytes": 238815,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9545671,
+    "title": "可爱哦鲸鲸",
+    "total": 71
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

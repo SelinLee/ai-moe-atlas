@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14qS3znEyd/",
+  "bvid": "BV14qS3znEyd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14qS3znEyd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:42.264Z",
+  "sourceSha256": "56e18db7ac7c222f384dd1eecaf7be22e2a1431a0ca2faa87ca1424a089f3d61",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV14qS3znEyd",
+    "title": "娶到真的大肥鱼了耶",
+    "owner": {
+      "mid": 27926763,
+      "name": "一依_oi"
+    },
+    "pubdate": 1798216238,
+    "duration": 115
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "一依_oi",
+      "mid": "27926763",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%B8%80%E4%BE%9D_oi",
+      "responseSha256": "a8a5f14126d771074ee89ea1d4fb8961daa4b22341b03ffc1f98189a284544d1",
+      "observedAt": "2026-12-27T05:10:57.932Z",
+      "title": "娶到真的大肥鱼了耶"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/964ca58fbfd11cfe9b8951de80700dbfbf2ebb32.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:42.364Z",
+    "sha256": "71eb2849077afc42e3acc9b3791ae0ffd8ace05565fabcc3ae6e1cc4cc677c1b",
+    "bytes": 559865,
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9288949,
+    "title": "蓝色大肥鱼日常",
+    "total": 48
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

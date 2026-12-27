@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1g61PzhECM/",
+  "bvid": "BV1g61PzhECM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1g61PzhECM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:57.141Z",
+  "sourceSha256": "6c599a2fec8a2e4d766338fe299f389a8216d24d1924766ba5c08ee3aa42b0cd",
+  "descriptionSha256": "70d5212d02ef67d06e5c8f20c80683c4c8401fa235776d38cb48c854b512878d",
+  "metadata": {
+    "bvid": "BV1g61PzhECM",
+    "title": "大肥鱼：“这个夏天的水果，我承包了”",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1795825284,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747582195011300/lists/9672298?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+      "observedAt": "2026-12-27T05:12:20.530Z",
+      "sourceSha256": "d100e9fb644dfb2f137cc99f9b1969cb17b1feab9f6913ac8f0d43f782da718a",
+      "publisher": "Yukyra",
+      "publisherId": 3747582195011300,
+      "seasonId": 9672298,
+      "position": 2,
+      "title": "大肥鱼：“这个夏天的水果，我承包了”"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fcc1a0e382d5c08d401e1ccd3bc0af7664c1ed2b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:57.363Z",
+    "sha256": "a5e32846f15ec45e98afc0672948083a6d819a06d6d44441eeb1a5208be9179a",
+    "bytes": 160893,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

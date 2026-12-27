@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Uy1szEEtx/",
+  "bvid": "BV1Uy1szEEtx",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Uy1szEEtx",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:54.595Z",
+  "sourceSha256": "779eab0ef150be5b4eac2727c3e78a8897a896713d71b8773c9071e774e9b0e5",
+  "descriptionSha256": "04ba64c580e6bffd18c5c9781511844f2248b0c63f4aebc9f89774b04637566b",
+  "metadata": {
+    "bvid": "BV1Uy1szEEtx",
+    "title": "大肥鱼带克劳德小姐回顾APEC ｜但【非凡之爱】版",
+    "owner": {
+      "mid": 1452296769,
+      "name": "中国能源报"
+    },
+    "pubdate": 1795754447,
+    "duration": 186
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1Uy1szEEtx",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "大肥鱼带克劳德小姐回顾APEC ｜但【非凡之爱】版"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9d3b2185d9d1b82e2bafa6326269ba4cf2ae97e7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:54.649Z",
+    "sha256": "0ff950179431dbee56c75f2ffc34155508be5d4d062b156c7baa4cafc51450b3",
+    "bytes": 205050,
+    "width": 1918,
+    "height": 1078,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "uploader-cited-artwork",
+      "title": "Creeper-北极之光 · 拟人化 9.0",
+      "url": "https://www.bilibili.com/video/BV1YZx36WEY8/"
+    }
+  ],
+  "season": {
+    "id": 6303738,
+    "title": "整活",
+    "total": 111
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

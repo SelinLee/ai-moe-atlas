@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1VXCazuEwD/",
+  "bvid": "BV1VXCazuEwD",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VXCazuEwD",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:59.796Z",
+  "sourceSha256": "aa123f4f757c9df7ccedcc7e116f552145c143e6f23cd55f359928fb10642004",
+  "descriptionSha256": "8aa56d0497ad3b352b50247fca491204550fcd63aaafd3ecec9c3bdb451970ff",
+  "metadata": {
+    "bvid": "BV1VXCazuEwD",
+    "title": "大肥鱼观察日志：食物来源【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1796779064,
+    "duration": 82
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 3,
+      "title": "大肥鱼观察日志：食物来源"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/cc16a73f456134a65a80d6e4477d8c387619f1a2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:59.893Z",
+    "sha256": "4129dfac8f84dd5389e807bf4c0eb705a3492697820ad9177d01aa48b7db7d0a",
+    "bytes": 446970,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

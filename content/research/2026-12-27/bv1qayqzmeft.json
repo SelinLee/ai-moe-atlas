@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1qAyQzMEfT/",
+  "bvid": "BV1qAyQzMEfT",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1qAyQzMEfT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:49.634Z",
+  "sourceSha256": "df3771586ea8f615dd97a99bfde176b149dd0d57ca66bb87ba6e34547e8c3c03",
+  "descriptionSha256": "ba33bfca6064fe17503ab04fa75b71a30a47c8428aae91f1deaf0522df5ab325",
+  "metadata": {
+    "bvid": "BV1qAyQzMEfT",
+    "title": "《文锋历险记》梁圣不敌八大模型，看大肥鱼开源之力如何力挽狂澜！【AI全民制作人】",
+    "owner": {
+      "mid": 8272905,
+      "name": "黑雪m"
+    },
+    "pubdate": 1795426491,
+    "duration": 931
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1qAyQzMEfT",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "《文锋历险记》梁圣不敌八大模型，看大肥鱼开源之力如何力挽狂澜！【AI全民制作人】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/dd4b1f27dc9eadbbba7f7a7dbd501484dcaac0c4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:49.667Z",
+    "sha256": "5e108b9d84f471f88857526ec6fc78c180548f728fa86db27c4297ada99ded7a",
+    "bytes": 145982,
+    "width": 1354,
+    "height": 762,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9655539,
+    "title": "文峰历险记",
+    "total": 2
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

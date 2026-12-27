@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12CkszMETB/",
+  "bvid": "BV12CkszMETB",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12CkszMETB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:54.603Z",
+  "sourceSha256": "5a2aca81c46d743774de0fc46ea4b969ca375b4c94c1db3241b2484c5a9f68c8",
+  "descriptionSha256": "9c6246492f084dfedd99f786919d62c0be7447344c392a9d643ce52190af6607",
+  "metadata": {
+    "bvid": "BV12CkszMETB",
+    "title": "兄弟们，这波打几分？",
+    "owner": {
+      "mid": 431742760,
+      "name": "在下谭某"
+    },
+    "pubdate": 1796379143,
+    "duration": 26
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV12CkszMETB",
+      "sourceSha256": "64cd6fd554c6ac2157cedddc2dd46e4064710ebbf4ed2924e1dd5825294e0bbc",
+      "observedAt": "2026-12-27T05:11:05.918Z",
+      "title": "兄弟们，这波打几分？"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/43d15403d57efca2da49c4d9e8f2a49a68f8e180.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:54.807Z",
+    "sha256": "2b0accfca9a287e46642731cded64aa58f4037b24d03bce29565056e65a314c2",
+    "bytes": 1754153,
+    "width": 2360,
+    "height": 1328,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9755355,
+    "title": "嗯脸",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bdmRzgE2X/",
+  "bvid": "BV1bdmRzgE2X",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bdmRzgE2X",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:02.481Z",
+  "sourceSha256": "29679c11662826630d2d29247badc1ce758a9e471be96ce7a4d7ed192b3fd541",
+  "descriptionSha256": "23810d02555705e28b9ed3b494bbbd8c25ee3bcf73f7171eb0a74e2cf80877da",
+  "metadata": {
+    "bvid": "BV1bdmRzgE2X",
+    "title": "大肥鱼观察日志：避雨【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797478735,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 9,
+      "title": "大肥鱼观察日志：避雨【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3fde7bbf9ddae167b53a41d6f8bc3162706547f5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:02.556Z",
+    "sha256": "3f3a2f9ded33782a4dcf71bd6bf36dae1aab50ab150af59802f84e06d74f1d5f",
+    "bytes": 370097,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

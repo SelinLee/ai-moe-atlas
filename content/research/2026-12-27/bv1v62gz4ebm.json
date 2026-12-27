@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1V62Gz4EBM/",
+  "bvid": "BV1V62Gz4EBM",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:29.053Z",
+  "sourceSha256": "4db092974c14865bfc909eaf929d0f585db2444d5a97aef2afd4f5fdab13f51e",
+  "descriptionSha256": "54f4c3f1236b1f8902b95ba18cec4fe1a98557f8b3a603ad02f2faaf4277b34c",
+  "metadata": {
+    "bvid": "BV1V62Gz4EBM",
+    "title": "大肥鱼观察日志：鲸心酱造【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1798337715,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鱼女仆小满",
+      "mid": "3747574481685179",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B1%BC%E5%A5%B3%E4%BB%86%E5%B0%8F%E6%BB%A1",
+      "responseSha256": "fda929d836e8d3c771aad2c831b72fd6c6a1de3c7c98e52eab2c2ed60e5b88e8",
+      "observedAt": "2026-12-27T05:10:48.104Z",
+      "title": "大肥鱼观察日志：鲸心酱造【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/cca2d47404cb2c0655c05c82c886bfd5c31c7b85.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:29.325Z",
+    "sha256": "87e151be75e8c17f8f282c59a067ee86922337db7604314c74dc82c38025e3e2",
+    "bytes": 822061,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

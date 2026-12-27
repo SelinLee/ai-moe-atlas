@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV15fSuztEnK/",
+  "bvid": "BV15fSuztEnK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV15fSuztEnK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:42.232Z",
+  "sourceSha256": "b7fd2a61dc3be56738e9ff6e8beff21df6f361df3930ab875c980b539ca99b66",
+  "descriptionSha256": "dda2e281b1ced092148a05aec0978db570b2b50f44c21fb4c665df9c7c48e427",
+  "metadata": {
+    "bvid": "BV15fSuztEnK",
+    "title": "叮咚！你的AI娘们联手打包了一份圣诞大礼包，请查收！",
+    "owner": {
+      "mid": 473007390,
+      "name": "小小墨mini"
+    },
+    "pubdate": 1798199902,
+    "duration": 549
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "一依_oi",
+      "mid": "27926763",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%B8%80%E4%BE%9D_oi",
+      "responseSha256": "a8a5f14126d771074ee89ea1d4fb8961daa4b22341b03ffc1f98189a284544d1",
+      "observedAt": "2026-12-27T05:10:57.932Z",
+      "title": "叮咚！你的AI娘们联手打包了一份圣诞大礼包，请查收！"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 27926763,
+      "name": "一依_oi",
+      "role": "参演"
+    },
+    {
+      "mid": 101677535,
+      "name": "早茶奈",
+      "role": "策划"
+    },
+    {
+      "mid": 3493090218215833,
+      "name": "灵穗安",
+      "role": "参演"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ec68d0605a0f201fafa39fac5653716800a066f0.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:42.387Z",
+    "sha256": "b7fee3e68902f691d71f5b99370cdd7a01816dd9c0168c99a0ce598b04673d98",
+    "bytes": 343207,
+    "width": 1448,
+    "height": 814,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

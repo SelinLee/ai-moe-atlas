@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ta1EzAEx6/",
+  "bvid": "BV1ta1EzAEx6",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ta1EzAEx6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:53.391Z",
+  "sourceSha256": "5ff634c9977f811b60120b8df6b14a88507dadd0a9c82b5941a98e2f63f1424c",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1ta1EzAEx6",
+    "title": "鲸儿日记|初见",
+    "owner": {
+      "mid": 66637442,
+      "name": "Ai导Zark"
+    },
+    "pubdate": 1795734000,
+    "duration": 88
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1ta1EzAEx6",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "鲸儿日记|初见"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c9517039840e3e655fa166424267d77411880bf2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:53.441Z",
+    "sha256": "7e84d85a6d7574b18a037abe8962da8094570aff55857b7eaf0f719e924d94b7",
+    "bytes": 151653,
+    "width": 1536,
+    "height": 864,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672325,
+    "title": "鲸儿日记",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

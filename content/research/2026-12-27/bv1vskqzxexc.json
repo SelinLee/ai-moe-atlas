@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vSkqzXExC/",
+  "bvid": "BV1vSkqzXExC",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vSkqzXExC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:55.979Z",
+  "sourceSha256": "45d3dd01c649024b73c5cf47069cacc0fde46948a5480cd1a7be1ee18ee1c83b",
+  "descriptionSha256": "3138e8d37cfc0c6a791bc1e3f9792a976d9c0fac27f758d8220dcb3a453a776f",
+  "metadata": {
+    "bvid": "BV1vSkqzXExC",
+    "title": "我的大肥鱼养了一只小肥鱼，还能帮我起装备！还能跳舞！",
+    "owner": {
+      "mid": 3519797,
+      "name": "战术级子轩"
+    },
+    "pubdate": 1796259900,
+    "duration": 499
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1vSkqzXExC",
+      "sourceSha256": "64cd6fd554c6ac2157cedddc2dd46e4064710ebbf4ed2924e1dd5825294e0bbc",
+      "observedAt": "2026-12-27T05:11:05.918Z",
+      "title": "我的大肥鱼养了一只小肥鱼，还能帮我起装备！还能跳舞！"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/b1c3fcbbe14d4eb0ed6c57093c876e746d802b07.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:56.021Z",
+    "sha256": "921f7fe1e030ef8b148242232f89c86098fd97528556897d62c8831a42dbf12d",
+    "bytes": 261272,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

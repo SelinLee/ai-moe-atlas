@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1pwSnzKEqg/",
+  "bvid": "BV1pwSnzKEqg",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1pwSnzKEqg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:34.238Z",
+  "sourceSha256": "0c86eb794f84192b92725faebfa44bbd1d9a73cf0de90ff46f6f6a2082c50983",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1pwSnzKEqg",
+    "title": "Claude Submittal      克劳德——报审文件    小鱼啊，文件批下来了吗？",
+    "owner": {
+      "mid": 439027463,
+      "name": "鲫鱼炸炸炸"
+    },
+    "pubdate": 1798294798,
+    "duration": 35
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鲫鱼炸炸炸",
+      "mid": "439027463",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%AB%E9%B1%BC%E7%82%B8%E7%82%B8%E7%82%B8",
+      "responseSha256": "56188beaebcbbf86bd351efc1f26bcca89efe0118e28ae0a9ab5eaddc014eda3",
+      "observedAt": "2026-12-27T05:10:52.457Z",
+      "title": "Claude Submittal      克劳德——报审文件    小鱼啊，文件批下来了吗？"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9f51b21cbb48a97b23f6416552fe6269b9cac698.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:34.703Z",
+    "sha256": "c453ab02c105fc3077a77dcbaa6d0830317f54b78bbb7adfaebd3d5d81fd25bc",
+    "bytes": 2701269,
+    "width": 2160,
+    "height": 1620,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

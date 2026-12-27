@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1d411znE51/",
+  "bvid": "BV1d411znE51",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d411znE51",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:55.947Z",
+  "sourceSha256": "434685b055c3f9c23c2e1b69edc95dac0894cf187a3d2523e4c8efb2cfb7ebcc",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1d411znE51",
+    "title": "反派依旧三井起手：",
+    "owner": {
+      "mid": 2110316954,
+      "name": "大二的日记-"
+    },
+    "pubdate": 1795951557,
+    "duration": 54
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-007/#work-BV1d411znE51",
+      "sourceSha256": "64cd6fd554c6ac2157cedddc2dd46e4064710ebbf4ed2924e1dd5825294e0bbc",
+      "observedAt": "2026-12-27T05:11:05.918Z",
+      "title": "反派依旧三井起手："
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6a78fb181c6ab2aaf2ff3a655a1c111c0858465d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:56.000Z",
+    "sha256": "6246d11eda6d4607691aa49c9269b17d36df816c04b3b964ca696647dfb3f2e9",
+    "bytes": 459041,
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

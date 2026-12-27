@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rLS4zDEDK/",
+  "bvid": "BV1rLS4zDEDK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rLS4zDEDK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:33.030Z",
+  "sourceSha256": "2b632f788f6925ef376eaac0f9cff74393a902f24c07d8d34073d9511b57ac3a",
+  "descriptionSha256": "fe1771a036b536fb4ce7bceb5ee4eb740b1499b0d458ac628c26ed98df67c30e",
+  "metadata": {
+    "bvid": "BV1rLS4zDEDK",
+    "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】",
+    "owner": {
+      "mid": 129139887,
+      "name": "牢大百科"
+    },
+    "pubdate": 1798250400,
+    "duration": 2538
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "牢大百科",
+      "mid": "129139887",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E7%89%A2%E5%A4%A7%E7%99%BE%E7%A7%91",
+      "responseSha256": "65f45fdefb79ab3ce14591ea1de22122bff2a39a1efa4b3d9ebf6e9d623b3b25",
+      "observedAt": "2026-12-27T05:10:51.575Z",
+      "title": "谁是最绿茶的AI？5个AI娘互相挖墙脚，看看谁更卑女！【牢大法庭21】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/700abb92510401f83d05118a0a62b0b4bb08ecdb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:33.147Z",
+    "sha256": "9b1f8bc7770e41a45c2d38a298859156670c6911dc1fec623f8f33e552cdcaf8",
+    "bytes": 413205,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9555617,
+    "title": "AI娘节目",
+    "total": 15
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

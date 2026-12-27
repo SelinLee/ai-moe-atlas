@@ -1,0 +1,59 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vTUhzUEb4/",
+  "bvid": "BV1vTUhzUEb4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vTUhzUEb4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:02.484Z",
+  "sourceSha256": "8a143e7f23129280084ed94c2255254df0b8e21bc58d8645658af519f938ad05",
+  "descriptionSha256": "c6587dab025422ad47095038b3d14034612b6ad9ce1e96c1ee6cedb658888421",
+  "metadata": {
+    "bvid": "BV1vTUhzUEb4",
+    "title": "大肥鱼观察日志：神秘仪式【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797559144,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 10,
+      "title": "大肥鱼观察日志：神秘仪式【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 361186458,
+      "name": "黄昏晓雾_立夏音悦",
+      "role": "调音"
+    }
+  ],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/3aa5552b6075481f0cd2e4852090a40b69dc8a7c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:02.591Z",
+    "sha256": "0ef29962198e97e184ba9bfabd64768861984c0813ceb5cca5cfdf17bff8f64f",
+    "bytes": 396197,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,196 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "yukyra-fat-fish-playlist",
+      "publication": "https://space.bilibili.com/3747582195011300/lists/9672298?type=season",
+      "sourceUrl": "https://space.bilibili.com/3747582195011300/lists/9672298?type=season",
+      "publisher": "Yukyra",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/yukyra-fat-fish-playlist.json",
+        "sha256": "7239a74290baedc984e5c266ff854f40422d93abd7bfc4f7bab834fbaebc6d01",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1WYSTzqEMU",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+        "observedAt": "2026-12-27T05:12:20.530Z",
+        "sha256": "d100e9fb644dfb2f137cc99f9b1969cb17b1feab9f6913ac8f0d43f782da718a",
+        "title": "大肥鱼",
+        "seasonId": 9672298,
+        "publisherId": 3747582195011300,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 3747582195011300,
+          "season_id": 9672298,
+          "title": "大肥鱼",
+          "cover": "https://archive.biliimg.com/bfs/archive/887ce9bbd2d128c4677d11f75ef2911d2a5e22b3.jpg",
+          "total": 12
+        },
+        "members": [
+          "BV1a41nz5E1F",
+          "BV1g61PzhECM",
+          "BV1fx14zuEKv",
+          "BV1MK1SzHEBY",
+          "BV1KB1rztE4P",
+          "BV11MkSzuEii",
+          "BV1kqCszKEmK",
+          "BV1gLCCzPE5W",
+          "BV1znU3zME94",
+          "BV1Mfm1z7E3g",
+          "BV1WYSTzqEMU",
+          "BV1sBS3zSE15"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/887ce9bbd2d128c4677d11f75ef2911d2a5e22b3.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:12:20.837Z",
+        "bytes": 99704,
+        "width": 1728,
+        "height": 972,
+        "sha1": "887ce9bbd2d128c4677d11f75ef2911d2a5e22b3",
+        "sha256": "6a6ec84b1567aaba615c116495f3180ec61442ac0e1aefd10fe7048594c52726"
+      }
+    },
+    {
+      "id": "xiaoman-wild-fat-fish-reserve-playlist",
+      "publication": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "sourceUrl": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "publisher": "鱼女仆小满",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/xiaoman-wild-fat-fish-reserve-playlist.json",
+        "sha256": "417d3b5c1fe68ed2d1263980f4cacd09add5e7ed39baaef34c14dda2ae4d5ba9",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1V62Gz4EBM",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+        "observedAt": "2026-12-27T05:12:21.832Z",
+        "sha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+        "title": "迪普西可野生大肥鱼自然保护区",
+        "seasonId": 9750864,
+        "publisherId": 3747574481685179,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 3747574481685179,
+          "season_id": 9750864,
+          "title": "迪普西可野生大肥鱼自然保护区",
+          "cover": "https://archive.biliimg.com/bfs/archive/26a74420ef2177c5cffcf280f6d3197f36ca5c30.jpg",
+          "total": 16
+        },
+        "members": [
+          "BV1z8k9z6En3",
+          "BV12ykfzvEpZ",
+          "BV1VXCazuEwD",
+          "BV1vBCjzYEXR",
+          "BV1aBCWz2Etf",
+          "BV1UgyFzrEbt",
+          "BV1syCQzjELo",
+          "BV1Ghm2zsEST",
+          "BV1bdmRzgE2X",
+          "BV1vTUhzUEb4",
+          "BV1qrUJzdEzP",
+          "BV1RoUZzFEXh",
+          "BV1czSNzdEc7",
+          "BV1PqU2z5Eqd",
+          "BV1EaSYzPEqk",
+          "BV1V62Gz4EBM"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/26a74420ef2177c5cffcf280f6d3197f36ca5c30.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:12:21.940Z",
+        "bytes": 362692,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "26a74420ef2177c5cffcf280f6d3197f36ca5c30",
+        "sha256": "b77d59c06c3b6dfa217c596a34b4cf000f6c823c124ca7ee0c812358a3ab12bd"
+      }
+    },
+    {
+      "id": "huanghun-oh-whale-tv-playlist",
+      "publication": "https://space.bilibili.com/361186458/lists/9667741?type=season",
+      "sourceUrl": "https://space.bilibili.com/361186458/lists/9667741?type=season",
+      "publisher": "黄昏晓雾_立夏音悦",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/huanghun-oh-whale-tv-playlist.json",
+        "sha256": "744a14a46a43975678eb3737fd7782aac6d633b1e1c150e729f44614836c32ac",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1AUSVzQEsH",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AUSVzQEsH",
+        "observedAt": "2026-12-27T05:12:22.904Z",
+        "sha256": "4874a2943b6fb5bc621019769ab64c70166ede917adbb669893484a4aa4f70eb",
+        "title": "哦鲸鲸TV!",
+        "seasonId": 9667741,
+        "publisherId": 361186458,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 361186458,
+          "season_id": 9667741,
+          "title": "哦鲸鲸TV!",
+          "cover": "https://archive.biliimg.com/bfs/archive/0b596b78bb714766035990a19dcc3c927668f6cb.jpg",
+          "total": 4
+        },
+        "members": [
+          "BV1Hv1WziEzR",
+          "BV1jisJ62ESp",
+          "BV12kWt6DErS",
+          "BV1AUSVzQEsH"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/0b596b78bb714766035990a19dcc3c927668f6cb.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:12:23.344Z",
+        "bytes": 580823,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "0b596b78bb714766035990a19dcc3c927668f6cb",
+        "sha256": "096ae12376db8dc4be4980c13052747b527b2516f2abf46a682aaa81c5d75e59"
+      }
+    },
+    {
+      "id": "internet-ai-girls-at-university-playlist",
+      "publication": "https://space.bilibili.com/11647303/lists/9793515?type=season",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Zy1xzTE9V/",
+      "publisher": "互联网即现实",
+      "kind": "collection-video-cover",
+      "seasonId": 9793515,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/internet-ai-girls-at-university-playlist.json",
+        "sha256": "8341b8df1d317b1982ec76f153c85283ed6e979392fa92ad07760e4936e7607d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://space.bilibili.com/11647303/lists/9793515?type=season",
+        "title": "AI娘在大学",
+        "publisherId": 11647303,
+        "bvid": "BV1Zy1xzTE9V",
+        "httpStatus": 200,
+        "code": 0,
+        "observedAt": "2026-12-27T05:12:24.291Z",
+        "sha256": "8341b8df1d317b1982ec76f153c85283ed6e979392fa92ad07760e4936e7607d"
+      },
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/035e965b19077705d04ef389af061082322c2a82.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T05:16:51.491Z",
+        "sha256": "8b968be784358afd7c56964e02c662feaf31a625a76d5b3df6c7870e1c9f9b7a",
+        "bytes": 360682,
+        "width": 1672,
+        "height": 940
+      }
+    }
+  ]
+}

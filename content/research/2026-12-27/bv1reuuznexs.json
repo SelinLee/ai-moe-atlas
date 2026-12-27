@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1REUUzNEXS/",
+  "bvid": "BV1REUUzNEXS",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1REUUzNEXS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:41.089Z",
+  "sourceSha256": "02e58d1bd80306f5a7b9fde0ffaa2a5e1c9e59b3d694d0b48bb2ec4e8247be69",
+  "descriptionSha256": "4ad7022e8cb806dad18b4394e79b6385d94153f4c1fff2a1a1c4b25df9e0b80e",
+  "metadata": {
+    "bvid": "BV1REUUzNEXS",
+    "title": "⚡️请 批 准 吧 千 问 大 小 姐！⚡️",
+    "owner": {
+      "mid": 3546929323575369,
+      "name": "千问APP"
+    },
+    "pubdate": 1798009848,
+    "duration": 84
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "千问APP",
+      "mid": "3546929323575369",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%8D%83%E9%97%AEAPP",
+      "responseSha256": "af146c40095c705e20c729239b80aad2431dfd4ef63fd03ad8e0b429dff8b6e2",
+      "observedAt": "2026-12-27T05:10:57.047Z",
+      "title": "⚡️请 批 准 吧 千 问 大 小 姐！⚡️"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/16822dd00857f551a87f75e7b65ccd1fa5b98f6b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:41.133Z",
+    "sha256": "6e638f1604f8096ecd3d32c7ca557abcfba40411e2bcd209ba6352b92843e420",
+    "bytes": 177585,
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

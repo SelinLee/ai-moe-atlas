@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GKyLz8E9r/",
+  "bvid": "BV1GKyLz8E9r",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GKyLz8E9r",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:48.388Z",
+  "sourceSha256": "514351ab0dd3efc1de06c37ea29d8a9108c6c29bbbbc34f817f83d297c756198",
+  "descriptionSha256": "56c2058d1df7eeb3ff4ba83a0ef2cecce13050e2df608aa2e6ca17987bd2258c",
+  "metadata": {
+    "bvid": "BV1GKyLz8E9r",
+    "title": "这下楼下的人可惨了",
+    "owner": {
+      "mid": 59989113,
+      "name": "沐鵠"
+    },
+    "pubdate": 1795347344,
+    "duration": 30
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1GKyLz8E9r",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "这下楼下的人可惨了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/562557739e366da10f1f1756d3f7597ef954122e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:48.491Z",
+    "sha256": "8bf0913621a1dbbc70ed0360f40608ec2f413765367ef945cc03d63ffc1d1dd0",
+    "bytes": 308694,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 7358001,
+    "title": "终末地幼儿园🐧",
+    "total": 55
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A7ne6HEwr/",
+  "bvid": "BV1A7ne6HEwr",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A7ne6HEwr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:43.546Z",
+  "sourceSha256": "6caf5c0ce4a414b204d624e7881a5825fd811a07e82dff01007f690d96f766e0",
+  "descriptionSha256": "876ad75f2698eb3cfd08c868a773d9e31ed3e63fbf3dbe6e5bc67d95ad6956cc",
+  "metadata": {
+    "bvid": "BV1A7ne6HEwr",
+    "title": "小傻龙：“我养的小鲸鱼变傻了……”",
+    "owner": {
+      "mid": 71923484,
+      "name": "小陈的脚凑凑的"
+    },
+    "pubdate": 1792796400,
+    "duration": 75
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1A7ne6HEwr",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "小傻龙：“我养的小鲸鱼变傻了……”"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/149303aa58ef58dc26a9e6dd3d830530de507700.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:43.611Z",
+    "sha256": "7c0cc01dd9238358bc92fe1832d5b59d07a75fd72e977683d9da7694f23670d9",
+    "bytes": 236899,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 8064626,
+    "title": "Q版小陈",
+    "total": 82
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1v3STzQEtk/",
+  "bvid": "BV1v3STzQEtk",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1v3STzQEtk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:35.836Z",
+  "sourceSha256": "72d6e30acc2bbaf60e28a40839f37bc1a51ccde3884fbc5d87aca6b66684c4fa",
+  "descriptionSha256": "9c77e8ee685c06a17dfc10d276b1bf7fad4d3ba1fd1913144f373d4ed6d5773a",
+  "metadata": {
+    "bvid": "BV1v3STzQEtk",
+    "title": "Claude  Manifesto [克劳德—政治纲领]",
+    "owner": {
+      "mid": 439027463,
+      "name": "鲫鱼炸炸炸"
+    },
+    "pubdate": 1798191044,
+    "duration": 41
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鲫鱼炸炸炸",
+      "mid": "439027463",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B2%AB%E9%B1%BC%E7%82%B8%E7%82%B8%E7%82%B8",
+      "responseSha256": "56188beaebcbbf86bd351efc1f26bcca89efe0118e28ae0a9ab5eaddc014eda3",
+      "observedAt": "2026-12-27T05:10:52.457Z",
+      "title": "Claude  Manifesto [克劳德—政治纲领]"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/72befd3863d7445bef6a1b39f78cc97835dc4fc6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:36.150Z",
+    "sha256": "c85c71f5c48960afb209ce0c0d30e7cf5f2d170d4e2287695fe166d885873ecb",
+    "bytes": 650713,
+    "width": 1076,
+    "height": 608,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

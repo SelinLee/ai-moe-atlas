@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1EaSYzPEqk/",
+  "bvid": "BV1EaSYzPEqk",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EaSYzPEqk",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:04.956Z",
+  "sourceSha256": "40540decd5daf1667140a818a140ce854ae73d357daa1596efe23c326844fa97",
+  "descriptionSha256": "af0e10147d87fa27ce8c702358068e602e54a1885dd5ae56471c30fae4040186",
+  "metadata": {
+    "bvid": "BV1EaSYzPEqk",
+    "title": "大肥鱼观察日志：学习行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1798165695,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 15,
+      "title": "大肥鱼观察日志：学习行为【迪普西可野生大肥鱼自然保护区】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/de55e8cc1457683a168d513dccd9502cb824ad0c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:05.051Z",
+    "sha256": "7b461c4329303d4be5e7cee5f6bf5801d935b008ac2da6c5fc6b10eb300c61ab",
+    "bytes": 883311,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bjmozyEzh/",
+  "bvid": "BV1bjmozyEzh",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bjmozyEzh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:31.855Z",
+  "sourceSha256": "17ab2147f772066e9e7d6d4e4316462a1d569cb6e5586c8fdfb504f3f803bd5e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1bjmozyEzh",
+    "title": "处处AI",
+    "owner": {
+      "mid": 3546717408463187,
+      "name": "二哥他怕痒"
+    },
+    "pubdate": 1797495116,
+    "duration": 194
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "二哥他怕痒",
+      "mid": "3546717408463187",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%BA%8C%E5%93%A5%E4%BB%96%E6%80%95%E7%97%92",
+      "responseSha256": "a3dc06e9605a5355286c3a04f2f127560c97e3413c0bf13ad934c511a22c6f39",
+      "observedAt": "2026-12-27T05:10:48.979Z",
+      "title": "处处AI"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/b94df1ee748df85912aa8c1afd2d7964f8a95ca2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:31.908Z",
+    "sha256": "9aaa57b356c6c88ebe93cb92e7e7c598b17b058a46c0142ff360a46c616216f7",
+    "bytes": 313374,
+    "width": 2048,
+    "height": 1152,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9401377,
+    "title": "AI音乐",
+    "total": 15
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

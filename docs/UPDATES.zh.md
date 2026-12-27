@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 四组作者合集、64 条二创与小白龙桌宠
+
+从作者空间与《AI 娘周刊》核对 64 条二创的原投稿、封面和累计点赞。联合投稿按 B 站接口区分主投稿人和协作者；《大肥鱼带克劳德小姐回顾 APEC》补上其注明的 Creeper-北极之光原作。完整点赞榜现有 3,163 条，42 条待核，本轮无到期复查。[完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [累计点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)
+
+按原顺序串齐 Yukyra 的《大肥鱼》、《迪普西可野生大肥鱼自然保护区》《哦鲸鲸 TV》和《AI 娘在大学》四组合集，共 37 条。前三组可打开合集原封面，《AI 娘在大学》标明配图来自第一条投稿。[野生大肥鱼合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#xiaoman-wild-fat-fish-reserve-playlist) · [《AI 娘在大学》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#internet-ai-girls-at-university-playlist)
+
+小白龙桌宠条目互链喵喵点点_ 的 B 站原演示和 WhiteDragonPet 固定版仓库。已核对发布方的 140 帧演示图、日常和阿巴两套三视图。MIT 适用项目代码和贡献者有权许可的改动；三视图底稿和品牌标识沿用上游条件。[桌宠条目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#hyhe-white-dragon-pet) · [图件及授权核验](../content/research/2026-12-27/white-dragon-pet-creator-sources.json)
+
 ### 2026-12-27 · 14 篇漫画的正文图件与四份作者发布
 
 补齐《月咏学园》第 2–9 辑及四篇番外、吉田圣诞篇和《幸福池塘》第 1 话的正文插图入口。共核对 127 张，从作者原帖按顺序链接，记录图件尺寸与 SHA-256。独立展示、转载和改编的条件仍待逐件确认。[《月咏学园》第 2 辑](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#links-lt-tsukuyomi-02) · [吉田圣诞篇](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)

@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "publication": "https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/README.md",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-27/white-dragon-pet-creator-sources.json",
+    "sha256": "a6e318bd629402fcc86447ce9f0d0aece3e91426b74d8cfb8af7ec8bb129617d",
+    "kind": "browser-metadata-extract"
+  },
+  "document": {
+    "path": "README.md",
+    "url": "https://github.com/Hy-He221B/WhiteDragonPet/blob/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Hy-He221B/WhiteDragonPet/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/README.md",
+    "commit": "84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:14.839Z",
+    "gitBlobSha": "b91089e9ce4dcec8546fb96efc3cb43f5bca1529",
+    "sourceSha256": "2146c656dcb2a3c7c21683865c9ebcba2e987a9bea75a2ab0e4235444ab8fa6b",
+    "bytes": 4435,
+    "sha256": "2146c656dcb2a3c7c21683865c9ebcba2e987a9bea75a2ab0e4235444ab8fa6b"
+  },
+  "declaration": {
+    "line": 5,
+    "text": "![从左到右，敲键盘、过度防御、《云间》悬空飞行](docs/demo.gif)"
+  },
+  "image": {
+    "path": "docs/demo.gif",
+    "url": "https://raw.githubusercontent.com/Hy-He221B/WhiteDragonPet/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/docs/demo.gif",
+    "rawUrl": "https://raw.githubusercontent.com/Hy-He221B/WhiteDragonPet/84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa/docs/demo.gif",
+    "commit": "84fc5e9230399c50ac1a3d5c8cadd4f26ff66cfa",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:18.059Z",
+    "gitBlobSha": "f775759bba25c61a8a8b396cfcd708c4ad2584a1",
+    "sourceSha256": "ce9c3a9676f60eaeefa3fcb0b67029d0f8ab31107ae43ab7a41702dc8dd93e09",
+    "bytes": 7526651,
+    "width": 950,
+    "height": 300,
+    "format": "gif",
+    "frames": 140,
+    "sha256": "ce9c3a9676f60eaeefa3fcb0b67029d0f8ab31107ae43ab7a41702dc8dd93e09"
+  }
+}

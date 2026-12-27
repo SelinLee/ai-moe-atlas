@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Duxj6hEiQ/",
+  "bvid": "BV1Duxj6hEiQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Duxj6hEiQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:44.730Z",
+  "sourceSha256": "17bf601ef690e5eb836c92b6eeeefc9769682d98a6710b81ecc94b8403f37652",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1Duxj6hEiQ",
+    "title": "当智械危机爆发，各AI统治世界后belike：",
+    "owner": {
+      "mid": 385199353,
+      "name": "逆望喵"
+    },
+    "pubdate": 1793181746,
+    "duration": 163
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1Duxj6hEiQ",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "当智械危机爆发，各AI统治世界后belike："
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8be4881f064314d1517272364a9942fc9e82487f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:44.807Z",
+    "sha256": "d9b4b9fea64806284a08fb386adecbf9580a365def8ebacbe0063acea53290e9",
+    "bytes": 298436,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

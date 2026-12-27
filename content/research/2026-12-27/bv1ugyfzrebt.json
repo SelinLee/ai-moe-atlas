@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1UgyFzrEbt/",
+  "bvid": "BV1UgyFzrEbt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UgyFzrEbt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:59.801Z",
+  "sourceSha256": "1f427fa2cd3e7f009372b3bc70d4543f9764e005b27808fa8f553ee7eb16b337",
+  "descriptionSha256": "8118d79c52e8d97cc86f171d7fe9c97e956eaa21e66d1097631e1165ded3c420",
+  "metadata": {
+    "bvid": "BV1UgyFzrEbt",
+    "title": "大肥鱼观察日志：游戏行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满"
+    },
+    "pubdate": 1797041027,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747574481685179/lists/9750864?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-27T05:12:21.832Z",
+      "sourceSha256": "ced015b12e52b2ab6d91e594965769b0d1117cf416442609bba120c64039e10a",
+      "publisher": "鱼女仆小满",
+      "publisherId": 3747574481685179,
+      "seasonId": 9750864,
+      "position": 6,
+      "title": "大肥鱼观察日志：游戏行为"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bab7566fed1ba6c55cecb046c38d49b6a1249af7.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:59.914Z",
+    "sha256": "ec4d07d83421835871e35e82659e7852ee05be427ee5d3314d889c255221ba69",
+    "bytes": 386064,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "total": 16
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

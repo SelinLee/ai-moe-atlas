@@ -1,0 +1,59 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1jisJ62ESp/",
+  "bvid": "BV1jisJ62ESp",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1jisJ62ESp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:06.202Z",
+  "sourceSha256": "ab7154d0c6b5e08901480a134579c1c9bb9cf97d471327f7327c057aa586a4bc",
+  "descriptionSha256": "529aaa4258c104cd9eea1503991855af9122cb64c59daa854b4b00830b4ffd95",
+  "metadata": {
+    "bvid": "BV1jisJ62ESp",
+    "title": "大小肥鱼搬到了新家呀",
+    "owner": {
+      "mid": 361186458,
+      "name": "黄昏晓雾_立夏音悦"
+    },
+    "pubdate": 1794732338,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/361186458/lists/9667741?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AUSVzQEsH",
+      "observedAt": "2026-12-27T05:12:22.904Z",
+      "sourceSha256": "4874a2943b6fb5bc621019769ab64c70166ede917adbb669893484a4aa4f70eb",
+      "publisher": "黄昏晓雾_立夏音悦",
+      "publisherId": 361186458,
+      "seasonId": 9667741,
+      "position": 2,
+      "title": "大小肥鱼搬到了新家呀"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 3632300243814950,
+      "name": "跑一会步",
+      "role": "后期"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/30638b1d77627fe723b7d8e052622df832b62124.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:06.393Z",
+    "sha256": "865e3fe80521a642bdbca65f5119e2f48b5b4aed3e1c4e9ac5a79f830a109aca",
+    "bytes": 942365,
+    "width": 1918,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9667741,
+    "title": "哦鲸鲸TV!",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

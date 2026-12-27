@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17dy2z4E5f/",
+  "bvid": "BV17dy2z4E5f",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17dy2z4E5f",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:47.162Z",
+  "sourceSha256": "40f0ba0926c818d9c6c8fd8009d56089b30d411bbdf79c1b0dd1d7e084e26ee1",
+  "descriptionSha256": "f5824c7b15c14c7082b0b2475d0940b70e8180070531eb6d0cb616f2f94ba17e",
+  "metadata": {
+    "bvid": "BV17dy2z4E5f",
+    "title": "大肥鱼你真的是串麻了",
+    "owner": {
+      "mid": 3546597187127601,
+      "name": "益生菌洗手液"
+    },
+    "pubdate": 1795664342,
+    "duration": 798
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV17dy2z4E5f",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "大肥鱼你真的是串麻了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6a2807f31b47eb0b90d796ee3bed3012ea8fd960.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:47.212Z",
+    "sha256": "58762358d78b6861a821b7032dff0f78e19316ad6563286e229a78396efb7ac4",
+    "bytes": 149562,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9561622,
+    "title": "AI代理人",
+    "total": 5
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

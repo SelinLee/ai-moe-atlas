@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zDHw6aEio/",
+  "bvid": "BV1zDHw6aEio",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zDHw6aEio",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:47.138Z",
+  "sourceSha256": "2e8754f0673cea83e6c6aec5f800b17043529947dcefb1222eca5382e5a4a03a",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1zDHw6aEio",
+    "title": "跑得慢被大肥鱼配",
+    "owner": {
+      "mid": 105330745,
+      "name": "小伙伴Ko"
+    },
+    "pubdate": 1792813283,
+    "duration": 172
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1zDHw6aEio",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "跑得慢被大肥鱼配"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6d8ad9daf746d8a324e1da7464554ea82729e6fe.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:47.203Z",
+    "sha256": "7ff176820525a5dc60dcff41ea5b1962c5ffe4d944a7d47b087dd2a9612a1fef",
+    "bytes": 390177,
+    "width": 1672,
+    "height": 940,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9328321,
+    "title": "AI音乐社",
+    "total": 24
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

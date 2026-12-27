@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gLCCzPE5W/",
+  "bvid": "BV1gLCCzPE5W",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gLCCzPE5W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:12:58.500Z",
+  "sourceSha256": "19f2cc8d04797cb14f144eb49c18b60e367649e3e077139b836ace6b13ad97f3",
+  "descriptionSha256": "8a6ee156f6bde072276f5536370cf5d67c7766b66dadf246e8d95bebd40c061e",
+  "metadata": {
+    "bvid": "BV1gLCCzPE5W",
+    "title": "大肥鱼：“我就喝了杯奶怎么长白胡子了！”",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1797134903,
+    "duration": 92
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/3747582195011300/lists/9672298?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+      "observedAt": "2026-12-27T05:12:20.530Z",
+      "sourceSha256": "d100e9fb644dfb2f137cc99f9b1969cb17b1feab9f6913ac8f0d43f782da718a",
+      "publisher": "Yukyra",
+      "publisherId": 3747582195011300,
+      "seasonId": 9672298,
+      "position": 8,
+      "title": "大肥鱼：“我就喝了杯奶怎么长白胡子了！”"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c7298ece47931534a6a959db3607a85ea70530ae.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:12:58.569Z",
+    "sha256": "d1f6a9e31c025cd18a1236d2bb9cf99fee9c70847bbd48f0b0309cd7e95e59db",
+    "bytes": 127520,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

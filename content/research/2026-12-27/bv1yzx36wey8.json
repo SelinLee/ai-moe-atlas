@@ -1,0 +1,40 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1YZx36WEY8/",
+  "bvid": "BV1YZx36WEY8",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YZx36WEY8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:58.606Z",
+  "sourceSha256": "bad2d06613354e91a8e8d56b8faefef11c5b6b340f73ca9f9d47919195e6ae8c",
+  "descriptionSha256": "a151863d6c6d847a76d00f03a34d6e47397bcccbe2ce83af7de85f188f1d6d5c",
+  "metadata": {
+    "bvid": "BV1YZx36WEY8",
+    "title": "【目前各大主流AI拟人化-9.0更新】又加三位",
+    "owner": {
+      "mid": 3690969864079399,
+      "name": "Creeper-北极之光"
+    },
+    "pubdate": 1793114976,
+    "duration": 88
+  },
+  "discovery": [],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c057160600ec0044ae71dc3816943b434b37995f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:58.786Z",
+    "sha256": "2f015852791271b19eb767fea1f96b2a6f3238c8985589687d2dde7335992745",
+    "bytes": 513231,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9484414,
+    "title": "AI娘",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

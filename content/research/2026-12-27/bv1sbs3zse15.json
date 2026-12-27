@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sBS3zSE15/",
+  "bvid": "BV1sBS3zSE15",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sBS3zSE15",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:27.747Z",
+  "sourceSha256": "3a261b06afaced029c14596cd80a912b286e536cf901ebcaf22251921293d6ba",
+  "descriptionSha256": "20922f4731c2432a07508212147c4390ec0ea0daf3165d3916f4ad56362dc114",
+  "metadata": {
+    "bvid": "BV1sBS3zSE15",
+    "title": "欢迎光临麦当当~",
+    "owner": {
+      "mid": 3747582195011300,
+      "name": "Yukyra"
+    },
+    "pubdate": 1798211050,
+    "duration": 19
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "Yukyra",
+      "mid": "3747582195011300",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=Yukyra",
+      "responseSha256": "04f7c299c190ff8834d2ec3fb0af3f6a843e3b41c641779d05e24c24e8cf6472",
+      "observedAt": "2026-12-27T05:10:47.284Z",
+      "title": "欢迎光临麦当当~"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/25d9d7f118b888f650ce8ffff096345461d58c93.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:27.875Z",
+    "sha256": "8c46377886527d48b310a13d439abec5d4fc6158068cfc702e655442feda9663",
+    "bytes": 152693,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

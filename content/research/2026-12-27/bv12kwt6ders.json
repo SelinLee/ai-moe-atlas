@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV12kWt6DErS/",
+  "bvid": "BV12kWt6DErS",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12kWt6DErS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:07.540Z",
+  "sourceSha256": "158aa5e6e05f8b006ed8749fbd354c4af3a37b1da74344de6317adcf76597453",
+  "descriptionSha256": "5db22a035172efb2a18e710439e7b0ac58201a15fbbbde3b7506c1f9567c2aaa",
+  "metadata": {
+    "bvid": "BV12kWt6DErS",
+    "title": "大肥鱼抱着小肥鱼求收养呀",
+    "owner": {
+      "mid": 361186458,
+      "name": "黄昏晓雾_立夏音悦"
+    },
+    "pubdate": 1794216272,
+    "duration": 46
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/361186458/lists/9667741?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AUSVzQEsH",
+      "observedAt": "2026-12-27T05:12:22.904Z",
+      "sourceSha256": "4874a2943b6fb5bc621019769ab64c70166ede917adbb669893484a4aa4f70eb",
+      "publisher": "黄昏晓雾_立夏音悦",
+      "publisherId": 361186458,
+      "seasonId": 9667741,
+      "position": 3,
+      "title": "大肥鱼抱着小肥鱼求收养呀"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e2b31c5b1a41bbecdff026e1af3dbbcad7ed3560.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:12.865Z",
+    "sha256": "3b921957f532efbbb4b101b372ce42f85dcae36f1416d948c448794294d06b32",
+    "bytes": 398203,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9667741,
+    "title": "哦鲸鲸TV!",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

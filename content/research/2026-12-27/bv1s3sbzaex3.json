@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1s3SbzAEX3/",
+  "bvid": "BV1s3SbzAEX3",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1s3SbzAEX3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:33.046Z",
+  "sourceSha256": "005546e79185516b260d6d2169927d0546ec4d9d7cb395722a81153c2e1156d8",
+  "descriptionSha256": "4a8d5129d496db6888f0cc49bab0aeed3f15b4a8bbcb627db71121299508e6b5",
+  "metadata": {
+    "bvid": "BV1s3SbzAEX3",
+    "title": "【AI娘在大学】特别篇·新宿舍决战【AI整活放映厅】",
+    "owner": {
+      "mid": 11647303,
+      "name": "互联网即现实"
+    },
+    "pubdate": 1798112001,
+    "duration": 402
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "互联网即现实",
+      "mid": "11647303",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%BA%92%E8%81%94%E7%BD%91%E5%8D%B3%E7%8E%B0%E5%AE%9E",
+      "responseSha256": "4b5f81ce8e662cfc0d01b88c45e7c671c85e070fc8db66f855e2426389ecba10",
+      "observedAt": "2026-12-27T05:10:49.834Z",
+      "title": "【AI娘在大学】特别篇·新宿舍决战【AI整活放映厅】"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5d06e57b8a0475c4b571c88aac0e443778e261cf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:33.118Z",
+    "sha256": "58b54bf3610fbcc32dad5abb08ce0091543745ea5d24bf9ce3b4767d499000ba",
+    "bytes": 538013,
+    "width": 2551,
+    "height": 1434,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9793515,
+    "title": "AI娘在大学",
+    "total": 5
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

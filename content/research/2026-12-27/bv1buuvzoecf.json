@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bUUVzoECF/",
+  "bvid": "BV1bUUVzoECF",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bUUVzoECF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:29.085Z",
+  "sourceSha256": "99e3eb9d69b6e50c42d8c7d76f947743acac0de00f92ab188b280e21f6e9c708",
+  "descriptionSha256": "c9e150319a12a59ca9667ae156ea5107dab6d203202d48c418928944c79b67f4",
+  "metadata": {
+    "bvid": "BV1bUUVzoECF",
+    "title": "下雪了，带小睦和大肥鱼出来堆雪人玩~",
+    "owner": {
+      "mid": 1060544882,
+      "name": "东洋雪莲"
+    },
+    "pubdate": 1797660387,
+    "duration": 87
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "Yukyra",
+      "mid": "3747582195011300",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=Yukyra",
+      "responseSha256": "04f7c299c190ff8834d2ec3fb0af3f6a843e3b41c641779d05e24c24e8cf6472",
+      "observedAt": "2026-12-27T05:10:47.284Z",
+      "title": "下雪了，带小睦和大肥鱼出来堆雪人玩~"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 3747582195011300,
+      "name": "Yukyra",
+      "role": "视频制作"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/5e9e3e0bdb13aa1fb105c69737b5048b2118f292.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:29.109Z",
+    "sha256": "67fd141e36c30bddfbb460efc5ba1500a7fd92632010dbbddeeb3a0a0da9cd86",
+    "bytes": 145525,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 8770938,
+    "title": "AI动画短片",
+    "total": 12
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

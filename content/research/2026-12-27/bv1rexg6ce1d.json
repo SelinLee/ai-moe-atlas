@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rExg6cE1D/",
+  "bvid": "BV1rExg6cE1D",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rExg6cE1D",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:45.933Z",
+  "sourceSha256": "6766f70f47dacdf3d365515683b5323dedef40f33964f143b23d049fafb7e30c",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1rExg6cE1D",
+    "title": "大肥鱼入戏太深",
+    "owner": {
+      "mid": 73919496,
+      "name": "和你熟"
+    },
+    "pubdate": 1793097945,
+    "duration": 33
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV1rExg6cE1D",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "大肥鱼入戏太深"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/630203f9c558a30dd12e7095cc98b01272c2cd19.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:46.001Z",
+    "sha256": "d67a311e8c1c2a9ebcf57ca13922466cf4e1b887ac692b3b6448c9cc607c0729",
+    "bytes": 90248,
+    "width": 1438,
+    "height": 808,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9393203,
+    "title": "大肥鱼",
+    "total": 24
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

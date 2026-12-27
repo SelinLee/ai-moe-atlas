@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Hv1WziEzR/",
+  "bvid": "BV1Hv1WziEzR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Hv1WziEzR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:13:06.232Z",
+  "sourceSha256": "33b104bb0c9f8c77fa2354511e03bae67899bbedb4f4039ac53b29e3b3995fdd",
+  "descriptionSha256": "e4b5d564ab3e97c7c95adb34facca045f1455643ea0fe13df9cee4207202bb6e",
+  "metadata": {
+    "bvid": "BV1Hv1WziEzR",
+    "title": "小肥鱼带大肥鱼搬新家啦!",
+    "owner": {
+      "mid": 361186458,
+      "name": "黄昏晓雾_立夏音悦"
+    },
+    "pubdate": 1795766919,
+    "duration": 61
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "url": "https://space.bilibili.com/361186458/lists/9667741?type=season",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AUSVzQEsH",
+      "observedAt": "2026-12-27T05:12:22.904Z",
+      "sourceSha256": "4874a2943b6fb5bc621019769ab64c70166ede917adbb669893484a4aa4f70eb",
+      "publisher": "黄昏晓雾_立夏音悦",
+      "publisherId": 361186458,
+      "seasonId": 9667741,
+      "position": 1,
+      "title": "小肥鱼带大肥鱼搬新家啦!"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/faad2ba15373008b52ae7cf30d981a30abba3c95.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:13:06.402Z",
+    "sha256": "d431419493748fa56d822aade907b0628808fe0b08069f79da3740cdd7910b37",
+    "bytes": 579207,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9667741,
+    "title": "哦鲸鲸TV!",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

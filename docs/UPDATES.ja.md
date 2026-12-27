@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 作者の合集4件、二次創作64本、小白竜のデスクトップペット
+
+作者のページと『AI 娘週刊』から二次創作64本の元投稿、カバー、累計「いいね」を照合。共同投稿は Bilibili の表記に沿って主投稿者と共同制作者を記載した。中国能源報の APEC 動画には、引用された Creeper-北极之光 のキャラクター紹介を追加。ランキングは3,163件、確認待ちは42件。定期確認の対象はなかった。[全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [「いいね」の記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-publishers-and-weekly.json)
+
+Yukyra の「大肥魚」、「野生大肥魚自然保護区」、「おおクジラ TV」、「AI 娘の大学生活」の全37本を作者の順序で掲載。最初の3件は合集のカバーを掲載し、「AI 娘の大学生活」は第1投稿のカバーであることを明記した。[野生大肥魚自然保護区](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#xiaoman-wild-fat-fish-reserve-playlist) · [AI 娘の大学生活](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#internet-ai-girls-at-university-playlist)
+
+喵喵点点_ の実演と WhiteDragonPet の固定版を相互にリンク。配布元の140フレームの GIF、通常版と阿巴版の三面図を照合した。MIT はコードと貢献者が許諾できる改変に適用。元のキャラクターと商標にはそれぞれの利用条件がある。[デスクトップペット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#hyhe-white-dragon-pet) · [画像と利用条件](../content/research/2026-12-27/white-dragon-pet-creator-sources.json)
+
 ### 2026-12-27 · 漫画14記事の本文画像と作者記事4件
 
 『月詠学園』第2〜9回と番外編4本、ヨシダのクリスマス漫画、『しあわせ池』第1話の本文画像127枚を原文の順にリンクした。画像の寸法と SHA-256 を記録。画像の個別掲載・転載・改変の条件は作品ごとに確認が必要。[月詠学園 第2回](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#links-lt-tsukuyomi-02) · [ヨシダのクリスマス漫画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#kawamura-yoshida-chibi-automated-christmas)

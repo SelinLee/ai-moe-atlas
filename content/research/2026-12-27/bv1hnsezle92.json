@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hnSEzLE92/",
+  "bvid": "BV1hnSEzLE92",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hnSEzLE92",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:38.574Z",
+  "sourceSha256": "bbc6cbaf2f87e3ffebb4fc0415517939e6c99eae43befb8235ac07b6d4ee62cb",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1hnSEzLE92",
+    "title": "当Claude来到华夏 第19集",
+    "owner": {
+      "mid": 3546579612993966,
+      "name": "小小鱼不肥z"
+    },
+    "pubdate": 1798276175,
+    "duration": 122
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "小小鱼不肥z",
+      "mid": "3546579612993966",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%B0%8F%E5%B0%8F%E9%B1%BC%E4%B8%8D%E8%82%A5z",
+      "responseSha256": "032ac12fb40305eff7f276fc8db32a713f2358bf1bbe4f87ecb5bed4329bfe78",
+      "observedAt": "2026-12-27T05:10:55.106Z",
+      "title": "当Claude来到华夏 第19集"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9f91f6290dd461d54dd89344c11d04cf9bb6af83.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:38.616Z",
+    "sha256": "be18829e5bb389255ed80e5b7eb4626f204c7424984c400aba81271f3fa960ea",
+    "bytes": 220228,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9720921,
+    "title": "当Claude来到华夏",
+    "total": 20
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

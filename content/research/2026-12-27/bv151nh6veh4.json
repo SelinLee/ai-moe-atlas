@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV151nh6vEH4/",
+  "bvid": "BV151nh6vEH4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV151nh6vEH4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:45.962Z",
+  "sourceSha256": "60f7dde5df29a8d96e54c0c7ec053906bfdf6aaf16e20d07affaab9c8a4f8d5e",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV151nh6vEH4",
+    "title": "这下用户可惨了",
+    "owner": {
+      "mid": 3546657031457542,
+      "name": "蟰囍"
+    },
+    "pubdate": 1792782883,
+    "duration": 32
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-002/#work-BV151nh6vEH4",
+      "sourceSha256": "1a38ad9a4601cde54abab215736bda3e9021e173800fdec49926f02c974301dd",
+      "observedAt": "2026-12-27T05:11:03.387Z",
+      "title": "这下用户可惨了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/92b59db3e6de0f6ea9027e517c986c747bca9b56.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:46.029Z",
+    "sha256": "091c23f93c67a160e438a9eb545264a8852f646215eef606ae9d24b972298642",
+    "bytes": 419086,
+    "width": 1090,
+    "height": 817,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9488018,
+    "title": "大肥鱼的视频",
+    "total": 9
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

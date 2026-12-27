@@ -1,0 +1,45 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1e3STzQE7K/",
+  "bvid": "BV1e3STzQE7K",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e3STzQE7K",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:39.879Z",
+  "sourceSha256": "d233bbd2c46eac220c82526c480a3d1d54d466568a8190bbc401ea9615c295ca",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1e3STzQE7K",
+    "title": "试了一下打斗，顺便水一期",
+    "owner": {
+      "mid": 3546579612993966,
+      "name": "小小鱼不肥z"
+    },
+    "pubdate": 1798191086,
+    "duration": 41
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "小小鱼不肥z",
+      "mid": "3546579612993966",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E5%B0%8F%E5%B0%8F%E9%B1%BC%E4%B8%8D%E8%82%A5z",
+      "responseSha256": "032ac12fb40305eff7f276fc8db32a713f2358bf1bbe4f87ecb5bed4329bfe78",
+      "observedAt": "2026-12-27T05:10:55.106Z",
+      "title": "试了一下打斗，顺便水一期"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/cfb3146523320b6afd3b1a55837e7279282ce9f8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:39.932Z",
+    "sha256": "2790385ab5aeff3c311eafa297870fdc6f9270e3699f995f9d1287d5cbd694e1",
+    "bytes": 316799,
+    "width": 1908,
+    "height": 1073,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

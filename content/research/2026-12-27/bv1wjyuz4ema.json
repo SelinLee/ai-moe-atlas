@@ -1,0 +1,43 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wJyuz4Ema/",
+  "bvid": "BV1wJyuz4Ema",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wJyuz4Ema",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:53.391Z",
+  "sourceSha256": "c74864232f4467fb65fa988358572b41c68d54adf40d6ef4843a73bb5efed968",
+  "descriptionSha256": "5cf72f6c47c85abd14a23a95acc61272183fcf356f4efe41f1f1688c59124c6c",
+  "metadata": {
+    "bvid": "BV1wJyuz4Ema",
+    "title": "我用0.01秒就猜出谁赢了",
+    "owner": {
+      "mid": 88092056,
+      "name": "LKwind-_-"
+    },
+    "pubdate": 1795305910,
+    "duration": 30
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV1wJyuz4Ema",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "我用0.01秒就猜出谁赢了"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c874fd0fbc96b25780ea9c48bcf29b0613c56d62.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:53.448Z",
+    "sha256": "b8d0375c282b20440d04a473fa712ea79e5a359f8ada599a63ec2f531fd34635",
+    "bytes": 258395,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sXS7zeE7B/",
+  "bvid": "BV1sXS7zeE7B",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sXS7zeE7B",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:31.832Z",
+  "sourceSha256": "0161c480d85678efaffd45e4e6dce826a8fe6b53109eac1d4a579373f96cf705",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1sXS7zeE7B",
+    "title": "梁武峰：让AI霸权飞",
+    "owner": {
+      "mid": 3546717408463187,
+      "name": "二哥他怕痒"
+    },
+    "pubdate": 1798279820,
+    "duration": 169
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "二哥他怕痒",
+      "mid": "3546717408463187",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E4%BA%8C%E5%93%A5%E4%BB%96%E6%80%95%E7%97%92",
+      "responseSha256": "a3dc06e9605a5355286c3a04f2f127560c97e3413c0bf13ad934c511a22c6f39",
+      "observedAt": "2026-12-27T05:10:48.979Z",
+      "title": "梁武峰：让AI霸权飞"
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2d2cba595110ec649c5fd36b99731557310dc028.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:31.897Z",
+    "sha256": "0ad0738b09675c547764d18a455cc29764d375b1fe0f6f3f03dcba319883c12e",
+    "bytes": 159977,
+    "width": 2047,
+    "height": 1151,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9401347,
+    "title": "AI视频改编",
+    "total": 9
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

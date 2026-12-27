@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16YyVzPEXR/",
+  "bvid": "BV16YyVzPEXR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16YyVzPEXR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:49.668Z",
+  "sourceSha256": "f09c3d8ddd2728cdbd1906a11320bcf40dbf6b9b2d63f85f48d57ba05361d2d0",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV16YyVzPEXR",
+    "title": "【拟人】各主流AI模型就像：",
+    "owner": {
+      "mid": 3546694243322287,
+      "name": "PCKCOOL"
+    },
+    "pubdate": 1795333242,
+    "duration": 104
+  },
+  "discovery": [
+    {
+      "method": "editorial-index",
+      "url": "https://weekly.xn--pssy23gqgbz2d718b.com/issues/weekly-006/#work-BV16YyVzPEXR",
+      "sourceSha256": "52b5b5cfdaa8aa1f5c1c3dde6bfc482b0a18308320863202dee793bb76a11655",
+      "observedAt": "2026-12-27T05:11:05.182Z",
+      "title": "【拟人】各主流AI模型就像："
+    }
+  ],
+  "collaboration": [],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9dbd4132356c1314b8ffc8e9dd2896ad5f5c7570.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:49.740Z",
+    "sha256": "4994a406c97dfbee396c5ae0284035ae7b41130c8eff0065466f31b8d9ee9a8c",
+    "bytes": 590512,
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 8977075,
+    "title": "抽象",
+    "total": 36
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}

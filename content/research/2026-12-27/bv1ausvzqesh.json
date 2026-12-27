@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1AUSVzQEsH/",
+  "bvid": "BV1AUSVzQEsH",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AUSVzQEsH",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T05:11:30.469Z",
+  "sourceSha256": "4a7ed701cd2e969d3a970a366b1ce83b9137133a9f69e5583b81b2aa5a4b62ef",
+  "descriptionSha256": "e7ed236601b890962f1df7833aa7cc68f4f3fe8fd3c5321b801af55d77e29b19",
+  "metadata": {
+    "bvid": "BV1AUSVzQEsH",
+    "title": "带大肥鱼和鲸鲸一起去体检~[AI整活放映厅]",
+    "owner": {
+      "mid": 361186458,
+      "name": "黄昏晓雾_立夏音悦"
+    },
+    "pubdate": 1798254620,
+    "duration": 135
+  },
+  "discovery": [
+    {
+      "method": "publisher-search",
+      "publisher": "鱼女仆小满",
+      "mid": "3747574481685179",
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=bili_user&keyword=%E9%B1%BC%E5%A5%B3%E4%BB%86%E5%B0%8F%E6%BB%A1",
+      "responseSha256": "fda929d836e8d3c771aad2c831b72fd6c6a1de3c7c98e52eab2c2ed60e5b88e8",
+      "observedAt": "2026-12-27T05:10:48.104Z",
+      "title": "带大肥鱼和鲸鲸一起去体检~[AI整活放映厅]"
+    }
+  ],
+  "collaboration": [
+    {
+      "mid": 3747574481685179,
+      "name": "鱼女仆小满",
+      "role": "研发"
+    }
+  ],
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/ebb415a6d783f60616a788b7d7f26e5a85bea02f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T05:11:30.516Z",
+    "sha256": "1131c3dcbd56e80a0e12976e978507f26417b5354f93642dbf34f2aa46b5e148",
+    "bytes": 358722,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "season": {
+    "id": 9667741,
+    "title": "哦鲸鲸TV!",
+    "total": 4
+  },
+  "scope": "Exact Bilibili uploader, collaboration credits, declared upload cover, cumulative likes and publication time checked against public metadata."
+}
