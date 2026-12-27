@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 八张角色对照图与五项作者发布
+
+为甶丶的 Gemini v1.58、Claude v1.59 和 GPT v1.61 图集补上 8 个可独立检索的条目。收录 Gemini 四张家族图、Claude 六人图，以及 GPT 的 Terra 双态、Astra 与 Sol 各三代对照。核对固定提交、Git 对象、尺寸和 SHA-256，并从早期版本互链至新图，保留 ZipZipPipe 原设与甶丶衍生绘制的署名。[Gemini 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-gemini/#related-revision) · [Claude 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-claude/#related-revision) · [GPT 图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/#related-revision)
+
+收录虚妄喵与《叛逆神魂》开发组发布的赛博天使 GPT 娘，核对 6 张透明立绘及原创图件的 CC BY 4.0 声明。补入大肥鱼九态桌宠、花生衣柜八套换装、Gemini 猫娘 WebGL2 演播室与 beyondctx2009 的四套 VTube Studio 模型。逐项核对发布方预览、代码和图件条件，GitHub Star 榜单扩至 283 项。[赛博天使](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#godmew-cyber-angels-gpt-original) · [桌宠与交互](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive) · [可动模型](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=rigs)
+
 ### 2026-12-27 · 补齐 28 首已收录歌曲的发行版录音声明
 
 为《夜に駆ける》《兔子洞》、K/DA 的《MORE》《反方向的钟》等 28 首歌曲补齐对应单曲、专辑或原声带的 ℗ 声明。按曲名、表演者、音轨和发行 ID 核对，并在独立无头 Chrome 中验证大陆区发行页。歌曲目录已有 95 首附录音声明。另有五首的大陆区同版发行入口待核，《PLASTIC LOVE》查到的声明针对合辑。[歌曲目录](https://selinlee.github.io/ai-moe-atlas/zh/songs/) · [发行版与核验记录](../content/research/2026-12-27/apple-original-track-recording-notices.json)

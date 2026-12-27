@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Eight character comparisons and five creator publications
+
+Added eight searchable entries from 甶丶’s Gemini v1.58, Claude v1.59 and GPT v1.61 galleries. They cover four Gemini group plates, six Claude designs, the two Terra forms and three generations each of Astra and Sol. Verified pinned commits, Git objects, dimensions and SHA-256 hashes. The catalog links earlier editions to the new entries and credits ZipZipPipe for the original designs and 甶丶 for the variant illustrations. [Gemini gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-gemini/#related-revision) · [Claude gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-claude/#related-revision) · [GPT gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-chatgpt/#related-revision)
+
+Added the Cyber Angels GPT Girl by 虚妄喵 and the RebellionGODSOUL team, with six transparent illustrations and the creator’s CC BY 4.0 notice for the original artwork. Also added the nine-state Big Fat Fish pet, Huasheng Wardrobe’s eight outfits, the Gemini Catgirl WebGL2 Studio and beyondctx2009’s four VTube Studio models. Verified the preview files and checked the published code and artwork terms for each. The GitHub Star ranking now covers 283 projects. [Cyber Angels](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#godmew-cyber-angels-gpt-original) · [Desktop pets and interactive projects](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive) · [Rigged models](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=rigs)
+
 ### 2026-12-27 · Recording notices for 28 cataloged songs
 
 Added edition-specific ℗ notices for 28 tracks, including Racing into the Night, Rabbit Hole, K/DA’s MORE and Counterclockwise Clock. Matched title, performer, track and release ID, and opened each corresponding mainland China release page in isolated headless Chrome. The song directory now has 95 recording notices. Five regional release links still need confirmation. The notice found for PLASTIC LOVE applies to the compilation. [Song catalog](https://selinlee.github.io/ai-moe-atlas/en/songs/) · [Release evidence](../content/research/2026-12-27/apple-original-track-recording-notices.json)

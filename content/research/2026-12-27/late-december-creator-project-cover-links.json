@@ -1,0 +1,229 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "godmew-cyber-angels-gpt-original",
+      "publication": "https://github.com/GODMEW/AIGirls-CyberAngel/blob/629b109a878412b5e59d0ade5c68c1354881d2a3/README.md",
+      "publisher": "混沌之神虚妄喵 · 《叛逆神魂》开发组",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/godmew-cyber-angels-gpt-original.json",
+        "sha256": "94488fcc2e85369c0efadc71cdf43916f975dc98a72a0416df3f2ca32ce80780",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "gitBlobSha": "4a8999424a095353e804df8c45715a465b236dec",
+        "bytes": 9823,
+        "url": "https://github.com/GODMEW/AIGirls-CyberAngel/blob/629b109a878412b5e59d0ade5c68c1354881d2a3/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/GODMEW/AIGirls-CyberAngel/629b109a878412b5e59d0ade5c68c1354881d2a3/README.md",
+        "sourceSha256": "ec09dcf304239e307817da79255ca333c9d0c963645e3da342809ff3d7120944",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:11:03.276Z",
+        "sha256": "ec09dcf304239e307817da79255ca333c9d0c963645e3da342809ff3d7120944",
+        "gitBlob": "4a8999424a095353e804df8c45715a465b236dec",
+        "commit": "629b109a878412b5e59d0ade5c68c1354881d2a3"
+      },
+      "image": {
+        "path": "preview/hero.jpg",
+        "gitBlobSha": "b5f7b1ded826402f643ed0d8e27a740117441329",
+        "bytes": 1943288,
+        "url": "https://github.com/GODMEW/AIGirls-CyberAngel/blob/629b109a878412b5e59d0ade5c68c1354881d2a3/preview/hero.jpg",
+        "rawUrl": "https://raw.githubusercontent.com/GODMEW/AIGirls-CyberAngel/629b109a878412b5e59d0ade5c68c1354881d2a3/preview/hero.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:12:46.655Z",
+        "sourceSha256": "9e57f87b04796594bb5dea58fb4363a11aa02321450e4134c794c4acab9f51f1",
+        "transport": "isolated-headless-google-chrome",
+        "width": 3840,
+        "height": 2160,
+        "format": "jpeg",
+        "frames": 1,
+        "hasAlpha": false,
+        "commit": "629b109a878412b5e59d0ade5c68c1354881d2a3",
+        "accessedAt": "2026-12-27T06:12:46.655Z"
+      },
+      "declaration": {
+        "line": 10,
+        "text": "<img src=\"./preview/hero.jpg\" width=\"100%\" alt=\"GPT娘 初华·姬披缇｜渐变横版半身宣传图\">"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "ethan-wang-whale-codex-pet",
+      "publication": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/9a5954e44841a7ba491afa9c494d892d8d5addf4/README.md",
+      "publisher": "Ethan-Wang-dev",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/ethan-wang-whale-codex-pet.json",
+        "sha256": "5fef6a3e615deded2be04879bca2e1cb1bdd03ce92088cb9a14872608de1318d",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "gitBlobSha": "382d7532ca8f34f88a1be6156f139add314c78c3",
+        "bytes": 7319,
+        "url": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/9a5954e44841a7ba491afa9c494d892d8d5addf4/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Ethan-Wang-dev/deepseek-whale-codex-pet/9a5954e44841a7ba491afa9c494d892d8d5addf4/README.md",
+        "sourceSha256": "1b32f665a3602a8eb7b4a7638c2ccbe3bed09ed753c9668ba567d33adcf9ce18",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:11:04.784Z",
+        "sha256": "1b32f665a3602a8eb7b4a7638c2ccbe3bed09ed753c9668ba567d33adcf9ce18",
+        "gitBlob": "382d7532ca8f34f88a1be6156f139add314c78c3",
+        "commit": "9a5954e44841a7ba491afa9c494d892d8d5addf4"
+      },
+      "image": {
+        "path": "media/preview.webp",
+        "gitBlobSha": "f5898500db99001a035e4c1bd4a6268e629dcb33",
+        "bytes": 461092,
+        "url": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/9a5954e44841a7ba491afa9c494d892d8d5addf4/media/preview.webp",
+        "rawUrl": "https://raw.githubusercontent.com/Ethan-Wang-dev/deepseek-whale-codex-pet/9a5954e44841a7ba491afa9c494d892d8d5addf4/media/preview.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:13:01.062Z",
+        "sourceSha256": "f34a5b036337bd2b14e01960c75ca34eb063648ea3ce4d5c1c743da42a3a4782",
+        "transport": "isolated-headless-google-chrome",
+        "width": 180,
+        "height": 180,
+        "format": "webp",
+        "frames": 45,
+        "hasAlpha": true,
+        "commit": "9a5954e44841a7ba491afa9c494d892d8d5addf4"
+      },
+      "declaration": {
+        "line": 2,
+        "text": "<img src=\"media/preview.webp\" alt=\"大肥鱼桌面宠物预览\" width=\"180\">"
+      }
+    },
+    {
+      "id": "huasheng-whale-wardrobe",
+      "publication": "https://github.com/Huasheng130828/huasheng-wardrobe/blob/e40db6dfbb435fa82f1d112e6d5123994a607664/README.md",
+      "publisher": "Huasheng130828",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/huasheng-whale-wardrobe.json",
+        "sha256": "4f1703d01569eebc938726c1eb176130c4a30815028fb5c7c296be1e120028f4",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "gitBlobSha": "d1c3c7b4388ffd6aeb9e048a89ffa9ab837d426b",
+        "bytes": 10770,
+        "url": "https://github.com/Huasheng130828/huasheng-wardrobe/blob/e40db6dfbb435fa82f1d112e6d5123994a607664/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Huasheng130828/huasheng-wardrobe/e40db6dfbb435fa82f1d112e6d5123994a607664/README.md",
+        "sourceSha256": "baa66560dfcbc80cb9ce848a936ab59bcc6a0f28823f6eeec7857b04438c5e05",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:11:08.255Z",
+        "sha256": "baa66560dfcbc80cb9ce848a936ab59bcc6a0f28823f6eeec7857b04438c5e05",
+        "gitBlob": "d1c3c7b4388ffd6aeb9e048a89ffa9ab837d426b",
+        "commit": "e40db6dfbb435fa82f1d112e6d5123994a607664"
+      },
+      "image": {
+        "path": "docs/previews/八套上身预览.png",
+        "gitBlobSha": "8b1e90d396055a235d02170ee340c8df759e7f1e",
+        "bytes": 751804,
+        "url": "https://github.com/Huasheng130828/huasheng-wardrobe/blob/e40db6dfbb435fa82f1d112e6d5123994a607664/docs/previews/%E5%85%AB%E5%A5%97%E4%B8%8A%E8%BA%AB%E9%A2%84%E8%A7%88.png",
+        "rawUrl": "https://raw.githubusercontent.com/Huasheng130828/huasheng-wardrobe/e40db6dfbb435fa82f1d112e6d5123994a607664/docs/previews/%E5%85%AB%E5%A5%97%E4%B8%8A%E8%BA%AB%E9%A2%84%E8%A7%88.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:13:06.058Z",
+        "sourceSha256": "2e4486c019da792d333bf485677f974f452f3e51250a7dfe37c34e359f37087b",
+        "transport": "isolated-headless-google-chrome",
+        "width": 1600,
+        "height": 1120,
+        "format": "png",
+        "frames": 1,
+        "hasAlpha": false,
+        "commit": "e40db6dfbb435fa82f1d112e6d5123994a607664"
+      },
+      "declaration": {
+        "line": 8,
+        "text": "![八套上身预览](docs/previews/八套上身预览.png)"
+      }
+    },
+    {
+      "id": "hibiki-gemini-catgirl-webgl-studio",
+      "publication": "https://github.com/hibiki-poi/gemini-catgirl-live2d-studio/blob/1e7828e6459d147c3077cbb941011fabe87760b6/README.md",
+      "publisher": "hibiki-poi",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/hibiki-gemini-catgirl-webgl-studio.json",
+        "sha256": "46c605ca484cdcd94db4557d83703900690308ec5e8ec8bd26ba23ee7b756cfe",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "gitBlobSha": "415c3b4f9e724a1e501e570614ea3aed28598323",
+        "bytes": 16080,
+        "url": "https://github.com/hibiki-poi/gemini-catgirl-live2d-studio/blob/1e7828e6459d147c3077cbb941011fabe87760b6/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/hibiki-poi/gemini-catgirl-live2d-studio/1e7828e6459d147c3077cbb941011fabe87760b6/README.md",
+        "sourceSha256": "9e3752f94215e8161673b74de07c9f3b05bcde437942ccaf3e6f9aae3dd3fa38",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:11:04.400Z",
+        "sha256": "9e3752f94215e8161673b74de07c9f3b05bcde437942ccaf3e6f9aae3dd3fa38",
+        "gitBlob": "415c3b4f9e724a1e501e570614ea3aed28598323",
+        "commit": "1e7828e6459d147c3077cbb941011fabe87760b6"
+      },
+      "image": {
+        "path": "preview_layers_exploded.png",
+        "gitBlobSha": "9f55cc2b6072a810121fdc7bd02f773929a88cbb",
+        "bytes": 805123,
+        "url": "https://github.com/hibiki-poi/gemini-catgirl-live2d-studio/blob/1e7828e6459d147c3077cbb941011fabe87760b6/preview_layers_exploded.png",
+        "rawUrl": "https://raw.githubusercontent.com/hibiki-poi/gemini-catgirl-live2d-studio/1e7828e6459d147c3077cbb941011fabe87760b6/preview_layers_exploded.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:13:08.242Z",
+        "sourceSha256": "e9e8f70fcb20614ccb6d93b6d2f263ff8669f2406a556c1f40ad83d2a56924d3",
+        "transport": "isolated-headless-google-chrome",
+        "width": 1440,
+        "height": 860,
+        "format": "png",
+        "frames": 1,
+        "hasAlpha": false,
+        "commit": "1e7828e6459d147c3077cbb941011fabe87760b6"
+      },
+      "declaration": {
+        "line": 37,
+        "text": "![122-Layer RGBA Decomposition & Rig](./preview_layers_exploded.png)"
+      }
+    },
+    {
+      "id": "beyondctx-ai-chan-four-live2d-models",
+      "publication": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/README.md",
+      "publisher": "beyondctx2009",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/beyondctx-ai-chan-four-live2d-models.json",
+        "sha256": "e0c47002e36d4e0f898a020b06813a472c3c070a1cabebd9c311e7128fc71a74",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "characters/deepseek/README.md",
+        "gitBlobSha": "3d1393d98f13c0fad25b40424de38eee64416035",
+        "bytes": 2940,
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/characters/deepseek/README.md",
+        "sourceSha256": "d8eeb24e401ee43757a0238961cbe74f54e1f00f661575a73941cd7bfd4b8e01",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:11:07.743Z",
+        "sha256": "d8eeb24e401ee43757a0238961cbe74f54e1f00f661575a73941cd7bfd4b8e01",
+        "gitBlob": "3d1393d98f13c0fad25b40424de38eee64416035",
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3"
+      },
+      "image": {
+        "path": "docs/media/deepseek.webp",
+        "gitBlobSha": "9ba67a9b88cc0b085c7f63df07e6a354e8447a1c",
+        "bytes": 1267618,
+        "url": "https://github.com/beyondctx2009/ai-chan-live2d/blob/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/deepseek.webp",
+        "rawUrl": "https://raw.githubusercontent.com/beyondctx2009/ai-chan-live2d/e16ab45491bca77421e16e5f0bbd40722b4c36d3/docs/media/deepseek.webp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:13:13.345Z",
+        "sourceSha256": "d2b11d821defe78c83c8d0570d0dd6b44bdf8192c7236d95999d4b8e5855472c",
+        "transport": "isolated-headless-google-chrome",
+        "width": 380,
+        "height": 380,
+        "format": "webp",
+        "frames": 115,
+        "hasAlpha": true,
+        "commit": "e16ab45491bca77421e16e5f0bbd40722b4c36d3"
+      },
+      "declaration": {
+        "line": 7,
+        "text": "![DeepSeek 娘 · 鲸鱼女仆 动态预览](../../docs/media/deepseek.webp)"
+      }
+    }
+  ]
+}

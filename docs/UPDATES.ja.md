@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · キャラクター比較図8点と作者公開の5件
+
+甶丶の Gemini v1.58、Claude v1.59、GPT v1.61 の画集から、8点を個別に検索できる項目として追加。Gemini の集合図4点、Claude の6形態、GPT の Terra 2形態、Astra と Sol 各3世代の比較図を収録した。固定コミット、Git オブジェクト、寸法、SHA-256 を確認し、以前の版から新しい比較図に案内する。原案の ZipZipPipe と二次創作の甶丶を表記。 [Gemini 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-gemini/#related-revision) · [Claude 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-claude/#related-revision) · [GPT 画集](https://selinlee.github.io/ai-moe-atlas/ja/characters/zipzippipe-chatgpt/#related-revision)
+
+虚妄喵と『叛逆神魂』開発チームによるサイバーエンジェルの GPT 娘を追加。透過付き立ち絵6点と、オリジナル画像に対する CC BY 4.0 の表示を確認した。大肥魚の9状態ペット、花生衣柜の衣装8着、Gemini 猫娘の WebGL2 スタジオ、beyondctx2009 の VTube Studio 用モデル4体も収録。各公開者のプレビューと、コードおよび画像の利用条件を確認した。GitHub Star ランキングは283件。 [サイバーエンジェル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#godmew-cyber-angels-gpt-original) · [デスクトップペットとインタラクティブ作品](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive) · [可動モデル](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=rigs)
+
 ### 2026-12-27 · 収録済み28曲のリリース別原盤権表示
 
 「夜に駆ける」「ラビットホール」、K/DA の「MORE」、「反方向的鐘」など28曲に、シングル、アルバム、サウンドトラックの ℗ 表示を追加。曲名、演奏者、トラックとリリースの ID を照合し、独立したヘッドレス Chrome で中国本土向けのリリースページを開いて確認した。原盤権表示のある楽曲は計95曲。別の5曲は同じ版の中国本土向けページが確認待ち。「PLASTIC LOVE」で見つかった表示はコンピレーション盤に適用される。 [楽曲一覧](https://selinlee.github.io/ai-moe-atlas/ja/songs/) · [リリースの確認記録](../content/research/2026-12-27/apple-original-track-recording-notices.json)
