@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 既收录角色设定文章的正文配图
+
+核对 54 篇已收录的 note 作者文章，为 50 篇补上 500 个正文配图入口。已核对 600 个图片响应的尺寸和 SHA-256，保留原文顺序及已有的角色卡链接，去掉正文分隔线和重复图件。 [R.Nori 的五位 AI 立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#rnori-note-five-ai-designs) · [りんくす的四人设定](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#links-lt-axis-four-character-guide) · [マイスタ编辑部关系图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#my-standard-editorial-team-character-chart) · [配图核验记录](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)
+
+カワムラ允许在教程中复制试用 Grok 7 和 Grok 8 示例。りんくす允许使用文中提示词，欢迎发布作品时附原文链接。两处作者说明均已核对，图件转载、改编和再分发条件仍逐件核实。点赞榜本轮无到期项。
+
 ### 2026-12-27 · NotebookLM 两位已有角色的原帖和配图
 
 把あっきーたん的读书女仆「のとちゃん」原帖接入出处目录，核对文章原封面和两张单人图、两张班级合照的尺寸及 SHA-256。せんぴび的「の～とん」增加四人编辑会议的原文入口，文中四处角色配图都与首发图字节一致。转载、头像制作和再分发许可待核。点赞榜本轮无到期项。 [のとちゃん原设](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#akky-notebooklm-noto-chan-original) · [の～とん后续](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#senpibi-nooton-four-person-editorial) · [のとちゃん核验记录](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [の～とん核验记录](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)

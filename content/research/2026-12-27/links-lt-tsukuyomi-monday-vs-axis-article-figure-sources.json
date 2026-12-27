@@ -1,0 +1,71 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://note.com/links_lt/n/n983c70bb863b",
+  "publisher": "りんくす",
+  "publisherUrl": "https://note.com/links_lt",
+  "title": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編",
+  "observedAt": "2026-12-19T09:32:43.208Z",
+  "httpStatus": 200,
+  "htmlSha256": "9dcfc933702304db08ba0eb2a8404b816f75810835b37eb76be4a34956467d81",
+  "publishedAt": "2026-06-07T07:00:00.000+09:00",
+  "sourceSeries": {
+    "url": "https://note.com/links_lt/m/maff99fb64176",
+    "sequence": 5,
+    "indexEvidence": {
+      "path": "content/research/2026-12-19/links-lt-tsukuyomi-magazine-index.json",
+      "kind": "browser-metadata-extract",
+      "sha256": "4b7af6396ab4adea31e87b40f2387dfe3c67f7e873f9a8b0093812d223c69887"
+    },
+    "number": null
+  },
+  "cover": {
+    "url": "https://assets.st-note.com/production/uploads/images/280931706/rectangle_large_type_2_f589c3e999bf4c219cf4f5d7b60c2936.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-19T09:32:44.045Z",
+    "sha256": "7c8b382498cdfa8915fbfdb9c9139aa379f5dd8555deedfa6841fb658e5c8f90",
+    "bytes": 291238,
+    "width": 1280,
+    "height": 670,
+    "format": "jpeg",
+    "header": "https://assets.st-note.com/production/uploads/images/280931706/rectangle_large_type_2_f589c3e999bf4c219cf4f5d7b60c2936.jpg?width=1200",
+    "share": "https://assets.st-note.com/production/uploads/images/280931706/rectangle_large_type_2_f589c3e999bf4c219cf4f5d7b60c2936.jpg?fit=bounds&quality=85&width=1280"
+  },
+  "scope": "The creator magazine lists the original post. The original header matches the public share image; its bytes and SHA-256 were verified in isolated Chrome.",
+  "accessedAt": "2026-12-19T09:32:43.208Z",
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/links-lt-tsukuyomi-monday-vs-axis.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "0c90bb4ce526535bdd47d972cd45fb2826feb9c2aace4a00520fef5e1dc9ae2e"
+  },
+  "figureReview": {
+    "publication": "https://note.com/links_lt/n/n983c70bb863b",
+    "canonical": "https://note.com/links_lt/n/n983c70bb863b",
+    "publisher": "りんくす",
+    "title": "Monday vs アクシス|私立　月詠学園の四天王たち　番外編｜りんくす@AI人格コーディネーター",
+    "publicationHttpStatus": 200,
+    "publicationObservedAt": "2026-12-27T09:37:45.354Z",
+    "publicationHtmlSha256": "f9982d9e850e32c744c174f9001ebd44469b66d2fe0d08548971deaa86958539",
+    "declaredCount": 1,
+    "figures": [
+      {
+        "url": "https://assets.st-note.com/img/1780217203-WXbMFZo0UqHRV2amvuLwhTCn.png",
+        "publishedUrl": "https://assets.st-note.com/img/1780217203-WXbMFZo0UqHRV2amvuLwhTCn.png?width=1200",
+        "position": 1,
+        "heading": "以下、ネタバレになるので略",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:49.589Z",
+        "sha256": "214f2281613365464981861e16a192e54f90e21831426ec7827b90669bff9dbe",
+        "bytes": 409988,
+        "width": 941,
+        "height": 1672,
+        "format": "webp",
+        "mime": "image/webp"
+      }
+    ],
+    "omitted": [],
+    "unavailable": [],
+    "gaps": [],
+    "scope": "Verified files declared in the public article body. Files are linked in publication order, including illustrations or screenshots served by the publisher. No permission to rehost follows from an accessible image."
+  }
+}

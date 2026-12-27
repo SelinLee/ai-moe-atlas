@@ -183,6 +183,7 @@ for (const cover of uploadCovers.bilibiliPostImages) {
 const notePublication = /^(https:\/\/note\.com\/[a-zA-Z0-9_]+)\/n\/n[0-9a-f]+$/;
 const noteImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/rectangle_large_type_2_[0-9a-f]+\.(jpe?g|png|webp)$/;
 const noteFigureImage = /^https:\/\/assets\.st-note\.com\/img\/\d+-[A-Za-z0-9_-]+\.(jpe?g|png|webp|gif)$/;
+const noteLegacyFigureImage = /^https:\/\/assets\.st-note\.com\/production\/uploads\/images\/\d+\/picture_pc_[0-9a-f]+\.(jpe?g|png|webp|gif)$/;
 for (const cover of uploadCovers.noteCovers) {
   const record=recordsByUrl.get(cover.publication);
   const [imagePath, imageQuery]=cover.imageUrl.split('?');
@@ -232,7 +233,8 @@ for (const cover of uploadCovers.noteCovers) {
         !digestPattern.test(review.publicationHtmlSha256) || !Number.isFinite(Date.parse(review.publicationObservedAt)) ||
         !links.length || links.some(link => {
           const figure=figures.get(link.url);
-          return !figure || !noteFigureImage.test(figure.url) || figure.publishedUrl?.split('?')[0]!==figure.url ||
+          return !figure || !(noteFigureImage.test(figure.url) || noteLegacyFigureImage.test(figure.url)) ||
+            figure.publishedUrl?.split('?')[0]!==figure.url ||
             figure.httpStatus!==200 || !digestPattern.test(figure.sha256) ||
             ![figure.width,figure.height,figure.bytes].every(value => Number.isSafeInteger(value) && value>0) ||
             !(Date.parse(figure.observedAt)>=Date.parse(review.publicationObservedAt));

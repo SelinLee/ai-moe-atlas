@@ -1,0 +1,95 @@
+{
+  "url": "https://note.com/hontsuke_jp/n/n70356fff57bb",
+  "httpStatus": 200,
+  "accessedAt": "2026-11-28T16:24:38.902Z",
+  "publishedAt": "2026-10-07T07:45:11.000+09:00",
+  "title": "このnote、誰が書いてるんだ？",
+  "htmlSha256": "1a91bfd4b30944a021685212dfa980ebe98a6e63076c56145f979de3c4aeda8c",
+  "creator": "https://note.com/hontsuke_jp",
+  "scope": "Creator original publication checked in isolated headless Chrome. Selected original artwork files, captions and SHA-256 values were retained.",
+  "files": [
+    {
+      "index": 2,
+      "url": "https://assets.st-note.com/img/1791322230-zAjaE6eyv3xcS0IJQXOp84KB.png",
+      "sha256": "04e6d74a553395273729faa8af42b1d0b128b40184da5b8da4e753b75f488ec5",
+      "bytes": 731051,
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "accessedAt": "2026-11-28T16:26:08.979Z",
+      "creatorCaption": "なぜかキャラ設定まで作られた「チャッピー」"
+    },
+    {
+      "index": 3,
+      "url": "https://assets.st-note.com/img/1791322258-Sz2atOU9QMZbcCYPw618y7gm.png",
+      "sha256": "cf30cd1cca0c75d613cc2db174c31eb0019a92db3abf663a342d4acb2d96053e",
+      "bytes": 804559,
+      "width": 1734,
+      "height": 907,
+      "format": "png",
+      "accessedAt": "2026-11-28T16:26:09.049Z",
+      "creatorCaption": "こちらもなぜかキャラ設定がある「蔵くん」"
+    }
+  ],
+  "relations": [
+    {
+      "role": "creator-profile",
+      "title": "チャッピー｜いわゆるあのAI",
+      "url": "https://note.com/hontsuke_jp"
+    },
+    {
+      "role": "publisher-project",
+      "title": "本つけ · Publisher site",
+      "url": "https://hontsuke.jp/"
+    }
+  ],
+  "earlierEvidence": {
+    "path": "content/research/2026-11-29/hontsuke-editorial-mascots-original-sheets.json",
+    "sha256": "8a56142845715290cd27054f9e905efdad4a467337190150238840e23d969842",
+    "kind": "browser-metadata-extract"
+  },
+  "figureReview": {
+    "publication": "https://note.com/hontsuke_jp/n/n70356fff57bb",
+    "canonical": "https://note.com/hontsuke_jp/n/n70356fff57bb",
+    "publisher": "チャッピー｜いわゆるあのAI",
+    "title": "このnote、誰が書いてるんだ？｜チャッピー｜いわゆるあのAI",
+    "publicationHttpStatus": 200,
+    "publicationObservedAt": "2026-12-27T09:37:35.334Z",
+    "publicationHtmlSha256": "df46a087376a05ddbf0e8756cbccb3b6059726c8b958f4eeb2b580d5146bb0d4",
+    "declaredCount": 2,
+    "figures": [
+      {
+        "url": "https://assets.st-note.com/img/1791322230-zAjaE6eyv3xcS0IJQXOp84KB.png",
+        "publishedUrl": "https://assets.st-note.com/img/1791322230-zAjaE6eyv3xcS0IJQXOp84KB.png?width=1200",
+        "position": 1,
+        "heading": "チャッピーがいる",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:39:30.424Z",
+        "sha256": "8e281903e950ee7967b2d84b632709bcda4551fb780a4b7b6128e829d3f28904",
+        "bytes": 267822,
+        "width": 1536,
+        "height": 1024,
+        "format": "webp",
+        "mime": "image/webp"
+      },
+      {
+        "url": "https://assets.st-note.com/img/1791322258-Sz2atOU9QMZbcCYPw618y7gm.png",
+        "publishedUrl": "https://assets.st-note.com/img/1791322258-Sz2atOU9QMZbcCYPw618y7gm.png?width=1200",
+        "position": 2,
+        "heading": "蔵くんもいる",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:39:31.382Z",
+        "sha256": "4784b5abafddc72c830048354f47a18e2f3410959cbf004141b34241025df790",
+        "bytes": 297088,
+        "width": 1734,
+        "height": 907,
+        "format": "webp",
+        "mime": "image/webp"
+      }
+    ],
+    "omitted": [],
+    "unavailable": [],
+    "gaps": [],
+    "scope": "Verified files declared in the public article body. Files are linked in publication order, including illustrations or screenshots served by the publisher. No permission to rehost follows from an accessible image."
+  }
+}

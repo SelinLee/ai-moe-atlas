@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 収録済みのキャラクター設定記事に本文画像の出典を追加
+
+収録済みの note 記事 54 件を調べ、50 件に本文画像のリンク 500 点を追加した。画像応答 600 点の寸法と SHA-256 を確認。掲載順と既存のキャラクターシートへの案内を残し、区切り線と重複画像は除いた。 [R.Nori の AI 5人の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#rnori-note-five-ai-designs) · [りんくすの四天王の設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#links-lt-axis-four-character-guide) · [マイスタ編集部の人物相関図](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#my-standard-editorial-team-character-chart) · [画像の確認記録](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)
+
+カワムラは Grok 7・Grok 8 のサンプルをコピーして試せると案内している。りんくすはプロンプトの利用を認め、作品公開時の原記事リンクを歓迎している。両方の記述を原記事で照合した。画像の転載・改変・再配布の許諾は作品ごとに確認する。今回はいいね数の再確認期限に達した投稿なし。
+
 ### 2026-12-27 · NotebookLM の既収録キャラクター2件の原記事と画像
 
 あっきーたんの「のとちゃん」原案記事を掲載。カバー、単独の2点、集合画2点の寸法と SHA-256 を確認した。せんぴびの「の～とん」には4人の編集会議の記事を追加。本文の4箇所のイラストは初出の画像と同じファイル。転載、アイコン作成、再配布の許諾は確認待ち。今回はいいね数の再確認期限に達した投稿なし。 [のとちゃん原案](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#akky-notebooklm-noto-chan-original) · [の～とんの続編](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#senpibi-nooton-four-person-editorial) · [のとちゃんの確認記録](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [の～とんの確認記録](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)

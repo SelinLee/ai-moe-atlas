@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Article illustrations for existing character design entries
+
+Reviewed 54 existing note posts and added 500 illustration links to 50 entries. Checked the dimensions and SHA-256 of 600 image responses. The links follow the order of the articles and preserve previously labeled character sheets. Dividers and duplicates were omitted. [R.Nori’s five AI designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#rnori-note-five-ai-designs) · [Links’s four-character guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#links-lt-axis-four-character-guide) · [My Standard editorial team chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#my-standard-editorial-team-character-chart) · [Illustration verification log](../content/research/2026-12-27/note-character-and-design-article-figure-index-december-27.json)
+
+Kawamura allows readers to copy and try the Grok 7 and Grok 8 tutorial examples. Links permits use of the prompts and welcomes a backlink when readers publish their work. Both statements were checked in the original articles. Image republication, adaptation and redistribution require item-by-item confirmation. No like counts were due for review.
+
 ### 2026-12-27 · Original posts and illustrations for two existing NotebookLM characters
 
 Added あっきーたん’s original Noto-chan post to the source directory and verified the dimensions and SHA-256 of its cover, two solo portraits and two class scenes. Added せんぴび’s four-person editorial meeting with Nōton. The credited portrait at all four positions matches the original file. Permission for republication, avatar crops and redistribution remains unconfirmed. No like counts were due for review. [Noto-chan’s original post](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#akky-notebooklm-noto-chan-original) · [Nōton’s follow-up](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#senpibi-nooton-four-person-editorial) · [Noto-chan evidence](../content/research/2026-12-27/akky-noto-chan-original-publication.json) · [Nōton evidence](../content/research/2026-12-27/senpibi-nooton-four-person-editorial.json)

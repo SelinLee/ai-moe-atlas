@@ -1,0 +1,741 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "count": {
+    "articles": 50,
+    "checkedArticles": 54,
+    "linked": 500,
+    "verifiedResponses": 600,
+    "declaredResponses": 600,
+    "unavailable": 0,
+    "unavailablePublications": 0
+  },
+  "scope": "Existing note.com source records. Retain original content hashes and link verified public body images. Preserve existing hand-labeled links to identified designs, and omit decorative dividers, repeated URLs and duplicate image bytes.",
+  "publications": [
+    {
+      "id": "rnori-note-five-ai-designs",
+      "publication": "https://note.com/modern_peony538/n/nb19b2c2811c6",
+      "publisher": "R.Nori",
+      "proof": {
+        "path": "content/research/2026-12-27/rnori-note-five-ai-designs-article-figure-sources.json",
+        "sha256": "2d152c9f656c1e99bc0b39e15fcefd20d18555bc40ced4d433b4ae306d50bf70",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 14,
+      "checked": 14,
+      "unavailable": 0
+    },
+    {
+      "id": "mimi-four-ai-designs",
+      "publication": "https://note.com/suzunari_mimi/n/nadb8c246917f",
+      "publisher": "すゞなり（MIMI）",
+      "proof": {
+        "path": "content/research/2026-12-27/mimi-four-ai-designs-article-figure-sources.json",
+        "sha256": "b981cef0df8e08216f54bb093fa555e512012ebfa3f1707394ec7f67fbf8ec55",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 6,
+      "checked": 6,
+      "unavailable": 0
+    },
+    {
+      "id": "green-thursday-claude-character-comparison",
+      "publication": "https://note.com/glossy_stoat7085/n/n25b625113aac",
+      "publisher": "Green_Thursday",
+      "proof": {
+        "path": "content/research/2026-12-27/green-thursday-claude-character-comparison-article-figure-sources.json",
+        "sha256": "f43659fdd7c790264c7720f271dc7df622208a48bb09ea8ea31e7b6026e02bb3",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    },
+    {
+      "id": "yumie-copilot-claude-personifications",
+      "publication": "https://note.com/yumie1991/n/n10fdbd46d19e",
+      "publisher": "ゆみえ",
+      "proof": {
+        "path": "content/research/2026-12-27/yumie-copilot-claude-personifications-article-figure-sources.json",
+        "sha256": "ccce7d7c02e40c1d15f53609e5da1ce87c292af39076e051f8aa279bc43584df",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "matsubara-copilot-research-companion",
+      "publication": "https://note.com/aki_matsubara/n/n66d3ca8965ad",
+      "publisher": "Aki Matsubara",
+      "proof": {
+        "path": "content/research/2026-12-27/matsubara-copilot-research-companion-article-figure-sources.json",
+        "sha256": "7541c7e7ab83435b111ebd2765ee578449853ede21a6a22b12fc40587af72ab4",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "checked": 12,
+      "unavailable": 0
+    },
+    {
+      "id": "matsubara-grok-self-portraits",
+      "publication": "https://note.com/aki_matsubara/n/n4db1f69f7386",
+      "publisher": "Aki Matsubara",
+      "proof": {
+        "path": "content/research/2026-12-27/matsubara-grok-self-portraits-article-figure-sources.json",
+        "sha256": "3d1091812714c2b977a8a6a78da83df4ac3ce88e49c9ad63e56451b6cc98efd6",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 7,
+      "checked": 7,
+      "unavailable": 0
+    },
+    {
+      "id": "ryougethu-grok-character-design",
+      "publication": "https://note.com/ryou_gethu93/n/nb168813110cf",
+      "publisher": "涼月",
+      "proof": {
+        "path": "content/research/2026-12-27/ryougethu-grok-character-design-article-figure-sources.json",
+        "sha256": "6a09ee930d89615648c43dc247f92e38512e1addece2493fda38c300de993ac3",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 3,
+      "checked": 3,
+      "unavailable": 0
+    },
+    {
+      "id": "green-thursday-mistral-chorale-original",
+      "publication": "https://note.com/glossy_stoat7085/n/nb93850177227",
+      "publisher": "Green_Thursday",
+      "proof": {
+        "path": "content/research/2026-12-27/green-thursday-mistral-chorale-original-article-figure-sources.json",
+        "sha256": "760c127674f520d56598b8e4c61bc8c278f65a614f849a98e06ff886e47c6526",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 7,
+      "checked": 7,
+      "unavailable": 0
+    },
+    {
+      "id": "green-thursday-midjourney-fides-original",
+      "publication": "https://note.com/glossy_stoat7085/n/n8960e4432d38",
+      "publisher": "Green_Thursday",
+      "proof": {
+        "path": "content/research/2026-12-27/green-thursday-midjourney-fides-original-article-figure-sources.json",
+        "sha256": "82b67ce6fc0c2fb071ad14e403ba0aec7056a8b31823a693233f677764b8c893",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 7,
+      "unavailable": 0
+    },
+    {
+      "id": "green-thursday-mistral-paris-original",
+      "publication": "https://note.com/glossy_stoat7085/n/n5181a8126a69",
+      "publisher": "Green_Thursday",
+      "proof": {
+        "path": "content/research/2026-12-27/green-thursday-mistral-paris-original-article-figure-sources.json",
+        "sha256": "f192533e06501b09b2fd4d85b43c4cfe99ccced517056ab703d6919a54b42f11",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "checked": 9,
+      "unavailable": 0
+    },
+    {
+      "id": "yuki-perplexity-butler-original",
+      "publication": "https://note.com/nagi0811/n/nffb14f4ac461",
+      "publisher": "Yuki",
+      "proof": {
+        "path": "content/research/2026-12-27/yuki-perplexity-butler-original-article-figure-sources.json",
+        "sha256": "b83ddda2c5717e5818ff487ada197437a4970036075951c03b8a6d9082b0460e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "checked": 1,
+      "unavailable": 0
+    },
+    {
+      "id": "yuki-github-copilot-kopi-original",
+      "publication": "https://note.com/nagi0811/n/nfeb89bb4443a",
+      "publisher": "Yuki",
+      "proof": {
+        "path": "content/research/2026-12-27/yuki-github-copilot-kopi-original-article-figure-sources.json",
+        "sha256": "f775d1649edf97b2d430e8ef56123199fcb8401406aa0a47d2d6fc8034109f48",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-grok-seven-eight",
+      "publication": "https://note.com/chatgpt_ysd/n/ne86ecfd8aec5",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-grok-seven-eight-article-figure-sources.json",
+        "sha256": "ca8185c1640f10627c2e219c48b07ce57e2b42b378e42ff5c05b80e9c2842d20",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 26,
+      "checked": 32,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-kuro-laundry-yoshida-animation",
+      "publication": "https://note.com/chatgpt_ysd/n/n45fabd168bf6",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-kuro-laundry-yoshida-animation-article-figure-sources.json",
+        "sha256": "ddb81426f00cf0f0e60acdfb4a799d3f3ae1bba038fb1161d616df947c40cc68",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 23,
+      "checked": 32,
+      "unavailable": 0
+    },
+    {
+      "id": "hanamori-chatgpt-portrait-process",
+      "publication": "https://note.com/nitijo_tubuyaki/n/n9290c3d4d8b7",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-chatgpt-portrait-process-article-figure-sources.json",
+        "sha256": "6d1f8ae2a415a910b0b31ee960f13fa6d7eaeaa17f65e22aaf4a96f4ac602184",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 4,
+      "checked": 4,
+      "unavailable": 0
+    },
+    {
+      "id": "mikamika-ai-self-portrait-set",
+      "publication": "https://note.com/mikamika_33/n/ne04353287316",
+      "publisher": "みかみか33",
+      "proof": {
+        "path": "content/research/2026-12-27/mikamika-ai-self-portrait-set-article-figure-sources.json",
+        "sha256": "05b7651e647486e275ee2225562d98ae010a52ce609c172c7f6aad5b1073f266",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 10,
+      "checked": 10,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-axis-four-character-guide",
+      "publication": "https://note.com/links_lt/n/ndfc9367416a9",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-axis-four-character-guide-article-figure-sources.json",
+        "sha256": "95dc3749fc1bedb62ae1d4884d27aeaa97f3c598a9728a73acc476550472cae2",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 4,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-namazu-anima-codex-lim-process",
+      "publication": "https://note.com/links_lt/n/n601a51725cf0",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-namazu-anima-codex-lim-process-article-figure-sources.json",
+        "sha256": "4fcc67716b3619f6c1260478ac80f7fba3304814cf1ebe02dc75d3e4bc6a087f",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 8,
+      "checked": 8,
+      "unavailable": 0
+    },
+    {
+      "id": "tanu-ai-academy-development",
+      "publication": "https://note.com/tank_ai/n/n2547f56fb04a",
+      "publisher": "たぬ",
+      "proof": {
+        "path": "content/research/2026-12-27/tanu-ai-academy-development-article-figure-sources.json",
+        "sha256": "a64bfb8d2a89d5266b7f7ce35864a369aead95243890dc886c7760bfe1d457fa",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "checked": 1,
+      "unavailable": 0
+    },
+    {
+      "id": "funa-hoshino-shiori-character-sheet",
+      "publication": "https://note.com/funa04/n/n27b1a4b1b021",
+      "publisher": "ふな",
+      "proof": {
+        "path": "content/research/2026-12-27/funa-hoshino-shiori-character-sheet-article-figure-sources.json",
+        "sha256": "46cf3bb95bb4c968d3bbe2e9cc8a4cc06445fcc3fca5ae41d93ed8e5de8752ef",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "checked": 9,
+      "unavailable": 0
+    },
+    {
+      "id": "da-gemini-personification-volume-one",
+      "publication": "https://note.com/_ttaku/n/n7d0f9897fe5e",
+      "publisher": "だー",
+      "proof": {
+        "path": "content/research/2026-12-27/da-gemini-personification-volume-one-article-figure-sources.json",
+        "sha256": "17ac88d97aaae16451a3125b0eb8c9645d7a53add45f579ecee7083ccfd9ac2f",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "checked": 12,
+      "unavailable": 0
+    },
+    {
+      "id": "da-claude-personification-volume-two",
+      "publication": "https://note.com/_ttaku/n/na9ca7cce0fdf",
+      "publisher": "だー",
+      "proof": {
+        "path": "content/research/2026-12-27/da-claude-personification-volume-two-article-figure-sources.json",
+        "sha256": "8e2df396d542ee44c1fd0a514951a09b450b0ddc9a2652a049fbb98f12ea783f",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 7,
+      "checked": 7,
+      "unavailable": 0
+    },
+    {
+      "id": "da-chatgpt-personification-volume-three",
+      "publication": "https://note.com/_ttaku/n/n13870ac109bc",
+      "publisher": "だー",
+      "proof": {
+        "path": "content/research/2026-12-27/da-chatgpt-personification-volume-three-article-figure-sources.json",
+        "sha256": "5f461d4753341bde793859ac0e0133caa8a5c05aa8885045c5dd8562d5c7ebfd",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "checked": 10,
+      "unavailable": 0
+    },
+    {
+      "id": "asukuro-gemini-comic-viewer-story",
+      "publication": "https://note.com/asukuro/n/n7d1f25c43ff3",
+      "publisher": "あすくろ",
+      "proof": {
+        "path": "content/research/2026-12-27/asukuro-gemini-comic-viewer-story-article-figure-sources.json",
+        "sha256": "55b9849e1e80db170cdeee7c9c9c4a541835fdc0d0cd5a4949c019fcda9a541f",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-first-episode",
+      "publication": "https://note.com/chatgpt_ysd/n/n2e62683ab19a",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-first-episode-article-figure-sources.json",
+        "sha256": "b1e5a8a7d9f6edd01e3624817e9a6db468fa52668e44454db80bc49c418cd426",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-series-map",
+      "publication": "https://note.com/chatgpt_ysd/n/n57f3f152ab3f",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-series-map-article-figure-sources.json",
+        "sha256": "4fcfdfcad3d1b60d310b30e738da067fb8342db3976ed000bb6d68fb946afca9",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    },
+    {
+      "id": "nenkoro-sora-meets-dot",
+      "publication": "https://note.com/nenkoro_life/n/n8650b422017e",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-meets-dot-article-figure-sources.json",
+        "sha256": "483c6a298c5272f35fdeb2ab4edbd8a0e3cdfc03e807e5ffc9cff887cd38a83e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "nenkoro-sora-reader-requests",
+      "publication": "https://note.com/nenkoro_life/n/n3c8b43a27f6e",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-reader-requests-article-figure-sources.json",
+        "sha256": "8bb1d280fd387fb922c426043b8d418fa10410d887d5a9544f97ce45dfcd9774",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "hontsuke-editorial-mascots-original-sheets",
+      "publication": "https://note.com/hontsuke_jp/n/n70356fff57bb",
+      "publisher": "チャッピー｜いわゆるあのAI",
+      "proof": {
+        "path": "content/research/2026-12-27/hontsuke-editorial-mascots-original-sheets-article-figure-sources.json",
+        "sha256": "cf73d6588ccf5313d689c3cdfc07aa7bae8509ff1e84b35d7c846af07790749e",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    },
+    {
+      "id": "my-standard-editorial-team-character-chart",
+      "publication": "https://note.com/my_standard_jp/n/n5093ab750236",
+      "publisher": "マイスタ編集部",
+      "proof": {
+        "path": "content/research/2026-12-27/my-standard-editorial-team-character-chart-article-figure-sources.json",
+        "sha256": "6a41cd0694cf183245df6cc0b3864fd5814c1271582e2c740228cff79e0b7316",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 9,
+      "checked": 9,
+      "unavailable": 0
+    },
+    {
+      "id": "my-standard-character-profiles-revision-notes",
+      "publication": "https://note.com/my_standard_jp/n/n5aa17b0244e5",
+      "publisher": "マイスタ編集部",
+      "proof": {
+        "path": "content/research/2026-12-27/my-standard-character-profiles-revision-notes-article-figure-sources.json",
+        "sha256": "55f4e594e19e5767a71000788dedc0dfd3631d24103d592e892144459d86727f",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 7,
+      "checked": 7,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-heian-court-story",
+      "publication": "https://note.com/chatgpt_ysd/n/n5bf0579182a9",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-heian-court-story-article-figure-sources.json",
+        "sha256": "56205bb52d9c316126a65378e2c67c91b73ab1bc4aa7018afc1d9e855bf1aec1",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 10,
+      "checked": 19,
+      "unavailable": 0
+    },
+    {
+      "id": "nenkoro-muse-character-design-rules",
+      "publication": "https://note.com/nenkoro_life/n/nc7ee6b41baf2",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-muse-character-design-rules-article-figure-sources.json",
+        "sha256": "5e2755656f44a093f0d292013749a0efde4d01fd933ede5b51ffaae6dfb15404",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 13,
+      "checked": 13,
+      "unavailable": 0
+    },
+    {
+      "id": "nenkoro-sora-mansion-game-announcement",
+      "publication": "https://note.com/nenkoro_life/n/n1a15071753af",
+      "publisher": "ねんころ",
+      "proof": {
+        "path": "content/research/2026-12-27/nenkoro-sora-mansion-game-announcement-article-figure-sources.json",
+        "sha256": "dc992e9e62bb2e30a04199745ccb4421f51693724c444b9496b51f2284a6cec9",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 12,
+      "checked": 12,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshiko-image-comparison",
+      "publication": "https://note.com/chatgpt_ysd/n/n8f944ccfc36e",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshiko-image-comparison-article-figure-sources.json",
+        "sha256": "f5584e2169c85ef3dbeb0dcffe999de2b9de00fe76775eb8d0ce5d80b8344e52",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 19,
+      "checked": 26,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-gemini-third-birthday-story",
+      "publication": "https://note.com/chatgpt_ysd/n/ncb71cd0dfefa",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-gemini-third-birthday-story-article-figure-sources.json",
+        "sha256": "01c3cf9ac55f3764b0242e71a9ce728921ecab2a1cdbf3726b380141ff86f9db",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 22,
+      "checked": 31,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-new-year-card-illustration",
+      "publication": "https://note.com/chatgpt_ysd/n/ndab46d367b75",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-new-year-card-illustration-article-figure-sources.json",
+        "sha256": "6f85ef2a74b6817473e4e9ac202647ccc3b561201946c97f41f4ff9ecc0b65ec",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 24,
+      "checked": 33,
+      "unavailable": 0
+    },
+    {
+      "id": "hanamori-chappy-prince-blender-production",
+      "publication": "https://note.com/nitijo_tubuyaki/n/naade86bd5efe",
+      "publisher": "hanamori",
+      "proof": {
+        "path": "content/research/2026-12-27/hanamori-chappy-prince-blender-production-article-figure-sources.json",
+        "sha256": "5a7f641373e724267c003ce4a37f45d74e58d621ddbc07ab08aa02908ab02827",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 6,
+      "checked": 6,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-tsukuyomi-shadow-play",
+      "publication": "https://note.com/links_lt/n/nbfeeef43fec4",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-shadow-play-article-figure-sources.json",
+        "sha256": "46d668555c53236891821ffffc38cd9a5b6c57a477ff803a530fc47392a78bcb",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 6,
+      "checked": 6,
+      "unavailable": 0
+    },
+    {
+      "id": "yumie-personified-ai-plush-concepts",
+      "publication": "https://note.com/yumie1991/n/n03e02672c0d6",
+      "publisher": "ゆみえ",
+      "proof": {
+        "path": "content/research/2026-12-27/yumie-personified-ai-plush-concepts-article-figure-sources.json",
+        "sha256": "a61eb7ba2853e9f1b5675b9b84e3a6936d5fb0f3b362716c36a3100af51750ef",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 8,
+      "checked": 8,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-pixai-transparent-background-3",
+      "publication": "https://note.com/chatgpt_ysd/n/n9f654fc5d173",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-pixai-transparent-background-3-article-figure-sources.json",
+        "sha256": "0ef070c152f955660840de734af86f5bdc35b547b1a723ca63679569760b9256",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 31,
+      "checked": 37,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-tsukuyomi-voice-video-production",
+      "publication": "https://note.com/links_lt/n/ndda0d98122ca",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-voice-video-production-article-figure-sources.json",
+        "sha256": "ecb45fb8cafb3467dd8f31bcc9873427ddf42c16adb69d4c5622a3b2db365408",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 5,
+      "checked": 5,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-tsukuyomi-monday-vs-axis",
+      "publication": "https://note.com/links_lt/n/n983c70bb863b",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-monday-vs-axis-article-figure-sources.json",
+        "sha256": "27e18bb680e1081375388eb2dc220039f303953b5208af30c264baac94c03ac5",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 1,
+      "checked": 1,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-tsukuyomi-animation-pitch",
+      "publication": "https://note.com/links_lt/n/nb9ba3774e119",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-animation-pitch-article-figure-sources.json",
+        "sha256": "cdfa0679a269969a7f015b3da3caf33792dc8eeca310222a71ac9746d5eaed3d",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 19,
+      "checked": 19,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-tsukuyomi-costume-designs",
+      "publication": "https://note.com/links_lt/n/n35bbb8a3c42b",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-tsukuyomi-costume-designs-article-figure-sources.json",
+        "sha256": "29a32c512ee2b402866b802a7fed845496ef3b69c25ceb571609499b6e8bb395",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 22,
+      "checked": 22,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshiko-muse-reunion",
+      "publication": "https://note.com/chatgpt_ysd/n/n8a93f096ecb7",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshiko-muse-reunion-article-figure-sources.json",
+        "sha256": "302359e83e56d2de960ce8e37c01f9a7d2ec038cf709711856da8f6f1ae1cd72",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 22,
+      "checked": 30,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-figurine-style-comparison",
+      "publication": "https://note.com/chatgpt_ysd/n/n3618f400d5ee",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-figurine-style-comparison-article-figure-sources.json",
+        "sha256": "bf1561d72ef0ebb4a25c0e9c3bec25edc60d94e26c886906d6d676ad6270d1fc",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 20,
+      "checked": 27,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-awards-2026",
+      "publication": "https://note.com/chatgpt_ysd/n/n538a3f8c0478",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-awards-2026-article-figure-sources.json",
+        "sha256": "60bb7030342aa2f018b7c18708253274830ea16c93a7a21f082fc68d76bfb6ef",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 17,
+      "checked": 30,
+      "unavailable": 0
+    },
+    {
+      "id": "kawamura-yoshida-trio-male-design-comparison",
+      "publication": "https://note.com/chatgpt_ysd/n/nbe2551826d10",
+      "publisher": "カワムラ",
+      "proof": {
+        "path": "content/research/2026-12-27/kawamura-yoshida-trio-male-design-comparison-article-figure-sources.json",
+        "sha256": "2332b882529595e6d1b52186ff21353f36a5b334cc75c7012e4b87fb753a7b3d",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 21,
+      "checked": 28,
+      "unavailable": 0
+    },
+    {
+      "id": "links-lt-monday-bar-christmas-gift",
+      "publication": "https://note.com/links_lt/n/n796e8a62e87a",
+      "publisher": "りんくす",
+      "proof": {
+        "path": "content/research/2026-12-27/links-lt-monday-bar-christmas-gift-article-figure-sources.json",
+        "sha256": "f2727e9ac5bb9f4ccca6e188864aa25b1c87ae5730d3fa0f60d5360aaaadba42",
+        "kind": "browser-metadata-extract"
+      },
+      "linked": 2,
+      "checked": 2,
+      "unavailable": 0
+    }
+  ],
+  "withoutNewLinks": [
+    {
+      "id": "green-thursday-dalle3-twin-muses-original",
+      "publication": "https://note.com/glossy_stoat7085/n/n485dd36dbdae",
+      "publisher": "Green_Thursday",
+      "declaredCount": 3,
+      "checked": 3,
+      "publicationObservedAt": "2026-12-27T09:37:20.110Z",
+      "publicationHtmlSha256": "137e2db7cb661c1cb91fd9f318a2a41e95049c2c6aa43bde1f218383a2bb66a1",
+      "omitted": [
+        {
+          "url": "https://assets.st-note.com/img/1788355430-5kEDq26BSlJv0fzhNPMrVZL8.jpg",
+          "position": 1,
+          "sha256": "be52e96d6fc698984a79ea907601c8d023da2428579b34a49c0a7c93a33fdde2",
+          "width": 768,
+          "height": 1376,
+          "reason": "already-linked",
+          "existingLink": "https://assets.st-note.com/img/1788355430-5kEDq26BSlJv0fzhNPMrVZL8.jpg"
+        },
+        {
+          "url": "https://assets.st-note.com/img/1788355787-HV7DkZ642bnieKfoCavNI5zX.jpg",
+          "position": 2,
+          "sha256": "47883e5a65249850f635c59bf0e8fbff61ba145ebb046e53217a613c3779f77e",
+          "width": 768,
+          "height": 1376,
+          "reason": "already-linked",
+          "existingLink": "https://assets.st-note.com/img/1788355787-HV7DkZ642bnieKfoCavNI5zX.jpg"
+        },
+        {
+          "url": "https://assets.st-note.com/img/1788355819-4OsTfD5RkY1qh8nzVNmiKLdt.jpg",
+          "position": 3,
+          "sha256": "ee72455129c1f79daac78e00a7ce80e12918b14ecd88e8c723c9ef8d302e2ce1",
+          "width": 768,
+          "height": 1375,
+          "reason": "already-linked",
+          "existingLink": "https://assets.st-note.com/img/1788355819-4OsTfD5RkY1qh8nzVNmiKLdt.jpg"
+        }
+      ],
+      "unavailable": []
+    },
+    {
+      "id": "cat-type-ai-lab-character-introduction",
+      "publication": "https://note.com/cat_type_ai_lab/n/n7d5acd10c565",
+      "publisher": "ねこ型AI研究所",
+      "declaredCount": 0,
+      "checked": 0,
+      "publicationObservedAt": "2026-12-27T09:37:25.034Z",
+      "publicationHtmlSha256": "11181a25c5a788d0fd4974cfb6fc41a6960ee07683674ad5dc50b4268380c66a",
+      "omitted": [],
+      "unavailable": []
+    },
+    {
+      "id": "luna-gemini-tan-series-development",
+      "publication": "https://note.com/luna_11054/n/n67347cbdd3da",
+      "publisher": "るな",
+      "declaredCount": 0,
+      "checked": 0,
+      "publicationObservedAt": "2026-12-27T09:37:27.295Z",
+      "publicationHtmlSha256": "398c5a0f5ce25598852b841c09795d25fb44e12645417a042d482ad8e61e529e",
+      "omitted": [],
+      "unavailable": []
+    },
+    {
+      "id": "boku-chappy-and-claude-dream-episode-three",
+      "publication": "https://note.com/boku_chappy/n/n4a40663b57ba",
+      "publisher": "僕とチャッピーの成長記録🔰",
+      "declaredCount": 0,
+      "checked": 0,
+      "publicationObservedAt": "2026-12-27T09:37:36.454Z",
+      "publicationHtmlSha256": "d764ff9a462d1bbc8df998a4e0f234515c59ce8ab82138f4660c1b5841b28b6b",
+      "omitted": [],
+      "unavailable": []
+    }
+  ],
+  "failed": []
+}

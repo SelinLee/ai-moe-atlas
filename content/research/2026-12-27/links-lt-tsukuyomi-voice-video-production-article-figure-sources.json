@@ -1,0 +1,148 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://note.com/links_lt/n/ndda0d98122ca",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-19T05:41:24.471Z",
+  "publishedAt": "2026-12-15T07:00:00+09:00",
+  "publisher": "りんくす@AI人格コーディネーター",
+  "publisherUrl": "https://note.com/links_lt",
+  "title": "動画生成での音声の再現度の検証",
+  "htmlSha256": "8da42f9349753ef99754021eabd29cf4d2175e6c455dc77cdd4f7a52ccce9e41",
+  "scope": "Creator’s process notes include the original character introduction link and describe a one-minute animation. No evaluations of current software beyond the author’s own account are implied.",
+  "relations": [
+    {
+      "role": "creator-profile",
+      "title": "りんくす",
+      "url": "https://note.com/links_lt"
+    },
+    {
+      "role": "creator-character-roster",
+      "title": "りんくす · 月詠学園",
+      "url": "https://aihikiyose.com/"
+    }
+  ],
+  "usage": "external-link-only",
+  "cover": {
+    "metadata": {
+      "canonical": "https://note.com/links_lt/n/ndda0d98122ca",
+      "share": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?fit=bounds&quality=85&width=1280",
+      "declared": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?width=1200",
+      "current": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?width=1240"
+    },
+    "rendered": {
+      "url": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?width=1240",
+      "httpStatus": 200,
+      "sha256": "837520c5708ee46912e8afc9d77c5e12cc2580b183ea085104b9a72f63bdad61"
+    },
+    "direct": {
+      "url": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?width=1240",
+      "httpStatus": 200,
+      "sha256": "837520c5708ee46912e8afc9d77c5e12cc2580b183ea085104b9a72f63bdad61"
+    },
+    "raw": {
+      "url": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png",
+      "httpStatus": 403,
+      "sha256": null
+    },
+    "image": {
+      "httpStatus": 200,
+      "url": "https://assets.st-note.com/production/uploads/images/348529107/rectangle_large_type_2_7a14bb1d2eb7e63334f6c1dc02ff46c4.png?width=1240",
+      "sha256": "837520c5708ee46912e8afc9d77c5e12cc2580b183ea085104b9a72f63bdad61",
+      "bytes": 50278,
+      "width": 1240,
+      "height": 649,
+      "observedAt": "2026-12-19T05:41:32.541Z"
+    }
+  },
+  "earlierEvidence": {
+    "path": "content/research/2026-12-19/links-lt-tsukuyomi-voice-video-production.json",
+    "sha256": "174b85f73a05e441047e98b997e338290eda04bd37f6fda504f75ae10afd6b3a",
+    "kind": "browser-metadata-extract"
+  },
+  "figureReview": {
+    "publication": "https://note.com/links_lt/n/ndda0d98122ca",
+    "canonical": "https://note.com/links_lt/n/ndda0d98122ca",
+    "publisher": "りんくす",
+    "title": "動画生成での音声の再現度の検証｜りんくす@AI人格コーディネーター",
+    "publicationHttpStatus": 200,
+    "publicationObservedAt": "2026-12-27T09:37:44.177Z",
+    "publicationHtmlSha256": "d6843285aedc0d3d062c39acad41858fc5d48f4f6ca3c95fe0726a5735e64a62",
+    "declaredCount": 5,
+    "figures": [
+      {
+        "url": "https://assets.st-note.com/img/1797062895-dfE9I8xJ2unwa3ml0F1Tq5AZ.png",
+        "publishedUrl": "https://assets.st-note.com/img/1797062895-dfE9I8xJ2unwa3ml0F1Tq5AZ.png?width=1200",
+        "position": 1,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:48.716Z",
+        "sha256": "c633bab49fd04ded4663e642a9a5267896f1d0e077c620f46d61a21c753dde50",
+        "bytes": 443324,
+        "width": 1672,
+        "height": 941,
+        "format": "webp",
+        "mime": "image/webp"
+      },
+      {
+        "url": "https://assets.st-note.com/img/1797063378-KxVABQNG1UuYEHDOjpIkvrn6.png",
+        "publishedUrl": "https://assets.st-note.com/img/1797063378-KxVABQNG1UuYEHDOjpIkvrn6.png?width=1200",
+        "position": 2,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:48.284Z",
+        "sha256": "f320f5816cdb966c177a86d9920a5830ae6a5a6579e6251eaacfbef8330a9fc3",
+        "bytes": 37570,
+        "width": 930,
+        "height": 334,
+        "format": "webp",
+        "mime": "image/webp"
+      },
+      {
+        "url": "https://assets.st-note.com/img/1797063378-ILYNUJ7Q0PuSgs1yEwCBXxnl.png",
+        "publishedUrl": "https://assets.st-note.com/img/1797063378-ILYNUJ7Q0PuSgs1yEwCBXxnl.png?width=1200",
+        "position": 3,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:48.310Z",
+        "sha256": "bb8ca9524626d03f42b525dd614e2fcbb9790229bfb7b7764ed8aa9fed7e78f3",
+        "bytes": 88472,
+        "width": 1351,
+        "height": 719,
+        "format": "webp",
+        "mime": "image/webp"
+      },
+      {
+        "url": "https://assets.st-note.com/img/1797063378-DtYV4U2EQPcbLsfkFRjp1CXT.png",
+        "publishedUrl": "https://assets.st-note.com/img/1797063378-DtYV4U2EQPcbLsfkFRjp1CXT.png?width=1200",
+        "position": 4,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:48.322Z",
+        "sha256": "ee913b0014c90524e92f86293c33fc47fa0901dd2e90f7e86ac96ef8a93362f0",
+        "bytes": 70568,
+        "width": 964,
+        "height": 658,
+        "format": "webp",
+        "mime": "image/webp"
+      },
+      {
+        "url": "https://assets.st-note.com/img/1797063440-mL1WvlO84wfh9CoIx7K2csDe.png",
+        "publishedUrl": "https://assets.st-note.com/img/1797063440-mL1WvlO84wfh9CoIx7K2csDe.png?width=1200",
+        "position": 5,
+        "heading": "",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T09:40:49.453Z",
+        "sha256": "cb2da9ea36999a9319b21e71a55ce90b7b4a7555447bd8d2f5f0f8768255bb84",
+        "bytes": 82408,
+        "width": 1344,
+        "height": 750,
+        "format": "webp",
+        "mime": "image/webp"
+      }
+    ],
+    "omitted": [],
+    "unavailable": [],
+    "gaps": [],
+    "scope": "Verified files declared in the public article body. Files are linked in publication order, including illustrations or screenshots served by the publisher. No permission to rehost follows from an accessible image."
+  }
+}
