@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · ByteDance Seed 娘原设与 14 张原图
+
+在豆包家族加入甶丶的独立拟人设定。v1.62 的奇幻、科幻两线共 14 张，包括 6 张立绘、2 张三视图和 4320 × 3860 的成长对照图。已核对作者固定提交、原图尺寸和 SHA-256，文件哈希与作者清单一致。署名与 CC BY-NC-SA 4.0 声明见原设，品牌标识的使用条件另计。作者在 v1.62 下架的旧豆包四档差分已记入版本记录。本轮点赞榜无到期项。 [角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-bytedance-seed/#creator-gallery) · [原作与封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-bytedance-seed-original) · [逐图核验](../content/research/2026-12-27/fuh-bytedance-seed-original.json)
+
 ### 2026-12-27 · 高赞二创的引用出处、歌曲入口和 LingChat 发行
 
 核对 104 条已收录投稿的公开元数据，为 17 条补齐 22 个角色原设、动画、配音或工作流链接。接入 8 条被引用的原作及项目出处，新增 7 个封面链接。 [《勾指起誓》洛天依原曲](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas 原始项目](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#civ-atlas-author-world-simulation-source)

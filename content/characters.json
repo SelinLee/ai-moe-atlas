@@ -13903,5 +13903,85 @@
         "reviewedAt": "2026-12-27"
       }
     ]
+  },
+  {
+    "id": "fuh-bytedance-seed",
+    "entity": "doubao",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "ByteDance Seed 娘 · 甶丶",
+      "en": "ByteDance Seed Girl · 甶丶",
+      "ja": "ByteDance Seed 娘 · 甶丶"
+    },
+    "description": {
+      "zh": "甶丶创作的 ByteDance Seed 拟人设定，收录于豆包家族。",
+      "en": "甶丶’s ByteDance Seed fan design in the Doubao family.",
+      "ja": "豆包ファミリーに収録した、甶丶による ByteDance Seed のファン擬人化。"
+    },
+    "story": {
+      "zh": "甶丶将 Seed 底层模型拟人化，并在同一套故事中用「雷霆大豆包法相」对应豆包产品形象。v1.62 含奇幻、科幻两线的六张立绘、两张三视图、设定与成长对照、Q 版和头像共 14 张。",
+      "en": "甶丶 personifies the Seed model family and represents the Doubao product with a companion figure. The 14 files in v1.62 include six portraits, two turnarounds, a design sheet, a side-by-side growth chart, two chibis and two avatars.",
+      "ja": "甶丶が Seed のモデル群を擬人化し、豆包の製品イメージを別の相棒として描いた設定です。v1.62 は幻想・SF の2系統を収録し、立ち絵6点、三面図2点、設定画、成長比較図、ちびキャラとアイコン各2点の計14点です。"
+    },
+    "features": {
+      "zh": "奇幻与科幻两线各有小、中、大形态。两张三视图聚焦 Seed 本体；成长对照图并列六个形态。",
+      "en": "Both designs have small, medium and large forms. The two turnarounds focus on Seed, and the growth chart places all six forms side by side.",
+      "ja": "幻想版とSF版に小・中・大の3形態があります。三面図2点は Seed 本体を描き、成長比較図は6形態を並べています。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "ByteDance Seed 娘角色设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E8%A7%92%E8%89%B2/seed/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20",
+    "downloadable": false,
+    "bg": "#ebf3f8",
+    "color": "#26345c",
+    "verifiedAt": "2026-12-27",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "已核对固定版本的 14 张原图、设计署名和作品清单。v1.62 下架的旧豆包四档差分单独记入版本记录。",
+      "en": "All 14 originals, credits and the inventory match the pinned revision. The revision notes record the withdrawal of the older four-tier Doubao derivatives.",
+      "ja": "固定版の原画14点、作者クレジット、公開一覧を照合しました。旧豆包の4段階の差分が公開一覧から外れた経緯は、版の記録に残しています。"
+    },
+    "observations": [
+      {
+        "title": "ByteDance Seed 娘 · v1.62",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/fdcc93cbb0018bcd6d089f812a3fea032167135f",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-27",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "765bf1d117bc92e88399d04d3fc0b5b74d720e9742f77fe99c75e9ed5d3003b8"
+      },
+      {
+        "title": "ByteDance Seed",
+        "url": "https://seed.bytedance.com/zh/",
+        "publisher": "ByteDance Seed",
+        "reviewedAt": "2026-12-27"
+      },
+      {
+        "title": "角色使用范围 · 甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/fdcc93cbb0018bcd6d089f812a3fea032167135f/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20",
+        "publisher": "甶丶",
+        "reviewedAt": "2026-12-27",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "765bf1d117bc92e88399d04d3fc0b5b74d720e9742f77fe99c75e9ed5d3003b8"
+      }
+    ]
   }
 ]

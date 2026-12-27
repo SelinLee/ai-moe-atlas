@@ -15,7 +15,7 @@ const labels = {
     pinnedTitle: '查看作者原图', pinnedNote: '每张原图均已核对作者的 GitHub 固定版本和 SHA-256。',
     earlier: '作者归档的旧版立绘', terms: '作者授权说明',
     fantasy: '奇幻', tech: '科技', standard: '标准立绘', small: '小形态立绘', large: '大形态立绘',
-    hashes:'原文件校验值', views: '三视图', notes: '补充设定', chibi: 'Q 版', avatar: '头像',
+    hashes:'原文件校验值', views: '三视图', notes: '补充设定', chibi: 'Q 版', avatar: '头像', comparison: '双线三档成长对照',
   },
   en: {
     title: 'Originals in Pixiv page order', source: 'Artist’s gallery',
@@ -23,7 +23,7 @@ const labels = {
     pinnedTitle: 'View the artist’s originals', pinnedNote: 'Each file was checked against the artist’s pinned GitHub revision and SHA-256.',
     earlier: 'Earlier portraits in the artist’s archive', terms: 'Artist’s usage terms',
     fantasy: 'Fantasy', tech: 'Tech', standard: 'Standard portrait', small: 'Small form', large: 'Large form',
-    hashes:'Original file checksums', views: 'Turnaround', notes: 'Design notes', chibi: 'Chibi', avatar: 'Avatar',
+    hashes:'Original file checksums', views: 'Turnaround', notes: 'Design notes', chibi: 'Chibi', avatar: 'Avatar', comparison: 'Three forms across both designs',
   },
   ja: {
     title: 'Pixiv の掲載順で原画を見る', source: '作者の作品ページ',
@@ -31,7 +31,7 @@ const labels = {
     pinnedTitle: '作者の原画を見る', pinnedNote: '全点を作者の GitHub 固定版と SHA-256 で確認済みです。',
     earlier: '作者が保存した旧版の立ち絵', terms: '作者の利用条件',
     fantasy: 'ファンタジー', tech: 'テクノロジー', standard: '標準の立ち絵', small: '小型の立ち絵', large: '大型の立ち絵',
-    hashes:'原本のハッシュ値', views: '三面図', notes: '補足設定', chibi: 'ちびキャラ', avatar: 'アイコン',
+    hashes:'原本のハッシュ値', views: '三面図', notes: '補足設定', chibi: 'ちびキャラ', avatar: 'アイコン', comparison: '2系統・3段階の比較図',
   },
 }[lang];
 type Page = { page: number; sha256: string; url: string; width: number; height: number; kind: keyof typeof labels; variant: 'fantasy' | 'tech' | null; label?: Record<Locale,string> };
@@ -39,7 +39,7 @@ type Page = { page: number; sha256: string; url: string; width: number; height: 
 {gallery && <details class="panel creator-gallery" id="creator-gallery">
   <summary>{pinned ? labels.pinnedTitle : labels.title} <span class="pill">{gallery.pages.length}</span></summary>
   <p><a class="text-link" href={gallery.url} target="_blank" rel="noopener noreferrer">{labels.source} ↗</a> {pinned ? labels.pinnedNote : labels.note}
-    {earlier.length>0 && terms && <> · <a class="text-link" href={terms} target="_blank" rel="noopener noreferrer" data-gallery-terms>{labels.terms} ↗</a></>}
+    {terms && <> · <a class="text-link" href={terms} target="_blank" rel="noopener noreferrer" data-gallery-terms>{labels.terms} ↗</a></>}
   </p>
   <ol>
     {gallery.pages.map((item: Page) => <li id={`creator-file-${item.page}`} data-artwork-kind={item.kind}>

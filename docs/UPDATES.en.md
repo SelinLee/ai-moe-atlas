@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · ByteDance Seed Girl and all 14 originals
+
+Added 甶丶’s independent fan character to the Doubao family. The fantasy and science-fiction designs in v1.62 include six portraits, two turnarounds and a 4320 × 3860 comparison among their 14 originals. Dimensions and SHA-256 hashes are tied to the pinned creator revision, and all hashes match the publisher inventory. The design notes link the credit and CC BY-NC-SA 4.0 declaration. Brand marks have separate terms. The edition history records the withdrawal of the older four-tier Doubao derivatives in v1.62. No like reviews were due. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-bytedance-seed/#creator-gallery) · [Original and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-bytedance-seed-original) · [File review](../content/research/2026-12-27/fuh-bytedance-seed-original.json)
+
 ### 2026-12-27 · Sources for popular fan works, song links and the LingChat release
 
 Checked public upload metadata for 104 existing entries and added 22 design, animation, voice or workflow links to 17 videos. Added 8 cited publications and projects with 7 new cover links. [Luo Tianyi’s Pinky Promise original](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas original project](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#civ-atlas-author-world-simulation-source)

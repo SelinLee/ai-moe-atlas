@@ -10,6 +10,7 @@ function identify(filename) {
   if (/^三视图 (?:拼接版 )?(奇幻|玄幻)$/.test(filename)) return { kind: 'views', variant: 'fantasy' };
   if (/^三视图 (?:拼接版 )?(科技|科幻|全息)$/.test(filename)) return { kind: 'views', variant: 'tech' };
   if (filename === '补充设定') return { kind: 'notes', variant: null };
+  if (filename === '双线三档成长对照') return { kind: 'comparison', variant: null };
   throw new Error('Unknown gallery artwork: ' + filename);
 }
 
@@ -44,8 +45,7 @@ export function pinnedCreatorGallery(name, archive, artworkNames = new Map()) {
   const encode = path => path.split('/').map(encodeURIComponent).join('/');
   const folder = '角色/' + name + '/';
   const pinned = 'https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/' + commit + '/';
-  if (!/^[a-f0-9]{40}$/.test(commit) || url !== pinned + encode(folder + '设定.md') ||
-      archive.url !== url || archive.files.length !== 13) {
+  if (!/^[a-f0-9]{40}$/.test(commit) || url !== pinned + encode(folder + '设定.md') || archive.url !== url) {
     throw new Error('Invalid pinned gallery source: ' + name);
   }
   const verifiedFile = file => file.path.startsWith(folder) && file.path.endsWith('.png') &&
@@ -69,7 +69,11 @@ export function pinnedCreatorGallery(name, archive, artworkNames = new Map()) {
     return { ...design, ...original(file) };
   });
   const variants = ['fantasy', 'tech', null];
-  const kinds = ['standard', 'small', 'large', 'views', 'chibi', 'avatar', 'notes'];
+  const variantKinds = ['standard', 'small', 'large', 'views', 'chibi', 'avatar'];
+  const missingDesign = variants.slice(0, 2).some(variant =>
+    variantKinds.some(kind => !designs.has(kind + '/' + variant)));
+  if (missingDesign || !designs.has('notes/null')) throw new Error('Incomplete pinned gallery: ' + name);
+  const kinds = [...variantKinds, 'notes', 'comparison'];
   items.sort((a, b) => variants.indexOf(a.variant) - variants.indexOf(b.variant) ||
     kinds.indexOf(a.kind) - kinds.indexOf(b.kind));
   const pages = items.map((item, i) => ({ ...item, page: i + 1 }));

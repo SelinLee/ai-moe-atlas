@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · ByteDance Seed 娘の原案と原画14点
+
+甶丶による独立したファン擬人化を豆包ファミリーに追加しました。v1.62 の幻想版・SF版は、立ち絵6点、三面図2点、4320 × 3860 の成長比較図など計14点です。作者の固定版で寸法と SHA-256 を確認し、全点のハッシュが公開一覧と一致しました。クレジットと CC BY-NC-SA 4.0 の表明はキャラクター設定から確認できます。ブランドマークの利用条件は別途適用されます。v1.62 で公開一覧から外れた旧豆包の4段階の差分は、版の履歴に記録しました。今回は「いいね」の定期再確認対象がありません。 [原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-bytedance-seed/#creator-gallery) · [原作とカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-bytedance-seed-original) · [照合記録](../content/research/2026-12-27/fuh-bytedance-seed-original.json)
+
 ### 2026-12-27 · 人気二次創作の出典、楽曲リンク、LingChat の配布情報
 
 収録済み 104 件の投稿メタデータを照合し、17 件に原案・映像・音声・制作手順のリンクを 22 件追加した。引用元の作品とプロジェクト 8 件を収録し、カバーリンクを 7 件追加した。 [洛天依の「勾指起誓」原曲](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#pinky-promise-luo-tianyi-original) · [Civ Atlas の原プロジェクト](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#civ-atlas-author-world-simulation-source)

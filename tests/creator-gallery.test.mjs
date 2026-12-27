@@ -6,6 +6,20 @@ import { creatorGallery, pinnedCreatorGallery, recheckedCreatorGallery } from '.
 
 const read = file => readFile(new URL('../content/' + file, import.meta.url));
 const json = async file => JSON.parse(await read(file));
+
+test('the Seed gallery includes both turnarounds and the comparison sheet', async () => {
+  const archive = await json('research/2026-12-27/fuh-bytedance-seed-original.json');
+  const { pages } = pinnedCreatorGallery('seed', archive);
+  assert.equal(pages.length, 14);
+  assert.deepEqual(pages.filter(page => page.kind === 'views').map(page => page.variant), ['fantasy', 'tech']);
+  const comparison = pages.at(-1);
+  assert.equal(comparison.kind, 'comparison');
+  assert.equal(comparison.width, 4320);
+  assert.equal(comparison.height, 3860);
+  archive.files = archive.files.filter(file => !file.path.endsWith('seed 三视图 科幻.png'));
+  assert.throws(() => pinnedCreatorGallery('seed', archive), /Incomplete pinned gallery/);
+});
+
 async function evidence(name) {
   const post = await json('research/2026-12-13/fuh-' + name + '-pixiv-github-comparison.json');
   const bytes = await read('research/2026-11-27/fuh-' + name + '-dual-forms-original.json');
