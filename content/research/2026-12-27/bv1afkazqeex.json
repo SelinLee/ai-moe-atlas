@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1AFkazQEex/",
+  "bvid": "BV1AFkazQEex",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AFkazQEex",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:47.446Z",
+  "sourceSha256": "90fb5a13c5c69ce180eaf1fc388b911f172fd050267f20f8429b76034692d757",
+  "descriptionSha256": "ee313acda8312a821325f2603809bb14d24ea7afe3d6a1266e98db93d57f2e7e",
+  "metadata": {
+    "bvid": "BV1AFkazQEex",
+    "title": "Kimi娘耳机电音微倾暴击！冰银月牙棱镜霓虹顶楼近景眼神杀",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796868000,
+    "duration": 12
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Kimi娘耳机电音微倾暴击！冰银月牙棱镜霓虹顶楼近景眼神杀"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1639e360a4cf924ac70e221a8277671fd74ff8c2.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:47.844Z",
+    "sha256": "ac1b5999fcc382e9c6af7e5e1b42b03cca683a083defe2b32885eab3ae16a41c",
+    "bytes": 2726810,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1oS421Q7jz",
+      "url": "https://www.bilibili.com/video/BV1oS421Q7jz/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

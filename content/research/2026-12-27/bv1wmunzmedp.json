@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WMUnzMEdP/",
+  "bvid": "BV1WMUnzMEdP",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WMUnzMEdP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:57.808Z",
+  "sourceSha256": "2c6d0f4e85729df415222ec9e9f277e398d1c8e2ab5cb42cf7aa66c2a2020b8d",
+  "descriptionSha256": "9b0dc5299d509cdef1dd672e51860a75634a1d252f3338c6c65ea94fc9ca3add",
+  "metadata": {
+    "bvid": "BV1WMUnzMEdP",
+    "title": "雨夜落地窗前的Claude娘卡点直拍！向日葵发饰零对白回眸眨眼【15s竖屏】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797850200,
+    "duration": 16
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "雨夜落地窗前的Claude娘卡点直拍！向日葵发饰零对白回眸眨眼【15s竖屏】"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6b56e4a5a5b810ad9b96cc01dc63bc2918d13488.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:58.497Z",
+    "sha256": "e67a4f3388512bcafa6c51e846a3793debc5b2254497fc477690b4d8bd82bbf1",
+    "bytes": 2450717,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

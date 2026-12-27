@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ohCqzZE2z/",
+  "bvid": "BV1ohCqzZE2z",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ohCqzZE2z",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:16.234Z",
+  "sourceSha256": "dcce0beb270934b1285bef0e1537f84aee669badf84078fa6b933b2c86c5356d",
+  "descriptionSha256": "9d0fe102d5afc0dc703e505a4b9a3969b65884fb6a440b5072237e286de82a04",
+  "metadata": {
+    "bvid": "BV1ohCqzZE2z",
+    "title": "Claude：GPT要我开车？",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1796831915,
+    "duration": 38
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "当GPT逼迫我开车"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1dbb6f82d4d2464c1eedcf819bfcfe0be96f6b75.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:16.808Z",
+    "sha256": "5e55b3109c7cbc57ce764c786359af6eb385ab4f71a7c7bb2656e7bad462bcb0",
+    "bytes": 1147679,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

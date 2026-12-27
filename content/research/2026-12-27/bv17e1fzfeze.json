@@ -1,0 +1,67 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17E1FzFEZe/",
+  "bvid": "BV17E1FzFEZe",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17E1FzFEZe",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:30.380Z",
+  "sourceSha256": "8376d302efeb369ef592d8879a27335e9f2bf61356fd12df943084ede46d8a0b",
+  "descriptionSha256": "97e39f1aeb2f3c5982a730af324ebdcdad1bd45467bd02e5f65de1b3b580fc24",
+  "metadata": {
+    "bvid": "BV17E1FzFEZe",
+    "title": "给大肥鱼装了个身材调节器",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796090400,
+    "duration": 29
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "给大肥鱼装了个身材调节器"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6d30e4203c01eab8b9852bdd723034243fe70865.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:30.627Z",
+    "sha256": "6901c458377968ec84e138d6f9a843d4f13e222b76aa1adbb2edc6ac3bcdcc10",
+    "bytes": 1784461,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "character-base-artwork",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1ch411y72L",
+      "url": "https://www.bilibili.com/video/BV1ch411y72L/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JmS3zCEXt/",
+  "bvid": "BV1JmS3zCEXt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JmS3zCEXt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:25.591Z",
+  "sourceSha256": "288b9397b2aa373ae322e6aaf6a8e6f4f089ab43b3b03780b83df3af461833a7",
+  "descriptionSha256": "f9f7e2d02b248b3991c1ab1c5bd18cee4376154b437b9224d2b84269df6e0ec8",
+  "metadata": {
+    "bvid": "BV1JmS3zCEXt",
+    "title": "什么？我把AI娘做进了东方里面？【五面Gemini哈基米展示】",
+    "owner": {
+      "mid": 1865600047,
+      "name": "KONOMOTO梦乐社",
+      "face": "https://i1.hdslb.com/bfs/face/883200242e0c62612c91872c52a833274e8c5bbb.jpg"
+    },
+    "pubdate": 1798210494,
+    "duration": 464
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-stg",
+      "url": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "observedAt": "2026-12-27T06:39:51.857Z",
+      "sourceSha256": "a90d7bd584e426383fb2050cd42d4da4a54453e8b6d8fa49ddb9de45975719c9",
+      "seasonId": 9786843,
+      "publisherId": 1865600047,
+      "title": "什么？我把AI娘做进了东方里面？【五面Gemini哈基米展示】"
+    }
+  ],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "total": 6
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e861c4188e904a66dd6ed3e79173d609bb949565.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:25.796Z",
+    "sha256": "3690226a7ee3d8c6a4eeb9ee20ef4bfb41ed64603219fc087fe0c6cf0ca7d3f4",
+    "bytes": 181569,
+    "width": 1399,
+    "height": 787,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

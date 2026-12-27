@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1M11iz7EzZ/",
+  "bvid": "BV1M11iz7EzZ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M11iz7EzZ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:14.923Z",
+  "sourceSha256": "8f02575eb0814360131f99f911dda533b0ba3479c5b05f23cab4b39a3f51245b",
+  "descriptionSha256": "052736adf52dd40c7628fd8c7270c8a8ea805a050ad0ab7b2273df2b81bf999f",
+  "metadata": {
+    "bvid": "BV1M11iz7EzZ",
+    "title": "这下真炸了",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1796136695,
+    "duration": 13
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "这下真炸了"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/403937f6211722464508b7fd17019b923544a32d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:15.088Z",
+    "sha256": "883d207c8760feb27cd7f6332d416705d1b545e454609b2ce31ac370ed734e2f",
+    "bytes": 61074,
+    "width": 853,
+    "height": 480,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

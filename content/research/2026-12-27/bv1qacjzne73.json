@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QaCJzNE73/",
+  "bvid": "BV1QaCJzNE73",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QaCJzNE73",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:23.022Z",
+  "sourceSha256": "b24a32efd2d2fedd5c6ab7a87c740a5138c82fe0d4fa18b5b5499fc9862dde58",
+  "descriptionSha256": "f6c67be0aed9971b28708ee34722bd588c59c5335d324fbcee3946d137d0b44b",
+  "metadata": {
+    "bvid": "BV1QaCJzNE73",
+    "title": "什么？我把AI娘写进了东方STG里面？【一面豆包展示】",
+    "owner": {
+      "mid": 1865600047,
+      "name": "KONOMOTO梦乐社",
+      "face": "https://i1.hdslb.com/bfs/face/883200242e0c62612c91872c52a833274e8c5bbb.jpg"
+    },
+    "pubdate": 1796899842,
+    "duration": 283
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-stg",
+      "url": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "observedAt": "2026-12-27T06:39:51.857Z",
+      "sourceSha256": "a90d7bd584e426383fb2050cd42d4da4a54453e8b6d8fa49ddb9de45975719c9",
+      "seasonId": 9786843,
+      "publisherId": 1865600047,
+      "title": "什么？我把AI娘写进了东方STG里面？【一面豆包展示】"
+    }
+  ],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "total": 6
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/63e9e569bcff24f12b3882f6f33416c22b36ce3f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:23.089Z",
+    "sha256": "171bbb9588d5f764062660a9506e24751f857ab51c720a7629750cdab0d173af",
+    "bytes": 83046,
+    "width": 920,
+    "height": 517,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

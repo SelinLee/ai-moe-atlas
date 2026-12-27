@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV179UNzHEit/",
+  "bvid": "BV179UNzHEit",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV179UNzHEit",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:57.865Z",
+  "sourceSha256": "a987cdf50a485769cedc5cc9fa72bfc983e635e6008648a60e5efacc5a52a346",
+  "descriptionSha256": "97ab477a18af590c44b771786600be8fcd3a8aad720d37dd3518c000a5f0c51e",
+  "metadata": {
+    "bvid": "BV179UNzHEit",
+    "title": "《你们不要再打了啦！》minimax生成练习",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797310491,
+    "duration": 203
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "《你们不要再打了啦！》minimax生成练习"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c5466cdc729f45e6d41bbec31db7f48e7278a7b4.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:58.470Z",
+    "sha256": "e5c74a3f0ae79fcb6f7770df89f049fea9dbb0fab9335bdb38a649d1ef2cb107",
+    "bytes": 2063992,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "character-base-artwork",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

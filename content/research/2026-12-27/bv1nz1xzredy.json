@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nz1xzrEdy/",
+  "bvid": "BV1nz1xzrEdy",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nz1xzrEdy",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:40.417Z",
+  "sourceSha256": "09907e015d1dd7d289b8334310ecb0e384df68bc89776d23cea92150d40d16f4",
+  "descriptionSha256": "e16aecf10b89e6eacf8445269022132a6db033874b1119b63a57d4cc4763ee5a",
+  "metadata": {
+    "bvid": "BV1nz1xzrEdy",
+    "title": "Grok娘格纹衬衫牛仔短裤元气律动！居家玄关一镜到底卡点摇摆",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796295000,
+    "duration": 10
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Grok娘格纹衬衫牛仔短裤元气律动！居家玄关一镜到底卡点摇摆"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d8a2d1719fc2bba9d3bff56c8414e9c4b8cb108c.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:40.908Z",
+    "sha256": "495dc37e871d03f46868092e5d95beddd7741ef0ac14aeb53a2617fcef8be274",
+    "bytes": 2108512,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV19v8EzKEmJ",
+      "url": "https://www.bilibili.com/video/BV19v8EzKEmJ/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

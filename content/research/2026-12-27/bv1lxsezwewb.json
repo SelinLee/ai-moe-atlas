@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LXSEzWEwb/",
+  "bvid": "BV1LXSEzWEwb",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LXSEzWEwb",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:20.395Z",
+  "sourceSha256": "0bb2d06e6a5e00186e78674c76c25abffd5c44ad55b757e03b43f9d4d0ec902a",
+  "descriptionSha256": "cf80b652656ff62896ba63a31f28e433a684661ba331e633a2b43e82140ab280",
+  "metadata": {
+    "bvid": "BV1LXSEzWEwb",
+    "title": "龙娘深夜厨房01——今日限定：龙息炒饭；冰美式；额度蛋糕",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1798308000,
+    "duration": 30
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "龙娘深夜厨房01——今日限定：龙息炒饭；冰美式；额度蛋糕"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/991ecbf5eacdd52385c7466309c5863d04d882cf.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:20.617Z",
+    "sha256": "daed7c84b5a62e6bb414ef0090217deac76d5edf7d4fccb9cae17a74b0f62819",
+    "bytes": 241789,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

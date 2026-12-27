@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1f4khzVEkz/",
+  "bvid": "BV1f4khzVEkz",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1f4khzVEkz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:47.415Z",
+  "sourceSha256": "264d51f8cac245fe9468503d467c91bdae04cde11a5f13a2413cf32b97c187f1",
+  "descriptionSha256": "01542de7ec114a7acfbe55cc2f478a2b5ae2c6edc3634a5129680f41b6f3d66a",
+  "metadata": {
+    "bvid": "BV1f4khzVEkz",
+    "title": "把Claude娘的安全磨砂玻璃滑条拉到15%会怎样？403护栏当场拍窗警告！",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796899800,
+    "duration": 32
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "把Claude娘的安全磨砂玻璃滑条拉到15%会怎样？403护栏当场拍窗警告！"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/70840e93212d5ac5d2c74ef5da0288f655bd651e.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:47.969Z",
+    "sha256": "9d09368097ed852c49cd02b9adbe23738e75696a6627069ab320bf0a03a29ac1",
+    "bytes": 2603137,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1nLfyYmEYF",
+      "url": "https://www.bilibili.com/video/BV1nLfyYmEYF/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

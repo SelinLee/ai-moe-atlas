@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KTUCzMEAr/",
+  "bvid": "BV1KTUCzMEAr",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KTUCzMEAr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:17.915Z",
+  "sourceSha256": "717e73a28d1f86ebaeb902184baab6b1d5541ff61171b717cafa5f195fcb62e6",
+  "descriptionSha256": "0421857bbf9838c1936feaf31919495d4c4693fa72aec40aadef2a6668937376",
+  "metadata": {
+    "bvid": "BV1KTUCzMEAr",
+    "title": "花了10天，修改上百次，AI把她们做成了3D模型",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1797934770,
+    "duration": 469
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "花了10天，修改上百次，AI把她们做成了3D模型"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/7cfe6c79c1c95d968c86634ac5a3c06df1570c70.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:18.052Z",
+    "sha256": "7aa051e8c75bdbb9a78a63e076102ce85fc9ccf3364f0d4ae155dc05c1f60d6d",
+    "bytes": 193154,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

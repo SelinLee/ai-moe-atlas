@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1M1yrzfE7n/",
+  "bvid": "BV1M1yrzfE7n",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1M1yrzfE7n",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:36.730Z",
+  "sourceSha256": "0a9c797f4aaf06446784b0d455d25a719b1d2262a7beaa1d136e22770ad06a59",
+  "descriptionSha256": "0aa84b18ccc0ce8511e816038a4f3e6a9db9e7e438a60eff8f75fa8bca405b6b",
+  "metadata": {
+    "bvid": "BV1M1yrzfE7n",
+    "title": "Claude娘Cos灵笼白月魁！末日天桥一瞬变装，阿赖耶识斩裂长空【灵笼盛典二创大赛】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796695200,
+    "duration": 26
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Claude娘Cos灵笼白月魁！末日天桥一瞬变装，阿赖耶识斩裂长空【灵笼盛典二创大赛】"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1491a5a314464127fbe4feae47c27f77668f4adb.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:37.234Z",
+    "sha256": "0ddbb30069f3bbd716bb09fd747b0cd279a3e109be92d634ddca34532cc87ac6",
+    "bytes": 3966898,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "declaredPermission": {
+    "statement": "角色形象授权鸣谢 @ZipZipPipe",
+    "scope": "Uploader’s acknowledgment applies to this video; no general redistribution license declared."
+  },
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

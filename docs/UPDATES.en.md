@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-27 · Four creator playlists and sources for 56 fan works
+
+Linked 18 existing entries to What Dragon Is This?, GPT Works, AI Girls STG and AI Girls Theater. Preserved all 78 episode links in Bilibili’s playlist order and verified four playlist covers with SHA-256. Four AI news uploads remain in the theater playlist. [What Dragon Is This?](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-what-dragon-playlist) · [GPT Works](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-frost-gpt-works-playlist) · [AI Girls STG](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-ai-girls-stg-playlist) · [AI Girls Theater](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-ai-girls-theater-playlist)
+
+Added 56 related works with verified uploads, covers and official cumulative likes. The records link to credited designs and document the scope of explicit permission statements. Existing entries retain their last valid observations. The full ranking has 3,227 entries, and each README shows the top ten. [Likes snapshot](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-ordered-series.json) · [Playlist cover evidence](../content/research/2026-12-27/december-27-four-creator-playlist-covers.json)
+
 ### 2026-12-27 · Jipiti, four individual Live2D models and eight fan works
 
 Added a character page for Cyber Angels’ GPT Girl with all six 6230 × 8493 transparent originals and their SHA-256 hashes. 虚妄喵 and the RebellionGODSOUL team specify CC BY 4.0 for their original artwork. Third-party brand elements have separate terms, and the page links to the publisher’s originals and terms. [Jipiti](https://selinlee.github.io/ai-moe-atlas/en/characters/godmew-cyber-angels-jipiti/#creator-gallery)

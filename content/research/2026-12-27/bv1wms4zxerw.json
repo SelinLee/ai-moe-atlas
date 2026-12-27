@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1WMS4zxERW/",
+  "bvid": "BV1WMS4zxERW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WMS4zxERW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:19.158Z",
+  "sourceSha256": "51fcb6481822d97317d35397dbeeabcd7328f979cbd7a8f4ce4802ace02d91c3",
+  "descriptionSha256": "3138f8d5c339a4dfcdd993383162dcaf2ed246914f512d717c7d79829ab9c9d7",
+  "metadata": {
+    "bvid": "BV1WMS4zxERW",
+    "title": "GPT：作为一名资深漫威粉丝，我对复联5很失望",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1798099513,
+    "duration": 120
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "GPT：作为一名资深漫威粉丝，我对复联5很失望"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/4aa4697451607ac328ad8917170551ae7c589dea.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:19.194Z",
+    "sha256": "29abc7992c2e08cf04398f43f39cdb60ccee1980e6f4f03ca56a5f45a1ac4cb6",
+    "bytes": 150307,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

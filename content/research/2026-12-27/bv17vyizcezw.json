@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17vyizcEzw/",
+  "bvid": "BV17vyizcEzw",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17vyizcEzw",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:32.103Z",
+  "sourceSha256": "0576d2cf64976f3ca6b5a7d41ce9882ea5a17c3e7c080fe35fc4dd14c1f1c113",
+  "descriptionSha256": "404e8e39642271f5e78d24abcda951b81ae35a971213413e92f607ae3bc35edc",
+  "metadata": {
+    "bvid": "BV17vyizcEzw",
+    "title": "大肥鱼Cos鸣潮坎特蕾拉！翡萨烈原皮打伞×萤光海湾度假礼服高燃变装",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796349600,
+    "duration": 37
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "大肥鱼Cos鸣潮坎特蕾拉！翡萨烈原皮打伞×萤光海湾度假礼服高燃变装"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6b8f292446ba0313ae8d502046e2783894328914.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:32.839Z",
+    "sha256": "ce3195adabd38a3483bc24754707be8f3c10936fab4e71d7b484c6c0643cc4dd",
+    "bytes": 3836931,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1yfoiYtE2y",
+      "url": "https://www.bilibili.com/video/BV1yfoiYtE2y/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

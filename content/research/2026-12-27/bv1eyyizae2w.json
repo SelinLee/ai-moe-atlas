@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1EYyizaE2W/",
+  "bvid": "BV1EYyizaE2W",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EYyizaE2W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:34.083Z",
+  "sourceSha256": "55eb5636714c522d677c69ed33da1c53011935e9519adb152ae4396cdebd2898",
+  "descriptionSha256": "8b31bbbc025153c012c37f4fa2e0d1e6b67b36fbcc8ec28b4068988c2641c82d",
+  "metadata": {
+    "bvid": "BV1EYyizaE2W",
+    "title": "Grok娘Cos崩铁花火！狐狸面具一举，聚光灯卡点直切欢愉和服",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796436000,
+    "duration": 23
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Grok娘Cos崩铁花火！狐狸面具一举，聚光灯卡点直切欢愉和服"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/7abc39a894ef90724cbc9e62edd52d2f382b742b.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:35.576Z",
+    "sha256": "4a40fe78452f9d347ed9b67e9d2c103ab7cd27c28aba685f12581a8aecb863e7",
+    "bytes": 2698153,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

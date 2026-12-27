@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sKUnzzEWT/",
+  "bvid": "BV1sKUnzzEWT",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sKUnzzEWT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:59.695Z",
+  "sourceSha256": "d8ec85527f56465fc6f35a669bc529a57be8f8cb7dc0abc9c04e7e024902b12e",
+  "descriptionSha256": "1d51b2f1050e68822d1514e47b1d051469b13e71f6ad1d91ec411895136bc059",
+  "metadata": {
+    "bvid": "BV1sKUnzzEWT",
+    "title": "AI大模型三人女团新中式舞台出道！Gemini异色瞳C位×Claude×GPT齐舞【15s竖屏】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797936600,
+    "duration": 16
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "AI大模型三人女团新中式舞台出道！Gemini异色瞳C位×Claude×GPT齐舞【15s竖屏】"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a00f2a8bc0b45988892a3d61913fe524252a573c.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:41:00.215Z",
+    "sha256": "12fcb2444255921f7ec2a17558b61ac6b8ccb41d7ce689e5e006466555250b70",
+    "bytes": 2519930,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

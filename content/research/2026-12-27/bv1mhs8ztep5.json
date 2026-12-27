@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mhS8zTEP5/",
+  "bvid": "BV1mhS8zTEP5",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mhS8zTEP5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:19.143Z",
+  "sourceSha256": "54b28cd9ab3525fe6f0e6dd31e25ac572a7880e541cdb95c70912aac42451f52",
+  "descriptionSha256": "3bca5ebebfd1764aa099e374ca82041235a436c0c816f749e2c2eb1f3767b8e1",
+  "metadata": {
+    "bvid": "BV1mhS8zTEP5",
+    "title": "GPT龙娘：亲爱的，圣诞快乐",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1798149600,
+    "duration": 166
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "GPT龙娘：亲爱的，圣诞快乐"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/7a56957e0bab23ec19ddaaa34ceb4e68e9b7ba22.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:19.218Z",
+    "sha256": "f84495a0d9cc3f1671c86cec0cb53fba6e979f9006427fc8ab42a3049f8c5eac",
+    "bytes": 86528,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

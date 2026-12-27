@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LDCFznEsB/",
+  "bvid": "BV1LDCFznEsB",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LDCFznEsB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:16.214Z",
+  "sourceSha256": "852e663ea85ac75401d2ccf741f19bd1731307b9a49a5aebea1561622fe87b64",
+  "descriptionSha256": "4733c445667517ae1a552118374dadfe726018c77c4448af1096394f0982e7b9",
+  "metadata": {
+    "bvid": "BV1LDCFznEsB",
+    "title": "GPT的扎啤朋友圈文案",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1796730580,
+    "duration": 91
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "GPT的扎啤朋友圈文案"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d0737760a2e93f0844c635a42d5f476d47d3eede.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:16.398Z",
+    "sha256": "2a56c93365ff2ac6ed4b9337feeccf6da0af81318b143e2f6ca2151b2fc47660",
+    "bytes": 153170,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,67 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ghSwzeESh/",
+  "bvid": "BV1ghSwzeESh",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ghSwzeESh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:21.737Z",
+  "sourceSha256": "2e56f816a456a6b970cd830d446fd6051ec1f2b3074d58e91d988a35e83aaeb7",
+  "descriptionSha256": "f029cf99c4da558d9fad10b991e255896dffaa0b519030191fb5ad6e5439cc05",
+  "metadata": {
+    "bvid": "BV1ghSwzeESh",
+    "title": "【GPT娘 / 雨夜哄睡】说好只试一个月，怎么就「续费成功」了呀？",
+    "owner": {
+      "mid": 489711715,
+      "name": "霜林羽雪_official",
+      "face": "https://i1.hdslb.com/bfs/face/f8e9ffa676a61558a006fbd5b791f5bbaff5cb9a.jpg"
+    },
+    "pubdate": 1797881475,
+    "duration": 325
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "frost-gpt-works",
+      "url": "https://space.bilibili.com/489711715/lists/9838863?type=season",
+      "observedAt": "2026-12-27T06:39:50.498Z",
+      "sourceSha256": "2b3763dc5895b3c9649e3417b3be65e7f5e8577f0dbfdb98512735ac446631d5",
+      "seasonId": 9838863,
+      "publisherId": 489711715,
+      "title": "【GPT娘 / 雨夜哄睡】说好只试一个月，怎么就「续费成功」了呀？"
+    }
+  ],
+  "season": {
+    "id": 9838863,
+    "title": "GPT作品",
+    "total": 3
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/de3a39847090abd994e289e1d3956714f0f71d8e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:21.875Z",
+    "sha256": "1c8770537ba8505be51693274344b308e783d41c35b2461aa9059381bb49600f",
+    "bytes": 327301,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · 龙娘三视图",
+      "url": "https://www.bilibili.com/opus/1238613841710940181"
+    },
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · GPT 娘壁纸",
+      "url": "https://www.bilibili.com/opus/1238293905347182642"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1nWUizVE8m",
+      "url": "https://www.bilibili.com/video/BV1nWUizVE8m/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

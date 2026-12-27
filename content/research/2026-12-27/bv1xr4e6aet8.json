@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xR4E6aET8/",
+  "bvid": "BV1xR4E6aET8",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xR4E6aET8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:13.527Z",
+  "sourceSha256": "e43cc695d7e70f7bc96c47a8d8aff3442cac9dafdc599cf7a179df7a8dac910a",
+  "descriptionSha256": "2a500f33d4c8e8559df47858c9bd1fefe4c6414818ff7d6714118de06f6bbc19",
+  "metadata": {
+    "bvid": "BV1xR4E6aET8",
+    "title": "额度离开",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1794037329,
+    "duration": 13
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "额度离开"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2bda6420066b7c24ff8a2445ffc52a71c8ec3612.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:13.822Z",
+    "sha256": "bc3b62697e753acb77e22bc74f919a46e591c7c1a8b372e109e4060205c2b732",
+    "bytes": 435805,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

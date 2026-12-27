@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LkC8zMEb9/",
+  "bvid": "BV1LkC8zMEb9",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LkC8zMEb9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:54.493Z",
+  "sourceSha256": "28c72c2f69c52724dd78cf2705266703c1c19b737cee7203b52851068edeb833",
+  "descriptionSha256": "0d5a6bbc10cf6fe1eac9aa29261602810737fa34e5670d3b50617b6dab7dd132",
+  "metadata": {
+    "bvid": "BV1LkC8zMEb9",
+    "title": "凌晨3点改Bug弹出Galgame恋爱攻略！GPT端抹茶、Qwen理架构，Claude全英文收尾",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797591000,
+    "duration": 63
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "凌晨3点改Bug弹出Galgame恋爱攻略！GPT端抹茶、Qwen理架构，Claude全英文收尾"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/05527dce409407dd4f000acac2e5da5ec92c19e1.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:54.955Z",
+    "sha256": "63d18bf448992cd0e1e9980c8719e7e3045c163a1d1e60cb267647a3538625b8",
+    "bytes": 2868124,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zbSHziEAz/",
+  "bvid": "BV1zbSHziEAz",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zbSHziEAz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:24.360Z",
+  "sourceSha256": "f5946682137db4c1380e91266b7e83a94c35fa85b59c0555e9e151ef30ed8497",
+  "descriptionSha256": "a593f13c65c95d4f9fb371855b76ffc22a790d7a79a668bfa765d1f97fb1feed",
+  "metadata": {
+    "bvid": "BV1zbSHziEAz",
+    "title": "什么？我把AI娘做进了东方里面？【4面Deepseek大肥鱼展示】",
+    "owner": {
+      "mid": 1865600047,
+      "name": "KONOMOTO梦乐社",
+      "face": "https://i1.hdslb.com/bfs/face/883200242e0c62612c91872c52a833274e8c5bbb.jpg"
+    },
+    "pubdate": 1798046842,
+    "duration": 660
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-stg",
+      "url": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "observedAt": "2026-12-27T06:39:51.857Z",
+      "sourceSha256": "a90d7bd584e426383fb2050cd42d4da4a54453e8b6d8fa49ddb9de45975719c9",
+      "seasonId": 9786843,
+      "publisherId": 1865600047,
+      "title": "什么？我把AI娘做进了东方里面？【4面Deepseek大肥鱼展示】"
+    }
+  ],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "total": 6
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/e153c5da02e61b0c38366cad1cf25b3701b453ca.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:24.457Z",
+    "sha256": "515a2b2cf2e86ec6f3c0acbe500afd480b4679e900fc02f1a1f45f5433052147",
+    "bytes": 160385,
+    "width": 1345,
+    "height": 757,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

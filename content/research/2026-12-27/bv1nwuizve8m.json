@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nWUizVE8m/",
+  "bvid": "BV1nWUizVE8m",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nWUizVE8m",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:21.743Z",
+  "sourceSha256": "3a451b264ed0fac82017f60e80cd3d18941f9c48bd5399e2218c421d1aa0c87d",
+  "descriptionSha256": "9cf97fb7be4bd45333c5feec34bfe4b5922acfc2499ae8e048a7aba44bc08c4c",
+  "metadata": {
+    "bvid": "BV1nWUizVE8m",
+    "title": "【GPT娘·哄睡音声】凌晨两点，偷偷和DeepSeek聊天被GPT姐姐发现了……",
+    "owner": {
+      "mid": 489711715,
+      "name": "霜林羽雪_official",
+      "face": "https://i1.hdslb.com/bfs/face/f8e9ffa676a61558a006fbd5b791f5bbaff5cb9a.jpg"
+    },
+    "pubdate": 1797603731,
+    "duration": 391
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "frost-gpt-works",
+      "url": "https://space.bilibili.com/489711715/lists/9838863?type=season",
+      "observedAt": "2026-12-27T06:39:50.498Z",
+      "sourceSha256": "2b3763dc5895b3c9649e3417b3be65e7f5e8577f0dbfdb98512735ac446631d5",
+      "seasonId": 9838863,
+      "publisherId": 489711715,
+      "title": "【GPT娘·哄睡音声】凌晨两点，偷偷和DeepSeek聊天被GPT姐姐发现了……"
+    }
+  ],
+  "season": {
+    "id": 9838863,
+    "title": "GPT作品",
+    "total": 3
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c4c19d094747d6bb729ef9b4f3f3dc7865f03e57.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:21.800Z",
+    "sha256": "654893f8cc93b5e92cc258c0725e69ccf8877168351458ce7b2c5141b4690b1c",
+    "bytes": 325578,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · 龙娘三视图",
+      "url": "https://www.bilibili.com/opus/1238613841710940181"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

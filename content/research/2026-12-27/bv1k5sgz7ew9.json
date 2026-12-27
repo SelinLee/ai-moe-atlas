@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1K5Sgz7Ew9/",
+  "bvid": "BV1K5Sgz7Ew9",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K5Sgz7Ew9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:20.344Z",
+  "sourceSha256": "80d3815e41c2611cefdd96b109df5c259155186f5ebf3c92dd6c58d5f1c89eaa",
+  "descriptionSha256": "4081e57b50f34c4e31f5519d69e3de9c0304bf3d66607b40707422abe6f9269b",
+  "metadata": {
+    "bvid": "BV1K5Sgz7Ew9",
+    "title": "GPT龙娘：我的重置呢",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1798196404,
+    "duration": 217
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "GPT龙娘：我的重置呢"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/dfe842501cb07f9a9056a9b30c81478c4760e07c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:20.365Z",
+    "sha256": "fd4ad11291a5950c53cfb9c303a76e89ff05b0bc8c16d40012e655c2e249531a",
+    "bytes": 81223,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

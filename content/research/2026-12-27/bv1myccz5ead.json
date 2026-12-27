@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MyCcz5EAd/",
+  "bvid": "BV1MyCcz5EAd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MyCcz5EAd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:49.175Z",
+  "sourceSha256": "02d401f6df942e59c2ec8c633ef53cb6e2ac3f55914b5ccc81c09c51f159e4da",
+  "descriptionSha256": "1e6fbd21689a5de57ce7a92c94bd9ee5f90e65f5abb9d21c48ac5174643af9c5",
+  "metadata": {
+    "bvid": "BV1MyCcz5EAd",
+    "title": "Grok娘Cos《无限大》新启市4套换装！从日间街头到落日天台，今晚热搜封面归我包了",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796986200,
+    "duration": 63
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Grok娘Cos《无限大》新启市4套换装！从日间街头到落日天台，今晚热搜封面归我包了"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2447e67cffeeefe664a0d755f36bd0b95bc46004.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:49.807Z",
+    "sha256": "a220980f4958be001c0e2589feef9fb97d26d4f1ae43799853ae329c76fc51c0",
+    "bytes": 3059628,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1671wzBENc/",
+  "bvid": "BV1671wzBENc",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1671wzBENc",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:32.090Z",
+  "sourceSha256": "fde5438564d58fdda3f1bc514ae216e833eebbd13d9a80b36722756032e9873b",
+  "descriptionSha256": "72d3ed0de1302a3eba2c158237fd67e1d0058a9d7913ef455a4093ba53fba7d4",
+  "metadata": {
+    "bvid": "BV1671wzBENc",
+    "title": "Gemini娘Cos蓝色星原夏儿！原皮天马骑士×圣诞新装星夜巡礼",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796263200,
+    "duration": 37
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Gemini娘Cos蓝色星原夏儿！原皮天马骑士×圣诞新装星夜巡礼"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6aa80cc9229ffee8041d85d0f2982b898c5e62a6.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:32.898Z",
+    "sha256": "605c6382600ce6e3afbab8834de11b747a09a837e764e8440c6829203f738d85",
+    "bytes": 3987881,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

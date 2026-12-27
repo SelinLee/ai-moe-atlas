@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-27 · 作者の合集4件と二次創作56本の出典
+
+収録済みの18本を「这是啥龙」「GPT作品」「AI娘STG」「AI娘吃瓜与整活剧场」の合集に関連付けた。Bilibili の掲載順に78本のリンクを並べ、合集カバー4点の SHA-256 を確認。劇場のAIニュース4本も作者の合集に掲載した。 [これは何の竜？](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-what-dragon-playlist) · [GPT作品](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-frost-gpt-works-playlist) · [AI娘STG](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-ai-girls-stg-playlist) · [AI娘の劇場](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-ai-girls-theater-playlist)
+
+二次創作56本を追加し、元投稿、カバー、公式の累計いいね数を確認。原案の参照先と明記された許諾の範囲を記録した。既存の観測値は直近の有効な値を使用。ランキングは3,227件で、各言語の README には上位10件を掲載。 [いいね確認記録](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-ordered-series.json) · [合集カバーの確認記録](../content/research/2026-12-27/december-27-four-creator-playlist-covers.json)
+
 ### 2026-12-27 · 初華ジピティ、Live2D モデル4体と二次創作8本
 
 サイバーエンジェルの GPT 娘にキャラクターページを追加し、6230 × 8493 の透過原画6点と SHA-256 を掲載。虚妄喵と『叛逆神魂』開発チームは独自の原画に CC BY 4.0 を指定している。第三者のブランド要素には別の条件が適用されるため、作者の原画と条件に案内する。 [初華ジピティ](https://selinlee.github.io/ai-moe-atlas/ja/characters/godmew-cyber-angels-jipiti/#creator-gallery)

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-27 · 补齐四组作者合集和 56 条二创的出处
+
+把 18 条已有投稿关联到《这是啥龙》《GPT作品》《AI娘STG》和《AI娘吃瓜与整活剧场》。按 B 站官方顺序保留 78 个节目链接，核对四张合集封面及 SHA-256。剧场的四条 AI 快讯保留在作者合集内。 [这是啥龙](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-what-dragon-playlist) · [GPT作品](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-frost-gpt-works-playlist) · [AI娘STG](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-ai-girls-stg-playlist) · [AI 娘剧场](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-ai-girls-theater-playlist)
+
+补入 56 条同系列作品，逐条核对原投稿、封面和官方累计点赞，保存原设引用和有明示的授权范围。旧条目沿用上次有效点赞，完整榜单增至 3,227 条。三语 README 继续显示前十。 [投稿点赞快照](../content/research/2026-12-27/bilibili-cumulative-likes-december-27-ordered-series.json) · [合集封面证据](../content/research/2026-12-27/december-27-four-creator-playlist-covers.json)
+
 ### 2026-12-27 · 初华·姬披缇、四套 Live2D 单模型与八条二创
 
 为赛博天使 GPT 娘建立角色页，逐张列出六张 6230 × 8493 透明原画和 SHA-256。虚妄喵与《叛逆神魂》开发组为原创图件声明 CC BY 4.0。画面中的第三方品牌元素另有权利范围，角色页链接作者原件及对应条件。[初华·姬披缇](https://selinlee.github.io/ai-moe-atlas/zh/characters/godmew-cyber-angels-jipiti/#creator-gallery)

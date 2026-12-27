@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17qC8zrEV9/",
+  "bvid": "BV17qC8zrEV9",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17qC8zrEV9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:56.170Z",
+  "sourceSha256": "14983924803b6f5ecf889290933b8b737f1fdeee23c1bce8e0203f0cea9aa30c",
+  "descriptionSha256": "c1b81a0fcfd5e90b8111e95cd8a5cbe792fd287235531bb067bedfc2805bfbb0",
+  "metadata": {
+    "bvid": "BV17qC8zrEV9",
+    "title": "98G顶配显卡显存半夜满了谁干的？检察官Qwen怒拍公堂对质Mistral与Kimi，真凶竟是…",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797763800,
+    "duration": 63
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "98G顶配显卡显存半夜满了谁干的？检察官Qwen怒拍公堂对质Mistral与Kimi，真凶竟是…"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/1087add38351038e1b2ab3ac450917d896aa6d10.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:56.666Z",
+    "sha256": "84b3eda7f3b41b9891349d62a27cec0dcac76a84075eeb3403c15d2b3e50e7d0",
+    "bytes": 2974529,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,255 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "bilibili-what-dragon-playlist",
+      "publication": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "sourceUrl": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "publisher": "千霜捏",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bilibili-what-dragon-playlist.json",
+        "sha256": "ba6db320c5f3ff4c0bd8ad3235349e0602ef273912c0a87ada40023b53b442b6",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1t2S7zBEec",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t2S7zBEec",
+        "observedAt": "2026-12-27T06:39:49.207Z",
+        "sha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+        "title": "这是啥龙",
+        "seasonId": 9517249,
+        "publisherId": 241650180,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 241650180,
+          "season_id": 9517249,
+          "title": "这是啥龙",
+          "cover": "https://archive.biliimg.com/bfs/archive/782db2cb2e48a8505c754aca3a60dbf4e8364a1b.jpg",
+          "total": 13
+        },
+        "members": [
+          "BV1xR4E6aET8",
+          "BV1UKsK6fErP",
+          "BV1M11iz7EzZ",
+          "BV1gxkrzREbR",
+          "BV1LDCFznEsB",
+          "BV1ohCqzZE2z",
+          "BV1uHCozqE49",
+          "BV1KTUCzMEAr",
+          "BV1WMS4zxERW",
+          "BV1mhS8zTEP5",
+          "BV1K5Sgz7Ew9",
+          "BV1t2S7zBEec",
+          "BV1LXSEzWEwb"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/782db2cb2e48a8505c754aca3a60dbf4e8364a1b.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:39:49.555Z",
+        "bytes": 278710,
+        "width": 1920,
+        "height": 1440,
+        "sha1": "782db2cb2e48a8505c754aca3a60dbf4e8364a1b",
+        "sha256": "653b42b469c7ca56df02a48207d5c61b6e593b3eb5af506a918231a7ceaf5d47"
+      }
+    },
+    {
+      "id": "bilibili-frost-gpt-works-playlist",
+      "publication": "https://space.bilibili.com/489711715/lists/9838863?type=season",
+      "sourceUrl": "https://space.bilibili.com/489711715/lists/9838863?type=season",
+      "publisher": "霜林羽雪_official",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bilibili-frost-gpt-works-playlist.json",
+        "sha256": "9d503e49fcc07f6a69d2249985b4f65a32f1b81d09fca5269fce1fd5c427b01a",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1BU23zwEYG",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1BU23zwEYG",
+        "observedAt": "2026-12-27T06:39:50.498Z",
+        "sha256": "2b3763dc5895b3c9649e3417b3be65e7f5e8577f0dbfdb98512735ac446631d5",
+        "title": "GPT作品",
+        "seasonId": 9838863,
+        "publisherId": 489711715,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 489711715,
+          "season_id": 9838863,
+          "title": "GPT作品",
+          "cover": "https://archive.biliimg.com/bfs/archive/65a2f0a70f48ddbb23ba39987a579b40cc74ceeb.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV1nWUizVE8m",
+          "BV1ghSwzeESh",
+          "BV1BU23zwEYG"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/65a2f0a70f48ddbb23ba39987a579b40cc74ceeb.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:39:50.892Z",
+        "bytes": 391759,
+        "width": 1920,
+        "height": 1080,
+        "sha1": "65a2f0a70f48ddbb23ba39987a579b40cc74ceeb",
+        "sha256": "b270714576c958cbcaba2814d921c4a9673bc1e66ccc9af6a7594ebd129b16b7"
+      }
+    },
+    {
+      "id": "bilibili-ai-girls-stg-playlist",
+      "publication": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "sourceUrl": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "publisher": "KONOMOTO梦乐社",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bilibili-ai-girls-stg-playlist.json",
+        "sha256": "d85cedd2bc0ecad244ae52252fc14a03660dff9dced106af7baf102903d09cd7",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1wqSEzeE1p",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wqSEzeE1p",
+        "observedAt": "2026-12-27T06:39:51.857Z",
+        "sha256": "a90d7bd584e426383fb2050cd42d4da4a54453e8b6d8fa49ddb9de45975719c9",
+        "title": "AI娘STG",
+        "seasonId": 9786843,
+        "publisherId": 1865600047,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 1865600047,
+          "season_id": 9786843,
+          "title": "AI娘STG",
+          "cover": "https://archive.biliimg.com/bfs/archive/653d6ad4becb9815e5b72f2a37aff2b86d9d8cb6.jpg",
+          "total": 6
+        },
+        "members": [
+          "BV1vwyPzYED4",
+          "BV1QaCJzNE73",
+          "BV1BeSczkEhw",
+          "BV1zbSHziEAz",
+          "BV1JmS3zCEXt",
+          "BV1wqSEzeE1p"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/653d6ad4becb9815e5b72f2a37aff2b86d9d8cb6.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:39:52.328Z",
+        "bytes": 205600,
+        "width": 1372,
+        "height": 771,
+        "sha1": "653d6ad4becb9815e5b72f2a37aff2b86d9d8cb6",
+        "sha256": "0ff95db9f681d0f4166c1b3e848bfc4af49bacc99109e1306d619edb550a3748"
+      }
+    },
+    {
+      "id": "bilibili-ai-girls-theater-playlist",
+      "publication": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "sourceUrl": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "publisher": "穿睡衣的小白白",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-27/bilibili-ai-girls-theater-playlist.json",
+        "sha256": "da347e5eb2ebd32e735ceeb2283a3243bc0d34fd719562dfdd45cc06bb562e4f",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1unSTzyELy",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+        "observedAt": "2026-12-27T06:41:42.924Z",
+        "sha256": "37cd3000088a7f1b4af92132a422b0edc70045bfc57199d26fd5a46d8370fd3e",
+        "title": "AI娘吃瓜与整活剧场",
+        "seasonId": 9523631,
+        "publisherId": 10706217,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 10706217,
+          "season_id": 9523631,
+          "title": "AI娘吃瓜与整活剧场",
+          "cover": "https://archive.biliimg.com/bfs/archive/5f3c446494b4a7521b810d5bfa1ced7c5e012113.png",
+          "total": 56
+        },
+        "members": [
+          "BV145Ws6VEg2",
+          "BV12YsE6fEcU",
+          "BV1FVsp6FENs",
+          "BV1aVsx6dEWv",
+          "BV1Njsh6FEBq",
+          "BV1kDse6YEPH",
+          "BV1svygzNEmJ",
+          "BV1ALyuzFErJ",
+          "BV1ZByLzqEqM",
+          "BV1xBy5zUEUM",
+          "BV1XRyQzaEKS",
+          "BV142yXzoEyk",
+          "BV1rsyoztEzd",
+          "BV1DuyfzjEt7",
+          "BV17E1FzFEZe",
+          "BV1671wzBENc",
+          "BV17vyizcEzw",
+          "BV1EYyizaE2W",
+          "BV1wey6zEEfY",
+          "BV1imy6zBE7R",
+          "BV1M1yrzfE7n",
+          "BV1oBymzoEgS",
+          "BV1UP14zWEzh",
+          "BV1mT14zHEpt",
+          "BV1cp14zGEVq",
+          "BV17414zzEUR",
+          "BV1k714zyEVq",
+          "BV1Fr1xzgE4R",
+          "BV1nz1xzrEdy",
+          "BV1Jk1xzzECE",
+          "BV1QZ1xztECg",
+          "BV1Sw14zREzF",
+          "BV1Tx1xznEri",
+          "BV1D1khzcEg2",
+          "BV1uUkhzFE5Q",
+          "BV1yokhzXEGt",
+          "BV1AFkazQEex",
+          "BV1f4khzVEkz",
+          "BV1MyCcz5EAd",
+          "BV1avCcznESJ",
+          "BV1SzCcz2E9k",
+          "BV14KCczgEjS",
+          "BV1TPCczrEQ6",
+          "BV1cGChzmETo",
+          "BV1fLChzyExw",
+          "BV1LkC8zMEb9",
+          "BV1V1C8zKEzc",
+          "BV17qC8zrEV9",
+          "BV1tNCWzuEc7",
+          "BV179UNzHEit",
+          "BV1WMUnzMEdP",
+          "BV1sKUnzzEWT",
+          "BV1byUpzHE3b",
+          "BV1TmUpzJETn",
+          "BV1T1UpzDEUY",
+          "BV1unSTzyELy"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/5f3c446494b4a7521b810d5bfa1ced7c5e012113.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-27T06:41:53.667Z",
+        "bytes": 1354657,
+        "width": 1920,
+        "height": 1080,
+        "format": "png",
+        "sha1": "5f3c446494b4a7521b810d5bfa1ced7c5e012113",
+        "sha256": "1a5b1d08d0656f49af2ff047154188d089f8acd146f6a661c785129d327ad39b",
+        "hasAlpha": false,
+        "entropy": 6.381124392151833
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1SzCcz2E9k/",
+  "bvid": "BV1SzCcz2E9k",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1SzCcz2E9k",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:50.984Z",
+  "sourceSha256": "a74219a2066a8b2bd7bbce70423bdcab9d7d6a26c66a05636f1745b14d368b8f",
+  "descriptionSha256": "5c55e79035269fe217be471adcad68345de5dda508555fab6b9369389df0a645",
+  "metadata": {
+    "bvid": "BV1SzCcz2E9k",
+    "title": "C盘99.8%准备卸载大肥鱼！Gemini趁机抢位、Grok直接掰断卸载键，Claude英文压轴终结",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1797159000,
+    "duration": 63
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "C盘99.8%准备卸载大肥鱼！Gemini趁机抢位、Grok直接掰断卸载键，Claude英文压轴终结"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/9e8d7b34a66c48b78c59c13db110880aad65bcbf.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:51.589Z",
+    "sha256": "852200be963477c1107b074d8c56f103330191be90bd44f0adb9b90427d36ab0",
+    "bytes": 2694777,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "character-base-artwork",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

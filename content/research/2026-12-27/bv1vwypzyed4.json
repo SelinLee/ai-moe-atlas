@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vwyPzYED4/",
+  "bvid": "BV1vwyPzYED4",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vwyPzYED4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:22.983Z",
+  "sourceSha256": "63b0232b91ee5a71bbdb2caa3716cd6f58a7e82f1e66cf8fc4c9e3a54f5f7d5f",
+  "descriptionSha256": "eefc0b1acb16a662001e9c3f8c9799d61a7cadfa85a9c05ecb4bab89aa3505fa",
+  "metadata": {
+    "bvid": "BV1vwyPzYED4",
+    "title": "什么？我把AI娘写进了东方STG里面？【二面Grok大小姐展示】",
+    "owner": {
+      "mid": 1865600047,
+      "name": "KONOMOTO梦乐社",
+      "face": "https://i1.hdslb.com/bfs/face/883200242e0c62612c91872c52a833274e8c5bbb.jpg"
+    },
+    "pubdate": 1797062828,
+    "duration": 308
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-stg",
+      "url": "https://space.bilibili.com/1865600047/lists/9786843?type=season",
+      "observedAt": "2026-12-27T06:39:51.857Z",
+      "sourceSha256": "a90d7bd584e426383fb2050cd42d4da4a54453e8b6d8fa49ddb9de45975719c9",
+      "seasonId": 9786843,
+      "publisherId": 1865600047,
+      "title": "什么？我把AI娘写进了东方STG里面？【二面Grok大小姐展示】"
+    }
+  ],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "total": 6
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6dcdf32ff0a5a0d210f5e7a6ce76bd5fa5371147.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:23.175Z",
+    "sha256": "30ae32b849ed1c4a288071a42fcc969a0f8102287a022c5a4dc41fcea61d949e",
+    "bytes": 167744,
+    "width": 1372,
+    "height": 772,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

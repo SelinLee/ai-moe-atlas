@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rsyoztEzd/",
+  "bvid": "BV1rsyoztEzd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rsyoztEzd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:28.852Z",
+  "sourceSha256": "2f3b90021b7562759a53e0a60c6b7f3f6867f3b1ef5259e6b8389757737b8bd3",
+  "descriptionSha256": "407795e343e9b92e92856429b30729c33899a70123366e1297bc9d957c18f096",
+  "metadata": {
+    "bvid": "BV1rsyoztEzd",
+    "title": "Llama娘 × 守岸人：凌晨两点琴键一触，从羊驼睡衣直切黑海岸星穹高定",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796004000,
+    "duration": 36
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Llama娘 × 守岸人：凌晨两点琴键一触，从羊驼睡衣直切黑海岸星穹高定"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/0049ee239d24db2648ff4c49f7eed94db3705ba2.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:29.255Z",
+    "sha256": "acdbbc991212c2893b3e00e8d2d62923a7528f508b926b2913d49666dafbc456",
+    "bytes": 2468354,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1yy2uYoEQb",
+      "url": "https://www.bilibili.com/video/BV1yy2uYoEQb/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

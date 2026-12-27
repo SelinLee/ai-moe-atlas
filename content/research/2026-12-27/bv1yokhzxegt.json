@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yokhzXEGt/",
+  "bvid": "BV1yokhzXEGt",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yokhzXEGt",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:45.528Z",
+  "sourceSha256": "9358cfac300b4c4c09ac822c7ca8d2e1b4c1afe1fa673644835a26f200dc9460",
+  "descriptionSha256": "12a1c9a565fc313654b30306442978b8237c4ab8b4ca4344d1ff2b377d3d881d",
+  "metadata": {
+    "bvid": "BV1yokhzXEGt",
+    "title": "都说关了灯都一样？GPT白龙下班模式一关灯，白天正经人设瞬间作废",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796813400,
+    "duration": 32
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "都说关了灯都一样？GPT白龙下班模式一关灯，白天正经人设瞬间作废"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/0d08e86873b686161d980657bd16da525574b009.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:46.288Z",
+    "sha256": "f2df09969cb51922b3718c834f876ee5a934808f414da3c3c5ea2f836c3f29e0",
+    "bytes": 2547506,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

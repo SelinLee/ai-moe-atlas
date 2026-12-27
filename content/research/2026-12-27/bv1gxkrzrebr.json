@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gxkrzREbR/",
+  "bvid": "BV1gxkrzREbR",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gxkrzREbR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:14.956Z",
+  "sourceSha256": "157d6acc814ebaef6ca851cc8dd2b6288af475c6ac0042a1e6c66459c3affb61",
+  "descriptionSha256": "e3b94b507bbdff284e13734adb06408266677eeb40a6a499b18b5526a9f22094",
+  "metadata": {
+    "bvid": "BV1gxkrzREbR",
+    "title": "防御龙的神之八秒",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1796292336,
+    "duration": 14
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "防御龙的神之八秒"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/c1b71435d0854a415711c30dc9ed86728be2a533.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:15.076Z",
+    "sha256": "e548e16ae511df881eddfc30647244aa46b59f700f15654e6fb067a6738fe962",
+    "bytes": 131737,
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1byUpzHE3b/",
+  "bvid": "BV1byUpzHE3b",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1byUpzHE3b",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:59.629Z",
+  "sourceSha256": "aa3a4479d7b1c74b642c4aed9e64a901196a65cd45725cd3d67356066b02910f",
+  "descriptionSha256": "c52028b5d9847515f120ae5a12dd9288e4b74d9e824a55755c4d4eab25300e69",
+  "metadata": {
+    "bvid": "BV1byUpzHE3b",
+    "title": "Gemini异色瞳猫耳娘拳击馆开练！紫金霓虹卡点出拳接贴脸眨眼【15s竖屏】",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1798023000,
+    "duration": 16
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Gemini异色瞳猫耳娘拳击馆开练！紫金霓虹卡点出拳接贴脸眨眼【15s竖屏】"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/426ec85434f589e62ebca9d042464989c2fb6f1c.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:41:00.251Z",
+    "sha256": "29eb4654083e815e1bd4eb6257694231020bd6bb7963f769842f5e765febb956",
+    "bytes": 2031546,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

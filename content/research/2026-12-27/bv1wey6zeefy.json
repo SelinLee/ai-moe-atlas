@@ -1,0 +1,57 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1wey6zEEfY/",
+  "bvid": "BV1wey6zEEfY",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wey6zEEfY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:34.090Z",
+  "sourceSha256": "f4de4653870b6b25fa3fe8c90b9a168d6c5289ef473c5f53d7c6681402af92be",
+  "descriptionSha256": "192e5ae82fbb8ff1be8d605902f729612c0452ead09b5e94491e16f87776bf44",
+  "metadata": {
+    "bvid": "BV1wey6zEEfY",
+    "title": "GLM娘Cos崩铁黄泉！拔刀卡点紫雷炸场，彼岸花雨直切巡海游侠",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796522400,
+    "duration": 23
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "GLM娘Cos崩铁黄泉！拔刀卡点紫雷炸场，彼岸花雨直切巡海游侠"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/571ffb7cadd2ca957fdcf6d9633c8a03d5a6242f.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:34.621Z",
+    "sha256": "5d32c2642b0784b69bd316518d2d38d3dd60ad0b370722cd287d44fc8d79c93c",
+    "bytes": 2764544,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

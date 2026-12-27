@@ -1506,7 +1506,7 @@ async function matchesProjectPublication(cover, record) {
     const meta=document.meta;
     const original=await readEvidence(record.evidence,resourceRoot);
     const members=original.members?.map(member=>member.bvid);
-    const asset=cover.imageUrl.match(/^https:\/\/archive\.biliimg\.com\/bfs\/archive\/([a-f0-9]{40})\.jpg$/);
+    const asset=cover.imageUrl.match(/^https:\/\/archive\.biliimg\.com\/bfs\/archive\/([a-f0-9]{40})\.(jpg|png)$/);
     const view=original.collectionFromVideo;
     const fromVideo=Boolean(view && /^BV[0-9A-Za-z]{10}$/.test(view.bvid) && members?.includes(view.bvid) &&
       view.publisherId===Number(owner) && document.url===`https://api.bilibili.com/x/web-interface/view?bvid=${view.bvid}` &&
@@ -1524,6 +1524,7 @@ async function matchesProjectPublication(cover, record) {
       Array.isArray(document.members) && members?.length===document.members.length &&
       members.length===meta.total && members.every((bvid,i)=>bvid===document.members[i]) &&
       meta.cover===cover.imageUrl && Boolean(asset) && image.sha1===asset[1] &&
+      (asset[2]==='jpg' || image.format==='png') &&
       image.httpStatus===cover.imageHttpStatus && image.observedAt===cover.imageObservedAt &&
       image.width===cover.width && image.height===cover.height;
   }

@@ -1,0 +1,71 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1k714zyEVq/",
+  "bvid": "BV1k714zyEVq",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1k714zyEVq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:38.599Z",
+  "sourceSha256": "62f1d88ca898a424d524c697c42597e373def676b1943215c0d48883a59c4deb",
+  "descriptionSha256": "44697b4ac1e2bba403f78d9d8cf0a039526eca18e93ebcb64a8066e091d3ad66",
+  "metadata": {
+    "bvid": "BV1k714zyEVq",
+    "title": "大肥鱼×黑珍珠礼服！鲸鱼耳配珍珠抹胸近景眼神杀，10秒硬控到底",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796122200,
+    "duration": 10
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "大肥鱼×黑珍珠礼服！鲸鱼耳配珍珠抹胸近景眼神杀，10秒硬控到底"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a85ab05119ca5ca257c8ef176536f9fb60abc085.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:39.231Z",
+    "sha256": "de5e0ce8947dfdc8f69537bda7bec152ce4fc4abdaa8938457e86982086f7d60",
+    "bytes": 2680682,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "character-base-artwork",
+      "title": "上善无形 · 鲸鱼娘",
+      "url": "https://www.bilibili.com/opus/1231977657712771073"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1mEAYzFERn",
+      "url": "https://www.bilibili.com/video/BV1mEAYzFERn/"
+    }
+  ],
+  "declaredPermission": {
+    "statement": "鲸鱼娘原创形象 CC BY-NC-SA 4.0",
+    "scope": "Uploader’s notice concerns the original Whale Girl design; the video, its cover and other designs have separate conditions."
+  },
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

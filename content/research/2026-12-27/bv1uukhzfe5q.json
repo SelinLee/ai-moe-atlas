@@ -1,0 +1,62 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1uUkhzFE5Q/",
+  "bvid": "BV1uUkhzFE5Q",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1uUkhzFE5Q",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:45.541Z",
+  "sourceSha256": "147f04b4cb06f791c613d846df534dffb5eeb4d8bb3a62f03c17075fb1348126",
+  "descriptionSha256": "052e42c4f25673f44ed5483f2f6097534a8ae5f2b8e46129cfb8bb7eca94fb5a",
+  "metadata": {
+    "bvid": "BV1uUkhzFE5Q",
+    "title": "Gemini娘异色瞳贴脸连环Wink！双麻花金星发卡一镜心动暴击",
+    "owner": {
+      "mid": 10706217,
+      "name": "穿睡衣的小白白",
+      "face": "https://i0.hdslb.com/bfs/face/ef3fd966ec9f81809b2b31806f43d81175a9554e.jpg"
+    },
+    "pubdate": 1796781600,
+    "duration": 10
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "ai-girls-theater",
+      "url": "https://space.bilibili.com/10706217/lists/9523631?type=season",
+      "observedAt": "2026-12-27T06:39:53.443Z",
+      "sourceSha256": "51163741cb199143239c549a827d49c90271d98f6ac4908e3b4bc3f9293aa6e9",
+      "seasonId": 9523631,
+      "publisherId": 10706217,
+      "title": "Gemini娘异色瞳贴脸连环Wink！双麻花金星发卡一镜心动暴击"
+    }
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "total": 56
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/41e7b3afa77a6feb88f21df546b0b1728b6b1239.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:46.127Z",
+    "sha256": "1fef6e3a244bf767b6215735f259c043db90b37ac5363d492585c1d975e50258",
+    "bytes": 2356152,
+    "width": 1920,
+    "height": 1080,
+    "format": "png"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-character-reference",
+      "title": "ZipZipPipe · AI娘化",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    },
+    {
+      "role": "uploader-cited-upload",
+      "title": "BV1LoyYzJEGQ",
+      "url": "https://www.bilibili.com/video/BV1LoyYzJEGQ/"
+    }
+  ],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}

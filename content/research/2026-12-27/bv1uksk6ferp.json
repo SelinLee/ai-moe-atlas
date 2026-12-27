@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1UKsK6fErP/",
+  "bvid": "BV1UKsK6fErP",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1UKsK6fErP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-27T06:40:13.533Z",
+  "sourceSha256": "dfe3e4a582c15a51409e878d68d110dd13f25f48311e2367a34161492f24f4be",
+  "descriptionSha256": "84ae514a5ab2a35f1af41a1c8d77133a9040ca2cf3254583614eb4962c1828d4",
+  "metadata": {
+    "bvid": "BV1UKsK6fErP",
+    "title": "事到如今，最对不起的是家人喵",
+    "owner": {
+      "mid": 241650180,
+      "name": "千霜捏",
+      "face": "https://i0.hdslb.com/bfs/face/6648994e657d1443b74e344b0f36c34ef4101456.jpg"
+    },
+    "pubdate": 1794834933,
+    "duration": 12
+  },
+  "discovery": [
+    {
+      "method": "creator-playlist",
+      "series": "what-dragon",
+      "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+      "observedAt": "2026-12-27T06:39:49.207Z",
+      "sourceSha256": "2f08b96b81e7cc0f0a98ce9ff08437d007ea4471c7f90feb6e905888a3ac3e17",
+      "seasonId": 9517249,
+      "publisherId": 241650180,
+      "title": "事到如今，最对不起的是家人喵"
+    }
+  ],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "total": 13
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/239a3c1586d800cfb7efb62b78abe93536ff2692.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-27T06:40:13.799Z",
+    "sha256": "966c3ba796100e432aded73dafff2ac44e1a33549d0e1c3f9ca20d0c58cced3c",
+    "bytes": 716745,
+    "width": 1080,
+    "height": 810,
+    "format": "jpeg"
+  },
+  "creditedSources": [],
+  "scope": "Public upload identity, creator playlist membership, official cumulative likes and declared cover checked through Bilibili metadata and a verified still response."
+}
