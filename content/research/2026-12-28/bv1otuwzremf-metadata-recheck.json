@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1otUwzrEmf/",
+  "bvid": "BV1otUwzrEmf",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1otUwzrEmf",
+  "accessedAt": "2026-12-28T07:17:47.998Z",
+  "httpStatus": 200,
+  "code": 0,
+  "scope": "Confirmed the current title and uploader display name against the existing BV ID, uploader UID, exact publication time and unchanged original cover. Earlier attribution and metadata remain in the prior evidence.",
+  "sourceSha256": "0d2b69d3e6885ad9e504ac9cb54f35acc31b38d5ecb748b85dc195c368e6517b",
+  "previousEvidence": {
+    "path": "content/research/2026-12-15/bv1otuwzremf.json",
+    "kind": "browser-metadata-extract",
+    "sha256": "8eb04e34814a0f675075d360f4fa9a2f98fc7ee79c4c4b6fb1d5f74ae14fd6d9"
+  },
+  "previousIdentity": {
+    "title": "AI娘都是怎么飞的?（评论区自取6只透明动图）",
+    "publisher": "洛月凝泠音"
+  },
+  "metadata": {
+    "bvid": "BV1otUwzrEmf",
+    "title": "AI娘都是怎么飞的?",
+    "owner": {
+      "name": "洛月凝泠音",
+      "mid": 32166131
+    },
+    "pubdate": 1797282199,
+    "duration": 45
+  },
+  "descriptionSha256": "a04048248f8dfe0d8893b4ca484007299d086085ae786c97ade5759ec5b10567",
+  "declaredImage": "http://i2.hdslb.com/bfs/archive/4156a811a4229e9630504609fb7b603521ed0350.jpg",
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/4156a811a4229e9630504609fb7b603521ed0350.jpg",
+    "observedAt": "2026-12-28T07:17:48.135Z",
+    "httpStatus": 200,
+    "width": 1280,
+    "height": 720,
+    "bytes": 148172,
+    "sha256": "fa819f08e80f5124c0a594a344b456b100330bad845a1dffed712e525119b4f4"
+  }
+}

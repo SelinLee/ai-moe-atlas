@@ -44,7 +44,7 @@
 <tr><td><a id="rigs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=rigs">🧩 モデル</a></strong> 53</td><td><a href="https://www.bilibili.com/video/BV1djx46iEuH/">欧鲸鲸 Live2D</a> · <a href="https://www.aplaybox.com/details/model/j9z4quaACJV1">青い大きな魚 MMD</a> · <a href="https://www.aplaybox.com/details/model/ayXkRzVflmnd">青い小さな魚 VRM</a></td></tr>
 <tr><td><a id="desktop-pets"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=interactive">🐾 ペット</a></strong> 342</td><td><a href="https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md">ピクセルクジラ Deepy</a> · <a href="https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md">Copiwaifu</a> · <a href="https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md">Kimi 娘のタスク通知</a></td></tr>
 <tr><td><a id="references"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=references">🧸 制作物</a></strong> 46</td><td><a href="https://selinlee.github.io/ai-moe-atlas/ja/chibi/">三面図</a> · <a href="docs/DOODLE.ja.md">落書き</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/emotes/">スタンプ</a> · <a href="https://selinlee.github.io/ai-moe-atlas/ja/douyin/">動画</a> · <a href="https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E">抖音ホーム</a> · <a href="https://space.bilibili.com/3706970263521942">Bilibili ホーム</a></td></tr>
-<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=sources">🔎 出典</a></strong> 669</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形のクジラ娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe の Gemini 集合絵</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラのヨシコ</a></td></tr>
+<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/ja/collection/?category=sources">🔎 出典</a></strong> 670</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形のクジラ娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe の Gemini 集合絵</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラのヨシコ</a></td></tr>
 </table>
 
 <p><a id="contributors"></a>💗 <strong>コミュニティ貢献者</strong>　<a href="https://github.com/YukiTojo">@YukiTojo</a> <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/reiyuki-gemini-chan/">Geminiちゃん</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>　·　<a href="https://github.com/Me109K4C3">@Me109K4C3</a> <a href="https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/">咩咩 · Meta Muse</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a></p>
@@ -68,18 +68,18 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 | 順位 | 作品 | 投稿者 | 累計いいね（北京時間） |
 | ---: | --- | --- | ---: |
-| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [477,721](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-27 11:17:48 |
-| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,472](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-27 11:17:48 |
-| 3 | [大肥魚の白ごはん勝利演出 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [353,854](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-27 11:17:50 |
-| 4 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [338,729](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-27 11:17:50 |
-| 5 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [336,792](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-27 11:17:51 |
-| 6 | [大肥魚が酔っぱらった](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [333,156](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-27 11:17:51 |
-| 7 | [睦が自分にそっくりな大肥魚に出会った](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,115](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-27 11:17:52 |
-| 8 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [274,886](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-27 11:17:52 |
+| 1 | [大きな魚が歌う「人是猫」拡張版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [478,101](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-28 15:14:32 |
+| 2 | [大きな魚が歌う「人是猫」完全版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,549](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-28 15:14:32 |
+| 3 | [大肥魚の白ごはん勝利演出 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [354,184](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-28 15:14:34 |
+| 4 | [大きな魚、なぜClaudeの服を着ているの？](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [338,925](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-28 15:14:33 |
+| 5 | [大肥魚が酔っぱらった](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [338,329](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-28 15:14:35 |
+| 6 | [何時間もお腹を空かせたクジラ娘](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [337,035](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-28 15:14:35 |
+| 7 | [睦が自分にそっくりな大肥魚に出会った](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,347](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-28 15:14:36 |
+| 8 | [DeepSeek 娘のコスプレ短編](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [275,364](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-28 15:14:36 |
 | 9 | [大きな魚が「One Last Kiss」をカバー](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 10 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [266,665](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-27 11:17:53 |
+| 10 | [雨愛 · 司鳳版 · 大きなクジラのカバー](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [267,190](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-28 15:14:37 |
 
-[#9](content/research/2026-12-27/bilibili-cumulative-likes-december-27-due-catalog.json) · 再確認で新しい値を取得できなかったため、表記日時のいいね数を使用
+[#9](content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · 再確認で新しい値を取得できなかったため、表記日時のいいね数を使用
 
 <!-- animation-ranking:end -->
 
@@ -94,10 +94,10 @@ Bilibili 公式の累計いいね数の上位10件。同数の場合は公開日
 
 | 楽曲 | 原曲・原唱 | 代表的な二次創作 | Bilibili のいいね |
 | --- | --- | --- | ---: |
-| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 477,721 |
+| [人は猫](https://selinlee.github.io/ai-moe-atlas/ja/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大きな魚が歌う「人是猫」拡張版 | 478,101 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/ja/songs/#one-last-kiss) | 宇多田ヒカル | 大きな魚が「One Last Kiss」をカバー | 271,357 |
-| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 266,665 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 251,596 |
+| [雨愛](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨愛 · 司鳳版 · 大きなクジラのカバー | 267,190 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/ja/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | ナイロンと豆包「Trouble Maker」· トークン切れ | 251,769 |
 | [Let Me Go · 大きな魚のサボり歌](https://selinlee.github.io/ai-moe-atlas/ja/songs/#let-me-go) | 星落落_oi | 大きな魚のシングル「Let Me Go」アニメ PV | 140,156 |
 | [うそつきマカロン](https://selinlee.github.io/ai-moe-atlas/ja/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大きな魚が「うそつきマカロン」をカバー | 125,147 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/ja/songs/#rotting-miracle) | 杨羊烊Koi | 大きな魚が歌う「烂奇迹」 | 116,315 |

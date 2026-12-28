@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "desktop-companion-v120-pinned-release",
+      "publication": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+      "publisher": "cashm6430-gif",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/desktop-companion-v120-pinned-release.json",
+        "sha256": "efb1357e096ddbd4369ef8eb4d0d7723ae1854f65d54c0ac57e66910d7c9d1bf",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:12.675Z",
+        "bytes": 9042,
+        "sourceSha256": "e7f43ea6fbe6c5d961071b43a44a8171053464a86f64d22263855d586219d045",
+        "gitBlobSha": "f7c8f5dd2824e21009de437987e6c85858747cb9"
+      },
+      "image": {
+        "path": "images/readme-cover.png",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-cover.png",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-cover.png",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:13.178Z",
+        "bytes": 571551,
+        "sourceSha256": "88d85e08bcf8e0812dcacae14a343865106c317b2eea66f7c08dfb6983e4cfcb",
+        "gitBlobSha": "b7c61bc0e52149fb948e64309c6f7c1b779904d1",
+        "width": 840,
+        "height": 840,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 2,
+        "text": "<img src=\"images/readme-cover.png\" width=\"260\" alt=\"鲸鱼娘桌宠\">"
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The official detail endpoint was checked for all 25 uploads still awaiting a cover. Twenty-three were unavailable, one returned a platform placeholder, and one returned a blank PNG. The catalog retains their earlier cover and source history.",
+  "checked": [
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1h8yxz9ENV",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:06.005Z",
+      "responseSha256": "0d4d5872e7dec479dee83c01e2a5eb52e7405d74c6e1a0db52211b99e6d8e532",
+      "code": 0,
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+    },
+    {
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1iR1TzmEis",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:06.667Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1tV1MzvEuq",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1tV1MzvEuq",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:07.344Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1ei4865Ewc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1ei4865Ewc",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:08.001Z",
+      "responseSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+      "code": -404
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1zpx967EKJ",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:08.740Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1gBHb6xEnQ",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:09.402Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1nqWh6QEXZ",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:10.035Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1q8HM63ES4",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1q8HM63ES4",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:10.721Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1o5sR6mE6F",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1o5sR6mE6F",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:11.396Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1yAWq6uEzU",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1yAWq6uEzU",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:12.042Z",
+      "responseSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+      "code": -404
+    },
+    {
+      "bvid": "BV1q4px6FE9u",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1q4px6FE9u",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:12.707Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV131s66wEgg",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV131s66wEgg",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:13.457Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV19t1pzHEzK",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV19t1pzHEzK",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:14.095Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1hdpC6PETf",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1hdpC6PETf",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:14.727Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1AAnt6qEek",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1AAnt6qEek",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:15.438Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1Q24p6WERi",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Q24p6WERi",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:16.096Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1Dw4n61EsW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Dw4n61EsW",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:16.766Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fasg6tEfp",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1fasg6tEfp",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:17.409Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1p1yGzKEBt",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1p1yGzKEBt",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:18.062Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1Pcsn68EJQ",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:18.796Z",
+      "responseSha256": "6558b045afc014437807cdc9a0cf2a8ab58f0ca734c003e313fcc9b4b9d8f083",
+      "code": 0,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+      "coverHttpStatus": 200,
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "observedAt": "2026-12-28T07:16:21.957Z",
+        "width": 1080,
+        "height": 1440,
+        "format": "png",
+        "bytes": 269,
+        "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "meaningful": false
+      }
+    },
+    {
+      "bvid": "BV1m64q69EnP",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1m64q69EnP",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:22.637Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV1EuydzSEuE",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1EuydzSEuE",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:23.305Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1fU4H6AERh",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1fU4H6AERh",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:23.932Z",
+      "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012
+    },
+    {
+      "bvid": "BV17csA6iE6k",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV17csA6iE6k",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:24.619Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    },
+    {
+      "bvid": "BV1JN1tzkEbc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view/detail?bvid=BV1JN1tzkEbc",
+      "contextUrl": "https://www.bilibili.com/zh-Hans",
+      "contextHttpStatus": 200,
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T07:16:25.249Z",
+      "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002
+    }
+  ]
+}

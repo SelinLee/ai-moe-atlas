@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-28 · 到期点赞复查与 Desktop Companion 发行配图
+
+按官方累计点赞复查 111 条到期投稿，更新 109 条，2 条不可见的投稿保留上次有效快照。通过相同投稿人 UID、发布时间和封面，核对并更新《圣诞夜里，和大肥鱼》的投稿人显示名与《六位 AI 娘的起飞方式》的原投稿标题。另复查 25 条待补封面的投稿，原封面均仍待补。 [完整二创榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [封面复查记录](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)
+
+为已收录的 Desktop Companion 鲸鱼娘桌宠补上 v1.2.0 作者发行、角色署名、两张 840 × 840 原配图和两个安装版本的发布方 SHA-256。项目文档标注美术和模型由作者制作，逐件再使用条件仍待确认。 [原作与封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#desktop-companion-v120-pinned-release) · [发行与配图证据](../content/research/2026-12-28/desktop-companion-v120-pinned-release.json)
+
 ### 2026-12-27 · ByteDance Seed v1.63 原图与三姐妹全家福
 
 为已收录的甶丶版 Seed 补上作者 v1.63 的封面、出处和逐件授权线索。新增 Seedream、Seedance 各一张 1344 × 1792 立绘，以及一张 3840 × 2240 全家福。14 张旧图的 Git 对象一致，17 张图的 SHA-256 均与作者清单一致。CC BY-NC-SA 4.0 涵盖作者可许可的内容，品牌和其他第三方权利需按权利人的条件另行核对。本轮 B 站点赞榜无到期项。 [新增立绘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-bytedance-seed/#creator-file-15) · [原作与封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-bytedance-seed-v163-original) · [逐图核验](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)

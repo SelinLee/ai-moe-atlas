@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-28 · Scheduled Bilibili checks and Desktop Companion release artwork
+
+Rechecked official cumulative likes for 111 uploads, updated 109 and retained the last successful counts for two unavailable uploads. Matched the uploader UID, publication time and cover before updating the uploader’s display name for “Christmas Night with Fat Fish” and the source title for “How Six AI Girls Take Off.” The 25 uploads awaiting cover art were also checked and remain pending. [Full fan-work ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [Cover checks](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)
+
+Added the v1.2.0 release, artwork credits, two 840 × 840 previews and publisher SHA-256 checksums for both Windows packages to the Desktop Companion whale-girl entry. The author identifies the artwork and model as self-produced. Their individual reuse terms are still unconfirmed. [Original release and preview](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#desktop-companion-v120-pinned-release) · [Release and artwork evidence](../content/research/2026-12-28/desktop-companion-v120-pinned-release.json)
+
 ### 2026-12-27 · ByteDance Seed v1.63 originals and family portrait
 
 Added the artist’s v1.63 cover, publication and artwork terms for 甶丶’s existing Seed entry. The release adds one 1344 × 1792 portrait each for Seedream and Seedance and a 3840 × 2240 family portrait. The 14 earlier Git blobs are identical, and the SHA-256 of all 17 images matches the artist’s inventory. CC BY-NC-SA 4.0 covers the artist’s rights. The terms of the corresponding rights holders apply to brands and other third-party material. No Bilibili ranking checks were due this batch. [New portraits](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-bytedance-seed/#creator-file-15) · [Original publication and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-bytedance-seed-v163-original) · [Image evidence](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)

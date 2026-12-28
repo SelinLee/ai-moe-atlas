@@ -1,0 +1,153 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-28T07:17:12.675Z",
+  "scope": "Verified the public v1.2.0 release, annotated tag and pinned README artwork. The installer and portable ZIP digests come from the GitHub release metadata. The author credits the artwork and model as self-produced. Their separate reuse terms are unconfirmed.",
+  "pinnedDocument": {
+    "path": "README.md",
+    "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+    "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+    "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+    "httpStatus": 200,
+    "transport": "isolated-headless-google-chrome",
+    "accessedAt": "2026-12-28T07:17:12.675Z",
+    "bytes": 9042,
+    "sourceSha256": "e7f43ea6fbe6c5d961071b43a44a8171053464a86f64d22263855d586219d045",
+    "gitBlobSha": "f7c8f5dd2824e21009de437987e6c85858747cb9"
+  },
+  "previousEvidence": {
+    "path": "content/research/2026-11-07/desktop-companion-live2d.json",
+    "sha256": "67477598497e9d522468e51e1a072ffa6decf4d9bd61641bd94b2cd68ea591a5",
+    "kind": "browser-metadata-extract"
+  },
+  "release": {
+    "id": "desktop",
+    "repository": "cashm6430-gif/Desktop-Companion",
+    "version": "v1.2.0",
+    "releaseUrl": "https://github.com/cashm6430-gif/Desktop-Companion/releases/tag/v1.2.0",
+    "publishedAt": "2026-11-09T23:25:19Z",
+    "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+    "tagObject": {
+      "sha": "2c2e7f16b51472bf3debc744027052c90d74d463",
+      "type": "tag",
+      "url": "https://api.github.com/repos/cashm6430-gif/Desktop-Companion/git/tags/2c2e7f16b51472bf3debc744027052c90d74d463"
+    },
+    "metadataApi": "https://api.github.com/repos/cashm6430-gif/Desktop-Companion/releases/439762637",
+    "metadataSha256": "7082332959b1fc5dcb3d633023d9b7470701b50f5e44c0fdc3263f4993ae556d",
+    "metadataFields": "tag_name,published_at,assets",
+    "releasePage": {
+      "url": "https://github.com/cashm6430-gif/Desktop-Companion/releases/tag/v1.2.0",
+      "finalUrl": "https://github.com/cashm6430-gif/Desktop-Companion/releases/tag/v1.2.0",
+      "httpStatus": 200,
+      "title": "Release Desktop Companion 1.2.0 · cashm6430-gif/Desktop-Companion · GitHub",
+      "heading": [
+        "Repository navigation",
+        "Desktop Companion 1.2.0",
+        "\n        Choose a tag to compare\n      ",
+        "Sorry, something went wrong.",
+        "Sorry, something went wrong."
+      ],
+      "accessedAt": "2026-12-28T07:17:14.303Z",
+      "htmlSha256": "8b8d6606cdc2fe5db8aafcf1127b7017db1d49c99ef24c116487fe824f3d1709"
+    },
+    "files": [
+      {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/README.md",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:12.675Z",
+        "bytes": 9042,
+        "sourceSha256": "e7f43ea6fbe6c5d961071b43a44a8171053464a86f64d22263855d586219d045",
+        "gitBlobSha": "f7c8f5dd2824e21009de437987e6c85858747cb9"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/CHANGELOG.md",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/CHANGELOG.md",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:12.608Z",
+        "bytes": 10579,
+        "sourceSha256": "ee6f23e395330837143023a2ae53bbcf82681cb9a447af649b77875bf1f1218b",
+        "gitBlobSha": "22368e9974695d24efcbac22248097bf9c7f499a"
+      },
+      {
+        "path": "images/readme-cover.png",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-cover.png",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-cover.png",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:13.178Z",
+        "bytes": 571551,
+        "sourceSha256": "88d85e08bcf8e0812dcacae14a343865106c317b2eea66f7c08dfb6983e4cfcb",
+        "gitBlobSha": "b7c61bc0e52149fb948e64309c6f7c1b779904d1",
+        "width": 840,
+        "height": 840,
+        "format": "png"
+      },
+      {
+        "path": "images/readme-desk.png",
+        "rawUrl": "https://raw.githubusercontent.com/cashm6430-gif/Desktop-Companion/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-desk.png",
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-desk.png",
+        "commit": "3177536fab9fe1d584bebe7d0ce35fdf776c22b7",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:17:13.327Z",
+        "bytes": 522927,
+        "sourceSha256": "9f52af18fd4fe8dc6e50aed3439dd87df945e43440b0b060eb3df3a241e76e69",
+        "gitBlobSha": "826de7ccb619943dc0b372e50daf97dd3c86d29d",
+        "width": 840,
+        "height": 840,
+        "format": "png"
+      }
+    ],
+    "assets": [
+      {
+        "name": "DesktopCompanion-1.2.0-portable.zip",
+        "id": 729362483,
+        "bytes": 58691598,
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/releases/download/v1.2.0/DesktopCompanion-1.2.0-portable.zip",
+        "digest": "sha256:7c9504e16e1bdcf34aa84cbe4eb1a197d9519aa6dcc12257cb35e1605b257646"
+      },
+      {
+        "name": "DesktopCompanion-1.2.0-setup.exe",
+        "id": 729362477,
+        "bytes": 44562794,
+        "url": "https://github.com/cashm6430-gif/Desktop-Companion/releases/download/v1.2.0/DesktopCompanion-1.2.0-setup.exe",
+        "digest": "sha256:d986ec5dd5631fb5f24b0689ed38c0babd8625f4dd16057a8e03fad8bad811cd"
+      }
+    ]
+  },
+  "changelog": {
+    "line": 3,
+    "text": "## 1.2.0 — 2026-11-09"
+  },
+  "artwork": {
+    "attribution": {
+      "line": 86,
+      "text": "- **角色美术与模型**：作者自制。"
+    },
+    "runtime": {
+      "line": 87,
+      "text": "- **运行时**：Live2D Cubism Core（**Live2D 专有**）与 Qt 6（LGPL）。使用/分发请遵守各自许可。"
+    },
+    "declaredImages": [
+      {
+        "line": 2,
+        "text": "<img src=\"images/readme-cover.png\" width=\"260\" alt=\"鲸鱼娘桌宠\">"
+      },
+      {
+        "line": 17,
+        "text": "<p align=\"center\"><img src=\"images/readme-desk.png\" width=\"320\" alt=\"陪她工作\"></p>"
+      }
+    ],
+    "sameCoverSha256": "88d85e08bcf8e0812dcacae14a343865106c317b2eea66f7c08dfb6983e4cfcb"
+  }
+}

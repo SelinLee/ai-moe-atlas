@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-28 · Bilibili の定期確認と Desktop Companion の公開画像
+
+期限を迎えた111件の公式累計いいねを再確認し、109件を更新しました。閲覧できない2件は前回取得できた値を保持しています。投稿者 UID、公開日時、表紙を照合し、『聖夜に大きな魚と』の投稿者表示名と『6人の AI 娘の飛び方』の原題を更新しました。表紙が未確認の25件も再確認し、引き続き保留です。 [二次創作の全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいねの記録](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [表紙の確認記録](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)
+
+収録済みの Desktop Companion に v1.2.0 のリリース、クレジット、840 × 840 の公開画像2点、Windows 配布パッケージ2点の公開元 SHA-256 を追加しました。作者は美術とモデルを自作と記しています。個別の再利用条件は確認待ちです。 [原作と表紙](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#desktop-companion-v120-pinned-release) · [リリースと画像の照合](../content/research/2026-12-28/desktop-companion-v120-pinned-release.json)
+
 ### 2026-12-27 · ByteDance Seed v1.63 の原画と三姉妹の集合絵
 
 収録済みの甶丶による Seed に、作者の v1.63 の表紙、公開元、利用条件を追記しました。Seedream と Seedance の立ち絵は各1点で 1344 × 1792、三姉妹の集合絵は 3840 × 2240 です。旧版14点の Git オブジェクトが同一であり、全17点の SHA-256 が作者の一覧と一致することを確認しました。CC BY-NC-SA 4.0 は作者が許諾できる範囲に適用されます。ブランドなどの第三者の権利は各権利者の条件をご確認ください。今回、再確認期限に達した Bilibili 投稿はありませんでした。 [追加の立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-bytedance-seed/#creator-file-15) · [原作と表紙](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-bytedance-seed-v163-original) · [画像の照合](../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json)
