@@ -1,0 +1,372 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-28T07:35:40.516Z",
+  "scope": "Verified the public release and tagged guide, project cover, outfit lineup and five original wardrobe atlases. All nine package checksums match the publisher’s SHA256SUMS and release metadata.",
+  "pinnedDocument": {
+    "path": "README.md",
+    "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+    "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+    "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+    "httpStatus": 200,
+    "transport": "isolated-headless-google-chrome",
+    "accessedAt": "2026-12-28T07:35:40.516Z",
+    "bytes": 16299,
+    "sourceSha256": "409455f4a23e5a5f342382de1a82fd61e4978a1910515e4323c2366291d0a183",
+    "gitBlobSha": "6efa4c73a9c9f64e73b4dd76623cec8d4213cf65"
+  },
+  "priorEvidence": {
+    "path": "content/research/2026-11-22/openpets-desktop-platform.json",
+    "sha256": "74911853c54408e49aa37d354a9fb0ce9d84af9db0b3881bf530f96099afe740",
+    "kind": "browser-metadata-extract"
+  },
+  "release": {
+    "id": "openpets",
+    "repository": "OpenPetsHQ/openpets",
+    "version": "v4.1.0",
+    "releaseUrl": "https://github.com/OpenPetsHQ/openpets/releases/tag/v4.1.0",
+    "publishedAt": "2026-10-18T21:00:47Z",
+    "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+    "tagObject": {
+      "sha": "91708cb0bc8caee35f43919e771c51d99e06a0c2",
+      "type": "tag",
+      "url": "https://api.github.com/repos/OpenPetsHQ/openpets/git/tags/91708cb0bc8caee35f43919e771c51d99e06a0c2"
+    },
+    "metadataApi": "https://api.github.com/repos/OpenPetsHQ/openpets/releases/416709859",
+    "metadataSha256": "a90fd88e9a4fd4ad26f65c7a4b430013e17701692da7875676cd9f239099dda7",
+    "metadataFields": "tag_name,published_at,assets",
+    "releasePage": {
+      "url": "https://github.com/OpenPetsHQ/openpets/releases/tag/v4.1.0",
+      "finalUrl": "https://github.com/OpenPetsHQ/openpets/releases/tag/v4.1.0",
+      "httpStatus": 200,
+      "title": "Release OpenPets v4.1.0 · OpenPetsHQ/openpets · GitHub",
+      "heading": [
+        "Repository navigation",
+        "OpenPets v4.1.0",
+        "\n        Choose a tag to compare\n      ",
+        "Sorry, something went wrong.",
+        "Sorry, something went wrong."
+      ],
+      "accessedAt": "2026-12-28T07:35:40.688Z",
+      "htmlSha256": "731e9b0a786458aabbbd282382ed84b6ca79c31a326a7ec34ad193def0e953e6"
+    },
+    "files": [
+      {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:40.516Z",
+        "bytes": 16299,
+        "sourceSha256": "409455f4a23e5a5f342382de1a82fd61e4978a1910515e4323c2366291d0a183",
+        "gitBlobSha": "6efa4c73a9c9f64e73b4dd76623cec8d4213cf65"
+      },
+      {
+        "path": "README.zh-Hans.md",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.zh-Hans.md",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.zh-Hans.md",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:40.455Z",
+        "bytes": 12837,
+        "sourceSha256": "7b56be0daa51b87459df4c020b7e9af287b61425f994f250482b1f49b8aa221c",
+        "gitBlobSha": "a2dfbbeae590770f63b924c65b4e9f05ca44b12b"
+      },
+      {
+        "path": "README.ja.md",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.ja.md",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.ja.md",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:40.342Z",
+        "bytes": 17659,
+        "sourceSha256": "ed8eae9faaa9c7322b21a41ddda1df1686ce49ffe86ca7e9fc1ce344103c2099",
+        "gitBlobSha": "3b4637116979ec208ee47d964c1a097a0c73b5ff"
+      },
+      {
+        "path": "LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/LICENSE",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/LICENSE",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:40.481Z",
+        "bytes": 1065,
+        "sourceSha256": "ff1965c8f5bdebfb28f63b208ee8e0fa381ae5e9be4146e12206bf3eeeeb72ed",
+        "gitBlobSha": "950628f106d38c8d11057cbb0e6a4fa26d891f2e"
+      },
+      {
+        "path": "docs/wardrobe.md",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/docs/wardrobe.md",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/docs/wardrobe.md",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:41.103Z",
+        "bytes": 20537,
+        "sourceSha256": "a3dd15b78fc58eb2c8c20138b551bb7fc40d8c6cb59c3bc0ec428b6475febf92",
+        "gitBlobSha": "dad747660960dd359f38efdc134a34968a4f5cd6"
+      },
+      {
+        "path": "assets/openpets.png",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/assets/openpets.png",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/assets/openpets.png",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:41.592Z",
+        "bytes": 2822692,
+        "sourceSha256": "de4223c258dee9ba46c6bae964c06964154191d6774b691253d0111f2940626d",
+        "gitBlobSha": "9655d0128ee7ed7b5541b16c925383313f79b68e",
+        "width": 1672,
+        "height": 941,
+        "format": "png"
+      },
+      {
+        "path": "apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:41.156Z",
+        "bytes": 68636,
+        "sourceSha256": "915996c3b6090eb89c699e608c4357d7ebb627bbfc911f9215e5bd10fba777a3",
+        "gitBlobSha": "72418cbd861159c0f5c36e4e262047060bb59c95",
+        "width": 879,
+        "height": 195,
+        "format": "webp"
+      }
+    ],
+    "assets": [
+      {
+        "name": "OpenPets-4.1.0-linux-amd64.deb",
+        "id": 654472146,
+        "bytes": 177016752,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-linux-amd64.deb",
+        "digest": "sha256:6278ae956e30ba2be6434a7382e840ac99dd468b38a00e3303605733b6f4f1d8"
+      },
+      {
+        "name": "OpenPets-4.1.0-linux-x64.tar.gz",
+        "id": 654472668,
+        "bytes": 224404813,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-linux-x64.tar.gz",
+        "digest": "sha256:8f0437e46df6db2fa6d74730c28e66816910a6e970a3437d1e199df8160bdd01"
+      },
+      {
+        "name": "OpenPets-4.1.0-linux-x86_64.AppImage",
+        "id": 654473468,
+        "bytes": 237363689,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-linux-x86_64.AppImage",
+        "digest": "sha256:b1e04048d3919b69e54b655ca05fa8216fc4783ac933fcd74034eef1082357d4"
+      },
+      {
+        "name": "OpenPets-4.1.0-linux-x86_64.rpm",
+        "id": 654474195,
+        "bytes": 156755293,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-linux-x86_64.rpm",
+        "digest": "sha256:e269578a7820f22fbc1d347e76836af453ca34e1806a814dd16bcb5f5d7397ae"
+      },
+      {
+        "name": "OpenPets-4.1.0-mac-arm64.dmg",
+        "id": 654474746,
+        "bytes": 233617283,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-mac-arm64.dmg",
+        "digest": "sha256:cb2e34d574e0e7bc032f95790fa0d75ca2b81d71a864b0f655908e2d39fecfe3"
+      },
+      {
+        "name": "OpenPets-4.1.0-mac-arm64.zip",
+        "id": 654475709,
+        "bytes": 232504528,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-mac-arm64.zip",
+        "digest": "sha256:3fa6adef9beaacdbf3e2442fc1bc233c3aec5245f48a8f49eec1e7b43aed2a11"
+      },
+      {
+        "name": "OpenPets-4.1.0-mac-x64.dmg",
+        "id": 654476511,
+        "bytes": 241768598,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-mac-x64.dmg",
+        "digest": "sha256:b87690b32589240ef60880c39e71e14ece64817e3fcdf2d84c160a23a382aa28"
+      },
+      {
+        "name": "OpenPets-4.1.0-mac-x64.zip",
+        "id": 654477472,
+        "bytes": 240585065,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-mac-x64.zip",
+        "digest": "sha256:0c0b18f2e549e5db39b9e6801b8049816468b5111f60145cfba1165fe2078c88"
+      },
+      {
+        "name": "OpenPets-4.1.0-win-x64-setup.exe",
+        "id": 654478603,
+        "bytes": 216452280,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/OpenPets-4.1.0-win-x64-setup.exe",
+        "digest": "sha256:4b6424b6fc0a14412f88d79907e4437bfda816db7b8e282b0e90b654f065f8be"
+      },
+      {
+        "name": "SHA256SUMS",
+        "id": 654479325,
+        "bytes": 871,
+        "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/SHA256SUMS",
+        "digest": "sha256:20d72470f0e6fa21d5761e950a0ee44f31b767ee77bf62194fe3efd4b6e4d643"
+      }
+    ]
+  },
+  "wardrobe": {
+    "document": {
+      "path": "docs/wardrobe.md",
+      "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/docs/wardrobe.md",
+      "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/docs/wardrobe.md",
+      "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+      "httpStatus": 200,
+      "transport": "isolated-headless-google-chrome",
+      "accessedAt": "2026-12-28T07:35:41.103Z",
+      "bytes": 20537,
+      "sourceSha256": "a3dd15b78fc58eb2c8c20138b551bb7fc40d8c6cb59c3bc0ec428b6475febf92",
+      "gitBlobSha": "dad747660960dd359f38efdc134a34968a4f5cd6"
+    },
+    "publisherCredit": {
+      "line": 328,
+      "text": "Hoodie Cat (the built-in pet's art, published as `hoodie-cat` /"
+    },
+    "previewDeclaration": {
+      "line": 363,
+      "text": "(`src/renderer/public/whats-new/4.1.0-wardrobe.webp`) and links to its pet page."
+    },
+    "lineup": {
+      "path": "apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+      "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+      "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp",
+      "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+      "httpStatus": 200,
+      "transport": "isolated-headless-google-chrome",
+      "accessedAt": "2026-12-28T07:35:41.156Z",
+      "bytes": 68636,
+      "sourceSha256": "915996c3b6090eb89c699e608c4357d7ebb627bbfc911f9215e5bd10fba777a3",
+      "gitBlobSha": "72418cbd861159c0f5c36e4e262047060bb59c95",
+      "width": 879,
+      "height": 195,
+      "format": "webp"
+    },
+    "manifest": {
+      "path": "apps/desktop/src/built-in-pet.ts",
+      "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/built-in-pet.ts",
+      "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/built-in-pet.ts",
+      "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T07:40:28.646Z",
+      "transport": "isolated-headless-google-chrome",
+      "sourceSha256": "114c0c1fe17e08b9b912c2b4c32d995f459c5f97872f191d88ea28c9c1448e5b",
+      "gitBlobSha": "fb4f175431b0af5deafd20e5d6457c6f46fb3858",
+      "bytes": 2193
+    },
+    "previewManifest": {
+      "path": "apps/desktop/src/whats-new.ts",
+      "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/whats-new.ts",
+      "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/whats-new.ts",
+      "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T07:40:29.249Z",
+      "transport": "isolated-headless-google-chrome",
+      "sourceSha256": "1a688d56c75eb2de5c7ff90f8ca5cacf91fcb2f725083ffee8e5a5c53b5707df",
+      "gitBlobSha": "49d9d82e6ed5471420143592bf239f84f7032a6c",
+      "bytes": 6202
+    },
+    "outfits": [
+      {
+        "path": "apps/desktop/assets/default-pet-outfits/halloween.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/halloween.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/halloween.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T07:40:25.715Z",
+        "transport": "isolated-headless-google-chrome",
+        "sourceSha256": "fb70d4bfefb8e73ce5bd7dfa0e2d01dc88fda02d86ba76a4406516c2e7b2bc92",
+        "gitBlobSha": "e3459336e4da27ed505564ea831a759b4653e1c5",
+        "bytes": 2478086,
+        "width": 1536,
+        "height": 2288,
+        "frames": 1,
+        "format": "webp"
+      },
+      {
+        "path": "apps/desktop/assets/default-pet-outfits/holidays.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/holidays.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/holidays.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T07:40:26.293Z",
+        "transport": "isolated-headless-google-chrome",
+        "sourceSha256": "14b67061d604cecb2871ab2d0ae3efc4f54d9194ed1f5bda0d8a24d6414968fa",
+        "gitBlobSha": "7f588ee48d03d99e16ddc1e56c55a4e0bc47c7e9",
+        "bytes": 2506164,
+        "width": 1536,
+        "height": 2288,
+        "frames": 1,
+        "format": "webp"
+      },
+      {
+        "path": "apps/desktop/assets/default-pet-outfits/pajamas.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/pajamas.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/pajamas.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T07:40:26.851Z",
+        "transport": "isolated-headless-google-chrome",
+        "sourceSha256": "1424b06cccef9a15e5ab730fda84770ee1bf700405a11c24c97be55ee039924b",
+        "gitBlobSha": "242d1b157661f3020470e9ef26cfbc03324c2e57",
+        "bytes": 2737792,
+        "width": 1536,
+        "height": 2288,
+        "frames": 1,
+        "format": "webp"
+      },
+      {
+        "path": "apps/desktop/assets/default-pet-outfits/summer.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/summer.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/summer.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T07:40:27.360Z",
+        "transport": "isolated-headless-google-chrome",
+        "sourceSha256": "babc9bb0f0df4e7845c64fefe12ce67fb15824754685d75e720ce1e2c588cb81",
+        "gitBlobSha": "38d894c3eac92ac85388b86eb3c9555fd87a905c",
+        "bytes": 2512456,
+        "width": 1536,
+        "height": 2288,
+        "frames": 1,
+        "format": "webp"
+      },
+      {
+        "path": "apps/desktop/assets/default-pet-outfits/weekend.webp",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/weekend.webp",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/weekend.webp",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T07:40:27.877Z",
+        "transport": "isolated-headless-google-chrome",
+        "sourceSha256": "914a0131092bece8ae2571a1b3b7b1d4458b015dbb249b274cc4692b41f920ac",
+        "gitBlobSha": "574af7279e32e9fccbd627263732192516e0c297",
+        "bytes": 2235944,
+        "width": 1536,
+        "height": 2288,
+        "frames": 1,
+        "format": "webp"
+      }
+    ]
+  },
+  "publisherChecksums": {
+    "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/SHA256SUMS",
+    "bytes": 871,
+    "sha256": "20d72470f0e6fa21d5761e950a0ee44f31b767ee77bf62194fe3efd4b6e4d643",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-28T07:40:34.731Z",
+    "packageCount": 9,
+    "digestsMatch": true
+  }
+}

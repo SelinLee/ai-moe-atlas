@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-28",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json",
-    "sha256": "0d34bc2eee3a34325c750821eb4adc78ed09fe6c0c105b9565fdb5c3b9cbaff5",
+    "path": "content/research/2026-12-28/bilibili-cumulative-likes-december-28-tracked-candidates.json",
+    "sha256": "de08f49ca0272c7867691782a63350138b9be6bcf950230041312e161404a306",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -15592,9 +15592,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "项目许可为 MIT。README 将立绘与表现层主要实现署名 SuteraWu，角色原设和其他图件的独立使用条件仍须逐件核对。",
-        "en": "The repository lists MIT. Its README credits SuteraWu with the illustrations and the main presentation work. Original character art and other components may have separate terms.",
-        "ja": "リポジトリに MIT を掲載。README では立ち絵と表示部分の主な制作を SuteraWu にクレジットしています。原案や他の画像の利用条件は個別に確認。"
+        "zh": "立绘和表现层主要实现署名 SuteraWu。上游作者确认 92 张立绘适用 MIT，保留版权与许可原文即可再分发和改编。其他素材按各自出处核对。",
+        "en": "The project credits SuteraWu for the illustrations and presentation. The upstream author confirms MIT for 92 portraits, with redistribution and adaptations retaining the copyright and permission notices. Other assets follow their individual sources.",
+        "ja": "立ち絵と表示部分の主な制作は SuteraWu。上流作者は立ち絵92点に MIT を適用し、著作権表示と許諾文を保持すれば再配布・改変可能と明記しています。他の素材はそれぞれの出典を確認してください。"
       },
       "relations": [
         {
@@ -15616,6 +15616,16 @@
           "role": "creator-pose-board",
           "title": "Sutera-Diffusus · Pose overview",
           "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/docs/images/new-poses-board.png"
+        },
+        {
+          "role": "artwork-index",
+          "title": "WorkBuddy Whale Girl · 92 matched original files",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md"
+        },
+        {
+          "role": "artwork-permission",
+          "title": "Sutera-Diffusus · MIT scope for the 92 portraits",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963"
         }
       ],
       "verification": {
@@ -16608,9 +16618,9 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "固定版本将沿用的 92 张立绘和数据单列为 MIT 上游素材。角色原设与其他独立使用条件另按原出处核对。",
-        "en": "The pinned version lists 92 inherited portraits and data files under its upstream MIT notice. Verify original character rights and separate uses at their sources.",
-        "ja": "固定版で継承した立ち絵92点とデータを上流の MIT 告知に記載。原案や別用途の条件は原公開で個別に確認。"
+        "zh": "上游作者在第 17 号讨论中确认这 92 张立绘可依 MIT 再分发与改编，须保留版权声明和许可原文。移植版沿用「鲸鱼娘」时需清楚标明非官方、无隶属关系。美术署名 SuteraWu。",
+        "en": "The upstream author confirms in issue 17 that the 92 portraits may be redistributed and adapted under MIT with the copyright and permission notices retained. The port’s use of the Whale Girl name carries clear unofficial and unaffiliated attribution. Illustration credit goes to SuteraWu.",
+        "ja": "上流の作者は issue 17 で立ち絵92点に MIT を適用し、著作権表示と許諾文を保持すれば再配布・改変できると明記しています。移植版がクジラ娘の名称を使う際は非公式で無関係であることを明示します。立ち絵のクレジットは SuteraWu。"
       },
       "relations": [
         {
@@ -16637,6 +16647,21 @@
           "role": "verified-relocated-source",
           "title": "README.md · ClutchBear/workbuddy-whale-girl",
           "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/b33d2e4a9112bae96c27590455815f60a9ffc6ec/README.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "WorkBuddy Whale Girl v0.4.8 · release and 92 artwork sources",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/releases/tag/v0.4.8"
+        },
+        {
+          "role": "pinned-document",
+          "title": "WorkBuddy Whale Girl v0.4.8 · README.md",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md"
+        },
+        {
+          "role": "artwork-permission",
+          "title": "Sutera-Diffusus · MIT scope for the 92 portraits",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963"
         }
       ],
       "verification": {
@@ -50734,6 +50759,16 @@
           "role": "localized-document",
           "title": "README.zh-Hans.md",
           "url": "https://github.com/OpenPetsHQ/openpets/blob/9153e40ed37617243f903b074161d7df4bbd27b0/README.zh-Hans.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "OpenPets v4.1.0 · release and Hoodie Cat outfits",
+          "url": "https://github.com/OpenPetsHQ/openpets/releases/tag/v4.1.0"
+        },
+        {
+          "role": "pinned-document",
+          "title": "OpenPets v4.1.0 · README.md",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md"
         }
       ],
       "verification": {
@@ -285789,6 +285824,673 @@
           "role": "creator-file",
           "title": "Desktop Companion · readme-desk.png",
           "url": "https://github.com/cashm6430-gif/Desktop-Companion/blob/3177536fab9fe1d584bebe7d0ce35fdf776c22b7/images/readme-desk.png"
+        }
+      ]
+    },
+    {
+      "id": "workbuddy-whale-girl-v048-pinned-release",
+      "category": "sources",
+      "publisher": "ClutchBear",
+      "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md",
+      "title": {
+        "zh": "WorkBuddy 鲸鱼娘 v0.4.8 · 桌宠发行与 92 张立绘出处",
+        "en": "WorkBuddy Whale Girl v0.4.8 · release and 92 artwork sources",
+        "ja": "WorkBuddy クジラ娘 v0.4.8 · リリースと立ち絵92点の出典"
+      },
+      "sourceTitle": "WorkBuddy Whale Girl v0.4.8 · README.md",
+      "summary": {
+        "zh": "ClutchBear 的 Windows 移植版补上 v0.4.8 的固定发布。运行截图与旧版封面一致。92 张 WebP 逐一匹配 Sutera-Diffusus 上游原件，保留来源、尺寸、SHA-256 与移植版文件位置。",
+        "en": "This pins ClutchBear’s v0.4.8 Windows port. The screenshot is unchanged from the previous edition. Each of the 92 WebP files matches a Sutera-Diffusus upstream original and retains its source, dimensions, SHA-256 and location in the port.",
+        "ja": "ClutchBear による Windows 移植版 v0.4.8 の固定リリースです。スクリーンショットは旧版と同一です。WebP 92点を Sutera-Diffusus の原画と照合し、出典、寸法、SHA-256、移植版でのパスを記録しました。"
+      },
+      "rights": {
+        "zh": "上游作者在第 17 号讨论中确认这 92 张立绘可依 MIT 再分发与改编，须保留版权声明和许可原文。移植版沿用「鲸鱼娘」时需清楚标明非官方、无隶属关系。美术署名 SuteraWu。",
+        "en": "The upstream author confirms in issue 17 that the 92 portraits may be redistributed and adapted under MIT with the copyright and permission notices retained. The port’s use of the Whale Girl name carries clear unofficial and unaffiliated attribution. Illustration credit goes to SuteraWu.",
+        "ja": "上流の作者は issue 17 で立ち絵92点に MIT を適用し、著作権表示と許諾文を保持すれば再配布・改変できると明記しています。移植版がクジラ娘の名称を使う際は非公式で無関係であることを明示します。立ち絵のクレジットは SuteraWu。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-28",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "github-release",
+      "evidence": {
+        "path": "content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json",
+        "sha256": "78d8cad03a7fdaac14462df55785e42dc73aebe6ae09fb567805fdeff8cd643b",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-28T07:35:38.433Z",
+        "scope": "Verified the v0.4.8 public release and tagged preview. All 92 ported WebPs match the pinned upstream Git blobs, and each upstream response was hashed with SHA-256. The zip digest is the publisher’s release metadata."
+      },
+      "relations": [
+        {
+          "role": "interactive-project",
+          "title": "WorkBuddy Whale Girl · Windows companion",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-musume/blob/b33d2e4a9112bae96c27590455815f60a9ffc6ec/README.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "WorkBuddy Whale Girl v0.4.8 · release and 92 artwork sources",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/releases/tag/v0.4.8"
+        },
+        {
+          "role": "upstream-project",
+          "title": "Sutera-Diffusus · DSH Whale Musume",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md"
+        },
+        {
+          "role": "upstream-artwork-credit",
+          "title": "SuteraWu · illustration and presentation",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/README.md?plain=1#L604"
+        },
+        {
+          "role": "upstream-artwork-terms",
+          "title": "DSH Whale Musume · LICENSE",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/LICENSE"
+        },
+        {
+          "role": "artwork-permission",
+          "title": "Sutera-Diffusus · MIT scope for the 92 portraits",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963"
+        },
+        {
+          "role": "upstream-license-notice",
+          "title": "LICENSE-upstream",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/LICENSE-upstream"
+        },
+        {
+          "role": "artwork-scope",
+          "title": "WorkBuddy Whale Girl · inherited artwork",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md?plain=1#L382"
+        },
+        {
+          "role": "preview-attribution",
+          "title": "WorkBuddy Whale Girl · preview attribution",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md?plain=1#L383"
+        },
+        {
+          "role": "software-terms",
+          "title": "WorkBuddy Whale Girl · MIT",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/LICENSE"
+        },
+        {
+          "role": "third-party-notice",
+          "title": "WorkBuddy Whale Girl · dependencies",
+          "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/THIRD-PARTY-LICENSES.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-abstract.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-abstract.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-achievement.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-achievement.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-afk.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-afk.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-angry.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-angry.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-balance-low.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-balance-low.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-blush.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-blush.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-bold.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-bold.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-celebrate.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-celebrate.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-cool-shades.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-cool-shades.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-curious.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-curious.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-coffee.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-coffee.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-cooking.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-cooking.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-done.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-done.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-eat.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-eat.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-fishing.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-fishing.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-gaming.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-gaming.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-melt.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-melt.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-painting.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-painting.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-pajama.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-pajama.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-picnic.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-picnic.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-shower.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-shower.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-daily-stretch.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-daily-stretch.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-eat.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-eat.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-failure.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-failure.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-festival-christmas.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-festival-christmas.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-festival-halloween.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-festival-halloween.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-festival-mid-autumn.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-festival-mid-autumn.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-festival-spring.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-festival-spring.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-game-cheat.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-game-cheat.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-game-happy.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-game-happy.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-game-lose.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-game-lose.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-game-think.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-game-think.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-game-win.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-game-win.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-greet.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-greet.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-home-peek.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-home-peek.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-idle-cute.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-idle-cute.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-levelup.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-levelup.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-broke.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-broke.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-cry.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-cry.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-doge.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-doge.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-doubt.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-doubt.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-heart.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-heart.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-kyun.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-kyun.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-music.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-music.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-no.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-no.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-ojisan.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-ojisan.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-omg.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-omg.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-peace.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-peace.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-shock.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-shock.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-sike.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-sike.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-smile-pain.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-smile-pain.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-smug.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-smug.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-wakuwaku.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-wakuwaku.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-worship.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-worship.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-meme-yes.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-meme-yes.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-night.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-night.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-pick-up.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-pick-up.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-react-belly.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-react-belly.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-react-head.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-react-head.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-react-tail.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-react-tail.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-running.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-running.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-settings-peek.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-settings-peek.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-sleep.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-sleep.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-star.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-star.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-success.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-success.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-sweep.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-sweep.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-tail-swing.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-tail-swing.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-teasing.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-teasing.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-thinking.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-thinking.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-tool.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-tool.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-valentine.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-valentine.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-waiting.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-waiting.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-weather-cold.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-weather-cold.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-weather-rain-happy.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-weather-rain-happy.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-weather-snow.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-weather-snow.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-weather-thunder.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-weather-thunder.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-weather-umbrella.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-weather-umbrella.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-wink.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-wink.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-boss.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-boss.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-celebrate.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-celebrate.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-deadline.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-deadline.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-debug.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-debug.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-deploy.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-deploy.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-idea.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-idea.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-meeting.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-meeting.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-pat.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-pat.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-ram.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-ram.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-review.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-review.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-slack-phone.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-slack-phone.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-slack.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-slack.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-state-work-sleep.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-state-work-sleep.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "dsh-whale-workbench-peek.webp · 512 × 512",
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/df31dd9c3e8cd8d7b371930deb928bba6b1988c6/assets/generated/dsh-whale-workbench-peek.webp"
+        }
+      ]
+    },
+    {
+      "id": "openpets-v410-pinned-release",
+      "category": "sources",
+      "publisher": "OpenPetsHQ",
+      "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+      "title": {
+        "zh": "OpenPets v4.1.0 · 桌宠发行与 Hoodie Cat 换装",
+        "en": "OpenPets v4.1.0 · release and Hoodie Cat outfits",
+        "ja": "OpenPets v4.1.0 · リリースと Hoodie Cat の衣装"
+      },
+      "sourceTitle": "OpenPets v4.1.0 · README.md",
+      "summary": {
+        "zh": "v4.1.0 为内置 Hoodie Cat 提供五套可按时间切换的服装。固定版收录换装说明、879 × 195 服装合图、五个原始图集文件，并提供三平台九个发行包的校验值。",
+        "en": "v4.1.0 gives the built-in Hoodie Cat five scheduled outfits. The pinned release links the wardrobe guide, the 879 × 195 outfit lineup, all five original atlases and checksums for nine packages across three platforms.",
+        "ja": "v4.1.0 では内蔵の Hoodie Cat に時間設定で切り替えられる衣装が5点追加されました。固定版には衣装ガイド、879 × 195 の集合画像、元のアトラス5点、3環境向け配布パッケージ9点のハッシュを収録しています。"
+      },
+      "rights": {
+        "zh": "程序的 LICENSE 为 MIT。作者文档将五套服装标为 OpenPets 内置角色的换装，并列出成图和文件位置。美术的单独再使用许可仍待确认。",
+        "en": "The program’s LICENSE is MIT. OpenPets identifies the five outfits as part of its built-in pet and lists the finished artwork and file locations. Separate artwork reuse terms are unconfirmed.",
+        "ja": "プログラムの LICENSE は MIT です。作者の文書には5点の衣装が内蔵ペット用と記され、完成画像と各ファイルの位置も示されています。絵の個別再利用条件は確認待ちです。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-28",
+      "publicationDate": "2026-10-19",
+      "publicationDateBasis": "github-release",
+      "evidence": {
+        "path": "content/research/2026-12-28/openpets-v410-pinned-release.json",
+        "sha256": "108c380d039831ab7a386b4a85bb676de16509d399b6d799bac746750dbe7c67",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-28T07:35:40.516Z",
+        "scope": "Verified the public release and tagged guide, project cover, outfit lineup and five original wardrobe atlases. All nine package checksums match the publisher’s SHA256SUMS and release metadata."
+      },
+      "relations": [
+        {
+          "role": "interactive-project",
+          "title": "OpenPets · Local Desktop Pet Platform",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/9153e40ed37617243f903b074161d7df4bbd27b0/README.md"
+        },
+        {
+          "role": "creator-release",
+          "title": "OpenPets v4.1.0 · release and Hoodie Cat outfits",
+          "url": "https://github.com/OpenPetsHQ/openpets/releases/tag/v4.1.0"
+        },
+        {
+          "role": "code-license",
+          "title": "OpenPets · LICENSE",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/LICENSE"
+        },
+        {
+          "role": "published-checksums",
+          "title": "OpenPets v4.1.0 · SHA256SUMS",
+          "url": "https://github.com/OpenPetsHQ/openpets/releases/download/v4.1.0/SHA256SUMS"
+        },
+        {
+          "role": "wardrobe-guide",
+          "title": "Hoodie Cat · wardrobe and schedule",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/docs/wardrobe.md?plain=1#L328"
+        },
+        {
+          "role": "creator-file",
+          "title": "Hoodie Cat · outfit lineup · 879 × 195",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/renderer/public/whats-new/4.1.0-wardrobe.webp"
+        },
+        {
+          "role": "artwork-index",
+          "title": "Hoodie Cat · built-in wardrobe manifest",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/src/built-in-pet.ts"
+        },
+        {
+          "role": "localized-document",
+          "title": "README.zh-Hans.md",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.zh-Hans.md"
+        },
+        {
+          "role": "localized-document",
+          "title": "README.ja.md",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.ja.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "halloween.webp · 1536 × 2288",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/halloween.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "holidays.webp · 1536 × 2288",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/holidays.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "pajamas.webp · 1536 × 2288",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/pajamas.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "summer.webp · 1536 × 2288",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/summer.webp"
+        },
+        {
+          "role": "creator-file",
+          "title": "weekend.webp · 1536 × 2288",
+          "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/apps/desktop/assets/default-pet-outfits/weekend.webp"
         }
       ]
     }

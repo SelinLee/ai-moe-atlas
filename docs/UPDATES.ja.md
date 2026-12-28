@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-28 · WorkBuddy クジラ娘の原画92点と利用条件
+
+WorkBuddy クジラ娘 v0.4.8 の作者配布ページ、実行画面、Windows パッケージのハッシュを追加しました。WebP 92点を上流の Git オブジェクトと照合し、寸法と SHA-256 を確認しました。上流作者は、著作権表示と許諾文を保持すれば、この92点を MIT で再配布・改変できると明記しています。移植版でクジラ娘の名称を使う際は、非公式で上流とは無関係であることを明示します。 [原画92点と配布ページ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [上流作者の説明](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [画像の照合](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)
+
+OpenPets v4.1.0 のリリース、表紙、Hoodie Cat の衣装集合画像、1536 × 2288 の元アトラス5点を追加しました。3環境向けの9パッケージは公開元の `SHA256SUMS` と一致しました。衣装の絵の個別再利用条件は確認待ちです。Bilibili の保留2件は比較できるいいね数が得られず、ランキングの再確認期限に達した作品はありませんでした。 [OpenPets のリリースと画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#openpets-v410-pinned-release) · [保留作品の確認](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-tracked-candidates.json)
+
 ### 2026-12-28 · Bilibili の定期確認と Desktop Companion の公開画像
 
 期限を迎えた111件の公式累計いいねを再確認し、109件を更新しました。閲覧できない2件は前回取得できた値を保持しています。投稿者 UID、公開日時、表紙を照合し、『聖夜に大きな魚と』の投稿者表示名と『6人の AI 娘の飛び方』の原題を更新しました。表紙が未確認の25件も再確認し、引き続き保留です。 [二次創作の全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [いいねの記録](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [表紙の確認記録](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)

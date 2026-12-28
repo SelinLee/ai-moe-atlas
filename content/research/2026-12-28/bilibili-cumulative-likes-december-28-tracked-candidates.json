@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "contextUrl": "https://www.bilibili.com/",
+  "contextHttpStatus": 200,
+  "capturedAt": "2026-12-28T07:33:57.500Z",
+  "metric": "total-likes",
+  "source": "bilibili-view-api",
+  "field": "data.stat.like",
+  "scope": "candidates-and-previous-failures",
+  "videos": [],
+  "pendingCandidates": [
+    {
+      "bvid": "BV1S3nQ6EEoW",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1S3nQ6EEoW",
+      "observedAt": "2026-12-28T07:33:57.499Z",
+      "httpStatus": 200,
+      "code": -404,
+      "discoveredTitle": "肥鱼摇表情包一分钟完整版",
+      "status": "source-unavailable",
+      "likes": null,
+      "previousEvidence": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json",
+      "previousObservedAt": "2026-12-26T08:20:10.365Z",
+      "publicPage": {
+        "url": "https://www.bilibili.com/video/BV1S3nQ6EEoW/",
+        "finalUrl": "https://www.bilibili.com/video/BV1S3nQ6EEoW/",
+        "httpStatus": 412,
+        "accessedAt": "2026-11-28T15:04:30.321Z",
+        "title": "出错啦! - bilibili.com",
+        "outcome": "restricted"
+      }
+    },
+    {
+      "bvid": "BV1ZEHP6wEge",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ZEHP6wEge",
+      "observedAt": "2026-12-28T07:33:57.495Z",
+      "httpStatus": 200,
+      "code": 62012,
+      "discoveredTitle": "水星的肥鱼",
+      "status": "source-unavailable",
+      "likes": null,
+      "previousEvidence": "content/research/2026-12-26/bilibili-cumulative-likes-december-26-recovered-candidates.json",
+      "previousObservedAt": "2026-12-26T08:20:11.594Z"
+    }
+  ],
+  "refreshFailures": []
+}

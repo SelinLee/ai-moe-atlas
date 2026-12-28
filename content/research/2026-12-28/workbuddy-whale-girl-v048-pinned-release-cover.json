@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "workbuddy-whale-girl-v048-pinned-release",
+      "publisher": "ClutchBear",
+      "publication": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json",
+        "sha256": "78d8cad03a7fdaac14462df55785e42dc73aebe6ae09fb567805fdeff8cd643b",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/ClutchBear/workbuddy-whale-girl/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md",
+        "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/README.md",
+        "commit": "f4808c3d73e55a5a695067e82e2e6b5b7e679e92",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:38.433Z",
+        "bytes": 29702,
+        "sourceSha256": "75aea2fdffd5c4c55cba23ed17cbd659f1b767facf546ee3d17127c8613f501c",
+        "gitBlobSha": "405d80b6d727151ab2492b6e9ec7d12a757acea6"
+      },
+      "image": {
+        "path": "preview.png",
+        "rawUrl": "https://raw.githubusercontent.com/ClutchBear/workbuddy-whale-girl/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/preview.png",
+        "url": "https://github.com/ClutchBear/workbuddy-whale-girl/blob/f4808c3d73e55a5a695067e82e2e6b5b7e679e92/preview.png",
+        "commit": "f4808c3d73e55a5a695067e82e2e6b5b7e679e92",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:39.593Z",
+        "bytes": 175215,
+        "sourceSha256": "f07d4727f1b87122d1260648612c7c9c14f4f1127d6da35767cd981add9c8557",
+        "gitBlobSha": "98d22bfc8e407e84c1e0a850a39045f20ba2a69d",
+        "width": 307,
+        "height": 388,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 17,
+        "text": "![鲸鱼娘工作态：抱着笔记本电脑，身后一圈淡蓝呼吸辉光](preview.png)"
+      }
+    }
+  ]
+}

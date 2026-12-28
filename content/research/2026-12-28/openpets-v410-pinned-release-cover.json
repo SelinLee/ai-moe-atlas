@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "openpets-v410-pinned-release",
+      "publisher": "OpenPetsHQ",
+      "publication": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/openpets-v410-pinned-release.json",
+        "sha256": "108c380d039831ab7a386b4a85bb676de16509d399b6d799bac746750dbe7c67",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/README.md",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:40.516Z",
+        "bytes": 16299,
+        "sourceSha256": "409455f4a23e5a5f342382de1a82fd61e4978a1910515e4323c2366291d0a183",
+        "gitBlobSha": "6efa4c73a9c9f64e73b4dd76623cec8d4213cf65"
+      },
+      "image": {
+        "path": "assets/openpets.png",
+        "rawUrl": "https://raw.githubusercontent.com/OpenPetsHQ/openpets/963ad049fe08c465c822ee5cc7ff02e93f28b232/assets/openpets.png",
+        "url": "https://github.com/OpenPetsHQ/openpets/blob/963ad049fe08c465c822ee5cc7ff02e93f28b232/assets/openpets.png",
+        "commit": "963ad049fe08c465c822ee5cc7ff02e93f28b232",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T07:35:41.592Z",
+        "bytes": 2822692,
+        "sourceSha256": "de4223c258dee9ba46c6bae964c06964154191d6774b691253d0111f2940626d",
+        "gitBlobSha": "9655d0128ee7ed7b5541b16c925383313f79b68e",
+        "width": 1672,
+        "height": 941,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 2,
+        "text": "<img src=\"assets/openpets.png\" alt=\"OpenPets desktop companion platform\" width=\"100%\" />"
+      }
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-28 · WorkBuddy Whale Girl’s 92 original artworks and their terms
+
+Added the author’s v0.4.8 release, runtime screenshot and Windows package checksum. Matched each of the 92 WebP files to its upstream Git blob, dimensions and SHA-256. The upstream author explicitly confirms redistribution and adaptation under MIT, with the copyright and permission notices retained. The port uses the Whale Girl name with clear unofficial and unaffiliated attribution. [All 92 originals and the release](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [Upstream author’s terms](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [Artwork evidence](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)
+
+Added the OpenPets v4.1.0 release and cover, the Hoodie Cat lineup and five 1536 × 2288 original outfit atlases. The nine packages across three platforms match the publisher’s `SHA256SUMS`. Separate reuse terms for the outfit artwork are unconfirmed. The two pending Bilibili candidates still lacked comparable likes, and no ranked entries were due. [OpenPets release and artwork](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#openpets-v410-pinned-release) · [Candidate checks](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-tracked-candidates.json)
+
 ### 2026-12-28 · Scheduled Bilibili checks and Desktop Companion release artwork
 
 Rechecked official cumulative likes for 111 uploads, updated 109 and retained the last successful counts for two unavailable uploads. Matched the uploader UID, publication time and cover before updating the uploader’s display name for “Christmas Night with Fat Fish” and the source title for “How Six AI Girls Take Off.” The 25 uploads awaiting cover art were also checked and remain pending. [Full fan-work ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [Cover checks](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)

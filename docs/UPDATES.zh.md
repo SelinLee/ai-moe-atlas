@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-28 · WorkBuddy 鲸鱼娘 92 张立绘的原件与授权
+
+补齐 WorkBuddy 鲸鱼娘 v0.4.8 的作者发行、运行截图和 Windows 发布包校验值。逐一核对 92 张 WebP 与上游原件的 Git 对象、尺寸和 SHA-256。上游作者明确确认这批立绘可依 MIT 再分发和改编，须保留版权声明和许可原文。移植版沿用「鲸鱼娘」时须标明非官方、无隶属关系。 [92 张原图与发行](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [上游作者说明](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [逐图核验](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)
+
+为已收录的 OpenPets 补齐 v4.1.0 原作、封面、Hoodie Cat 换装合图及五套 1536 × 2288 原图集。三平台九个包的发行元数据与作者 `SHA256SUMS` 一致。换装美术的单独再使用条件仍待确认。两条待核 B 站二创仍无可比点赞，本轮榜单无到期项。 [OpenPets 发行与图件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#openpets-v410-pinned-release) · [待核二创复查](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-tracked-candidates.json)
+
 ### 2026-12-28 · 到期点赞复查与 Desktop Companion 发行配图
 
 按官方累计点赞复查 111 条到期投稿，更新 109 条，2 条不可见的投稿保留上次有效快照。通过相同投稿人 UID、发布时间和封面，核对并更新《圣诞夜里，和大肥鱼》的投稿人显示名与《六位 AI 娘的起飞方式》的原投稿标题。另复查 25 条待补封面的投稿，原封面均仍待补。 [完整二创榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-due-catalog.json) · [封面复查记录](../content/research/2026-12-28/december-28-original-upload-cover-recheck.json)
