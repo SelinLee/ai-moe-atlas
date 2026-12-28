@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1A5kbzyEBd/",
+  "bvid": "BV1A5kbzyEBd",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1A5kbzyEBd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:45.130Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "0abcc62b57e6dec1f5badafa6fe1dbee7308eac1c14a673135bcc3ca791bdf68",
+  "descriptionSha256": "3b9165ae6e2c2dabe9e19f78a9588943e3e56af8c83a4b11d464bb6136a044b4",
+  "metadata": {
+    "bvid": "BV1A5kbzyEBd",
+    "title": "DeepSeek&GPT：武装突入！救Claude！！【AI整活放映厅】",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1796432400,
+    "duration": 220
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/1adcbc2dce7f5677ce403ea59321309d9e216501.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:57.655Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "a6c48ec922c1df3d5917230ef95d66bb82dff79cd8a9661d9938d3a2de4d2692",
+    "bytes": 609756,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中形象来源于@ZipZipPipe ，所有ai娘武装形态由up设计修改】"
+  ]
+}

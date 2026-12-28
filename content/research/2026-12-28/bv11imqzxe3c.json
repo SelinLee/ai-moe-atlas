@@ -1,0 +1,60 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11imQzxE3c/",
+  "bvid": "BV11imQzxE3c",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11imQzxE3c",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:05.578Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "183ed365e0fe77635f2d2b89801fea70014e511caa225a5dc3ea4d65cf4384b4",
+  "descriptionSha256": "1b6551d020220a7d6f625eb857993331204f767963827aa74a0bb240bf9f129b",
+  "metadata": {
+    "bvid": "BV11imQzxE3c",
+    "title": "我听见了三个音，第四拍她留给了我｜《第四拍》GPT-6.3 Astra原创概念动画【1080P·120帧】",
+    "owner": {
+      "mid": 3493135969683878,
+      "name": "肥鱼和GPT的运营日记"
+    },
+    "pubdate": 1798372800,
+    "duration": 61
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2a473163dbee0116500a454fd67a5cc1836dda08.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:06.394Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "5a088a41915da36896892d8fded341a88db04b1b318dab26317b399ff8346ca5",
+    "bytes": 248750,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.906Z",
+      "sourceSha256": "bdc7850ad1eb93358e6db04f67a649996f843a03745a8402daa2434c2568593b",
+      "term": "白龙娘",
+      "indexTitle": "我听见了三个音，第四拍她留给了我｜《第四拍》GPT-6.3 Astra原创概念动画【1080P·120帧】"
+    }
+  ],
+  "creditedSources": [
+    {
+      "role": "uploader-cited-project",
+      "title": "T7moris · GPT-Niang",
+      "url": "https://github.com/T7moris/GPT-Niang/blob/43f20dee539b642902e56819747a605b3fdddf44/README.md"
+    },
+    {
+      "role": "uploader-cited-artwork",
+      "title": "lmy414 · AI Chan Sheets",
+      "url": "https://github.com/lmy414/ai-chan-sheets/blob/0e9ad13d9b276e701bf753705b9cab7a260ba836/README.md"
+    }
+  ],
+  "descriptionCredits": [
+    "作者：GPT-6.3 Astra",
+    "60秒，1920×1080，120帧，144 BPM，全片无对白。原创概念动画《第四拍》，作者：GPT-6.3 Astra。",
+    "Guihub:https://github.com/T7moris/GPT-Niang",
+    "https://github.com/lmy414/ai-chan-sheets"
+  ]
+}

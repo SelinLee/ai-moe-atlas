@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1d81fzdEzC/",
+  "bvid": "BV1d81fzdEzC",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d81fzdEzC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:05:56.912Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "7fcc059ebabd314af20ab86ef0f3de5046b44d2fc6694ce2bbf18a5af2428caa",
+  "descriptionSha256": "3973e022e93220f9212c18d0d0c543ae7c309e46640da93a4a0314de999f5112",
+  "metadata": {
+    "bvid": "BV1d81fzdEzC",
+    "title": "会省钱的欧鲸鲸",
+    "owner": {
+      "mid": 473663569,
+      "name": "初不吃石榴"
+    },
+    "pubdate": 1798441991,
+    "duration": 77
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/af6f92c2f90f8bb41b2882c76b91cdab23ac091e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:05:58.575Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "a3bff82aa330ffe494b57a34e8935395f3cb331e2644ffe58c3481da99be1982",
+    "bytes": 367300,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=AI%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.192Z",
+      "sourceSha256": "63674469761ea43b71ed46e59300b682ea39e5f931859c7224ad0ca43490c66f",
+      "term": "AI娘",
+      "indexTitle": "会省钱的欧鲸鲸"
+    },
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.456Z",
+      "sourceSha256": "0c4d532091597cd2a6867518e024776ba82d9084c753965d4a3c0ab6e4162fc7",
+      "term": "鲸鱼娘",
+      "indexTitle": "会省钱的欧鲸鲸"
+    }
+  ]
+}

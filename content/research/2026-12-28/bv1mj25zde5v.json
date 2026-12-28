@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mj25zDE5V/",
+  "bvid": "BV1mj25zDE5V",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mj25zDE5V",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:07.360Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "03612f3918baead1e07c4d2a9f96e0991ada9326df759c4e11b423178bff0787",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1mj25zDE5V",
+    "title": "Token飞走吧【GPT白龙娘】/痛痛痛飞走吧",
+    "owner": {
+      "mid": 1250958951,
+      "name": "星海微梦ovo"
+    },
+    "pubdate": 1798354525,
+    "duration": 153
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8bf48278870a55cb2836621d72fb0aaf8cf39fce.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:08.194Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "sha256": "cd6160f024e5429ec2a885c4a3a5a506749e8a30b35aaae0efdd3496cf538e1a",
+    "bytes": 85180,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.906Z",
+      "sourceSha256": "bdc7850ad1eb93358e6db04f67a649996f843a03745a8402daa2434c2568593b",
+      "term": "白龙娘",
+      "indexTitle": "Token飞走吧【GPT白龙娘】/痛痛痛飞走吧"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Checked the four exact original upload IDs. Current Bilibili responses lack the media record or an original cover. Earlier valid likes and archive cover links are preserved.",
+  "videos": [
+    {
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "bvid": "BV1iR1TzmEis",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T08:06:10.556Z",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002,
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1ir1tzmeis.json",
+        "sha256": "8b8d132c80dbd363a78603664a159c91ddc68567789b6bf828334518fc26ffe2",
+        "kind": "browser-metadata-extract"
+      },
+      "savedLikeEvidence": {
+        "path": "content/research/2026-12-01/bilibili-cumulative-likes-bedtime-tales-and-deep.json",
+        "sha256": "59e7efff76eba9c42ec9218385803a25c10613ddfcde16d75bfbc1bed059948c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ei4865Ewc/",
+      "bvid": "BV1ei4865Ewc",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T08:06:11.669Z",
+      "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+      "code": -404,
+      "previousEvidence": {
+        "path": "content/research/2026-11-07/bv1ei4865ewc.json",
+        "sha256": "852560fe010fc905381374b389d89952a8244bc0b54d0ee07fe30dab589223f2",
+        "kind": "browser-metadata-extract"
+      },
+      "savedLikeEvidence": {
+        "path": "content/research/2026-11-08/bilibili-cumulative-likes-archive-and-lyric-pv.json",
+        "sha256": "db50f836c6f438d4884d13d14be32075a864f6835643d064bb0b39b6934a278c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1zpx967EKJ/",
+      "bvid": "BV1zpx967EKJ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T08:06:11.653Z",
+      "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+      "code": 62002,
+      "previousEvidence": {
+        "path": "content/research/2026-11-07/bv1zpx967ekj.json",
+        "sha256": "e24cb3e081a6b5d87a0b3b97cf30761bf89c179d80a12b0d9c98f61adb4ce54b",
+        "kind": "browser-metadata-extract"
+      },
+      "savedLikeEvidence": {
+        "path": "content/research/2026-11-08/bilibili-cumulative-likes-archive-and-lyric-pv.json",
+        "sha256": "db50f836c6f438d4884d13d14be32075a864f6835643d064bb0b39b6934a278c",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gBHb6xEnQ/",
+      "bvid": "BV1gBHb6xEnQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+      "httpStatus": 200,
+      "observedAt": "2026-12-28T08:06:12.571Z",
+      "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+      "code": 62012,
+      "previousEvidence": {
+        "path": "content/research/2026-11-30/bv1gbhb6xenq.json",
+        "sha256": "e879f71be3d2dddbf6d58c640e4f39127913c1aa37e15762997bbf3048076936",
+        "kind": "browser-metadata-extract"
+      },
+      "savedLikeEvidence": {
+        "path": "content/research/2026-11-30/bilibili-cumulative-likes-november-30-fantastic-voyage-and-yakuyakx.json",
+        "sha256": "17fd96f9410b85c710717beefa3b3dd99d72f6132e955cb547f57ead1f5b3943",
+        "kind": "browser-metadata-extract"
+      }
+    }
+  ]
+}

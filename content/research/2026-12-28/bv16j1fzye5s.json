@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16J1fzYE5S/",
+  "bvid": "BV16J1fzYE5S",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16J1fzYE5S",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:05:59.562Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "e6376e0347b7e8d954eb9a49b652ef475a770035c141b97e906d6907aaebc90c",
+  "descriptionSha256": "46a87aac4094b3d8a3fe24c1234f73b0ac63211815b1f305cd44a73aafa198ac",
+  "metadata": {
+    "bvid": "BV16J1fzYE5S",
+    "title": "本鱼把剩饭存进冰箱当缓存，Kimi娘说过期要清理？",
+    "owner": {
+      "mid": 3747576570448147,
+      "name": "大肥鱼在发电"
+    },
+    "pubdate": 1798439554,
+    "duration": 20
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/52d30895b4e0965ab1f1a985ef443b1a07e7a0ad.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:00.671Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "sha256": "e67dd0c4e7efde41da59a9b9edff1d2b4e13666afb186484589b53097595b48b",
+    "bytes": 162868,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=AI%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.192Z",
+      "sourceSha256": "63674469761ea43b71ed46e59300b682ea39e5f931859c7224ad0ca43490c66f",
+      "term": "AI娘",
+      "indexTitle": "本鱼把剩饭存进冰箱当缓存，Kimi娘说过期要清理？"
+    }
+  ]
+}

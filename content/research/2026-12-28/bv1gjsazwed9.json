@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GJSazWED9/",
+  "bvid": "BV1GJSazWED9",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GJSazWED9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:45.087Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "c0d9946660ee7cb4c9be904b94567a9a80c0d07cca73308d0ca79e9fc6a7bac4",
+  "descriptionSha256": "2d3df100ae95728ac663774876df8d6cc9d240a4476c4ba8c8990479e5a8b903",
+  "metadata": {
+    "bvid": "BV1GJSazWED9",
+    "title": "【结局篇】DS Harness：去你的A/意志！",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1798171200,
+    "duration": 647
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4f137c07fd3471fe7f3bce4bf4b81b7d4c1dc358.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:45.610Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "6e8a36eeadebc476f81d88b8ba86fdb8b2786ba018700a1c947adc590ef2d226",
+    "bytes": 297640,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中ai娘形象来源于@ZipZipPipe ，所有ai娘武装形态均由up主设计】"
+  ]
+}

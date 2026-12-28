@@ -1,0 +1,257 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-28T08:06:15.779Z",
+  "scope": "Verified the maintainer’s tagged release, release checksum text, attributed GIF and three original showcase boards. The release package checksum comes from the maintainer’s listing.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "README.md",
+    "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+    "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+    "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+    "httpStatus": 200,
+    "transport": "isolated-headless-google-chrome",
+    "accessedAt": "2026-12-28T08:06:15.779Z",
+    "bytes": 42243,
+    "sourceSha256": "9c7c105e9a5e23504cfce0179510312406de31a7f972fe0f05e152b243317dca",
+    "gitBlobSha": "e9d40616edcbe8f1e0d1c1b92c8b7df970d57d97"
+  },
+  "priorEvidence": {
+    "path": "content/research/2026-11-08/dsh-whale-musume.json",
+    "sha256": "4089ff85c5fd9e818acd6d679cca9b553acf114137313ba7d34a685b6c927746",
+    "kind": "browser-metadata-extract"
+  },
+  "release": {
+    "id": "whale",
+    "repository": "Sutera-Diffusus/dsh-whale-musume",
+    "version": "v2.5.4",
+    "releaseUrl": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/tag/v2.5.4",
+    "publishedAt": "2026-12-17T08:08:46Z",
+    "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+    "tagObject": {
+      "sha": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+      "type": "commit",
+      "url": "https://api.github.com/repos/Sutera-Diffusus/dsh-whale-musume/git/commits/db4e11162978205a9211aca3b0a5ea190fdaf2b9"
+    },
+    "metadataApi": "https://api.github.com/repos/Sutera-Diffusus/dsh-whale-musume/releases/486023747",
+    "metadataSha256": "76c57a01e108a33c88a22bbc697d2ef5bfac6f6f1d0e6343f5900a9ecc12efd9",
+    "metadataFields": "tag_name,published_at,assets",
+    "releasePage": {
+      "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/tag/v2.5.4",
+      "finalUrl": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/tag/v2.5.4",
+      "httpStatus": 200,
+      "title": "Release v2.5.4 · 工作台词、窗口特效与稳定性修复 · Sutera-Diffusus/dsh-whale-musume · GitHub",
+      "heading": [
+        "Repository navigation",
+        "v2.5.4 · 工作台词、窗口特效与稳定性修复",
+        "\n        Choose a tag to compare\n      ",
+        "Sorry, something went wrong.",
+        "Sorry, something went wrong."
+      ],
+      "accessedAt": "2026-12-28T08:06:15.961Z",
+      "htmlSha256": "1acfe440ac31b57a7f2a5414c3d9121067e862e49758a671d5bc948fee87b5d8"
+    },
+    "files": [
+      {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:15.779Z",
+        "bytes": 42243,
+        "sourceSha256": "9c7c105e9a5e23504cfce0179510312406de31a7f972fe0f05e152b243317dca",
+        "gitBlobSha": "e9d40616edcbe8f1e0d1c1b92c8b7df970d57d97"
+      },
+      {
+        "path": "README.en.md",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.en.md",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.en.md",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:15.599Z",
+        "bytes": 42990,
+        "sourceSha256": "cd9e2fb873e4cb390e322aed3920c5474f3f35d812b254f3b913c23447ec7d0f",
+        "gitBlobSha": "58712f77cd324db7c78f9a9468ed5f4df0b41c0b"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/CHANGELOG.md",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/CHANGELOG.md",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:15.677Z",
+        "bytes": 35615,
+        "sourceSha256": "f91248005ccdf900d0f99133864bc4f01b7522813a965aaede1a0e85e9893e0b",
+        "gitBlobSha": "4af10f519f39dfe59a25c2337da1b312fef70b93"
+      },
+      {
+        "path": "LICENSE",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/LICENSE",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/LICENSE",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:15.709Z",
+        "bytes": 1072,
+        "sourceSha256": "172d20f42a1a3f34c05e1165c518f93c168d8a346c6b34066b39c1a4b37655fc",
+        "gitBlobSha": "e5a19d3077aeef54fef7d6c686d96d16e1da4315"
+      },
+      {
+        "path": "package.json",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/package.json",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/package.json",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:17.153Z",
+        "bytes": 3476,
+        "sourceSha256": "818070c6f8f29243ea71e0535748aa9a8749409553e2295841b5cfadc9d5c4f4",
+        "gitBlobSha": "7e30072ffd0abd5a226dd7b74b6b70ebfb55eea9"
+      },
+      {
+        "path": "docs/images/homepage-promo.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/homepage-promo.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/homepage-promo.png",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:18.489Z",
+        "bytes": 3165435,
+        "sourceSha256": "97daf9a743aa285c8c196b41bd8e422bcc7bff2424c21c43e26fc575bfd61f55",
+        "gitBlobSha": "72a75bf099681ab020b00b8856afe31eb8899ed2",
+        "width": 1600,
+        "height": 900,
+        "format": "png"
+      },
+      {
+        "path": "docs/images/showcase-board.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/showcase-board.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/showcase-board.png",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:17.839Z",
+        "bytes": 304061,
+        "sourceSha256": "cb85aa05cce65f77c92f6bd2289a700571da597cd6f05a434dfc36145bcb7e4a",
+        "gitBlobSha": "0b2e840a31316e84c5e7f233f0a7a4d83bf2768e",
+        "width": 1330,
+        "height": 970,
+        "format": "png"
+      },
+      {
+        "path": "docs/images/actions-board.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/actions-board.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/actions-board.png",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:17.885Z",
+        "bytes": 84558,
+        "sourceSha256": "cd85865f8f009b20319c83fc86d251b252f3d5842c682252803ef7d22a65e2e8",
+        "gitBlobSha": "b62ef313fe49115c101ae558c5449a7b56d1de1d",
+        "width": 1260,
+        "height": 250,
+        "format": "png"
+      },
+      {
+        "path": "docs/images/new-poses-board.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/new-poses-board.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/new-poses-board.png",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:20.359Z",
+        "bytes": 695886,
+        "sourceSha256": "ea4ca1acbccf0be60f9083bb5df2cadfdc870ab4f348fc174939eed1dbce7633",
+        "gitBlobSha": "fc6438a86c46f57eca718f1b3a17814cdc3522c6",
+        "width": 1060,
+        "height": 954,
+        "format": "png"
+      },
+      {
+        "path": "docs/images/preview-feeding.png",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-feeding.png",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-feeding.png",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:20.301Z",
+        "bytes": 215332,
+        "sourceSha256": "0e888024f99d0ada0be3bc58b72458755385f8a48bf9b8d4ba5f1a28516e8e5c",
+        "gitBlobSha": "93a6d6a547953f6b8d72b0418195d202f075e191",
+        "width": 1620,
+        "height": 990,
+        "format": "png"
+      }
+    ],
+    "publisherChecksums": {
+      "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/download/v2.5.4/SHA256SUMS-v2.5.4.txt",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T08:06:25.544Z",
+      "sourceSha256": "a4041c345d915730c321e39d9aa9e7514cc0ee42a1fecff76830bf16a4b1622e",
+      "bytes": 102,
+      "entries": [
+        {
+          "filename": "dsh-whale-musume-plugin-v2.5.4.zip",
+          "sha256": "efc9be5b34d8e27a6a39454ac0eeab47f42bbd4c43a2b2dd6c65bcade4974d4f"
+        }
+      ]
+    },
+    "assets": [
+      {
+        "name": "dsh-whale-musume-plugin-v2.5.4.zip",
+        "id": 894734386,
+        "bytes": 12879387,
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/download/v2.5.4/dsh-whale-musume-plugin-v2.5.4.zip",
+        "digest": "sha256:efc9be5b34d8e27a6a39454ac0eeab47f42bbd4c43a2b2dd6c65bcade4974d4f"
+      },
+      {
+        "name": "SHA256SUMS-v2.5.4.txt",
+        "id": 894734388,
+        "bytes": 102,
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/download/v2.5.4/SHA256SUMS-v2.5.4.txt",
+        "digest": "sha256:a4041c345d915730c321e39d9aa9e7514cc0ee42a1fecff76830bf16a4b1622e"
+      }
+    ]
+  },
+  "edition": {
+    "line": 358,
+    "text": "| **v2.5.4** | 2026-12-17 | 工作台词冷却、全屏特效和稳定性 | 修复重复发言、窗口拖动和星点覆盖，减少空闲扫描并处理资源读取异常 | [Release](https://github.com/Sutera-Diffusus/dsh-whale-musume/releases/tag/v2.5.4) |"
+  },
+  "artwork": {
+    "declaration": {
+      "line": 21,
+      "text": "<img src=\"docs/images/preview-idle-loop.gif\" alt=\"鲸鱼娘：待机时在右下角喝咖啡陪你（动图）\" width=\"720\">"
+    },
+    "gif": {
+      "path": "docs/images/preview-idle-loop.gif",
+      "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-idle-loop.gif",
+      "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-idle-loop.gif",
+      "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+      "httpStatus": 200,
+      "transport": "isolated-headless-google-chrome",
+      "accessedAt": "2026-12-28T08:07:39.207Z",
+      "bytes": 179766,
+      "sourceSha256": "67dd2194f38d2889128d1e3a362edf1ae76ff4b6b7cb6c066f9bbf76ac1deabc",
+      "gitBlobSha": "5a2e765561f24b7c1c0b6e8fc2849c1c4063963d",
+      "width": 720,
+      "height": 500,
+      "frames": 32,
+      "format": "gif"
+    },
+    "gifCredit": {
+      "line": 23,
+      "text": "<sub>动图由 [@kingOfSoySauce](https://github.com/kingOfSoySauce) 录制（[PR #37](https://github.com/Sutera-Diffusus/dsh-whale-musume/pull/37)），已收进仓库，不依赖外链。</sub>"
+    },
+    "artist": {
+      "line": 607,
+      "text": "- **[@SuteraWu](https://github.com/SuteraWu)** —— 项目作者，立绘与表现层的主要实现"
+    },
+    "portraitTerms": "https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963"
+  }
+}

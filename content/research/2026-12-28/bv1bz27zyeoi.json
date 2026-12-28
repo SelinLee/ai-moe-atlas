@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bz27zYEoi/",
+  "bvid": "BV1bz27zYEoi",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bz27zYEoi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:04.212Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "84ae9473e464dd7a4d8d0f7463c0b74faadac7fcbeb3fbc921cbd296afb6c28f",
+  "descriptionSha256": "a332e6b18533a80a52d67a0d7b7c801835aeb75dda48c47d843ffecc456cef54",
+  "metadata": {
+    "bvid": "BV1bz27zYEoi",
+    "title": "【GPT娘手书】你愿意爱上一只白龙吗？｜愛のけだもの",
+    "owner": {
+      "mid": 3546380190615779,
+      "name": "玄冥天旭"
+    },
+    "pubdate": 1798385993,
+    "duration": 72
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/9c0de46cd346d8ca28b7e7bfc6cc8cb036d2a77a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:04.330Z",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg",
+    "sha256": "6a824eff918ba24682495d74686a0597f39cba84317675fcddf2e7f05a77691a",
+    "bytes": 98933,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.906Z",
+      "sourceSha256": "bdc7850ad1eb93358e6db04f67a649996f843a03745a8402daa2434c2568593b",
+      "term": "白龙娘",
+      "indexTitle": "【GPT娘手书】你愿意爱上一只白龙吗？｜愛のけだもの"
+    }
+  ]
+}

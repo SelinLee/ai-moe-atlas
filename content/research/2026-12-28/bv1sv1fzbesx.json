@@ -1,0 +1,54 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1sV1fzBEsX/",
+  "bvid": "BV1sV1fzBEsX",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1sV1fzBEsX",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:05:59.556Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "c78b6856f102fe682b9487b11edb3a2f59502fc3c2c7b01fd859b6ad8e767a1f",
+  "descriptionSha256": "b1d39fc9edfb63c9279c4f71c5b6e26de227874db8220cc251f7f938aa972f3f",
+  "metadata": {
+    "bvid": "BV1sV1fzBEsX",
+    "title": "『AI娘群像/眼球滑动meme』人工智能群星闪耀的时代✨",
+    "owner": {
+      "mid": 3537113502976173,
+      "name": "千秋岁引Autumn"
+    },
+    "pubdate": 1798440700,
+    "duration": 40
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/031b23fd0071f7d2419e3e4050e972b50ea5c211.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:00.185Z",
+    "width": 2304,
+    "height": 1296,
+    "format": "jpeg",
+    "sha256": "c95c263cefcdf2d2c9ffd75e27accd9ac12222d8e3d3a60abd036b982ad5947f",
+    "bytes": 395231,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=AI%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.192Z",
+      "sourceSha256": "63674469761ea43b71ed46e59300b682ea39e5f931859c7224ad0ca43490c66f",
+      "term": "AI娘",
+      "indexTitle": "『AI娘群像/眼球滑动meme』人工智能群星闪耀的时代✨"
+    }
+  ],
+  "creditedSources": [
+    {
+      "role": "credited-creator-portfolio",
+      "title": "ZipZipPipe · AI Girls designs",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "descriptionCredits": [
+    "仿的是最近很火的眼球meme，无具体参考。",
+    "所有人设全部来自@ZipZipPipe  具体身份已在视频中标出",
+    "美学生图：Novel AI V4.5 Full 参考图仅有各自的一张立绘"
+  ]
+}

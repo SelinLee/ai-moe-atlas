@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ot2HzxEUh/",
+  "bvid": "BV1ot2HzxEUh",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ot2HzxEUh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:09.506Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "56c3258c170d0b3fc78f42ecc612439ce3de0fe15530a56dad52d98c30776e04",
+  "descriptionSha256": "408de5c80c9d8543ebcf68e4e332378dbc4de41677b910775c7e00d37a3d9b5d",
+  "metadata": {
+    "bvid": "BV1ot2HzxEUh",
+    "title": "鼠标一动，她就看过来了！｜白龙娘·初见【Live2D V10 预告】",
+    "owner": {
+      "mid": 507848911,
+      "name": "Alan0744"
+    },
+    "pubdate": 1798417592,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8ced90673b0e793be35f040f2a966871b36ddd76.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:09.607Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "f758f429f3b9a5cdeaeb613887425a04a198d67b8757391f6bbff9eae8b4a364",
+    "bytes": 196251,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.906Z",
+      "sourceSha256": "bdc7850ad1eb93358e6db04f67a649996f843a03745a8402daa2434c2568593b",
+      "term": "白龙娘",
+      "indexTitle": "鼠标一动，她就看过来了！｜白龙娘·初见【Live2D V10 预告】"
+    }
+  ],
+  "creditedSources": [
+    {
+      "role": "other-creator-upload",
+      "title": "Alan0744 · Christmas Eve",
+      "url": "https://www.bilibili.com/video/BV1Zt2HzxEAU/"
+    }
+  ]
+}

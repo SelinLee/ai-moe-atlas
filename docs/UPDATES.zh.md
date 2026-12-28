@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-28 · DSH 鲸鱼娘上游发行、25 条二创与两套作者合集
+
+补齐 DSH 鲸鱼娘 v2.5.4 上游发行、三张作者立绘与动作总览，以及署名 kingOfSoySauce 的 32 帧待机演示。已核对 720 × 500 封面与 SHA-256，发布包校验值与作者校验文件一致。原作与 WorkBuddy 移植版互相链接。 [原作发行与配图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dsh-whale-musume-v254-pinned-release)
+
+新增 25 条动画、手书和展示，逐条核对官方累计点赞与原投稿封面，全榜增至 3,267 条。整理戛然而纸与 GY4L3X 的两套作者合集，覆盖 10 条按原顺序排列的投稿。《第四拍》接上简介引用的两个项目，《吃白饭的蓝色大肥鱼》接上原创歌曲目录。另查四条热门旧稿，原封面仍待补。 [拯救 Claude 计划](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-claude-rescue-playlist) · [有声漫画合集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-gy4l3x-voice-comics-playlist) · [歌曲入口](https://selinlee.github.io/ai-moe-atlas/zh/songs/#blue-fat-fish-eats-plain-rice) · [点赞快照](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-new-animations.json)
+
 ### 2026-12-28 · WorkBuddy 鲸鱼娘 92 张立绘的原件与授权
 
 补齐 WorkBuddy 鲸鱼娘 v0.4.8 的作者发行、运行截图和 Windows 发布包校验值。逐一核对 92 张 WebP 与上游原件的 Git 对象、尺寸和 SHA-256。上游作者明确确认这批立绘可依 MIT 再分发和改编，须保留版权声明和许可原文。移植版沿用「鲸鱼娘」时须标明非官方、无隶属关系。 [92 张原图与发行](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [上游作者说明](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [逐图核验](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)

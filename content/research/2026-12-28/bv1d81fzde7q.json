@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1d81fzdE7q/",
+  "bvid": "BV1d81fzdE7q",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1d81fzdE7q",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:05:56.898Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "d13baf4cde2a688c6706fbca1594cbaa3bc027721a3bef6afbf69adf03131e8d",
+  "descriptionSha256": "91f922a865613cbd090fe7af30574d4ae852d13dc8ca6cdd6328ece6b523815d",
+  "metadata": {
+    "bvid": "BV1d81fzdE7q",
+    "title": "末日重逢，但Gemini的问候方式好像有点特别",
+    "owner": {
+      "mid": 280538448,
+      "name": "鹤鹤鹤照熙"
+    },
+    "pubdate": 1798441936,
+    "duration": 260
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/c6d18de3c156c0574efe321df8c0314915e1b2ea.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:05:57.564Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "9e870e2c4286cbeaef818fe18d2c70c89c696d4f8e06d51b77a3ee8b7d5656f1",
+    "bytes": 150271,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.456Z",
+      "sourceSha256": "0c4d532091597cd2a6867518e024776ba82d9084c753965d4a3c0ab6e4162fc7",
+      "term": "鲸鱼娘",
+      "indexTitle": "末日重逢，但Gemini的问候方式好像有点特别"
+    }
+  ]
+}

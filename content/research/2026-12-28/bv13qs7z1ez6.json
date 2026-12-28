@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13qS7z1Ez6/",
+  "bvid": "BV13qS7z1Ez6",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13qS7z1Ez6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:07.360Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "81abc0895702748e2bdcb938bbc6804cb311758c0526ce59c794980f0605eef3",
+  "descriptionSha256": "bcc1ebb975aae089dec86351d5bb53513387cb01f82f380e7a9fc42e748213ac",
+  "metadata": {
+    "bvid": "BV13qS7z1Ez6",
+    "title": "翻完一整本合照，怎么少了小白龙？｜AI娘·有声漫画",
+    "owner": {
+      "mid": 242186613,
+      "name": "GY4L3X"
+    },
+    "pubdate": 1798367400,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/9f17384bd7a6480434e105517fcd2ee4577cf83b.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:08.548Z",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "sha256": "14d10607bad02e89c87eea79528266d914a4b91381c878ffdb3bde2af6203b7d",
+    "bytes": 223957,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E7%99%BD%E9%BE%99%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.906Z",
+      "sourceSha256": "bdc7850ad1eb93358e6db04f67a649996f843a03745a8402daa2434c2568593b",
+      "term": "白龙娘",
+      "indexTitle": "翻完一整本合照，怎么少了小白龙？｜AI娘·有声漫画"
+    }
+  ],
+  "collection": {
+    "id": 9904006,
+    "title": "AI娘日常｜小克×大肥鱼×小白龙"
+  },
+  "creditedSources": [
+    {
+      "role": "uploader-cited-upload",
+      "title": "GY4L3X · 欢迎回家 01",
+      "url": "https://www.bilibili.com/video/BV1R8SKzSEvj/"
+    }
+  ],
+  "descriptionCredits": [
+    "《欢迎回家 01》 https://www.bilibili.com/video/BV1R8SKzSEvj/"
+  ]
+}

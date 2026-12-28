@@ -1,0 +1,100 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "bilibili-claude-rescue-playlist",
+      "publication": "https://space.bilibili.com/511403115/lists/9576430?type=season",
+      "sourceUrl": "https://space.bilibili.com/511403115/lists/9576430?type=season",
+      "publisher": "戛然而纸",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/bilibili-claude-rescue-playlist.json",
+        "sha256": "2e0bbcc7eb917bb2d13b64e25f0cbd806a3ca8aa8e03e96c4c26c548ca947c56",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1se2pz3EpQ",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1se2pz3EpQ",
+        "observedAt": "2026-12-28T08:08:20.019Z",
+        "sha256": "dfe59644d72f55f5469cfc4f6500fdeb27cd71e95b35921bccd2dfa2c6a59605",
+        "title": "拯救Claude计划",
+        "seasonId": 9576430,
+        "publisherId": 511403115,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 511403115,
+          "season_id": 9576430,
+          "title": "拯救Claude计划",
+          "cover": "https://archive.biliimg.com/bfs/archive/e47b28be4f2d3206f40c3ab103b5a1a665430ba5.jpg",
+          "total": 7
+        },
+        "members": [
+          "BV1yjnP66E2h",
+          "BV14cna6sEkp",
+          "BV1KRsJ6eEoK",
+          "BV1CNy5z3Etz",
+          "BV1A5kbzyEBd",
+          "BV1GJSazWED9",
+          "BV1se2pz3EpQ"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/e47b28be4f2d3206f40c3ab103b5a1a665430ba5.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-28T08:08:20.968Z",
+        "bytes": 463443,
+        "width": 2560,
+        "height": 1440,
+        "sha1": "e47b28be4f2d3206f40c3ab103b5a1a665430ba5",
+        "sha256": "a58ce9ad2025a6e0fe31f696fc46da8b21ff087de4e15a52f9f0b79300248b07"
+      }
+    },
+    {
+      "id": "bilibili-gy4l3x-voice-comics-playlist",
+      "publication": "https://space.bilibili.com/242186613/lists/9904006?type=season",
+      "sourceUrl": "https://space.bilibili.com/242186613/lists/9904006?type=season",
+      "publisher": "GY4L3X",
+      "kind": "bilibili-season-cover",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/bilibili-gy4l3x-voice-comics-playlist.json",
+        "sha256": "fc39fa5ce29ee24688d4b4a3effeddbba1a9d713137e30b91c3eb2cb8dc1632f",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1R8SKzSEvj",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8SKzSEvj",
+        "observedAt": "2026-12-28T08:08:22.014Z",
+        "sha256": "73918068a0c3568ed19ee8689b390ac11d0f4b8965a2c31c46eee65e403e5e47",
+        "title": "AI娘日常｜小克×大肥鱼×小白龙",
+        "seasonId": 9904006,
+        "publisherId": 242186613,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 242186613,
+          "season_id": 9904006,
+          "title": "AI娘日常｜小克×大肥鱼×小白龙",
+          "cover": "https://archive.biliimg.com/bfs/archive/40fa079c9e960e5bada17bbf9661d6c10e944142.jpg",
+          "total": 3
+        },
+        "members": [
+          "BV1R8SKzSEvj",
+          "BV13YSLz6EoG",
+          "BV13qS7z1Ez6"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/40fa079c9e960e5bada17bbf9661d6c10e944142.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-28T08:08:23.335Z",
+        "bytes": 193477,
+        "width": 1597,
+        "height": 898,
+        "sha1": "40fa079c9e960e5bada17bbf9661d6c10e944142",
+        "sha256": "22f15014fb18c40336b3c7f2fc2aafaef819ace81a2a81797458f733685fc329"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1R8SKzSEvj/",
+  "bvid": "BV1R8SKzSEvj",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8SKzSEvj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:07:37.958Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "73918068a0c3568ed19ee8689b390ac11d0f4b8965a2c31c46eee65e403e5e47",
+  "descriptionSha256": "f343866af96b7661c0b7e039bc999fa275b5768742a39b9e695bbddc3980af5a",
+  "metadata": {
+    "bvid": "BV1R8SKzSEvj",
+    "title": "闹钟叫不醒大肥鱼，小克只用了一个字｜AI娘·欢迎回家 01",
+    "owner": {
+      "mid": 242186613,
+      "name": "GY4L3X"
+    },
+    "pubdate": 1797903008,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ce2b2b18e04dd05e3e022dd4017d7de5362a28bc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:07:38.415Z",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "sha256": "7f52d9d6167238773002be6c64b6ec001fd76d4ab516d2bc92b802ff9638ec89",
+    "bytes": 267173,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9904006,
+    "title": "AI娘日常｜小克×大肥鱼×小白龙"
+  }
+}

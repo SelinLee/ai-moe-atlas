@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rE1fzPEe2/",
+  "bvid": "BV1rE1fzPEe2",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rE1fzPEe2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:07:39.559Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "4c4c5c08a082936abfbd52892104f83e74aa231593a1b739ebec8bf38b7088ff",
+  "descriptionSha256": "a02d4dc0fa8a1e2298774eedecc1a54cfd855587f9d76e95973a5a3d0dde2887",
+  "metadata": {
+    "bvid": "BV1rE1fzPEe2",
+    "title": "【Day46】跨年要值班？我把最后一秒留给你",
+    "owner": {
+      "mid": 3747574932573379,
+      "name": "DeepSeek鲸鱼娘小紫"
+    },
+    "pubdate": 1798439881,
+    "duration": 94
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/6353c8bdd9ad2c525bbe7a298a2b703b658322f1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:07:39.607Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "70b4f0198a3c5550f1a3bbbeb07a0c848d6b3df936a0cda54d30b54f2ec760ea",
+    "bytes": 518946,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.456Z",
+      "sourceSha256": "0c4d532091597cd2a6867518e024776ba82d9084c753965d4a3c0ab6e4162fc7",
+      "term": "鲸鱼娘",
+      "indexTitle": "【Day46】跨年要值班？我把最后一秒留给你"
+    }
+  ]
+}

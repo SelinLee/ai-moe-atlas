@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Gc2WzXEWW/",
+  "bvid": "BV1Gc2WzXEWW",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gc2WzXEWW",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:04.200Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "8708babd546c50a07ce98fa54c0122f87044b895241a4347651ee80144c9a02c",
+  "descriptionSha256": "bcfbee26f95081b6f0b4377f4e413084fdac5fb53ca8e7bfafef5fdf44cd524d",
+  "metadata": {
+    "bvid": "BV1Gc2WzXEWW",
+    "title": "大肥鱼“亡羊补牢”",
+    "owner": {
+      "mid": 3747574318107294,
+      "name": "肥肉大肥鱼"
+    },
+    "pubdate": 1798431631,
+    "duration": 101
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/2cf6f83c56429a6c1519eff422eeb06ef4153e4f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:04.613Z",
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "a0bfb088f50a5dd44835b6112845c14c7923f46284470d846e63b08fd80cc635",
+    "bytes": 272493,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.456Z",
+      "sourceSha256": "0c4d532091597cd2a6867518e024776ba82d9084c753965d4a3c0ab6e4162fc7",
+      "term": "鲸鱼娘",
+      "indexTitle": "大肥鱼“亡羊补牢”"
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-28 · DSH クジラ娘の上流リリース、二次創作25本、作者合集2件
+
+上流の v2.5.4 リリース、立ち絵と動作の公式一覧3点、kingOfSoySauce が収録した32フレームの待機デモを追加しました。表紙の寸法は 720 × 500 で、SHA-256 を確認済みです。配布パッケージのハッシュは公開元のチェックサムと一致しました。上流と WorkBuddy 移植版を相互に案内しています。 [原作リリースと画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dsh-whale-musume-v254-pinned-release)
+
+アニメ、手描き動画、デモ25本の公式累計いいねと元投稿の表紙を確認し、ランキングは3,267件になりました。戛然而紙と GY4L3X の作者合集2件には、計10本を公開順に掲載しています。『第四拍』には投稿者が引用した2つのプロジェクト、『白いご飯を食べる青い大きな魚』には楽曲ページを追加しました。旧作の人気投稿4件は元の表紙を引き続き確認中です。 [Claude 救出計画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-claude-rescue-playlist) · [ボイスコミック](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-gy4l3x-voice-comics-playlist) · [楽曲ページ](https://selinlee.github.io/ai-moe-atlas/ja/songs/#blue-fat-fish-eats-plain-rice) · [いいねの記録](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-new-animations.json)
+
 ### 2026-12-28 · WorkBuddy クジラ娘の原画92点と利用条件
 
 WorkBuddy クジラ娘 v0.4.8 の作者配布ページ、実行画面、Windows パッケージのハッシュを追加しました。WebP 92点を上流の Git オブジェクトと照合し、寸法と SHA-256 を確認しました。上流作者は、著作権表示と許諾文を保持すれば、この92点を MIT で再配布・改変できると明記しています。移植版でクジラ娘の名称を使う際は、非公式で上流とは無関係であることを明示します。 [原画92点と配布ページ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [上流作者の説明](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [画像の照合](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)

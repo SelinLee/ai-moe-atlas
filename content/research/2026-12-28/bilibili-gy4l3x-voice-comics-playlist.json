@@ -1,0 +1,40 @@
+{
+  "url": "https://space.bilibili.com/242186613/lists/9904006?type=season",
+  "method": "isolated-headless-google-chrome",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:22.014Z",
+  "playlistId": 9904006,
+  "publisherId": 242186613,
+  "seasonId": 9904006,
+  "creator": "GY4L3X",
+  "collectionFromVideo": {
+    "bvid": "BV1R8SKzSEvj",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8SKzSEvj",
+    "observedAt": "2026-12-28T08:08:22.014Z",
+    "sha256": "73918068a0c3568ed19ee8689b390ac11d0f4b8965a2c31c46eee65e403e5e47",
+    "title": "AI娘日常｜小克×大肥鱼×小白龙",
+    "seasonId": 9904006,
+    "publisherId": 242186613
+  },
+  "members": [
+    {
+      "bvid": "BV1R8SKzSEvj",
+      "title": "闹钟叫不醒大肥鱼，小克只用了一个字｜AI娘·欢迎回家 01",
+      "pubdate": 1797903008
+    },
+    {
+      "bvid": "BV13YSLz6EoG",
+      "title": "让大肥鱼帮忙记一页书，结果……｜AI娘·有声四格 02",
+      "pubdate": 1798274155
+    },
+    {
+      "bvid": "BV13qS7z1Ez6",
+      "title": "翻完一整本合照，怎么少了小白龙？｜AI娘·有声漫画",
+      "pubdate": 1798367400
+    }
+  ],
+  "orderObservedAt": "2026-12-28T08:08:22.014Z",
+  "orderSourceSha256": "73918068a0c3568ed19ee8689b390ac11d0f4b8965a2c31c46eee65e403e5e47",
+  "scope": "Verified the exact ordered uploads and declared playlist cover from the Bilibili creator playlist in public video metadata."
+}

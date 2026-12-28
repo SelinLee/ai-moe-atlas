@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-28 · DSH Whale Musume’s upstream release, 25 fan works and two creator collections
+
+Added the upstream v2.5.4 release, three pose and interaction boards, and the 32-frame idle demonstration credited to kingOfSoySauce. Verified the cover’s 720 × 500 dimensions and SHA-256. The publisher’s checksum file matches the release package metadata. The upstream project and the WorkBuddy port now link to each other. [Original release and artwork](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dsh-whale-musume-v254-pinned-release)
+
+Added 25 animations, hand-drawn fan videos and showcases with official cumulative likes and original upload covers, bringing the ranking to 3,267 uploads. The two creator collections by 戛然而纸 and GY4L3X preserve the order of ten uploads. “The Fourth Beat” links the two projects cited by its uploader, and “The Big Blue Fat Fish Who Eats Plain Rice” has a song entry. Four older popular uploads still lack their original covers. [Rescue Claude](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-claude-rescue-playlist) · [Voiced comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-gy4l3x-voice-comics-playlist) · [Song entry](https://selinlee.github.io/ai-moe-atlas/en/songs/#blue-fat-fish-eats-plain-rice) · [Likes snapshot](../content/research/2026-12-28/bilibili-cumulative-likes-december-28-new-animations.json)
+
 ### 2026-12-28 · WorkBuddy Whale Girl’s 92 original artworks and their terms
 
 Added the author’s v0.4.8 release, runtime screenshot and Windows package checksum. Matched each of the 92 WebP files to its upstream Git blob, dimensions and SHA-256. The upstream author explicitly confirms redistribution and adaptation under MIT, with the copyright and permission notices retained. The port uses the Whale Girl name with clear unofficial and unaffiliated attribution. [All 92 originals and the release](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#workbuddy-whale-girl-v048-pinned-release) · [Upstream author’s terms](https://github.com/Sutera-Diffusus/dsh-whale-musume/issues/17#issuecomment-6167232963) · [Artwork evidence](../content/research/2026-12-28/workbuddy-whale-girl-v048-pinned-release.json)

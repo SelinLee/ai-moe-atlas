@@ -1,0 +1,42 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1We2nzYEij/",
+  "bvid": "BV1We2nzYEij",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1We2nzYEij",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:06:02.957Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "d96e8b8c10ffa519030837e548960c158c5d14b80f2c599d0146637ffc15c5a9",
+  "descriptionSha256": "2b37f5bc9d185bee817b8e80a3aff83d10c6b5bcec08d244f0531be6ce04f7db",
+  "metadata": {
+    "bvid": "BV1We2nzYEij",
+    "title": "谁家一寸照洗出来八个活的啊",
+    "owner": {
+      "mid": 167255869,
+      "name": "从今天起拯救世界"
+    },
+    "pubdate": 1798444800,
+    "duration": 74
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4e66b712bff68741e819c8f08fb76cc3a20731b8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:06:03.257Z",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "sha256": "41e6774a5816216a5b5514d7c1951e603e91238acf77ebe5b237c3da0a7b1799",
+    "bytes": 187849,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E5%A4%A7%E8%82%A5%E9%B1%BC&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.728Z",
+      "sourceSha256": "219cc16807283aeac79ef78a3f581465718c527a62a4163d3e3bf0fe5464b077",
+      "term": "大肥鱼",
+      "indexTitle": "谁家一寸照洗出来八个活的啊"
+    }
+  ]
+}

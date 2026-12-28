@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1yjnP66E2h/",
+  "bvid": "BV1yjnP66E2h",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yjnP66E2h",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:41.560Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "3b735e1ba1cbde6e38830dbdddb87e2a7264f6b9791667dd3899eb6e8fd6f4f5",
+  "descriptionSha256": "01276ac30fb042781c5c0f42fa6f90366ddf5c10df3eb07d1aa8a92add397aeb",
+  "metadata": {
+    "bvid": "BV1yjnP66E2h",
+    "title": "DeepSeek：Claude我做噩梦了…",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1792495057,
+    "duration": 129
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/2652cd343aa811992c90da320bbc626660481147.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:41.722Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "sha256": "4c40598d1327fd683f86552e7397542957d2be14da7a52135a1ddb595cc275b8",
+    "bytes": 510786,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中角色形象来源于@ZipZipPipe ，部分角色衣饰经过up微调或修改（如Kimi的睡裙）】"
+  ]
+}

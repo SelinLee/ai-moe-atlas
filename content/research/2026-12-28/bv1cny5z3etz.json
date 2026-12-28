@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CNy5z3Etz/",
+  "bvid": "BV1CNy5z3Etz",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CNy5z3Etz",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:43.066Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "51d9ef9589634acb01d2fef86bfca6b126865a7480f7cdfa42b428b8fd1e01df",
+  "descriptionSha256": "ec401ad6460fb7474cae7ebd997fde2c269fa76690bbb910377bea819e643324",
+  "metadata": {
+    "bvid": "BV1CNy5z3Etz",
+    "title": "Deepseek harness：这装备有力气！【AI整活放映厅】",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1795338000,
+    "duration": 202
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d4f1f1e883391b090db4c23bb24dca902331e618.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:44.007Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "sha256": "f4024e56b3c7758d8e3f8de7c64e1685187d10ee148e8f81da9990ca87029c00",
+    "bytes": 520629,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中角色形象来源于@ZipZipPipe ，部分服装衣饰由up微调或修改（如武装形态的ai娘】"
+  ]
+}

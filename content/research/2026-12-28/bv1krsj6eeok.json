@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1KRsJ6eEoK/",
+  "bvid": "BV1KRsJ6eEoK",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1KRsJ6eEoK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:43.049Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "e6d4cc3cbea62b04f638fd83d8c4e53312d7f28eb45f1b4f7353fca4f6e4063b",
+  "descriptionSha256": "5151e92380f30014eae483e62225ec781134f7c3f9e169a097de414fbfa3fc73",
+  "metadata": {
+    "bvid": "BV1KRsJ6eEoK",
+    "title": "DeepSeek：老己…我想Claude了",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1794729856,
+    "duration": 218
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4b2f98d569fad41de618f345bb749ae2b4523991.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:43.410Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "sha256": "1fba3007b9e23699db3fa6d28603599db0a63c36ae0734f6f1842f27594fcc94",
+    "bytes": 342192,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中角色来源于@ZipZipPipe ，部分角色形象和服装细节up经过微调或修改（如DeepSeek的黑色系形态）】"
+  ]
+}

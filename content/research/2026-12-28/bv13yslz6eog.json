@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13YSLz6EoG/",
+  "bvid": "BV13YSLz6EoG",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13YSLz6EoG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:58.691Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "1e3e1e707ca9008619dc2c2cd273ecb52b6042472b46331d2489e1dde587975f",
+  "descriptionSha256": "281a6ac9c30c32c9f2a46fd3d30d45aa2be4ad4236b0434d67076c50584c2ec1",
+  "metadata": {
+    "bvid": "BV13YSLz6EoG",
+    "title": "让大肥鱼帮忙记一页书，结果……｜AI娘·有声四格 02",
+    "owner": {
+      "mid": 242186613,
+      "name": "GY4L3X"
+    },
+    "pubdate": 1798274155,
+    "duration": 15
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/8bb565d8af4cd047d5453ea64474feba3bf48023.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:58.758Z",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "sha256": "dfa887f4e23764a141d85318aa56419a5426f69c88b77746abcf1805abec34a4",
+    "bytes": 193532,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9904006,
+    "title": "AI娘日常｜小克×大肥鱼×小白龙"
+  }
+}

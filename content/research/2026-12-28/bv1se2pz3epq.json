@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1se2pz3EpQ/",
+  "bvid": "BV1se2pz3EpQ",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1se2pz3EpQ",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:07:37.972Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "5a939329b08340bf9876e5e9c98d22e12689bfcbefa1355dfe4ff921ef28afc1",
+  "descriptionSha256": "a273701c6618db5d14576ee74e1d04941ee16a2beb0a5c4313a6f506ffe6a2a9",
+  "metadata": {
+    "bvid": "BV1se2pz3EpQ",
+    "title": "一口气看完20分钟！“拯救Claude系列”1-4合集",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1798435800,
+    "duration": 1291
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/26ba818683d9eca1ad776f9cef035d4e371bb955.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:07:38.119Z",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "ba0ea3fd8508360d511ebab1abba63b96a3723a088218c128b9673d398f16f87",
+    "bytes": 355263,
+    "blank": false
+  },
+  "discovery": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E9%B2%B8%E9%B1%BC%E5%A8%98&order=pubdate&page=1",
+      "observedAt": "2026-12-28T08:04:55.456Z",
+      "sourceSha256": "0c4d532091597cd2a6867518e024776ba82d9084c753965d4a3c0ab6e4162fc7",
+      "term": "鲸鱼娘",
+      "indexTitle": "一口气看完20分钟！“拯救Claude系列”1-4合集"
+    }
+  ],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "creditedSources": [
+    {
+      "role": "credited-creator-portfolio",
+      "title": "ZipZipPipe · AI Girls designs",
+      "url": "https://www.pixiv.net/artworks/148186519"
+    }
+  ],
+  "descriptionCredits": [
+    "【本视频中角色形象来源于@ZipZipPipe ，武装形态由up本人设计】"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "dsh-whale-musume-v254-pinned-release",
+      "publication": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+      "publisher": "Sutera-Diffusus",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/dsh-whale-musume-v254-pinned-release.json",
+        "sha256": "d7499c7c24e50e1949128241449024a9b5959db3f043384269a4bb4c2e7707aa",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "README.md",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/README.md",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:06:15.779Z",
+        "bytes": 42243,
+        "sourceSha256": "9c7c105e9a5e23504cfce0179510312406de31a7f972fe0f05e152b243317dca",
+        "gitBlobSha": "e9d40616edcbe8f1e0d1c1b92c8b7df970d57d97"
+      },
+      "image": {
+        "path": "docs/images/preview-idle-loop.gif",
+        "rawUrl": "https://raw.githubusercontent.com/Sutera-Diffusus/dsh-whale-musume/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-idle-loop.gif",
+        "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/db4e11162978205a9211aca3b0a5ea190fdaf2b9/docs/images/preview-idle-loop.gif",
+        "commit": "db4e11162978205a9211aca3b0a5ea190fdaf2b9",
+        "httpStatus": 200,
+        "transport": "isolated-headless-google-chrome",
+        "accessedAt": "2026-12-28T08:07:39.207Z",
+        "bytes": 179766,
+        "sourceSha256": "67dd2194f38d2889128d1e3a362edf1ae76ff4b6b7cb6c066f9bbf76ac1deabc",
+        "gitBlobSha": "5a2e765561f24b7c1c0b6e8fc2849c1c4063963d",
+        "width": 720,
+        "height": 500,
+        "frames": 32,
+        "format": "gif"
+      },
+      "declaration": {
+        "line": 21,
+        "text": "<img src=\"docs/images/preview-idle-loop.gif\" alt=\"鲸鱼娘：待机时在右下角喝咖啡陪你（动图）\" width=\"720\">"
+      }
+    }
+  ]
+}

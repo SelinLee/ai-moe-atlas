@@ -1,0 +1,41 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14cna6sEkp/",
+  "bvid": "BV14cna6sEkp",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14cna6sEkp",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:08:41.584Z",
+  "scope": "Official Bilibili upload identity, publication time, cumulative likes and declared cover were verified. The catalog links to the public uploader and credits the sources named in the description.",
+  "sourceSha256": "fef835fda26dc4a9de202b93ea4ffca856334d38b041f012f1ba7c2be42046c4",
+  "descriptionSha256": "a528b8949cee3974c7b5e82093c4478c9bdf2998e5ae1502955890a9487aea53",
+  "metadata": {
+    "bvid": "BV14cna6sEkp",
+    "title": "DeepSeek：今晚要和Claude一起睡觉！",
+    "owner": {
+      "mid": 511403115,
+      "name": "戛然而纸"
+    },
+    "pubdate": 1792800000,
+    "duration": 187
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/39bc5c8b390c4ba43a3a4a511109e8ba465be4da.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:08:42.110Z",
+    "width": 2560,
+    "height": 1439,
+    "format": "jpeg",
+    "sha256": "56b2dc8d9f9841891a0455f31b5d4b85d5c0411cee48680ba3a8e38fbc6cd898",
+    "bytes": 496537,
+    "blank": false
+  },
+  "discovery": [],
+  "collection": {
+    "id": 9576430,
+    "title": "拯救Claude计划"
+  },
+  "descriptionCredits": [
+    "【本视频中角色形象来源于@ZipZipPipe 等一众热门网友，部分服装由up自主修改设计（如DeepSeek和Claude的睡裙）】"
+  ]
+}
