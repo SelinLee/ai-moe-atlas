@@ -25,8 +25,18 @@ import hermesFiles from '../../content/research/2026-12-15/fuh-hermes-original.j
 import recheck from '../../content/research/2026-12-25/fuh-flux-hermes-gallery-file-recheck.json';
 import cyberAngels from '../../content/research/2026-12-27/godmew-cyber-angels-character-review.json';
 import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json';
+import shizhiMuse from '../../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json';
 
-export const creatorGalleries = new Map([
+export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery> & { terms?: string }>([
+  ['shizhi-muse', {
+    source: 'archive',
+    url: shizhiMuse.publication,
+    terms: shizhiMuse.creatorPost,
+    pages: shizhiMuse.files.map(({ document, image, label }, index) => ({
+      url: document.url, width: image.width, height: image.height, sha256: image.sourceSha256,
+      label, page: index + 1, kind: 'standard', variant: null,
+    })),
+  }],
   ['fuh-bytedance-seed', pinnedCreatorGallery('seed', seedFiles)],
   ['godmew-cyber-angels-jipiti', {
     source: 'github',

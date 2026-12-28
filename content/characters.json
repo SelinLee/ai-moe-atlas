@@ -2160,10 +2160,20 @@
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "作者声明 CC BY 4.0 适用于其原创立绘和设定，署名为「Muse 娘原创设定 by （识知不失智）」。Jolly 等 Meta 元素有独立权利。档案的七个具体文件目前以出处链接收录。",
-      "en": "The creator applies CC BY 4.0 to their original illustration and design, with attribution to 识知不失智. Meta elements such as Jolly have separate rights. The seven archive files are indexed by source link.",
-      "ja": "作者のオリジナル立ち絵と設定には、识知不失智 へのクレジットを条件に CC BY 4.0 を適用。Jolly など Meta の要素には別の権利があり、資料の7ファイルは出典リンクで収録。"
-    }
+      "zh": "识知不失智在原 PV 简介把自己的立绘与设定标为 CC BY 4.0，并指定署名。七张档案 PNG 已核对尺寸和 SHA-256，图鉴提供档案入口。档案未证明每张均是作者直接发布的独立原件，Meta 标识与 Jolly 另有权利。",
+      "en": "In the original PV description, 识知不失智 applies CC BY 4.0 to their own illustration and design and specifies attribution. The atlas links seven archived PNGs checked for dimensions and SHA-256. Their direct creator publication is unconfirmed, and Meta marks and Jolly have separate rights.",
+      "ja": "原 PV の説明欄で、识知不失智 は自身の立ち絵と設定を CC BY 4.0 とし、クレジットを指定しています。寸法と SHA-256 を照合した資料 PNG 7点にリンクします。作者が個別に公開した原本かは確認待ちで、Meta のマークと Jolly は別の権利です。"
+    },
+    "observations": [
+      {
+        "title": "识知不失智 · Muse original PV (CC BY 4.0)",
+        "url": "https://www.bilibili.com/video/BV1jEnD6RE1t/",
+        "publisher": "识知不失智",
+        "reviewedAt": "2026-12-28",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "383d0e02502b5ef88850b77695bf4f83dfe8b5b15e0cf00bd20087e54b767758"
+      }
+    ]
   },
   {
     "id": "zipzippipe-mistral-first-portrait",
@@ -11436,9 +11446,9 @@
       }
     ],
     "provenanceNote": {
-      "zh": "咩咩（Muse）撰写设定，MK-21 用 ChatGPT 生图并选定原稿。素材包收录 13 张原始 PNG，其中包括九宫格和九张静态表情。九张 GIF 可从作者固定版本查看。",
-      "en": "Miemie (Muse) wrote the character notes. MK-21 generated images with ChatGPT and selected the artwork. The pack contains 13 original PNGs, including the sheet and nine still stickers. The pinned creator release also provides nine GIFs.",
-      "ja": "咩咩（Muse）が設定を執筆し、MK-21 が ChatGPT で画像を生成・選定。9コマ一覧と静止スタンプ9点を含む原本 PNG 13点を収録。GIF 9点は作者の固定版で確認できます。"
+      "zh": "咩咩（Muse）撰写设定，MK-21 用 ChatGPT 生图并选定原稿。素材包收录 13 张原始 PNG，其中包括九宫格和九张静态表情。九张 GIF 可从作者固定版本查看。 这 13 张 PNG 按收录时的 CC BY 4.0 固定版本提供。作者于 12 月 20 日更新仓库许可为 MITNC-1.0，具体见下方新版声明。",
+      "en": "Miemie (Muse) wrote the character notes. MK-21 generated images with ChatGPT and selected the artwork. The pack contains 13 original PNGs, including the sheet and nine still stickers. The pinned creator release also provides nine GIFs. The 13 PNGs are from the pinned CC BY 4.0 revision. The author’s December 20 repository version lists MITNC-1.0 in the linked notice below.",
+      "ja": "咩咩（Muse）が設定を執筆し、MK-21 が ChatGPT で画像を生成・選定。9コマ一覧と静止スタンプ9点を含む原本 PNG 13点を収録。GIF 9点は作者の固定版で確認できます。 PNG 13点の出典は CC BY 4.0 の固定版です。作者の12月20日版には MITNC-1.0 が記載され、下の利用条件リンクから確認できます。"
     },
     "terms": {
       "zh": "三张图按 CC BY 4.0 发布，可分享、改编和商用。请署名「MK-21 与咩咩 (Muse)」，附上原仓库和许可链接，并注明改动。",
@@ -11451,6 +11461,22 @@
         "url": "https://github.com/Me109K4C3/miemie-persona/tree/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers",
         "publisher": "MK-21 与咩咩 (Muse)",
         "reviewedAt": "2026-12-16"
+      },
+      {
+        "title": "Miemie · 2026-12-20 · MITNC-1.0",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/LICENSE",
+        "publisher": "MK-21 与咩咩 (Muse)",
+        "reviewedAt": "2026-12-28",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "9c879f98c8eddef8ac4877c308ce226f275796d51460a72390e02d5536e9773b"
+      },
+      {
+        "title": "Muse二次元Ai娘",
+        "url": "https://www.bilibili.com/video/BV1GrkQzsEau/",
+        "publisher": "MK-21",
+        "reviewedAt": "2026-12-28",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "8069e05f749299824acad1ee44173b5bb479a301524862813aec29471bfd9b8b"
       }
     ]
   },

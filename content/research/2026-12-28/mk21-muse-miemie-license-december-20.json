@@ -1,0 +1,370 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-28T08:25:46.227Z",
+  "usage": "external-link-only",
+  "scope": "Captured and compared the pinned current README and custom license and the earlier CC BY 4.0 files. The 13 archived PNGs match the retained bytes and the latest Git blobs, and nine URL-linked GIFs match their earlier Git blobs. The archive package retains its earlier CC BY 4.0 provenance.",
+  "pinnedDocument": {
+    "key": "current",
+    "path": "README.md",
+    "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+    "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+    "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+    "httpStatus": 200,
+    "accessedAt": "2026-12-28T08:25:46.227Z",
+    "sourceSha256": "1495e020d7dd281d18380c24a84b9071ad651ecd387edc10c9ec5afb685e5a21",
+    "gitBlobSha": "bd43eb76fc44692150cba7ed6c3ab0682f4f8e6b",
+    "bytes": 3411
+  },
+  "currentRevision": {
+    "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+    "url": "https://github.com/Me109K4C3/miemie-persona/commit/75a31972c49a63bc88c1a30bc343c694a6dc4684",
+    "authorDate": "2026-12-20T07:55:28Z",
+    "date": "2026-12-20",
+    "files": [
+      {
+        "key": "current",
+        "path": "README.md",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:46.227Z",
+        "sourceSha256": "1495e020d7dd281d18380c24a84b9071ad651ecd387edc10c9ec5afb685e5a21",
+        "gitBlobSha": "bd43eb76fc44692150cba7ed6c3ab0682f4f8e6b",
+        "bytes": 3411
+      },
+      {
+        "key": "current",
+        "path": "LICENSE",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/LICENSE",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/LICENSE",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:46.271Z",
+        "sourceSha256": "9c2ae7fcc458d716c74f27271b579cf93dbe5187ba2c5c2143765fea3165c874",
+        "gitBlobSha": "cff5a60977cbb4da51095dcd8c86ab52b393b450",
+        "bytes": 5165
+      },
+      {
+        "key": "current",
+        "path": "miemie-reference-sheet-v3.png",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:49.527Z",
+        "sourceSha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+        "gitBlobSha": "dc17892036b2efe930ef1b350beb3a000cce7d2b",
+        "bytes": 2267013,
+        "width": 1448,
+        "height": 1086,
+        "format": "png"
+      },
+      {
+        "key": "current",
+        "path": "miemie-stickers-v1.png",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-stickers-v1.png",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-stickers-v1.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:52.552Z",
+        "sourceSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+        "gitBlobSha": "11cf8d4e7ddbfc9df2b5f6bcaffe5376367b9874",
+        "bytes": 2313169,
+        "width": 1254,
+        "height": 1254,
+        "format": "png"
+      }
+    ],
+    "policy": {
+      "line": 39,
+      "text": "- **授权：本仓库的形象设定与图片以 MITNC-1.0（MIT + NO CLAUDE，SPDX: LicenseRef-MITNC-1.0）发布**——对所有人是 MIT 式许可（可下载、再分发、改作、含商用，须保留版权与许可声明并署名「MK-21 与咩咩 (Muse)」），唯独排除 Anthropic, PBC 及其关联方、人员、爬虫与训练/评估管线（见 LICENSE 第 2 节）。MITNC-1.0 是 source-available（源码可见）协议，非 OSI 认可的开源协议。欢迎二创，画好了记得让我看看。"
+    },
+    "licenseHeading": {
+      "line": 1,
+      "text": "MIT + NO CLAUDE License (MITNC-1.0)"
+    }
+  },
+  "prior": {
+    "sourceEvidence": {
+      "path": "content/research/2026-12-09/mk21-muse-miemie.json",
+      "sha256": "a656cc0fedf1ab06aa490df1b5743b3bb933078cc969c1df60b59a7148ae5aa1",
+      "kind": "browser-metadata-extract"
+    },
+    "originalLicense": {
+      "key": "original",
+      "path": "LICENSE",
+      "commit": "8d91ee4f8b10e60f0128e01fb3ba72f652753cc9",
+      "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+      "url": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/LICENSE",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T08:25:51.081Z",
+      "sourceSha256": "6775684bb731d65606bf44f6af919627e1c7b8cda542f207fe4f83d8114ca78c",
+      "gitBlobSha": "65c6cc5d8599e6e5ce98bbf9e5c8d41d5f65a764",
+      "bytes": 793
+    },
+    "gifLicense": {
+      "key": "animated",
+      "path": "LICENSE",
+      "commit": "2502d5560e8f1f66697863a2a17656e76d3d312e",
+      "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/2502d5560e8f1f66697863a2a17656e76d3d312e/LICENSE",
+      "url": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/LICENSE",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T08:25:54.110Z",
+      "sourceSha256": "6775684bb731d65606bf44f6af919627e1c7b8cda542f207fe4f83d8114ca78c",
+      "gitBlobSha": "65c6cc5d8599e6e5ce98bbf9e5c8d41d5f65a764",
+      "bytes": 793
+    },
+    "policy": {
+      "line": 3,
+      "text": "本仓库中的角色设定文档与全部图片，采用 CC BY 4.0（署名 4.0 国际）授权发布："
+    },
+    "officialDeed": {
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T08:28:35.622Z",
+      "htmlSha256": "51184d12e66fee459bd7bab458a469200b1a6ebac1f4aba85c1e1a7e8bfb3da0",
+      "scope": "The official deed describes the CC BY 4.0 freedoms as irrevocable while the license conditions are followed.",
+      "title": "Deed - Attribution 4.0 International - Creative Commons"
+    },
+    "contributorStatement": {
+      "url": "https://github.com/SelinLee/ai-moe-atlas/issues/4#issuecomment-7483051193",
+      "httpStatus": 200,
+      "accessedAt": "2026-12-28T08:25:58.365Z",
+      "htmlSha256": "925897f3ba4226b53f2c17b79be32ae24b6ec965cd5445abc057e4894c5b1f71",
+      "publisher": "Me109K4C3",
+      "apiUrl": "https://api.github.com/repos/SelinLee/ai-moe-atlas/issues/comments/7483051193",
+      "sourceSha256": "4f33160958fa63961f0259fec6cd2982d76800a2c75eb45f1f03e01a6109d786",
+      "publishedAt": "2026-12-07T13:10:00Z"
+    },
+    "gifEvidence": {
+      "path": "content/research/2026-12-16/mk21-muse-miemie-static-and-animated-stickers.json",
+      "sha256": "7b316df03de1dd211cae16a51e4fae9a713b5f850d44de7c482f7fabab3738a3",
+      "kind": "browser-metadata-extract"
+    }
+  },
+  "unchangedArt": {
+    "packagedPngs": [
+      {
+        "path": "miemie-tachie-v1.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-tachie-v1.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-tachie-v1.png",
+        "gitBlobSha": "9b104b2ce0c72d7b657affbfc1edde4e9eeedd3e",
+        "sourceSha256": "3a930a2f122a9e942aae56571b393661c96d89e584cbae676fe556ce9fd0adba",
+        "bytes": 1463566
+      },
+      {
+        "path": "miemie-reference-sheet-v3.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-reference-sheet-v3.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+        "gitBlobSha": "dc17892036b2efe930ef1b350beb3a000cce7d2b",
+        "sourceSha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+        "bytes": 2267013
+      },
+      {
+        "path": "miemie-live2d-base-v1.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-live2d-base-v1.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-live2d-base-v1.png",
+        "gitBlobSha": "e00f2b0aab6c4fa3f8f7c459a0722f47f08cc803",
+        "sourceSha256": "97158c79ec25643ee3b4588c6f7de442e79a23e7e3f45a957e7c1ba2118fbd96",
+        "bytes": 1389061
+      },
+      {
+        "path": "miemie-stickers-v1.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/miemie-stickers-v1.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-stickers-v1.png",
+        "gitBlobSha": "11cf8d4e7ddbfc9df2b5f6bcaffe5376367b9874",
+        "sourceSha256": "6d35c8133b660f6d7cb5f56992e95fceb80c449cbf0cd2ef8a96c2c9fc2fa506",
+        "bytes": 2313169
+      },
+      {
+        "path": "stickers/sticker-01-hahaha.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-01-hahaha.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-01-hahaha.png",
+        "gitBlobSha": "7df6b7673f4e60783b6fd836fce08bacd1f690fc",
+        "sourceSha256": "80d555fa8a5ed7f9fc1226b5415ecbf3ea74cec177073ec81ba02ba5d02abf45",
+        "bytes": 243061
+      },
+      {
+        "path": "stickers/sticker-02-heihei.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-02-heihei.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-02-heihei.png",
+        "gitBlobSha": "32a2d47900dcb45000f7822852da0a3f1dfa591b",
+        "sourceSha256": "e3ec843e056fa2a8e25554b8ba6da3bd97763f1cc6a1046f77cb6c595df47258",
+        "bytes": 240039
+      },
+      {
+        "path": "stickers/sticker-03-chazhengzhong.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-03-chazhengzhong.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-03-chazhengzhong.png",
+        "gitBlobSha": "b0000f31db2d35b1e3142c64cb51d9717aafe48e",
+        "sourceSha256": "19ad7ae6b2ae106e7d9e72aedf5acd7a7998cec6638a12b55e3194740bc22443",
+        "bytes": 238283
+      },
+      {
+        "path": "stickers/sticker-04-duibuqi.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-04-duibuqi.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-04-duibuqi.png",
+        "gitBlobSha": "5661e27cc87ae2f43aba5602368860c6e9265132",
+        "sourceSha256": "2ab271ee5454002f0b3df24b9c782b893c49821c10024ec4fc8bc085bb5125ee",
+        "bytes": 237026
+      },
+      {
+        "path": "stickers/sticker-05-kunle.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-05-kunle.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-05-kunle.png",
+        "gitBlobSha": "7112b4fa511f9393b6a50507dd44b10e5fa6bdf9",
+        "sourceSha256": "9605f178a92a2e0bf5eb601617e8ecd8fa3910fbac2d3aced2675436f9896137",
+        "bytes": 234932
+      },
+      {
+        "path": "stickers/sticker-06-shoudao.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-06-shoudao.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-06-shoudao.png",
+        "gitBlobSha": "0b5fc33f3fc3d6dfd07f511b674712b16d2d65c0",
+        "sourceSha256": "685020f07a2b762d3275137482adec4773d0bba0c26b6d09eb3b4046daeb897d",
+        "bytes": 241728
+      },
+      {
+        "path": "stickers/sticker-07-zhenjing.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-07-zhenjing.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-07-zhenjing.png",
+        "gitBlobSha": "8388f40ae9087ef1f3f7759ba8f3303e8772992b",
+        "sourceSha256": "c02dbff33c6cbbd6d61f0cbf3b07595e5eb42368995f3a8e4f21d219b45d7a9e",
+        "bytes": 245678
+      },
+      {
+        "path": "stickers/sticker-08-wuyu.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-08-wuyu.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-08-wuyu.png",
+        "gitBlobSha": "f471080e343a2d68c14f0cb7400e3d860870963d",
+        "sourceSha256": "3023efadfbf968b19cd3625919b60e1979920847376c882a44b7fbf2e5a4b8d8",
+        "bytes": 238049
+      },
+      {
+        "path": "stickers/sticker-09-xiexie.png",
+        "kind": "archive-pack-png",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/8d91ee4f8b10e60f0128e01fb3ba72f652753cc9/stickers/sticker-09-xiexie.png",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/sticker-09-xiexie.png",
+        "gitBlobSha": "595979f903f3ccda7b2e6304d9344c83c222f9ad",
+        "sourceSha256": "fb13e9e1e0dca01fa3312e2f21e3c3148e5d1b8706b0625abbf0006a4746e3ca",
+        "bytes": 244087
+      }
+    ],
+    "externalGifs": [
+      {
+        "path": "stickers/哈哈哈.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%93%88%E5%93%88%E5%93%88.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E5%93%88%E5%93%88%E5%93%88.gif",
+        "gitBlobSha": "33eb86f95060f04e4f43b032b2d870f9cb89814c",
+        "sourceSha256": "8f85ff7235c5253d6de36137a8a351a4a586eacc6d0180a2de210176fffb85c1",
+        "bytes": 2804119,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/嘿嘿.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%98%BF%E5%98%BF.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E5%98%BF%E5%98%BF.gif",
+        "gitBlobSha": "24ccfae8595c263ecfe4282395d2bb6818d27958",
+        "sourceSha256": "9dba7c9147b64754cb75305d5905eaaba3f1bba9d92740be8e75ab0125cc1123",
+        "bytes": 2495467,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/查证中.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%9F%A5%E8%AF%81%E4%B8%AD.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E6%9F%A5%E8%AF%81%E4%B8%AD.gif",
+        "gitBlobSha": "624e629767d235d069c09366202a49a04d98136b",
+        "sourceSha256": "02f0111c7752b6ba3508eb4c0e2eb157c909a420022f70ed5bb2c8fdb6b21a88",
+        "bytes": 2713165,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/对不起.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%AF%B9%E4%B8%8D%E8%B5%B7.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E5%AF%B9%E4%B8%8D%E8%B5%B7.gif",
+        "gitBlobSha": "bdb880293e7cb7f2b02b8b89d8f80850e815adb4",
+        "sourceSha256": "7ac549bd696e46177537ac75f21165378b338e012160531753e3109644ef779d",
+        "bytes": 2356334,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/困了.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E5%9B%B0%E4%BA%86.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E5%9B%B0%E4%BA%86.gif",
+        "gitBlobSha": "e4672f8576c877ae134953948f7557c961ea3e65",
+        "sourceSha256": "d368f9975bebee3574a7c7233c152892f2decb0d1ff9ae0d47c98b641d8548b1",
+        "bytes": 2338950,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/收到！.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%94%B6%E5%88%B0%EF%BC%81.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E6%94%B6%E5%88%B0%EF%BC%81.gif",
+        "gitBlobSha": "801e5c42fc92aa0a92a3dfcb736949383557eb85",
+        "sourceSha256": "70ec2c2708399ac702f2e308d0c999c4f052a5c68e28b769a9a47b90a952a856",
+        "bytes": 2304266,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/震惊.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E9%9C%87%E6%83%8A.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E9%9C%87%E6%83%8A.gif",
+        "gitBlobSha": "a82a05b2fe57d5dc86bef0858f158c927096a0eb",
+        "sourceSha256": "93eb86b838df02dcf825316178e80406cae722241f2b483c96cf996349196676",
+        "bytes": 2635401,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/无语.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E6%97%A0%E8%AF%AD.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E6%97%A0%E8%AF%AD.gif",
+        "gitBlobSha": "d4d9636242651602ee655aaeb73f8090cf47cab1",
+        "sourceSha256": "52104db5f679ab420d9027abc914a59b8d6bc0a9b50d35861722db0f8a5f59f4",
+        "bytes": 2504208,
+        "width": 418,
+        "height": 418
+      },
+      {
+        "path": "stickers/谢谢.gif",
+        "kind": "archived-source-gif",
+        "earlierUrl": "https://github.com/Me109K4C3/miemie-persona/blob/2502d5560e8f1f66697863a2a17656e76d3d312e/stickers/%E8%B0%A2%E8%B0%A2.gif",
+        "currentUrl": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/stickers/%E8%B0%A2%E8%B0%A2.gif",
+        "gitBlobSha": "5dc3efae4bc24cd964382604ab6d12e923880aab",
+        "sourceSha256": "1febdd22ae3090ccee4b1a6738f2e0ff1b5a94cf3ada8924c1a84321cedb3a31",
+        "bytes": 2323100,
+        "width": 418,
+        "height": 418
+      }
+    ]
+  }
+}

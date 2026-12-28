@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-28 · 咩咩两版授权与识知不失智版 Muse 图件
+
+核对咩咩作者仓库 12 月 20 日的许可更新。新版 README 对角色设定与图片标注 MITNC-1.0。本站素材包的 13 张 PNG 仍对应此前的 CC BY 4.0 固定版。逐件核对了这 13 张 PNG 和旧版的 9 张 GIF，字节与现行仓库同名文件一致。角色页与表情入口都可查看两版授权。MK-21 署名发布的咩咩展示补上原封面与本次核到的 7 个累计点赞。 [授权记录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mk21-muse-miemie-license-december-20) · [角色与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [作者展示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1grkqzseau)
+
+识知不失智版 Muse 的七张档案 PNG 已逐张核对作者署名、尺寸与 SHA-256，角色页可按图查看档案。原 PV 再次确认作者自绘立绘与角色设定的 CC BY 4.0 授权。逐件首发及 Jolly 等 Meta 元素的单独权利仍待核。 [角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/shizhi-muse/#creator-gallery) · [七张图件与哈希](../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json)
+
 ### 2026-12-28 · DSH 鲸鱼娘上游发行、25 条二创与两套作者合集
 
 补齐 DSH 鲸鱼娘 v2.5.4 上游发行、三张作者立绘与动作总览，以及署名 kingOfSoySauce 的 32 帧待机演示。已核对 720 × 500 封面与 SHA-256，发布包校验值与作者校验文件一致。原作与 WorkBuddy 移植版互相链接。 [原作发行与配图](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#dsh-whale-musume-v254-pinned-release)

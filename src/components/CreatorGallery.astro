@@ -6,6 +6,7 @@ interface Props { id: string; lang: Locale }
 const { id, lang } = Astro.props;
 const gallery = creatorGalleries.get(id);
 const pinned = gallery?.source === 'github';
+const archived = gallery?.source === 'archive';
 const earlier = gallery && 'earlier' in gallery ? gallery.earlier : [];
 const terms = gallery && 'terms' in gallery ? gallery.terms : undefined;
 const labels = {
@@ -13,6 +14,7 @@ const labels = {
     title: '按 Pixiv 页码查看原图', source: '作者图集',
     note: '下方链接打开作者的 GitHub 文件。已逐张核对，SHA-256 与 Pixiv 原图一致。',
     pinnedTitle: '查看作者原图', pinnedNote: '每张原图均已核对作者的 GitHub 固定版本和 SHA-256。',
+    archiveTitle: '查看档案图件', archiveSource: '图件档案', archiveNote: '每个链接打开含署名的档案页。尺寸和 SHA-256 对应档案保存的固定版 PNG。',
     earlier: '作者归档的旧版立绘', terms: '作者授权说明',
     fantasy: '奇幻', tech: '科技', standard: '标准立绘', small: '小形态立绘', large: '大形态立绘',
     hashes:'原文件校验值', views: '三视图', notes: '补充设定', chibi: 'Q 版', avatar: '头像', comparison: '双线三档成长对照',
@@ -22,6 +24,7 @@ const labels = {
     title: 'Originals in Pixiv page order', source: 'Artist’s gallery',
     note: 'Each link opens the artist’s GitHub file. Its SHA-256 matches the corresponding Pixiv original.',
     pinnedTitle: 'View the artist’s originals', pinnedNote: 'Each file was checked against the artist’s pinned GitHub revision and SHA-256.',
+    archiveTitle: 'View archived artwork', archiveSource: 'Artwork archive', archiveNote: 'Each link opens a credited archive page. Dimensions and SHA-256 refer to the archive’s pinned PNG.',
     earlier: 'Earlier portraits in the artist’s archive', terms: 'Artist’s usage terms',
     fantasy: 'Fantasy', tech: 'Tech', standard: 'Standard portrait', small: 'Small form', large: 'Large form',
     hashes:'Original file checksums', views: 'Turnaround', notes: 'Design notes', chibi: 'Chibi', avatar: 'Avatar', comparison: 'Three forms across both designs',
@@ -31,6 +34,7 @@ const labels = {
     title: 'Pixiv の掲載順で原画を見る', source: '作者の作品ページ',
     note: '各リンクは作者の GitHub ファイルを開きます。全点の SHA-256 が Pixiv の原画と一致しています。',
     pinnedTitle: '作者の原画を見る', pinnedNote: '全点を作者の GitHub 固定版と SHA-256 で確認済みです。',
+    archiveTitle: '資料画像を見る', archiveSource: '作品資料', archiveNote: '各リンクは作者のクレジットを記載した資料ページを開きます。寸法と SHA-256 は保存された固定版 PNG のものです。',
     earlier: '作者が保存した旧版の立ち絵', terms: '作者の利用条件',
     fantasy: 'ファンタジー', tech: 'テクノロジー', standard: '標準の立ち絵', small: '小型の立ち絵', large: '大型の立ち絵',
     hashes:'原本のハッシュ値', views: '三面図', notes: '補足設定', chibi: 'ちびキャラ', avatar: 'アイコン', comparison: '2系統・3段階の比較図',
@@ -40,8 +44,8 @@ const labels = {
 type Page = { page: number; sha256: string; url: string; width: number; height: number; kind: keyof typeof labels; variant: 'fantasy' | 'tech' | null; label?: Record<Locale,string> };
 ---
 {gallery && <details class="panel creator-gallery" id="creator-gallery">
-  <summary>{pinned ? labels.pinnedTitle : labels.title} <span class="pill">{gallery.pages.length}</span></summary>
-  <p><a class="text-link" href={gallery.url} target="_blank" rel="noopener noreferrer">{labels.source} ↗</a> {pinned ? labels.pinnedNote : labels.note}
+  <summary>{archived ? labels.archiveTitle : pinned ? labels.pinnedTitle : labels.title} <span class="pill">{gallery.pages.length}</span></summary>
+  <p><a class="text-link" href={gallery.url} target="_blank" rel="noopener noreferrer">{archived ? labels.archiveSource : labels.source} ↗</a> {archived ? labels.archiveNote : pinned ? labels.pinnedNote : labels.note}
     {terms && <> · <a class="text-link" href={terms} target="_blank" rel="noopener noreferrer" data-gallery-terms>{labels.terms} ↗</a></>}
   </p>
   <ol>

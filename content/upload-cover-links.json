@@ -62832,6 +62832,25 @@
       "width": 2560,
       "height": 1440,
       "bytes": 297640
+    },
+    {
+      "publication": "https://www.bilibili.com/video/BV1GrkQzsEau/",
+      "bvid": "BV1GrkQzsEau",
+      "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GrkQzsEau",
+      "observedAt": "2026-12-28T08:25:59.263Z",
+      "httpStatus": 200,
+      "code": 0,
+      "publisher": "MK-21",
+      "publisherId": 100386192,
+      "title": "Muse二次元Ai娘",
+      "pubdate": 1796647362,
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/714330b6b5dae7b077902aa55a560ae6731a3182.jpg",
+      "imageObservedAt": "2026-12-28T08:25:59.620Z",
+      "imageHttpStatus": 200,
+      "sha256": "ab3260a44f61d0ac86f43c241add409f68e1c1a55d2eeab8652763505c1af599",
+      "width": 2560,
+      "height": 1440,
+      "bytes": 773530
     }
   ],
   "pending": [
@@ -72148,6 +72167,27 @@
       "previewEvidence": {
         "path": "content/research/2026-12-28/dsh-whale-musume-v254-pinned-release-cover.json",
         "sha256": "d56c956e98cdc2805ece5e7a35f3a5965ccfafba98a255df674c44c051fedca0",
+        "kind": "browser-metadata-extract"
+      }
+    },
+    {
+      "publication": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+      "kind": "source-artwork",
+      "assetPath": "miemie-reference-sheet-v3.png",
+      "imageUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+      "imageHttpStatus": 200,
+      "imageDeclaration": "![角色设定图](miemie-reference-sheet-v3.png)",
+      "imageObservedAt": "2026-12-28T08:25:49.527Z",
+      "imageGitBlob": "dc17892036b2efe930ef1b350beb3a000cce7d2b",
+      "sha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 2267013,
+      "previewEvidence": {
+        "path": "content/research/2026-12-28/mk21-muse-miemie-license-december-20-cover.json",
+        "sha256": "ee1a4cfd401f79076fd33b1420fd299323bbf22c745b0e25e436d92343452d34",
         "kind": "browser-metadata-extract"
       }
     }

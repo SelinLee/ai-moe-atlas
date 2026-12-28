@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-28 · Miemie’s license history and 识知不失智’s Muse artwork
+
+Checked the December 20 license update in Miemie’s creator repository. The new README lists MITNC-1.0 for the character notes and imagery. The atlas pack’s 13 PNGs come from the earlier pinned CC BY 4.0 version. Each of those 13 PNGs and nine earlier GIFs matches the file in the current repository. The character and sticker entries link both versions’ terms. Added the original cover and an observation of seven cumulative likes for MK-21’s Miemie showcase. [License history](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mk21-muse-miemie-license-december-20) · [Character and asset pack](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [Creator showcase](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1grkqzseau)
+
+Verified credits, dimensions and SHA-256 for seven archived PNGs of 识知不失智’s Muse design. Each archive page is linked from the character gallery. The original PV confirms CC BY 4.0 for the creator’s own illustrations and design. Direct first publications for individual files and the rights to Meta elements such as Jolly are still unconfirmed. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/shizhi-muse/#creator-gallery) · [Artwork evidence](../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json)
+
 ### 2026-12-28 · DSH Whale Musume’s upstream release, 25 fan works and two creator collections
 
 Added the upstream v2.5.4 release, three pose and interaction boards, and the 32-frame idle demonstration credited to kingOfSoySauce. Verified the cover’s 720 × 500 dimensions and SHA-256. The publisher’s checksum file matches the release package metadata. The upstream project and the WorkBuddy port now link to each other. [Original release and artwork](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#dsh-whale-musume-v254-pinned-release)

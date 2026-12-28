@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-28 · 咩咩の利用条件の履歴と识知不失智版 Muse の画像
+
+12月20日に咩咩の作者リポジトリで利用条件が更新されたことを確認しました。新版 README は設定資料と画像に MITNC-1.0 を記載しています。図鑑の素材集に含まれる PNG 13点の出典は、以前の CC BY 4.0 固定版です。PNG 13点と旧版 GIF 9点は、現行リポジトリの同名ファイルと一致しました。キャラクターとスタンプの項目で両方の条件を確認できます。MK-21 の紹介動画には元の表紙と公式累計いいね7件の記録を追加しました。 [利用条件の履歴](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mk21-muse-miemie-license-december-20) · [キャラクターと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [作者の紹介動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1grkqzseau)
+
+识知不失智版 Muse の資料 PNG 7点について、クレジット、寸法、SHA-256 を照合しました。キャラクター画面から各資料を開けます。元の PV で、作者自身の立ち絵と設定を CC BY 4.0 としていることを再確認しました。各ファイルの初出と、Jolly など Meta の要素の利用条件は確認待ちです。 [キャラクター画廊](https://selinlee.github.io/ai-moe-atlas/ja/characters/shizhi-muse/#creator-gallery) · [画像とハッシュ値](../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json)
+
 ### 2026-12-28 · DSH クジラ娘の上流リリース、二次創作25本、作者合集2件
 
 上流の v2.5.4 リリース、立ち絵と動作の公式一覧3点、kingOfSoySauce が収録した32フレームの待機デモを追加しました。表紙の寸法は 720 × 500 で、SHA-256 を確認済みです。配布パッケージのハッシュは公開元のチェックサムと一致しました。上流と WorkBuddy 移植版を相互に案内しています。 [原作リリースと画像](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#dsh-whale-musume-v254-pinned-release)

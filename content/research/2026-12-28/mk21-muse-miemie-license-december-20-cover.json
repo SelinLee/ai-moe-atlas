@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "mk21-muse-miemie-license-december-20",
+      "publisher": "MK-21 与咩咩 (Muse)",
+      "publication": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-28/mk21-muse-miemie-license-december-20.json",
+        "sha256": "9c879f98c8eddef8ac4877c308ce226f275796d51460a72390e02d5536e9773b",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "key": "current",
+        "path": "README.md",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/README.md",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:46.227Z",
+        "sourceSha256": "1495e020d7dd281d18380c24a84b9071ad651ecd387edc10c9ec5afb685e5a21",
+        "gitBlobSha": "bd43eb76fc44692150cba7ed6c3ab0682f4f8e6b",
+        "bytes": 3411
+      },
+      "image": {
+        "key": "current",
+        "path": "miemie-reference-sheet-v3.png",
+        "commit": "75a31972c49a63bc88c1a30bc343c694a6dc4684",
+        "rawUrl": "https://raw.githubusercontent.com/Me109K4C3/miemie-persona/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+        "url": "https://github.com/Me109K4C3/miemie-persona/blob/75a31972c49a63bc88c1a30bc343c694a6dc4684/miemie-reference-sheet-v3.png",
+        "httpStatus": 200,
+        "accessedAt": "2026-12-28T08:25:49.527Z",
+        "sourceSha256": "1b1f4bae1a9c0458dd8ee9de656ab5a3c5f2395b62470119a505ffb59bff4901",
+        "gitBlobSha": "dc17892036b2efe930ef1b350beb3a000cce7d2b",
+        "bytes": 2267013,
+        "width": 1448,
+        "height": 1086,
+        "format": "png"
+      },
+      "declaration": {
+        "line": 5,
+        "text": "![角色设定图](miemie-reference-sheet-v3.png)"
+      }
+    }
+  ]
+}

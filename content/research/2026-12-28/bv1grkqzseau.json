@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1GrkQzsEau/",
+  "bvid": "BV1GrkQzsEau",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1GrkQzsEau",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-28T08:25:59.263Z",
+  "scope": "Verified the contributor-linked public Bilibili video, publisher profile, official cumulative likes, and original upload cover. The image and video terms follow their respective sources.",
+  "sourceSha256": "f3ea4ad9f6a0029770a5c682b93ac8b4fef5fd5b54400afd5f71d1b6293445d9",
+  "descriptionSha256": "cbc2a20a2420ce503ce3907c5dc9de7e5f530372a42632ffb71690df5855f1db",
+  "relatedArtwork": {
+    "path": "content/research/2026-12-09/mk21-muse-miemie.json",
+    "sha256": "a656cc0fedf1ab06aa490df1b5743b3bb933078cc969c1df60b59a7148ae5aa1",
+    "kind": "browser-metadata-extract"
+  },
+  "metadata": {
+    "bvid": "BV1GrkQzsEau",
+    "title": "Muse二次元Ai娘",
+    "owner": {
+      "name": "MK-21",
+      "mid": 100386192
+    },
+    "pubdate": 1796647362,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/714330b6b5dae7b077902aa55a560ae6731a3182.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-28T08:25:59.620Z",
+    "sourceSha256": "ab3260a44f61d0ac86f43c241add409f68e1c1a55d2eeab8652763505c1af599",
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "bytes": 773530,
+    "sha256": "ab3260a44f61d0ac86f43c241add409f68e1c1a55d2eeab8652763505c1af599"
+  }
+}
