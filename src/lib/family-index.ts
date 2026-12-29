@@ -39,7 +39,8 @@ export const families = baselines.map(baseline => {
   });
   const revision = byFamily.get(entity.id);
   const linkedCount = members.reduce((n, c) => n + (portraitSources.get(c.id)?.images.length ??
-    originalReviews.get(c.id)?.count ?? designEditions.get(c.id)?.files.length ?? 0), 0);
+    originalReviews.get(c.id)?.count ?? designEditions.get(c.id)?.files.length ??
+    creatorGalleries.get(c.id)?.pages.length ?? 0), 0);
   const identities = members.map(c => ({
     character: c,
     words: searchText(characterIdentity(c) +

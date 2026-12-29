@@ -26,6 +26,7 @@ import recheck from '../../content/research/2026-12-25/fuh-flux-hermes-gallery-f
 import cyberAngels from '../../content/research/2026-12-27/godmew-cyber-angels-character-review.json';
 import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json';
 import shizhiMuse from '../../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json';
+import senseNovaFiles from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json';
 
 export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery> & { terms?: string }>([
   ['shizhi-muse', {
@@ -38,6 +39,7 @@ export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery
     })),
   }],
   ['fuh-bytedance-seed', pinnedCreatorGallery('seed', seedFiles)],
+  ['fuh-sensenova', pinnedCreatorGallery('sensenova', senseNovaFiles)],
   ['godmew-cyber-angels-jipiti', {
     source: 'github',
     url: cyberAngels.publication,

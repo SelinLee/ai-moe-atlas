@@ -6,7 +6,7 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-26 · 61 个家族中，60 个可在本站查看代表形象。35 个有下载包，25 个展示署名头像局部，1 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-29 · 62 个家族中，60 个可在本站查看代表形象。35 个有下载包，25 个展示署名头像局部，2 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
 
 <a id="avatar-details"></a>
 ### 署名头像局部
@@ -43,7 +43,7 @@
 
 [NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-midjourney/#creator-gallery)
 
-家族索引现有 13 个家族的 [25 张可下载三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 17 个家族的 [33 张三视图在作者原页查看](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。
+家族索引现有 13 个家族的 [27 张可下载三视图](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=local)，另有 19 个家族的 [37 张三视图在作者原页查看](https://selinlee.github.io/ai-moe-atlas/zh/models/?views=external)。
 
 <a id="model-self-portraits"></a>
 ### 两幅模型自画像
@@ -66,8 +66,9 @@
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/zh/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす在 5 月 30 日和 6 月 2 日先后发布两版三视图。《月詠学園》人物介绍注明这是作者的独立创作。作者允许使用提示词，插图转载与头像制作仍待确认。
 - [Sakana Namazu · 燕猫 · 鲶鱼与猫鱼](https://selinlee.github.io/ai-moe-atlas/zh/characters/note-sakana-namazu-catfish/#creator-gallery) · 两篇文章共 3 张图。后篇是猫鱼与 Fugu 喝茶的番外。未见授权转载或制作头像。
 
-#### [待核的 1 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
+#### [待核的 2 个家族](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
 
+- [商汤日日新 · 甶丶](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#creator-gallery) · 核对 v1.64 的 14 张原图，含宋明玄幻和空间视觉两张三视图。商汤、日日新与小浣熊相关标识的展示条件待核。 [逐图核验](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
 - [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
 - [NotebookLM · 导演梅林君 · 双声道书虫](https://selinlee.github.io/ai-moe-atlas/zh/characters/aimbti-notebooklm/#creator-gallery) · 两版 INTP 设定图均配有主立绘、服装转面和三格表情。

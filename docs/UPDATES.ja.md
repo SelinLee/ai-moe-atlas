@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-29 · 商湯日日新娘の原画と既収録25件のカバー確認
+
+甶丶による v1.64 の商湯日日新娘を追加しました。透過立ち絵6点、3000 × 1950 の三面図2点、設定画2点、ちびキャラ2点、アイコン2点の計14点です。3960 × 3420 の成長比較図にカバーから移動できます。固定版の Git オブジェクト、寸法、SHA-256 は作者の一覧と一致しました。作者が許諾できる範囲は CC BY-NC-SA 4.0 です。ブランドマークには個別の条件が適用されます。 [原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#creator-gallery) · [原作とカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-sensenova-original) · [照合記録](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
+
+既収録の甶丶の原作25件について、カバー画像の Git オブジェクトが v1.64 と同一であることを確認しました。各項目に作者の図鑑と現行の利用条件へのリンクを追加しました。今回は「いいね」の定期再確認対象がありません。 [作者の図鑑](https://fuzhu-ai-chan.github.io/ai-chan-designs/) · [既収録25件のカバーと利用条件](../content/research/2026-12-29/fuh-v164-existing-source-cover-and-license-recheck.json)
+
 ### 2026-12-29 · 「後會友期」の配信先と期限を迎えた高評価の再確認
 
 「後會友期」の台湾版リンクは確認時に Apple Music のトップページに転送されました。曲一覧と MiMo のカバー投稿の参照先を、曲とアルバムを開ける中国大陸版に更新しました。許飛の原唱、曲とアルバムの ID、600 × 600 のジャケット、MGTV から Columbia Records China への独占ライセンス表記を確認しました。 [曲の項目](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [配信確認記録](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)

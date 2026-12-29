@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-29 · 商汤日日新娘原设与 25 条既有封面的出处复核
+
+收录甶丶 v1.64 的商汤日日新娘原设。14 张原图包括六张透明立绘、两张 3000 × 1950 三视图、两张设定图、两张 Q 版和两张头像。3960 × 3420 的成长对照图作为封面入口。逐件核对固定版 Git 对象、尺寸及 SHA-256，全部与作者清单一致。作者对有权许可的内容采用 CC BY-NC-SA 4.0，相关品牌标识的条件另计。 [角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#creator-gallery) · [原作封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-sensenova-original) · [逐图核验](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
+
+另核对 25 条已收录的甶丶原作，其封面 Git 对象与 v1.64 相同。条目增加作者新图鉴和现行授权说明入口。榜单本轮无到期项。 [作者图鉴](https://fuzhu-ai-chan.github.io/ai-chan-designs/) · [25 条封面与授权核验](../content/research/2026-12-29/fuh-v164-existing-source-cover-and-license-recheck.json)
+
 ### 2026-12-29 · 《后会友期》发行入口与到期点赞复查
 
 《后会友期》台湾版入口在本次核验中跳转到 Apple Music 首页。歌曲目录与 MiMo 翻唱条目现指向可直达的中国大陆版。核对许飞原唱、曲目及专辑编号、600 × 600 原封面和 MGTV 对 Columbia Records China 的独家授权声明。 [歌曲条目](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [发行核验](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)

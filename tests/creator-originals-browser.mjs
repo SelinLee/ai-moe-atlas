@@ -24,7 +24,10 @@ export async function checkOriginals(browser, root, lang, width) {
   try {
     assert((await p.goto(root + 'models/?state=candidate&views=external')).ok());
     await p.waitForSelector('[data-family-filter="candidate"][aria-pressed=true]');
-    assert.deepEqual(await p.locator('[data-baseline]:visible').evaluateAll(rows => rows.map(r => r.dataset.baseline)), []);
+    const candidates = p.locator('[data-baseline]:visible');
+    assert.deepEqual(await candidates.evaluateAll(rows => rows.map(r => r.dataset.baseline)), ['sensenova']);
+    assert.equal(await candidates.locator('[data-sheet="external"]').count(), 2);
+    assert.equal(await candidates.locator('[data-linked-count]').getAttribute('data-linked-count'), '14');
     assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 0);
     await p.click('[data-family-filter="portrait"]');
     await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-29 · SenseNova Girl originals and 25 existing cover checks
+
+Added 甶丶’s SenseNova Girl from v1.64. The 14 originals include six transparent portraits, two 3000 × 1950 turnarounds, two design sheets, two chibis and two avatars. The 3960 × 3420 comparison sheet is the cover link. The pinned Git objects, dimensions and SHA-256 hashes match the author inventory. The artist applies CC BY-NC-SA 4.0 to the rights they hold. Product marks have separate terms. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#creator-gallery) · [Original and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-sensenova-original) · [File verification](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
+
+Checked the covers of 25 existing 甶丶 source entries against unchanged Git objects in v1.64. Each entry now links to the artist’s online gallery and current artwork terms. No likes reviews were due. [Creator gallery](https://fuzhu-ai-chan.github.io/ai-chan-designs/) · [25 cover and terms checks](../content/research/2026-12-29/fuh-v164-existing-source-cover-and-license-recheck.json)
+
 ### December 29, 2026 · Hou Hui You Qi release links and scheduled likes check
 
 The Taiwan release link redirected to the Apple Music homepage during the check. The song catalog and the MiMo cover now link to the verified mainland China release. The track and album IDs, Xu Fei’s credit, 600 × 600 cover and the notice naming MGTV and Columbia Records China were confirmed. [Song entry](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Release evidence](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)

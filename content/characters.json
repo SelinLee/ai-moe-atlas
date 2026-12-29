@@ -14017,5 +14017,85 @@
         "evidenceSha256": "765bf1d117bc92e88399d04d3fc0b5b74d720e9742f77fe99c75e9ed5d3003b8"
       }
     ]
+  },
+  {
+    "id": "fuh-sensenova",
+    "entity": "sensenova",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "商汤日日新娘 · 甶丶",
+      "en": "SenseNova Girl · 甶丶",
+      "ja": "商湯日日新娘 · 甶丶"
+    },
+    "description": {
+      "zh": "甶丶以商汤日日新模型体系为灵感创作的非官方浣熊娘。",
+      "en": "甶丶’s independent raccoon-girl design inspired by SenseTime’s SenseNova models.",
+      "ja": "商湯の日日新モデル群を題材に、甶丶が描いた非公式のアライグマ娘。"
+    },
+    "story": {
+      "zh": "作者以浣熊洗物与《汤之盘铭》为母题，画出宋明仪礼与空间视觉两线。v1.64 有六张立绘、两张三视图、两张设定图、两张 Q 版和两张头像。",
+      "en": "The artist pairs a raccoon’s washing ritual with the inscription on Tang’s basin. The Song–Ming ceremonial and spatial-vision designs span six portraits, two turnarounds, two design sheets, two chibis and two avatars.",
+      "ja": "アライグマの物洗いと『湯之盤銘』をモチーフにした、宋明の儀礼と空間視覚の2系統です。立ち絵6点、三面図2点、設定画2点、ちびキャラ2点、アイコン2点を収録しています。"
+    },
+    "features": {
+      "zh": "两线均有小、中、大三档。玄幻版以古铜汤铭盘和刻度尺为道具，科幻版以光学视窗和触控笔为道具。",
+      "en": "Both designs have three sizes. A bronze basin and ruler distinguish the ceremonial design, with an optical display and stylus for its sci-fi counterpart.",
+      "ja": "両系統に小・中・大の3形態があります。幻想版は青銅の盤と物差し、SF版は光学ディスプレイとスタイラスを持ちます。"
+    },
+    "author": "甶丶",
+    "authorUrl": "https://www.pixiv.net/users/72492206",
+    "source": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E8%A7%92%E8%89%B2/sensenova/%E8%AE%BE%E5%AE%9A.md",
+    "sourceTitle": "商汤日日新娘（SenseNova）角色设定",
+    "originalPublication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E8%A7%92%E8%89%B2/sensenova/%E8%AE%BE%E5%AE%9A.md",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "甶丶",
+        "url": "https://www.pixiv.net/users/72492206",
+        "role": "original-character",
+        "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E8%A7%92%E8%89%B2/sensenova/%E8%AE%BE%E5%AE%9A.md"
+      }
+    ],
+    "method": "upstream-ai-assisted",
+    "license": "source-only",
+    "licenseUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63",
+    "downloadable": false,
+    "bg": "#eae6fb",
+    "color": "#473994",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "14 张原图均与固定版 Git 对象、作者文件清单和 SHA-256 对照表一致。图集链接作者原件。",
+      "en": "All 14 originals match the pinned Git objects and the artist’s inventory and SHA-256 list. The gallery links to the artist’s originals.",
+      "ja": "原画14点が固定版の Git オブジェクト、作者の一覧、SHA-256 一覧と一致しました。図集は作者の原画にリンクしています。"
+    },
+    "observations": [
+      {
+        "title": "SenseNova 娘 · v1.64",
+        "publisher": "甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/b7be22275193617787c808b651fc9a1e0196987e",
+        "reviewedAt": "2026-12-29",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "37b0e0d49ab379d68ad482f80693f7a202b68a986c85ad727413563e0730840e"
+      },
+      {
+        "title": "SenseNova · SenseTime",
+        "publisher": "SenseTime",
+        "url": "https://www.sensenova.cn/",
+        "reviewedAt": "2026-12-29"
+      },
+      {
+        "title": "甶丶 · v1.64 artwork terms",
+        "publisher": "甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63",
+        "reviewedAt": "2026-12-29",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "37b0e0d49ab379d68ad482f80693f7a202b68a986c85ad727413563e0730840e"
+      }
+    ]
   }
 ]

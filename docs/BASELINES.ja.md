@@ -6,7 +6,7 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月26日 · 61組のうち60組の代表画像を掲載しています。35組は素材を配布、25組は作者名付きのアイコンの一部を掲載、残り1組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月29日 · 62組のうち60組の代表画像を掲載しています。35組は素材を配布、25組は作者名付きのアイコンの一部を掲載、残り2組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
 
 <a id="avatar-details"></a>
 ### 署名付きアイコンの一部
@@ -43,7 +43,7 @@
 
 [NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · [Cursor](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-cursor/#creator-gallery) · [Suno](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-suno/#creator-gallery) · [Midjourney](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-midjourney/#creator-gallery)
 
-ファミリー一覧では13組の[三面図25点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local)でき、別の17組の[三面図33点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external)で閲覧できます。
+ファミリー一覧では13組の[三面図27点をダウンロード](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=local)でき、別の19組の[三面図37点は作者のページ](https://selinlee.github.io/ai-moe-atlas/ja/models/?views=external)で閲覧できます。
 
 <a id="model-self-portraits"></a>
 ### モデルの自画像2点
@@ -66,8 +66,9 @@
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/ja/characters/links-lt-namazu-leonis/#creator-gallery) · りんくすさんが5月30日と6月2日に2種類の三面図を公開。月詠学園の人物紹介では作者独自のキャラクターと明記されています。利用許可の対象はプロンプトで、画像の転載やアイコン作成の許可は未確認です。
 - [Sakana Namazu · 燕猫 · ナマズと番外編](https://selinlee.github.io/ai-moe-atlas/ja/characters/note-sakana-namazu-catfish/#creator-gallery) · 2記事の3点。後編は「猫魚」とフグがお茶を飲む番外編です。転載・アイコン利用の許諾は未確認です。
 
-#### [確認中の1組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
+#### [確認中の2組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
 
+- [商湯日日新 · 甶丶](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#creator-gallery) · 宋明の幻想版と空間視覚のSF版の三面図を含む v1.64 原画14点を確認しました。商湯、日日新、アライグマに関連するマークの掲載条件は確認中です。 [照合記録](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
 - [NotebookLM · あっきーたん · 読書メイド](https://selinlee.github.io/ai-moe-atlas/ja/characters/notebooklm-noto-chan/#creator-gallery) · 単独2点と同じ記事の集合画2点です。せんぴびさんの「の～とん」とは別作品で、転載・アイコン作成の許可は未確認です。
 - [NotebookLM · 导演梅林君のふたつの声の本の虫](https://selinlee.github.io/ai-moe-atlas/ja/characters/aimbti-notebooklm/#creator-gallery) · INTP の設定画は2点とも立ち絵、衣装の別角度、表情3点を収録。
