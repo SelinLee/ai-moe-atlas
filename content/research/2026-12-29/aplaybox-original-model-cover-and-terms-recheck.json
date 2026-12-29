@@ -1,0 +1,157 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Both creator releases name the same model authors and rules. The official detail responses identify the original cover URLs. The CDN returns 403 for direct requests and 200 for the source-page image request. The public catalog retains its working distribution-video and official model-page preview links.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-01/aplaybox-model-cover-link-checks.json",
+    "sha256": "c855728b67e64bb11da815729c21052fb66096c522de476d005543c279b2fc5e",
+    "kind": "browser-metadata-extract"
+  },
+  "models": [
+    {
+      "id": "mizuhara-fat-fish-mmd",
+      "publication": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
+      "title": "蓝色大肥鱼MMD模型",
+      "publisher": "水原镜",
+      "httpStatus": 200,
+      "observedAt": "2026-12-29T05:13:35.495Z",
+      "metadata": {
+        "url": "https://api.aplaybox.com/api/web/v1/work/getWorkDetails",
+        "observedAt": "2026-12-29T05:13:34.134Z",
+        "httpStatus": 200,
+        "sha256": "c501b2c92542853e46b40a1684a68f2da4ed06f1ace6356aa98f283570745f92",
+        "declaredCoverUrl": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg"
+      },
+      "terms": [
+        "——————署名规范——————",
+        "模型制作：水原镜",
+        "MMD转换绑定：耶栗Yaki",
+        "若使用该模型请遵守使用规范并注明借物表",
+        "◆禁止商业使用",
+        "◆禁止用于非MMD视频制作的用途",
+        "禁止商用",
+        "禁止二次配布",
+        "允许修改模型",
+        "使用需书写完整借物表",
+        "禁止用于制作视频之外的用途"
+      ],
+      "direct": {
+        "url": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg",
+        "finalUrl": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg",
+        "httpStatus": 403,
+        "observedAt": "2026-12-29T05:13:35.082Z",
+        "sha256": "4580a4128491b534254447dac77663a0be571937d7d2bac38d03d6e5f2e94b19",
+        "bytes": 491,
+        "mime": "text/html; charset=UTF-8"
+      },
+      "sourcePageImage": {
+        "url": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg",
+        "finalUrl": "https://oss.aplaybox.com/uploads/works/covers/20260830/83971fc20ad0eae8404b76b334654a1d.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T05:13:35.492Z",
+        "sha256": "3413ec42903b76131a569760ef25f15b29bcc1531c9d4ca48fe4aec8e9febb04",
+        "bytes": 474080,
+        "mime": "image/jpeg",
+        "width": 1024,
+        "height": 576,
+        "format": "jpeg"
+      },
+      "publicCover": {
+        "publication": "https://www.aplaybox.com/details/model/j9z4quaACJV1",
+        "sourceUrl": "https://www.bilibili.com/video/BV1tD4X6AE7Q/",
+        "sourceKind": "bilibili-demo",
+        "sourceRole": "distribution-video",
+        "bvid": "BV1tD4X6AE7Q",
+        "metadataUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tD4X6AE7Q",
+        "title": "【MMD模型配布】蓝色大肥鱼",
+        "publisher": "水原镜",
+        "publisherId": 319625783,
+        "publishedAt": "2026-08-30T08:30:00.000Z",
+        "observedAt": "2026-12-01T12:57:59.668Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "3f93fb807f57ab9a50a28ffafe7754a6d2129ef039a508a2d856c836dff6a428",
+        "imageUrl": "https://i1.hdslb.com/bfs/archive/2d67228514605c6b5969087b9eed1c8c796608dc.jpg",
+        "imageObservedAt": "2026-12-01T12:58:23.719Z",
+        "imageHttpStatus": 200,
+        "width": 871,
+        "height": 490,
+        "bytes": 46758,
+        "sha256": "7ff384ede47eb006325676c8d4d3299fe8647c18fa4628d8b03cf6a1a817a6f0",
+        "previewEvidence": {
+          "kind": "browser-metadata-extract",
+          "path": "content/research/2026-12-01/model-demo-and-desktop-artwork-review.json",
+          "sha256": "1f530b93fc7012a27ee07d1df2f204034574534ee4dbb1f2810c424574429b7c"
+        }
+      }
+    },
+    {
+      "id": "blue-fat-fish-vrm",
+      "publication": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+      "title": "【MZEM】蓝色小肥鱼 Deepseek 鲸鱼娘",
+      "publisher": "木子恶魔",
+      "httpStatus": 200,
+      "observedAt": "2026-12-29T05:13:36.517Z",
+      "metadata": {
+        "url": "https://api.aplaybox.com/api/web/v1/work/getWorkDetails",
+        "observedAt": "2026-12-29T05:13:36.229Z",
+        "httpStatus": 200,
+        "sha256": "b4046e486d49794df6b3680c7a085e427c981e037d888e92ab97a4c18142a970",
+        "declaredCoverUrl": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg"
+      },
+      "terms": [
+        "使用本模型制作内容发布请署名",
+        "禁止商用",
+        "禁止二次配布",
+        "允许修改模型",
+        "使用需书写完整借物表",
+        "允许用于制作视频之外的用途"
+      ],
+      "direct": {
+        "url": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg",
+        "finalUrl": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg",
+        "httpStatus": 403,
+        "observedAt": "2026-12-29T05:13:36.303Z",
+        "sha256": "38702a2c1f7b11b1e8955deaa7bf42f9fd90f53bc0dea72735c5375e701d5c02",
+        "bytes": 491,
+        "mime": "text/html; charset=UTF-8"
+      },
+      "sourcePageImage": {
+        "url": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg",
+        "finalUrl": "https://oss.aplaybox.com/uploads/works/covers/20261006/3352f388e911c7b2d1eb2fd82990b670.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T05:13:36.517Z",
+        "sha256": "a41ab6565e225b922f00986dd88158d6c7e6d1765eb69365aab46e6ab534695b",
+        "bytes": 187042,
+        "mime": "image/jpeg",
+        "width": 1442,
+        "height": 811,
+        "format": "jpeg"
+      },
+      "publicCover": {
+        "publication": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+        "sourceUrl": "https://www.aplaybox.com/details/model/ayXkRzVflmnd",
+        "sourceRole": "source-publication",
+        "sourceKind": "publisher-model-preview",
+        "imageUrl": "https://oss.aplaybox.com/uploads/works/previews/20261006/748a1ccb1f5ace61df7e95606dfd9d97.jpg",
+        "publisher": "木子恶魔",
+        "title": "【MZEM】蓝色小肥鱼 Deepseek 鲸鱼娘",
+        "httpStatus": 200,
+        "observedAt": "2026-12-01T18:22:46.255Z",
+        "sourceSha256": "7adb1aaee783cd77e239de6d7987ae43b510eb2f7519e818ac200ea0169d7f44",
+        "imageHttpStatus": 200,
+        "imageObservedAt": "2026-12-01T18:22:46.322Z",
+        "sha256": "6f1d5bce3c2b28b8760666f7c8ca3dc5a094efd7ab24b93ebab4fb7a4cbdedc6",
+        "width": 1900,
+        "height": 1069,
+        "bytes": 119938,
+        "previewEvidence": {
+          "path": "content/research/2026-12-02/original-pv-model-and-release-covers.json",
+          "kind": "browser-metadata-extract",
+          "sha256": "104c0cb8dc8811ab1d953706021acee0bbbf817b83bfbba4f707383d85e2cd8e"
+        },
+        "linkUrl": "https://www.aplaybox.com/details/model/ayXkRzVflmnd#carouselDetails"
+      }
+    }
+  ]
+}

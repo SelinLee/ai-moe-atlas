@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 29, 2026 · Hou Hui You Qi release links and scheduled likes check
+
+The Taiwan release link redirected to the Apple Music homepage during the check. The song catalog and the MiMo cover now link to the verified mainland China release. The track and album IDs, Xu Fei’s credit, 600 × 600 cover and the notice naming MGTV and Columbia Records China were confirmed. [Song entry](https://selinlee.github.io/ai-moe-atlas/en/songs/#hou-hui-you-qi) · [Release evidence](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)
+
+Checked 116 scheduled uploads and refreshed 108 official cumulative like counts. The other eight retain their last valid counts alongside the latest platform responses. The current creator upload of Glass and Slow and the pinned AnimaVN Whale Girl expression directory were also checked. [Full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Likes snapshot](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-due-catalog.json) · [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/en/songs/#glass-and-slow) · [Whale Girl expressions](https://selinlee.github.io/ai-moe-atlas/en/animavn/#deepseek)
+
+Rechecked the original Aplaybox releases for 水原镜’s MMD model and 木子恶魔’s VRM model. Recorded their terms, cover dimensions and SHA-256 hashes. The host restricts direct cover URLs, so the directory keeps the creator releases and working demonstration and model-page preview links. [Model cover evidence](../content/research/2026-12-29/aplaybox-original-model-cover-and-terms-recheck.json)
+
 ### 2026-12-28 · Miemie’s license history and 识知不失智’s Muse artwork
 
 Checked the December 20 license update in Miemie’s creator repository. The new README lists MITNC-1.0 for the character notes and imagery. The atlas pack’s 13 PNGs come from the earlier pinned CC BY 4.0 version. Each of those 13 PNGs and nine earlier GIFs matches the file in the current repository. The character and sticker entries link both versions’ terms. Added the original cover and an observation of seven cumulative likes for MK-21’s Miemie showcase. [License history](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#mk21-muse-miemie-license-december-20) · [Character and asset pack](https://selinlee.github.io/ai-moe-atlas/en/characters/mk21-muse-miemie/) · [Creator showcase](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation#bv1grkqzseau)

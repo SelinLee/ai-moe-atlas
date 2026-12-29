@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-29 · 「後會友期」の配信先と期限を迎えた高評価の再確認
+
+「後會友期」の台湾版リンクは確認時に Apple Music のトップページに転送されました。曲一覧と MiMo のカバー投稿の参照先を、曲とアルバムを開ける中国大陸版に更新しました。許飛の原唱、曲とアルバムの ID、600 × 600 のジャケット、MGTV から Columbia Records China への独占ライセンス表記を確認しました。 [曲の項目](https://selinlee.github.io/ai-moe-atlas/ja/songs/#hou-hui-you-qi) · [配信確認記録](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)
+
+確認時期を迎えた116件のうち108件で公式の累計高評価数を更新しました。残る8件は直近の有効値と今回の応答を記録しています。「Glass and Slow」の現行作者投稿と AnimaVN のクジラ娘表情集の固定版も再確認しました。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [高評価の確認記録](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-due-catalog.json) · [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/ja/songs/#glass-and-slow) · [クジラ娘の表情集](https://selinlee.github.io/ai-moe-atlas/ja/animavn/#deepseek)
+
+水原镜の MMD と木子恶魔の VRM について、模之屋の配布元で利用条件、カバー画像の寸法と SHA-256 を再確認しました。画像の直接アクセスに制限があるため、配布元と閲覧できる作者デモ・配布ページ内のプレビューへのリンクを掲載しています。 [カバー確認記録](../content/research/2026-12-29/aplaybox-original-model-cover-and-terms-recheck.json)
+
 ### 2026-12-28 · 咩咩の利用条件の履歴と识知不失智版 Muse の画像
 
 12月20日に咩咩の作者リポジトリで利用条件が更新されたことを確認しました。新版 README は設定資料と画像に MITNC-1.0 を記載しています。図鑑の素材集に含まれる PNG 13点の出典は、以前の CC BY 4.0 固定版です。PNG 13点と旧版 GIF 9点は、現行リポジトリの同名ファイルと一致しました。キャラクターとスタンプの項目で両方の条件を確認できます。MK-21 の紹介動画には元の表紙と公式累計いいね7件の記録を追加しました。 [利用条件の履歴](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#mk21-muse-miemie-license-december-20) · [キャラクターと素材集](https://selinlee.github.io/ai-moe-atlas/ja/characters/mk21-muse-miemie/) · [作者の紹介動画](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation#bv1grkqzseau)

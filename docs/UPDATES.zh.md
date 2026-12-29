@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-29 · 《后会友期》发行入口与到期点赞复查
+
+《后会友期》台湾版入口在本次核验中跳转到 Apple Music 首页。歌曲目录与 MiMo 翻唱条目现指向可直达的中国大陆版。核对许飞原唱、曲目及专辑编号、600 × 600 原封面和 MGTV 对 Columbia Records China 的独家授权声明。 [歌曲条目](https://selinlee.github.io/ai-moe-atlas/zh/songs/#hou-hui-you-qi) · [发行核验](../content/research/2026-12-29/hou-hui-you-qi-cn-storefront-release.json)
+
+复查 116 条到期投稿，更新 108 条官方累计点赞。其余 8 条保留上次有效快照，并记录当前平台响应。再次核对《Glass and Slow》的现行作者投稿与 AnimaVN 鲸鱼娘表情集固定版原址。 [完整二创榜](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-due-catalog.json) · [Glass and Slow](https://selinlee.github.io/ai-moe-atlas/zh/songs/#glass-and-slow) · [鲸鱼娘表情集](https://selinlee.github.io/ai-moe-atlas/zh/animavn/#deepseek)
+
+复查水原镜的 MMD 和木子恶魔的 VRM 配布原帖，记录两张封面的尺寸、SHA-256 及作者使用条件。图片服务器限制直接访问，目录保留原配布页和可访问的作者演示、站内配图入口。 [模之屋封面核验](../content/research/2026-12-29/aplaybox-original-model-cover-and-terms-recheck.json)
+
 ### 2026-12-28 · 咩咩两版授权与识知不失智版 Muse 图件
 
 核对咩咩作者仓库 12 月 20 日的许可更新。新版 README 对角色设定与图片标注 MITNC-1.0。本站素材包的 13 张 PNG 仍对应此前的 CC BY 4.0 固定版。逐件核对了这 13 张 PNG 和旧版的 9 张 GIF，字节与现行仓库同名文件一致。角色页与表情入口都可查看两版授权。MK-21 署名发布的咩咩展示补上原封面与本次核到的 7 个累计点赞。 [授权记录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#mk21-muse-miemie-license-december-20) · [角色与素材包](https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/) · [作者展示](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation#bv1grkqzseau)

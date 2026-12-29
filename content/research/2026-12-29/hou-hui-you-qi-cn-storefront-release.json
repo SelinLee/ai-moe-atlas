@@ -1,0 +1,140 @@
+{
+  "method": "apple-itunes-release-and-track-metadata",
+  "browser": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The earlier Taiwan storefront links redirected to the mainland storefront homepage in the independent browser. The mainland song page and album resolved to the same previously reviewed track and album IDs. The copyright notice was read on the album page. Only release metadata and the declared cover were checked.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-26/selected-song-recording-rights.json",
+    "sha256": "c1c1d78b14267b3c628d4f756c2432cfca7d795d8abc7c9ed312456c06c050ae",
+    "kind": "browser-metadata-extract"
+  },
+  "responses": [
+    {
+      "url": "https://itunes.apple.com/lookup?id=6828768814&country=CN",
+      "responseSha256": "b6fe5f56f5aeed7da1b80012ec20b4904c481d777395b0c8af225f0aaf7b3ae5",
+      "observedAt": "2026-12-29T05:13:33.582Z",
+      "releaseIds": [
+        6828768812
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "songId": "hou-hui-you-qi",
+      "originalSource": "https://music.apple.com/cn/song/6828768814",
+      "metadataSource": "https://itunes.apple.com/lookup?id=6828768814&country=CN",
+      "release": {
+        "id": 6828768812,
+        "title": "综艺《后会友期》主题曲 - Single",
+        "artist": "群星",
+        "url": "https://music.apple.com/cn/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+        "releasedAt": "2026-11-09T08:00:00Z",
+        "copyright": "℗ 2026 MGTV exclusively licensed Columbia Records China"
+      },
+      "track": {
+        "id": 6828768814,
+        "releaseId": 6828768812,
+        "position": 2,
+        "title": "后会友期 (综艺《后会友期》片尾曲)",
+        "artist": "许飞",
+        "url": "https://music.apple.com/cn/album/%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%89%87%E5%B0%BE%E6%9B%B2/6828768812?i=6828768814&uo=4"
+      },
+      "notice": "℗ 2026 MGTV exclusively licensed Columbia Records China",
+      "storefront": "cn",
+      "checkedPage": {
+        "url": "https://music.apple.com/cn/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+        "finalUrl": "https://music.apple.com/cn/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+        "httpStatus": 200,
+        "title": "‎《综艺《后会友期》主题曲 - Single》- 群星的专辑 - Apple Music",
+        "htmlSha256": "b599a20882550ccc94af356d97647a0e4b203ba9efd63715a3932fc9bd4002a7",
+        "observedAt": "2026-12-29T05:12:22.273Z"
+      }
+    }
+  ],
+  "trackPage": {
+    "locale": "zh-CN",
+    "publication": "https://music.apple.com/cn/song/6828768814",
+    "httpStatus": 200,
+    "finalUrl": "https://music.apple.com/cn/song/%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%89%87%E5%B0%BE%E6%9B%B2/6828768814",
+    "observedAt": "2026-12-29T05:12:20.250Z",
+    "sourceSha256": "39cefb25d8fa0dea3af5fee7d0d4d62a0faac283696a7721fff42b4afbdfaf7d",
+    "data": {
+      "title": "‎后会友期 (综艺《后会友期》片尾曲) - 许飞演唱（含有歌词） - Apple Music",
+      "ogTitle": "Apple Music 上许飞的歌曲《后会友期 (综艺《后会友期》片尾曲)》",
+      "canonical": "https://music.apple.com/cn/song/%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%89%87%E5%B0%BE%E6%9B%B2/6828768814",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ce/a3/dacea320-54e3-ac94-1763-e2687e831971/196874955222.jpg/1200x630wp-60.jpg"
+    }
+  },
+  "albumPage": {
+    "locale": "zh-CN",
+    "publication": "https://music.apple.com/cn/album/6828768812",
+    "httpStatus": 200,
+    "finalUrl": "https://music.apple.com/cn/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+    "observedAt": "2026-12-29T05:12:22.273Z",
+    "sourceSha256": "b599a20882550ccc94af356d97647a0e4b203ba9efd63715a3932fc9bd4002a7",
+    "data": {
+      "title": "‎《综艺《后会友期》主题曲 - Single》- 群星的专辑 - Apple Music",
+      "ogTitle": "Apple Music 上群星的专辑《综艺《后会友期》主题曲 - Single》",
+      "canonical": "https://music.apple.com/cn/album/%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E4%B8%BB%E9%A2%98%E6%9B%B2-single/6828768812",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ce/a3/dacea320-54e3-ac94-1763-e2687e831971/196874955222.jpg/1200x630wp-60.jpg",
+      "notice": "℗ 2026 MGTV exclusively licensed Columbia Records China"
+    }
+  },
+  "legacyPages": [
+    {
+      "locale": "zh-TW",
+      "publication": "https://music.apple.com/tw/song/6828768814",
+      "httpStatus": 200,
+      "finalUrl": "https://music.apple.com/cn/new",
+      "observedAt": "2026-12-29T05:12:20.246Z",
+      "sourceSha256": "d79f7e95bb73a536b2266f17cbf950353aeb49d70a78e0922561531b76018f79",
+      "data": {
+        "title": "‎Apple Music - 网页播放器",
+        "ogTitle": "Apple Music 网页播放器",
+        "canonical": "https://music.apple.com/cn/new",
+        "image": "https://music.apple.com/assets/meta/apple-music.png"
+      }
+    },
+    {
+      "locale": "zh-TW",
+      "publication": "https://music.apple.com/tw/album/6828768812",
+      "httpStatus": 200,
+      "finalUrl": "https://music.apple.com/cn/new",
+      "observedAt": "2026-12-29T05:12:22.149Z",
+      "sourceSha256": "d79f7e95bb73a536b2266f17cbf950353aeb49d70a78e0922561531b76018f79",
+      "data": {
+        "title": "‎Apple Music - 网页播放器",
+        "ogTitle": "Apple Music 网页播放器",
+        "canonical": "https://music.apple.com/cn/new",
+        "image": "https://music.apple.com/assets/meta/apple-music.png"
+      }
+    }
+  ],
+  "catalog": {
+    "url": "https://itunes.apple.com/lookup?id=6828768814&country=CN",
+    "observedAt": "2026-12-29T05:13:33.582Z",
+    "httpStatus": 200,
+    "sha256": "b6fe5f56f5aeed7da1b80012ec20b4904c481d777395b0c8af225f0aaf7b3ae5",
+    "song": {
+      "artistName": "许飞",
+      "artistId": 1088858068,
+      "trackId": 6828768814,
+      "trackName": "后会友期 (综艺《后会友期》片尾曲)",
+      "collectionName": "综艺《后会友期》主题曲 - Single",
+      "collectionId": 6828768812,
+      "collectionViewUrl": "https://music.apple.com/cn/album/%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%89%87%E5%B0%BE%E6%9B%B2/6828768812?i=6828768814&uo=4",
+      "trackViewUrl": "https://music.apple.com/cn/album/%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%BB%BC%E8%89%BA-%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F-%E7%89%87%E5%B0%BE%E6%9B%B2/6828768812?i=6828768814&uo=4",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ce/a3/dacea320-54e3-ac94-1763-e2687e831971/196874955222.jpg/100x100bb.jpg"
+    },
+    "art": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/ce/a3/dacea320-54e3-ac94-1763-e2687e831971/196874955222.jpg/600x600bb.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-29T05:13:33.725Z",
+      "width": 600,
+      "height": 600,
+      "format": "webp",
+      "sha256": "cbd43885345f3e0c1eae895de4f38f4f54f0cc8f825652f69d6f8d5fb9fa6d40",
+      "bytes": 42976
+    }
+  }
+}
