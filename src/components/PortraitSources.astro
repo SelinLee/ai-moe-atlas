@@ -1,5 +1,6 @@
 ---
-import { artistCredit, portraitTerms, sheetLinks, type PortraitSources } from '../lib/family-portraits';
+import { appearances, artistCredit, portraitTerms, reviewLabels, sheetLinks, type PortraitSources } from '../lib/family-portraits';
+import { path } from '../lib/paths';
 import type { Locale } from '../lib/i18n';
 
 interface Props { group: PortraitSources; lang: Locale }
@@ -8,11 +9,12 @@ const { grant } = group;
 const t = portraitTerms(lang, grant?.scope);
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const views = group.images.filter(f => f.kind === 'views');
+const related = appearances.get(group.images[0].post)?.filter(c => c.id !== group.characterId);
 ---
 <details id="creator-gallery" class="panel artwork-links" open data-source-set={group.characterId}>
   <summary>{t.title} <span class="pill">{group.images.length}</span></summary>
   <div class="byline">
-    <a href={group.profile} {...external}>{artistCredit(group.author,grant?.scope)} ↗</a>
+    <a href={group.profile} {...external}>{grant ? artistCredit(group.author,grant.scope) : group.author} ↗</a>
     <a href={group.termsUrl} {...external}>{group.detail ? t.statement : t.guide} ↗</a>
     {grant && <span>{t.since} <time>{grant.publishedAt.slice(0,10)}</time></span>}
     {group.embed && <a href={group.embed} {...external}>{sheetLinks[lang].embedded} ↗</a>}
@@ -24,6 +26,7 @@ const views = group.images.filter(f => f.kind === 'views');
   <ol>
     {group.images.map(f => <li id={f.id} data-artwork-kind={f.kind} data-source-key={f.key} data-use={f.decision}>
       <a class="file" href={f.publication} data-gallery-page={f.page} {...external}>{f.label[lang]} ↗</a>
+      {f.alternatePost && <a href={f.alternatePost} data-post-alternative {...external}>{sheetLinks[lang].embedded} ↗</a>}
       {group.embed && f.key === group.detail?.key && <a href={f.source} data-original-link {...external}>{sheetLinks[lang].file} ↗</a>}
       <small>{f.width} × {f.height} · {f.format.toUpperCase()}</small>
       <small>{f.decision === 'detail-only' ? t.detail : t.links}</small>
@@ -31,11 +34,18 @@ const views = group.images.filter(f => f.kind === 'views');
       <details class="fingerprint">
         <summary>{t.hashes}</summary>
         <code>{f.sha256}</code>
-        <time>{f.checkedAt.slice(0,10)}</time>
+        <time datetime={f.verifiedAt}>{f.verifiedAt.slice(0,10)}</time>
       </details>
     </li>)}
   </ol>
   <a class="record" href={group.proof} {...external}>{t.checked} ↗</a>
+  {group.recheck && <a class="record" data-recheck href={group.recheck} {...external}>{reviewLabels[lang].again} ↗</a>}
+  {group.entity === 'gemini-notebook' &&
+    <a class="record" data-compare-family href={path(`${lang}/models/?q=NotebookLM`)}>{reviewLabels[lang].versions} →</a>}
+  {related && related.length > 0 && <details class="series">
+    <summary>{reviewLabels[lang].series} · {related.length}</summary>
+    <nav>{related.map(c => <a href={path(`${lang}/characters/${c.id}/#${c.page}`)}>{c.name[lang]} →</a>)}</nav>
+  </details>}
 </details>
 <style>
   .artwork-links {margin-block:20px;scroll-margin-top:24px;overflow-wrap:anywhere}
@@ -49,6 +59,8 @@ const views = group.images.filter(f => f.kind === 'views');
   li:target {border-color:var(--green);background:var(--mint)}
   .file {font-weight:650;line-height:1.5}
   small,.fingerprint,.record {font-size:.83rem}
+  .record {display:inline-block;margin-inline-end:14px}
+  .series {border-top:1px solid var(--border);margin-top:12px;padding-top:12px;font-size:.9rem}
   .fingerprint {margin-top:auto;padding-top:6px;max-width:100%}
   code {display:block;font-size:.78rem;user-select:all;line-height:1.45;padding-block:6px}
 </style>

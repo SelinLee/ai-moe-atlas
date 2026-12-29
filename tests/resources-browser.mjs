@@ -505,13 +505,13 @@ try{
   }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]);
-  const approvedDetails = signed.bindings.map(({resource, characterId}) => {
+  const approvedDetails = [...signed.bindings, {resource:'fuh-sensenova-original', characterId:'fuh-sensenova'}].map(({resource, characterId}) => {
     const row = directory.find(r => r.href.endsWith('#' + resource));
     assert.equal(row.avatarDetail.characterId, characterId);
     assert.deepEqual(details.get(resource).avatar, {character:characterId, license:signed.licenseUrl});
     return [resource, row.avatarDetail.src, '@' + signed.publisher, signed.profile];
   });
-  assert.equal([...details.values()].filter(card=>card.avatar).length,signed.bindings.length);
+  assert.equal([...details.values()].filter(card=>card.avatar).length,approvedDetails.length);
   assert.deepEqual([...details.values()].flatMap(card=>card.images).sort(),[...approvedCovers,...approvedDetails].sort());
   await page.locator('#resource-category').selectOption('animation');
   await ready(page);
@@ -608,6 +608,14 @@ try{
   assert.equal(Number(await page.locator('#resource-count').innerText()),registry.records.length+remainingLeads.length);
   await page.locator('#resource-category').selectOption('sources');
   assert.equal((await allResults(page)).length,sourceCount);
+  for (const [article, number] of [['meimei-ai-trio-original-designs', 1], ['meimei-notebooklm-picture-book', 5], ['meimei-notebooklm-picture-book-2', 6]]) {
+    await page.goto(`${origin}/${lang}/resources/?category=sources#${article}`);
+    await ready(page);
+    const appearance = page.locator('#' + article + ' [data-character-appearances] a');
+    assert.equal(await appearance.count(), 1);
+    assert.equal(await appearance.evaluate(a => a.href),
+      `${origin}/${lang}/characters/mei-notebooklm-chief-librarian/#creator-file-${number}`);
+  }
   await page.goto(`${origin}/${lang}/resources/?category=sources#pixiv-ai-girls`);
   await ready(page);
   const gallery=page.locator('[data-resource-category="sources"]:visible h2 a[href="https://www.pixiv.net/artworks/148186519"]');

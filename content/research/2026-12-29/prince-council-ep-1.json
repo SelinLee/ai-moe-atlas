@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:31:01.002Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2133524101767823710",
+  "sourceTitle": "【AI擬人化4コマ】第1話：宣戦布告",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-17T11:25:59.000Z",
+  "publicationDate": "2026-12-17",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2133524101767823710/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2133524101767823710&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "status": 200,
+    "observedAt": "2026-12-29T05:31:01.002Z",
+    "sha256": "ed5c93169c4034ef3d6e649d07c5d134da99dab2fbc227b9e2d8664419621767"
+  },
+  "captionCheck": {
+    "id": "princemore/2133524101767823710",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2133524101767823710",
+    "status": 200,
+    "observedAt": "2026-12-29T05:30:55.446Z",
+    "sha256": "10071ea652c040470ea3acca782b4069aa6dd073d4a41ddff5da668431a7df98"
+  },
+  "originals": [
+    {
+      "key": "prince-first",
+      "source": "https://pbs.twimg.com/media/HZvMwZNbIAAZbnK.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2133524101767823710",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:23.224Z",
+      "sha256": "0f2463769aefacea43560a95c3111ada3079cb71a3b2f538a5ac17f2f32e5f6f",
+      "bytes": 1063815,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "position": 1,
+      "title": "【AI擬人化4コマ】第1話：宣戦布告",
+      "publishedAt": "2026-12-17T11:25:59.000Z",
+      "captionSha256": "9859afc4ed7889f48b842bdcadf52c28059322c2bf49c979ed0a7675f2246713",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2133524101767823710&lang=ja&theme=light",
+      "originalUse": "link-only"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

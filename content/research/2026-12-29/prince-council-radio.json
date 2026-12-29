@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:33:37.502Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2136789672127082499",
+  "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：校内放送",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-26T11:42:12.000Z",
+  "publicationDate": "2026-12-26",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2136789672127082499/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2136789672127082499&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "status": 200,
+    "observedAt": "2026-12-29T05:33:37.502Z",
+    "sha256": "047165d5e3e53bd3d7394ea93af233d17a8232213c82922bba83728949a94a27"
+  },
+  "captionCheck": {
+    "id": "dailies/2136789672127082499",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2136789672127082499",
+    "status": 200,
+    "observedAt": "2026-12-29T05:33:28.129Z",
+    "sha256": "0615ba3b52f5e23deb4514f60fb1e74e9a1c2402c0eb93bb319773ffbff07197"
+  },
+  "originals": [
+    {
+      "key": "prince-radio",
+      "source": "https://pbs.twimg.com/media/HadmwbUbUAAq5FF.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2136789672127082499",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:33:52.620Z",
+      "sha256": "90c9c7567ba7dd86e868ec41b476db1e7bfed0aff8230e4180c59d35cbf5aa6b",
+      "bytes": 1200065,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "position": 1,
+      "title": "【AI擬人化4コマ】AI生徒会の日常：校内放送",
+      "publishedAt": "2026-12-26T11:42:12.000Z",
+      "captionSha256": "28b1cdf7db8ac61805bca3c35bbd6f2361475594d20455865173708f24474a2d",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2136789672127082499&lang=ja&theme=light",
+      "originalUse": "link-only"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

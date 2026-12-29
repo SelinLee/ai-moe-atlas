@@ -10,6 +10,7 @@ const sheets = document.querySelector<HTMLSelectElement>('#family-sheets')!;
 const count = document.getElementById('family-count')!;
 const unit = document.getElementById('family-unit')!;
 const empty = document.getElementById('family-empty')!;
+const grid = document.querySelector<HTMLElement>('.models-grid')!;
 let state = 'all', typing = false;
 
 function update(write?: 'pushState' | 'replaceState') {
@@ -29,7 +30,7 @@ function update(write?: 'pushState' | 'replaceState') {
         versions.open = true;
         versions.dataset.revealed = '';
       } else if ('revealed' in versions.dataset) {
-        versions.open = false;
+        versions.open = card.dataset.state === 'candidate';
         delete versions.dataset.revealed;
       }
     }
@@ -40,6 +41,7 @@ function update(write?: 'pushState' | 'replaceState') {
   });
   for (const button of filters) button.setAttribute('aria-pressed', String(button.dataset.familyFilter === state));
   count.textContent = String(matches.length);
+  grid.toggleAttribute('data-single', matches.length === 1);
   unit.textContent = matches.length === 1 ? unit.dataset.one! : unit.dataset.other!;
   empty.hidden = matches.length !== 0;
   if (write) {

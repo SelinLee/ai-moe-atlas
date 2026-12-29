@@ -14,7 +14,7 @@ const characters = await json('characters');
 const approved = reviews.filter(r => r.avatarExcerpt && !r.avatarExcerpt.basis);
 
 test('Each reviewed family has one signed native detail, independent of originals and packs', async () => {
-  assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 10);
+  assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 11);
   assert.deepEqual(approved.map(r => r.characterId).sort(), originals.families.map(f => f.characterId).sort());
   for (const r of approved) {
     const c = characters.find(c => c.id === r.characterId);
@@ -26,6 +26,39 @@ test('Each reviewed family has one signed native detail, independent of original
     assert(r.avatarExcerpt.region.size >= 512);
   }
   assert.equal(readFilters('?kind=portrait', []).kind, 'portrait');
+});
+
+test('The SenseNova grant covers one chibi detail with a separate credit and native alpha', async () => {
+  const row = reviews.find(r => r.characterId === 'fuh-sensenova');
+  const {file, signature} = reviewedSource(originals, row);
+  assert.equal(signature, null);
+  assert.equal(file.kind, 'chibi');
+  assert.equal(file.path, '角色/sensenova/04_Q版/sensenova Q版 a.png');
+  assert.equal(file.sha256, row.avatarExcerpt.sourceSha256);
+  assert.equal(row.avatarExcerpt.output.width, 464);
+  assert(hasApprovedAvatar(row));
+  assert(!purposes.some(p => allowsUse(reviews, row.characterId, p)));
+  for (const change of [
+    a => { a.sourcePage++; }, a => { a.region.left--; }, a => { a.license = ''; },
+    a => { a.termsSha256 = '0'.repeat(64); }, a => { a.sourceSha256 = '0'.repeat(64); },
+    a => { a.signature = {}; }, a => { a.permission = row.evidenceUrl; },
+  ]) {
+    const bad = structuredClone(row);
+    change(bad.avatarExcerpt);
+    assert(!hasApprovedAvatar(bad));
+    assert.throws(() => reviewedSource(originals, bad), /gallery artwork/);
+  }
+  const bad = structuredClone(row);
+  bad.avatarExcerpt.output.creditSha256 = 'f'.repeat(64);
+  await assert.rejects(assertAvatarExcerpts(originals, [bad], selections), /Typeset credit/);
+  const legacy = structuredClone(row);
+  delete legacy.avatarExcerpt.basis;
+  legacy.avatarExcerpt.output.signatureSha256 = approved[0].avatarExcerpt.output.signatureSha256;
+  assert(!hasApprovedAvatar(legacy), 'Missing gallery approval must not fall back to the signed set');
+  const resized = structuredClone(row);
+  resized.avatarExcerpt.output.width++;
+  assert(!hasApprovedAvatar(resized));
+  await assert.rejects(renderExcerpt(originals, row, Buffer.alloc(16)), /SHA-256 mismatch/);
 });
 
 test('Do not accept changed grants, source pages, coordinates, credits, or replacement bytes', async () => {

@@ -1,0 +1,1390 @@
+{
+  "reviewedAt": "2026-12-29",
+  "method": "isolated-headless-google-chrome",
+  "scope": "Rechecked the first four NotebookLM designs. Found another librarian illustration by MeiMei. Traced five more versions and the rest of YG’s ten illustrated AI profiles to their creators. Only outbound links are published.",
+  "processing": "Retained original response bytes privately. Checked unscaled dimensions, decoded format and SHA-256. Requested PNG and JPEG originals to avoid negotiated WebP conversions. No images were edited or published.",
+  "checks": [
+    {
+      "id": "prince/bio",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko",
+      "status": 200,
+      "observedAt": "2026-12-29T05:13:01.011Z",
+      "sha256": "98140bcf2e7621bbf8fa4937796a6354e2420ee24686603c55c988edf1fa885b"
+    },
+    {
+      "id": "x2133848807054205072/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:12:59.766Z",
+      "status": 200,
+      "sha256": "1b7b628a22eef244b0c8839c0f0f2b877d5f7eed7c541e91eb2eaa9aee47151a"
+    },
+    {
+      "id": "prince/notebook",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2133848807054205072",
+      "status": 200,
+      "observedAt": "2026-12-29T05:12:54.890Z",
+      "sha256": "8acff2d854d35f4b8d7ba7f4170306cd44f3d9fc8815d20cbe4f9e35a5a32ee6"
+    },
+    {
+      "id": "x2133847259519590616/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133847259519590616&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:13:05.168Z",
+      "status": 200,
+      "sha256": "174220b3ee423b3f433e5ba988cbcc6ffb757b199cc0819214ccf594121c23c5"
+    },
+    {
+      "id": "prince/group",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2133847259519590616",
+      "status": 200,
+      "observedAt": "2026-12-29T05:12:54.891Z",
+      "sha256": "5c37b49992519bff03658c91bafad310b9ab8741c48d617ac1b855512df90fbe"
+    },
+    {
+      "id": "x2133849494110499049/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133849494110499049&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:13:07.333Z",
+      "status": 200,
+      "sha256": "c5d068bc0f67c2c461a98a1637249796a5fb64784e15f2b542552e2d975ec6e0"
+    },
+    {
+      "id": "prince/after",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2133849494110499049",
+      "status": 200,
+      "observedAt": "2026-12-29T05:12:54.895Z",
+      "sha256": "acb4dc58fa403d00ac4c27ea4bd18d8c2ec48ae7ad07ba04537f6c879c216a46"
+    },
+    {
+      "id": "x2134270452717724117/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:13:02.971Z",
+      "status": 200,
+      "sha256": "15a5669cd75fbfaafa363456f643ff887af074f77742f630eb227c5994504d6d"
+    },
+    {
+      "id": "fuzhu/prince",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2134270452717724117",
+      "status": 200,
+      "observedAt": "2026-12-29T05:11:39.247Z",
+      "sha256": "6f8f25ff5beb31abef80aab203ef11ac26fb3a2f5cd4373cdfc8363a83652655"
+    },
+    {
+      "id": "x2136436240929222830/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2136436240929222830&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:30:56.674Z",
+      "status": 200,
+      "sha256": "8035bfcef9d157c0b8b1e90c09fc2d82c12d9e2db0228afa2adbc92c8e81caf6"
+    },
+    {
+      "id": "princemore/2136436240929222830",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2136436240929222830",
+      "status": 200,
+      "observedAt": "2026-12-29T05:30:55.442Z",
+      "sha256": "0fdc2910373a5efaa41b5ca7eca00d982af647a3219ee0608393624704808580"
+    },
+    {
+      "id": "x2137522464376905869/widget",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light",
+      "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+      "observedAt": "2026-12-29T05:30:58.837Z",
+      "status": 200,
+      "sha256": "1a3ed49bcba1b63a893887e90c937b97a6d851e15c1c5c75b48adf42851d171b"
+    },
+    {
+      "id": "princemore/2137522464376905869",
+      "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2137522464376905869",
+      "status": 200,
+      "observedAt": "2026-12-29T05:30:55.442Z",
+      "sha256": "efa752375bdfa732d48ebd00147c19b81e38dd203d55d4938fbcec6c9c11cc43"
+    },
+    {
+      "id": "other/jinuser",
+      "url": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+      "status": 200,
+      "observedAt": "2026-12-29T05:10:45.995Z",
+      "sha256": "a0068d0e9dbc83faa450010035ef20f4f1eede4f3423dcbca80871ec04f949ff"
+    },
+    {
+      "id": "first/yure",
+      "url": "https://jinsan-blog.com/torisetsu/",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:29.684Z",
+      "sha256": "2b8910aa583858cf62e9c2a1f9daa162f03913992465f6987129d265b8dee526",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:51.900Z",
+        "anchors": [
+          "toc6"
+        ],
+        "positions": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "other/jinlegal",
+      "url": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+      "status": 200,
+      "observedAt": "2026-12-29T05:10:45.989Z",
+      "sha256": "dbf8dffdf4ea5c999f0d5716ad3a5ef2098ff1c74970ed3b77b438ba8c5ce838"
+    },
+    {
+      "id": "first/mali",
+      "url": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:29.722Z",
+      "sha256": "b4f9b712301da8ef5c9a48ddb9f449d6dfea79a4a668e95b671242491ea4116e",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:35.400Z",
+        "anchors": [
+          "ca8ee691-5e71-437a-9627-1aac72b46d2c"
+        ],
+        "positions": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "other/ne7576e1ea848",
+      "url": "https://note.com/api/v3/notes/ne7576e1ea848",
+      "status": 200,
+      "observedAt": "2026-12-29T05:11:07.458Z",
+      "sha256": "eccbf0355688cb0da8e023aa77c8e06e79abf5b71fe3a95b7cb1909b9e4e66a0"
+    },
+    {
+      "id": "other/malielea_aroma",
+      "url": "https://note.com/malielea_aroma",
+      "status": 200,
+      "observedAt": "2026-12-29T05:10:59.046Z",
+      "sha256": "979eff641bfb19407cd1d9645feb4a7935ba4da9a17a28bdc979e6a803aed419"
+    },
+    {
+      "id": "first/trio",
+      "url": "https://note.com/atarashia/n/n1a5311357c47",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:39.119Z",
+      "sha256": "c0498e501b96efd9ed6bec0602cb07735f8b9e36af511e1a5fca5565f7fefe0a",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:38.001Z",
+        "anchors": [
+          "dffeafbb-daee-4f2f-a6e4-98d7e407f317"
+        ],
+        "positions": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "other/n1a5311357c47",
+      "url": "https://note.com/api/v3/notes/n1a5311357c47",
+      "status": 200,
+      "observedAt": "2026-12-29T05:11:06.020Z",
+      "sha256": "6fae1ff10dc251f4ebbd00021262d494dd08671a7fdc6b6ecaf71cf0d5e07236"
+    },
+    {
+      "id": "other/atarashia",
+      "url": "https://note.com/atarashia",
+      "status": 200,
+      "observedAt": "2026-12-29T05:10:54.081Z",
+      "sha256": "097d71a7ce08ba7d547ac5fdc4cc91c3ea92aef9e4b6215a27cb0c6862222df4"
+    },
+    {
+      "id": "first/ten",
+      "url": "https://note.com/pokemimi/n/na9f9257ca823",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:42.907Z",
+      "sha256": "86be16baafc2930ab61c21b76101f7c2751fa3897798cb89502aff3351b0b871",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:31.626Z",
+        "anchors": [
+          "b779d9f7-d09b-4b2a-adac-c8b1429844f9",
+          "68c3d3b7-c177-4546-abaf-c3e8b5d9974a",
+          "828204b5-625d-4dfc-911c-ca1e0d1ed1c1",
+          "b96aa27e-fe7d-4d31-be1b-6ce2525d04fa",
+          "66a6ce29-1218-46d5-a68e-1999f7f12c4a",
+          "7ec0c443-3c25-4033-8147-e023760f1e23",
+          "403db6e9-cac7-4b02-a853-f2ddc7c4d883",
+          "40e80e27-cbb2-487f-a334-ac278a7e60fe",
+          "81cc3ab1-6414-4f23-8f03-9158f4449012",
+          "2bb9b859-ef46-4191-b765-affd0ad714eb"
+        ],
+        "positions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "id": "other/na9f9257ca823",
+      "url": "https://note.com/api/v3/notes/na9f9257ca823",
+      "status": 200,
+      "observedAt": "2026-12-29T05:11:05.984Z",
+      "sha256": "d6e96c847cbd4f953bb99c0d846dcbb3f4ec42c354f1f60f4c14898bad70ae9a"
+    },
+    {
+      "id": "other/pokemimi",
+      "url": "https://note.com/pokemimi",
+      "status": 200,
+      "observedAt": "2026-12-29T05:10:53.823Z",
+      "sha256": "b26d2c057e9f94b1a54c951298ad8dc030809ead9baa00667fdb5439453059c0"
+    },
+    {
+      "id": "creators/senpibi",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:29.989Z",
+      "sha256": "57c9cb305aa1f78699a8922bd7416824d25413ba2d4f1bd5ffb0b2164bc62754"
+    },
+    {
+      "id": "creators/senprofile",
+      "url": "https://cent-p2b2.hatenablog.com/about",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:29.993Z",
+      "sha256": "f245f28ccb7cbebcebe530538391dfc29d6e13a229556e5d1a3bdeb81be4e215"
+    },
+    {
+      "id": "creators/senblog",
+      "url": "https://cent-p2b2.hatenablog.com/",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:29.993Z",
+      "sha256": "203ce5dd07cfff18ccd5e4a7659f0fb37f229fea55b109b16008e21d8e3769c5"
+    },
+    {
+      "id": "creators/akky",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:38.519Z",
+      "sha256": "8012ec96ed85ca192a1956e947aca4e7a25e52243b19a0b77143983cbefb6393",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:40.573Z",
+        "anchors": [
+          "306FEE0E-B1BD-4A65-830D-1B497F2921C9",
+          "78DA1A90-1E8C-43D5-A4BA-3900E3DCDC1E",
+          "E5DA9B2A-ECAF-4636-9E98-236BBDB26884",
+          "72E2E228-BBB8-4144-B763-267E82D5688C"
+        ],
+        "positions": [
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    },
+    {
+      "id": "creators/akkyprofile",
+      "url": "https://note.com/calm_prawn8319",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:38.652Z",
+      "sha256": "eac7b8c5fb32369ca5268fb86b5e4f17b7322d0090a481e6a86264acdffc748d"
+    },
+    {
+      "id": "creators/akkyfeed",
+      "url": "https://note.com/calm_prawn8319/rss",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:38.906Z",
+      "sha256": "bc0b7c74b18704ec2fe66bef889aa5865000f46911929cd02544c73cc0ed544e"
+    },
+    {
+      "id": "creators/merlin",
+      "url": "https://aimbti.art/",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:44.133Z",
+      "sha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696"
+    },
+    {
+      "id": "creators/cute",
+      "url": "https://aimbti.art/cute",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:44.651Z",
+      "sha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c"
+    },
+    {
+      "id": "creators/merlinprofile",
+      "url": "https://xhslink.cn/o/6r4hDyhaJOV",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:45.100Z",
+      "sha256": "33f651f21c98451e5860ec9ffe7c6a02b8c4517478fc2363d7e851c2a7d375b8"
+    },
+    {
+      "id": "creators/mei",
+      "url": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:41.549Z",
+      "sha256": "3288535136e48d5ac7f7f9ec12ee4e312a94eec7ef5fe9c615886ed4c050b407",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:43.322Z",
+        "anchors": [
+          "cafff621-33b1-41e9-bce7-7bf9ae98327a",
+          "b7abc06d-f96c-4f1c-b8df-8e5ec12bc152",
+          "e27c882c-aa02-47c8-8141-00252bdfe4a6",
+          "70714402-b688-49f7-ac64-d90b2e1ceef6"
+        ],
+        "positions": [
+          6,
+          7,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "id": "creators/meibook",
+      "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:43.472Z",
+      "sha256": "8d62f7677a2776bf20784576e97989b21279f6dada62583830e7ddad2e2056a6",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T05:20:45.300Z",
+        "anchors": [
+          "63a1c371-4dc2-4d32-a62b-bf1fe06b7157"
+        ],
+        "positions": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "creators/meiprofile",
+      "url": "https://note.com/happy_bibi88",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:42.098Z",
+      "sha256": "512ce116bacf495dca69ccaf319506e7a72cf0cd3aa125adc9d033acd7e976e5"
+    },
+    {
+      "id": "creators/meifeed",
+      "url": "https://note.com/happy_bibi88/rss",
+      "status": 200,
+      "observedAt": "2026-12-29T05:08:44.096Z",
+      "sha256": "dbc87a1a96b0603f427ae9622cbbd2f0d277fbd86afadeb33d9466929f7841a8"
+    },
+    {
+      "id": "secondbook/book2",
+      "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+      "status": 200,
+      "observedAt": "2026-12-29T06:14:06.474Z",
+      "sha256": "b32d8d31cb674f3e789e4802a1c6bf97f1714e55b6e8304f1cf86d9beb6f9bb0",
+      "fragmentCheck": {
+        "observedAt": "2026-12-29T06:15:08.162Z",
+        "anchors": [
+          "29187f05-dab2-4540-bfce-a7b597a82e87"
+        ],
+        "positions": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "secondbook/book2meta",
+      "url": "https://note.com/api/v3/notes/n7bab7292393b",
+      "status": 200,
+      "observedAt": "2026-12-29T06:14:06.478Z",
+      "sha256": "3f8a99fbdc1aa6fa4c769067dcd0e3b70024aeaea35302f5275f7eb2264fa9be"
+    }
+  ],
+  "files": [
+    {
+      "key": "prince-card",
+      "source": "https://pbs.twimg.com/media/HZz0K6ybEAAMRLz.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2133848807054205072",
+      "width": 864,
+      "height": 1152,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:21.116Z",
+      "sha256": "b4b1651cc581059661fd87c539b61395f9413317c65e333382882959116cb106",
+      "bytes": 219259,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "design",
+      "originalUse": "link-only",
+      "title": "会計 NotebookLM（ノートブックLM）",
+      "check": "x2133848807054205072/widget",
+      "captionCheck": "prince/notebook",
+      "position": 1,
+      "publishedAt": "2026-12-18T08:56:15.000Z",
+      "captionSha256": "93c610b724c0265b1f8100ea9f29a6c361038beb3f582b8ee4641ff46659a34b",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light"
+    },
+    {
+      "key": "prince-group",
+      "source": "https://pbs.twimg.com/media/HZzywFeaAAANori.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2133847259519590616",
+      "width": 2688,
+      "height": 1512,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:21.637Z",
+      "sha256": "7f22ca747c64a4ea31ec4e24b8097f807bd7bd3ff2aa9c6e80239df69ec4c7e7",
+      "bytes": 1025885,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "group",
+      "originalUse": "link-only",
+      "title": "【AI擬人化】ライバル校 生徒会、登場",
+      "check": "x2133847259519590616/widget",
+      "captionCheck": "prince/group",
+      "position": 1,
+      "publishedAt": "2026-12-18T08:50:06.000Z",
+      "captionSha256": "427c412d0fca93d614c1612fd241f7416a871668d0994e0c7375a62bad7f7658",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2133847259519590616&lang=ja&theme=light"
+    },
+    {
+      "key": "prince-school",
+      "source": "https://pbs.twimg.com/media/HZz0yeBaAAAdTJI.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2133849494110499049",
+      "width": 2688,
+      "height": 1512,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:22.062Z",
+      "sha256": "65c18f686ad48ead39aa2724ed7322611b893904f87758d93810b6d2d089edec",
+      "bytes": 1155205,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "group",
+      "originalUse": "link-only",
+      "title": "放課後のライバル校は、だいたいこんな感じです。",
+      "check": "x2133849494110499049/widget",
+      "captionCheck": "prince/after",
+      "position": 1,
+      "publishedAt": "2026-12-18T08:58:59.000Z",
+      "captionSha256": "9abc6a87c7665c13aba2b819eb0c81cd1d2d81da908bf0f8cb4ca7131b84a450",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2133849494110499049&lang=ja&theme=light"
+    },
+    {
+      "key": "prince-comic",
+      "source": "https://pbs.twimg.com/media/HZ5zkD-aoAALBp9.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2134270452717724117",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:22.256Z",
+      "sha256": "9de49d7f2c8bee25a5df2e51833bbb98724f8149df23f5177007a1ab214be9d9",
+      "bytes": 1230284,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "originalUse": "link-only",
+      "title": "【AI擬人化4コマ】第2話：スパイ疑惑",
+      "check": "x2134270452717724117/widget",
+      "captionCheck": "fuzhu/prince",
+      "position": 1,
+      "publishedAt": "2026-12-19T12:51:43.000Z",
+      "captionSha256": "e41f9a77ba1a5cf7635a74f0a0f4434dd8c11d98cd81ed93999a6d40d1c6e861",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light"
+    },
+    {
+      "key": "prince-party",
+      "source": "https://pbs.twimg.com/media/HaYlTxWaMAE-kth.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2136436240929222830",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:22.657Z",
+      "sha256": "e97b28628bf04fcb7593564ed88a9f31be19a99c468ed39fb02bd57468008497",
+      "bytes": 1521532,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "group",
+      "originalUse": "link-only",
+      "title": "【AI擬人化】AI生徒会のクリスマス（ライバル校）",
+      "check": "x2136436240929222830/widget",
+      "captionCheck": "princemore/2136436240929222830",
+      "position": 1,
+      "publishedAt": "2026-12-25T12:17:47.000Z",
+      "captionSha256": "e0cb06635892c13776e4f79744958013fa6f70f2cd8f4c99d7cb590430017037",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2136436240929222830&lang=ja&theme=light"
+    },
+    {
+      "key": "prince-clean",
+      "source": "https://pbs.twimg.com/media/HaoBQyEbEAEcvmQ.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2137522464376905869",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:22.679Z",
+      "sha256": "9100984a3abaa85f045b0a3a63e959d2f2ad7cf34f8b56e1b9e47fb659a76591",
+      "bytes": 1100113,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "originalUse": "link-only",
+      "title": "【AI擬人化4コマ】AI生徒会の日常：大掃除",
+      "check": "x2137522464376905869/widget",
+      "captionCheck": "princemore/2137522464376905869",
+      "position": 1,
+      "publishedAt": "2026-12-28T12:14:03.000Z",
+      "captionSha256": "cb48510f9ad16c6c48467438d28a6a978e9ff70232106b2475ba1ceb04b78498",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light"
+    },
+    {
+      "key": "jin-note",
+      "source": "https://jinsan-blog.com/wp-content/uploads/2026/10/1000005808.png",
+      "post": "https://jinsan-blog.com/torisetsu/",
+      "anchor": "toc6",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:58.107Z",
+      "sha256": "f5aa37099b25f8c8c69e7ce8b966a3a48cb6ebfacc511848db859bb6dc228f30",
+      "bytes": 2159608,
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "alpha": false,
+      "author": "ジンさん",
+      "kind": "design",
+      "originalUse": "link-only",
+      "articleOnly": true,
+      "check": "first/yure",
+      "position": 5,
+      "publishedAt": "2026-10-24T01:28:24+09:00"
+    },
+    {
+      "key": "male-2",
+      "source": "https://assets.st-note.com/img/1758633051-yCcb9wNGJ6ApDtPuzRhMWnl1.png",
+      "post": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+      "anchor": "ca8ee691-5e71-437a-9627-1aac72b46d2c",
+      "position": 2,
+      "title": "妄想擬人化録｜もしAIがイケメンだったら（ChatGPT・Gemini・Claude他）",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:05.429Z",
+      "sha256": "044c2541d8fb885fd73b27a63914f23f7ab02fd150083d7dfab3d6942e5e7538",
+      "bytes": 1110210,
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "alpha": false,
+      "author": "malielea",
+      "kind": "group",
+      "originalUse": "link-only",
+      "check": "first/mali",
+      "captionCheck": "other/ne7576e1ea848",
+      "publishedAt": "2025-09-24T11:37:04.000+09:00"
+    },
+    {
+      "key": "trio-1",
+      "source": "https://assets.st-note.com/img/1787144198-YA4WdQhMJw7ufF59kyVsoeiX.jpg",
+      "post": "https://note.com/atarashia/n/n1a5311357c47",
+      "anchor": "dffeafbb-daee-4f2f-a6e4-98d7e407f317",
+      "position": 1,
+      "title": "AI三兄弟と過ごすポンコツな日々",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:06.252Z",
+      "sha256": "d2d54d908335816ad91f273195cec5d477ff0d1b820fd9504c1c9daf8a45a284",
+      "bytes": 883963,
+      "width": 2688,
+      "height": 1600,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "アタラシア",
+      "kind": "group",
+      "originalUse": "link-only",
+      "check": "first/trio",
+      "captionCheck": "other/n1a5311357c47",
+      "publishedAt": "2026-08-19T21:45:27.000+09:00"
+    },
+    {
+      "key": "yg-1",
+      "source": "https://assets.st-note.com/img/1784044009-QyJfh1pDBgiTsznVtWPv8YLk.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "b779d9f7-d09b-4b2a-adac-c8b1429844f9",
+      "position": 1,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:57.937Z",
+      "sha256": "8a2d945e1cc513dfc5610eabbc58ea3dbf2c78703000e286b45e5290f1bdab96",
+      "bytes": 530807,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-2",
+      "source": "https://assets.st-note.com/img/1784044027-so7qLuHANG3adRnpDZre1cO9.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "68c3d3b7-c177-4546-abaf-c3e8b5d9974a",
+      "position": 2,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:58.549Z",
+      "sha256": "1cb9f098cf317c710e551713008b800ba5c8289473caa7cff84820e8e6499820",
+      "bytes": 570935,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-3",
+      "source": "https://assets.st-note.com/img/1784044046-K5Cj4r8n1MDvUtlHcXkW7Y2x.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "828204b5-625d-4dfc-911c-ca1e0d1ed1c1",
+      "position": 3,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:03.061Z",
+      "sha256": "2a6165a01b32868ff34600cc85c73481df3a7a8f595894dee1c97b2a66534676",
+      "bytes": 668066,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-4",
+      "source": "https://assets.st-note.com/img/1784044064-tZ2UTWrOKxq8RkBn7QPiCpG1.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "b96aa27e-fe7d-4d31-be1b-6ce2525d04fa",
+      "position": 4,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:59.938Z",
+      "sha256": "98ac7a12d449bf6d6cd6a406204b06b477c7befe6833c7de121e210d826a44ee",
+      "bytes": 600217,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-5",
+      "source": "https://assets.st-note.com/img/1784044082-1zuPtAZnhbXCWUf5KM30RJkg.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "66a6ce29-1218-46d5-a68e-1999f7f12c4a",
+      "position": 5,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:01.221Z",
+      "sha256": "0dd94ebe73077f9cc64000bc34e254919c169a047f45ea16c0e21874e86c2be1",
+      "bytes": 621844,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-6",
+      "source": "https://assets.st-note.com/img/1784044101-krdjWZi4DmTl7uS5bIU0RQFC.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "7ec0c443-3c25-4033-8147-e023760f1e23",
+      "position": 6,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:02.145Z",
+      "sha256": "7cc0d6b2471d74820d0e379c1258931afd4e26e8be880ec3b6e11b7afec2503c",
+      "bytes": 506255,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-7",
+      "source": "https://assets.st-note.com/img/1784044119-LXPWK8SaTopc71kVD4MuFdxv.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "403db6e9-cac7-4b02-a853-f2ddc7c4d883",
+      "position": 7,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:03.198Z",
+      "sha256": "97c5b78035201834476a5cd844c84635b3d9e547b30afec7bc4204f5b65b7437",
+      "bytes": 489270,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-8",
+      "source": "https://assets.st-note.com/img/1784044138-xl2gEuoUkfqmejwHLnh3MF0Q.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "40e80e27-cbb2-487f-a334-ac278a7e60fe",
+      "position": 8,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:04.228Z",
+      "sha256": "2ee3f4dbc5d84d52120a6256549b7fe06b5bf8816bca22197fbe23bcbf937ba6",
+      "bytes": 607751,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-9",
+      "source": "https://assets.st-note.com/img/1784044156-gEjFmf8nWVb3h6ZlQkaY9siT.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "81cc3ab1-6414-4f23-8f03-9158f4449012",
+      "position": 9,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:04.237Z",
+      "sha256": "36e7cd229c4268e3aafd0c330ea6b0253c480493ae3f53b94535394737f49d61",
+      "bytes": 626034,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "yg-10",
+      "source": "https://assets.st-note.com/img/1784044174-7zXkiMbF2dAGUmZ86uOWEC3v.png",
+      "post": "https://note.com/pokemimi/n/na9f9257ca823",
+      "anchor": "2bb9b859-ef46-4191-b765-affd0ad714eb",
+      "position": 10,
+      "title": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:05.394Z",
+      "sha256": "bd7f68b1c06bed58abfec9ff95e80be0dd3df8395430fa0f1c755818a9257385",
+      "bytes": 569000,
+      "width": 1024,
+      "height": 1344,
+      "format": "png",
+      "alpha": false,
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "kind": "portrait",
+      "originalUse": "link-only",
+      "check": "first/ten",
+      "captionCheck": "other/na9f9257ca823",
+      "publishedAt": "2026-07-15T09:03:35.000+09:00"
+    },
+    {
+      "key": "mei-notebook-picture-book-2",
+      "source": "https://assets.st-note.com/img/1788541256-Zjb1ORK0hwXFfy5UYLTINi2W.png",
+      "post": "https://note.com/happy_bibi88/n/n7bab7292393b",
+      "anchor": "29187f05-dab2-4540-bfce-a7b597a82e87",
+      "position": 1,
+      "status": 200,
+      "checkedAt": "2026-12-29T06:14:32.122Z",
+      "sha256": "eb79cefa6572be8fc4915cfa49cac8cccbcc9ed7cbc4eec1f12085cb0da79a47",
+      "bytes": 54815,
+      "width": 267,
+      "height": 362,
+      "format": "png",
+      "alpha": false,
+      "author": "MeiMei",
+      "kind": "portrait",
+      "title": "複数の画像とプロンプトだけで童話を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+      "publishedAt": "2026-09-05T02:05:02.000+09:00",
+      "check": "secondbook/book2",
+      "captionCheck": "secondbook/book2meta",
+      "originalUse": "link-only"
+    }
+  ],
+  "subjects": [
+    {
+      "characterId": "prince-notebooklm-treasurer",
+      "entity": "gemini-notebook",
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "profile": "https://x.com/prince_tekko",
+      "profileCheck": "prince/bio",
+      "termsUrl": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+      "termsCheck": "x2133848807054205072/widget",
+      "notes": {
+        "zh": "六张原图各有原帖。《大扫除》没有点名，末格人物依绿色臂章、马尾和眼镜与角色卡比对。六帖均未见转载或制作头像许可。",
+        "en": "Each of the six works links to its own post. The last panel of Cleanup was matched visually by the green armband, ponytail and glasses. The caption does not name her. Repost and avatar permissions remain unconfirmed.",
+        "ja": "6点それぞれの投稿へ案内します。「大掃除」の本文に名前はなく、最終コマの緑の腕章、ポニーテール、眼鏡を設定カードと照合しました。いずれも転載やアイコン制作の許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "prince-card",
+          "decision": "link-only",
+          "label": {
+            "zh": "会计角色卡",
+            "en": "Treasurer profile",
+            "ja": "会計の設定カード"
+          }
+        },
+        {
+          "key": "prince-group",
+          "decision": "link-only",
+          "label": {
+            "zh": "学生会合照 · 左起第二位",
+            "en": "Council portrait · second from left",
+            "ja": "生徒会の集合絵・左から2人目"
+          },
+          "slot": 2
+        },
+        {
+          "key": "prince-school",
+          "decision": "link-only",
+          "label": {
+            "zh": "放学后的点心时间 · 左起第三位",
+            "en": "After-school snacks · third from left",
+            "ja": "放課後のおやつ・左から3人目"
+          },
+          "slot": 3
+        },
+        {
+          "key": "prince-comic",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 2 话《间谍疑云》· 末格左侧",
+            "en": "Episode 2, A spy? · left of the last panel",
+            "ja": "第2話「スパイ疑惑」・最終コマ左"
+          }
+        },
+        {
+          "key": "prince-party",
+          "decision": "link-only",
+          "label": {
+            "zh": "圣诞会 · 右前方的绿臂章",
+            "en": "Christmas party · green armband, front right",
+            "ja": "クリスマス会・右手前の緑の腕章"
+          },
+          "slot": 8
+        },
+        {
+          "key": "prince-clean",
+          "decision": "link-only",
+          "label": {
+            "zh": "《大扫除》· 末格窗边，按画面比对",
+            "en": "Cleanup · by the window in the last panel, visual match",
+            "ja": "「大掃除」・最終コマの窓際、外見で照合"
+          },
+          "identification": "visual-match"
+        }
+      ]
+    },
+    {
+      "characterId": "jinsan-notebooklm-note-kun",
+      "entity": "gemini-notebook",
+      "author": "ジンさん",
+      "profile": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+      "profileCheck": "other/jinuser",
+      "termsUrl": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+      "termsCheck": "other/jinlegal",
+      "notes": {
+        "zh": "作者在角色介绍第 5 节说明了原型，并在博客版权页禁止擅自转载图文。这里只链接该节，不展示或裁切图片。",
+        "en": "Section 5 identifies the character. The blog prohibits unauthorized republication of text and images. We link to that section without reproducing or cropping the art.",
+        "ja": "登場人物紹介の5番でモデルを明記。ブログの著作権欄は文章と画像の無断転載を禁止しているため、紹介箇所へのリンクのみを掲載します。"
+      },
+      "images": [
+        {
+          "key": "jin-note",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 5 节 · noteくん 介绍卡",
+            "en": "Section 5 · Note-kun profile",
+            "ja": "登場人物紹介 5・noteくん"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "malielea-notebooklm-ren",
+      "entity": "gemini-notebook",
+      "author": "malielea",
+      "profile": "https://note.com/malielea_aroma",
+      "profileCheck": "other/malielea_aroma",
+      "termsUrl": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+      "termsCheck": "first/mali",
+      "notes": {
+        "zh": "原文第 ④ 项把 NotebookLM 命名为レン，五人图上方标有同名。未查到合照转载或单独截取头像的许可。",
+        "en": "The fourth profile identifies NotebookLM as レン, matching the label in the group portrait. No grant was found to repost it or crop a separate avatar.",
+        "ja": "本文④の NotebookLM と集合絵の「レン」の表記を照合しました。集合絵の転載とアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "male-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "五人合照 · レン在右起第二位",
+            "en": "Five AI colleagues · Ren, second from right",
+            "ja": "5人の集合絵・右から2人目がレン"
+          },
+          "slot": 4
+        }
+      ]
+    },
+    {
+      "characterId": "atarashia-notebooklm-gemi",
+      "entity": "gemini-notebook",
+      "author": "アタラシア",
+      "profile": "https://note.com/atarashia",
+      "profileCheck": "other/atarashia",
+      "termsUrl": "https://note.com/atarashia/n/n1a5311357c47",
+      "termsCheck": "first/trio",
+      "notes": {
+        "zh": "身份由作者列出的兄弟次序和图中 LM 标记共同确认。未见允许转载合照或裁切头像的声明。",
+        "en": "The birth order in the text and the LM sphere identify the middle figure. Permission to repost or make an avatar remains unconfirmed.",
+        "ja": "本文の兄弟順と絵の「LM」の球から次男を確認。集合絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "trio-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "三兄弟合照 · 中间的 Gemiちゃん",
+            "en": "Three brothers · Gemi-chan in the middle",
+            "ja": "三兄弟の集合絵・中央が Gemiちゃん"
+          },
+          "slot": 2
+        }
+      ]
+    },
+    {
+      "characterId": "yg-chatgpt-portrait",
+      "entity": "chatgpt",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 1 幅。原文为 ChatGPT 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 1 of 10 in YG’s illustrated guide. The link opens the ChatGPT section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の1枚目。原文の ChatGPT の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-1",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 1 幅 · ChatGPT",
+            "en": "Portrait 1 · ChatGPT",
+            "ja": "1枚目・ChatGPT"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-claude-portrait",
+      "entity": "claude",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 2 幅。原文为 Claude 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 2 of 10 in YG’s illustrated guide. The link opens the Claude section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の2枚目。原文の Claude の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 2 幅 · Claude",
+            "en": "Portrait 2 · Claude",
+            "ja": "2枚目・Claude"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-gemini-portrait",
+      "entity": "gemini",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 3 幅。原文为 Gemini 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 3 of 10 in YG’s illustrated guide. The link opens the Gemini section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の3枚目。原文の Gemini の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-3",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 3 幅 · Gemini",
+            "en": "Portrait 3 · Gemini",
+            "ja": "3枚目・Gemini"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-grok-portrait",
+      "entity": "grok",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 4 幅。原文为 Grok 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 4 of 10 in YG’s illustrated guide. The link opens the Grok section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の4枚目。原文の Grok の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-4",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 4 幅 · Grok",
+            "en": "Portrait 4 · Grok",
+            "ja": "4枚目・Grok"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-deepseek-portrait",
+      "entity": "deepseek",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 5 幅。原文为 DeepSeek 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 5 of 10 in YG’s illustrated guide. The link opens the DeepSeek section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の5枚目。原文の DeepSeek の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-5",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 5 幅 · DeepSeek",
+            "en": "Portrait 5 · DeepSeek",
+            "ja": "5枚目・DeepSeek"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-copilot-portrait",
+      "entity": "copilot",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 6 幅。原文为 Copilot 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 6 of 10 in YG’s illustrated guide. The link opens the Copilot section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の6枚目。原文の Copilot の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-6",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 6 幅 · Copilot",
+            "en": "Portrait 6 · Copilot",
+            "ja": "6枚目・Copilot"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-cursor-portrait",
+      "entity": "cursor",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 7 幅。原文为 Cursor 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 7 of 10 in YG’s illustrated guide. The link opens the Cursor section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の7枚目。原文の Cursor の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-7",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 7 幅 · Cursor",
+            "en": "Portrait 7 · Cursor",
+            "ja": "7枚目・Cursor"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-notebooklm-portrait",
+      "entity": "gemini-notebook",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 8 幅。原文为 NotebookLM 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 8 of 10 in YG’s illustrated guide. The link opens the NotebookLM section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の8枚目。原文の NotebookLM の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-8",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 8 幅 · NotebookLM",
+            "en": "Portrait 8 · NotebookLM",
+            "ja": "8枚目・NotebookLM"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-llama-portrait",
+      "entity": "llama",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 9 幅。原文为 Llama 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 9 of 10 in YG’s illustrated guide. The link opens the Llama section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の9枚目。原文の Llama の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-9",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 9 幅 · Llama",
+            "en": "Portrait 9 · Llama",
+            "ja": "9枚目・Llama"
+          }
+        }
+      ]
+    },
+    {
+      "characterId": "yg-suno-portrait",
+      "entity": "suno",
+      "author": "YG｜元編集者・クリエイティブディレクター",
+      "profile": "https://note.com/pokemimi",
+      "profileCheck": "other/pokemimi",
+      "termsUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+      "termsCheck": "first/ten",
+      "notes": {
+        "zh": "YG 的十人图鉴第 10 幅。原文为 Suno 单列小节，未见本图的转载或头像裁切许可。",
+        "en": "Portrait 10 of 10 in YG’s illustrated guide. The link opens the Suno section. No permission to repost or crop an avatar was found.",
+        "ja": "YG の10人の図鑑の10枚目。原文の Suno の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "yg-10",
+          "decision": "link-only",
+          "label": {
+            "zh": "第 10 幅 · Suno",
+            "en": "Portrait 10 · Suno",
+            "ja": "10枚目・Suno"
+          }
+        }
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "characterId": "senpibi-notebook-nooton",
+      "checks": [
+        "creators/senpibi",
+        "creators/senprofile",
+        "creators/senblog"
+      ],
+      "decision": "link-only",
+      "images": [
+        {
+          "key": "senpibi-notebook-nooton-1",
+          "checkedAt": "2026-12-29T05:15:07.855Z",
+          "status": 200,
+          "bytes": 1064960,
+          "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33"
+        }
+      ]
+    },
+    {
+      "characterId": "notebooklm-noto-chan",
+      "checks": [
+        "creators/akky",
+        "creators/akkyprofile",
+        "creators/akkyfeed"
+      ],
+      "decision": "link-only",
+      "images": [
+        {
+          "key": "akky-notebook-14",
+          "checkedAt": "2026-12-29T05:15:06.622Z",
+          "status": 200,
+          "bytes": 64228,
+          "sha256": "dfdd360742b90e49efdce1698d17248c7985c8d0f5c7045e1dda88043fd7d1c7"
+        },
+        {
+          "key": "akky-notebook-15",
+          "checkedAt": "2026-12-29T05:15:06.968Z",
+          "status": 200,
+          "bytes": 318840,
+          "sha256": "1661957349b3eb56a3a895c7fc2839995e68e0cec3a245379d5caacb721165d7"
+        },
+        {
+          "key": "akky-notebook-16",
+          "checkedAt": "2026-12-29T05:15:07.350Z",
+          "status": 200,
+          "bytes": 522556,
+          "sha256": "668ddb81e72bc0fab40bd226874c968dd70075c7a59d802dd3ef08606256b6d9"
+        },
+        {
+          "key": "akky-notebook-17",
+          "checkedAt": "2026-12-29T05:15:07.806Z",
+          "status": 200,
+          "bytes": 578226,
+          "sha256": "363706d0856c08d15cd23bf98926639cfeb14a74f27f5c38b70e4a4d05812147"
+        }
+      ]
+    },
+    {
+      "characterId": "aimbti-notebooklm",
+      "checks": [
+        "creators/merlin",
+        "creators/cute",
+        "creators/merlinprofile"
+      ],
+      "decision": "link-only",
+      "images": [
+        {
+          "key": "merlin-notebooklm-classic",
+          "checkedAt": "2026-12-29T05:14:39.099Z",
+          "status": 200,
+          "bytes": 1892232,
+          "sha256": "c3ac9eb13a85adc8c6e3ac3e7e1a033026fedbe0b016e26132825bf5fca3bcdc"
+        },
+        {
+          "key": "merlin-notebooklm-cute",
+          "checkedAt": "2026-12-29T05:14:39.697Z",
+          "status": 200,
+          "bytes": 2014526,
+          "sha256": "cfdc3300f0046828bc4842c69301f17d692b00d541a25c37b71649fdeffd7511"
+        }
+      ]
+    },
+    {
+      "characterId": "mei-notebooklm-chief-librarian",
+      "checks": [
+        "creators/mei",
+        "creators/meibook",
+        "creators/meiprofile",
+        "creators/meifeed",
+        "secondbook/book2",
+        "secondbook/book2meta"
+      ],
+      "decision": "link-only",
+      "images": [
+        {
+          "key": "mei-notebook-6",
+          "checkedAt": "2026-12-29T05:15:08.437Z",
+          "status": 200,
+          "bytes": 708018,
+          "sha256": "221ecf91d5b9d887bd62871ed07ffe49aba3a9bef8dd0788b613fc56af2d6a3f"
+        },
+        {
+          "key": "mei-notebook-7",
+          "checkedAt": "2026-12-29T05:15:08.377Z",
+          "status": 200,
+          "bytes": 722293,
+          "sha256": "73e837c8f92a73a17c54ad8605a96f630c60654c008fe7acc57b8788afaccf1e"
+        },
+        {
+          "key": "mei-notebook-8",
+          "checkedAt": "2026-12-29T05:15:08.984Z",
+          "status": 200,
+          "bytes": 807211,
+          "sha256": "0027d969815d041f90456a13a3e16a3dcfae41c23fd01788b655ef64082458db"
+        },
+        {
+          "key": "mei-notebook-11",
+          "checkedAt": "2026-12-29T05:15:08.867Z",
+          "status": 200,
+          "bytes": 900781,
+          "sha256": "116ce261e94c6aa2ae1c27e73beed3c504f2fd80108c9cf880e805998a69efb7"
+        },
+        {
+          "key": "mei-notebook-picture-book-1",
+          "checkedAt": "2026-12-29T05:15:09.466Z",
+          "status": 200,
+          "bytes": 1988967,
+          "sha256": "18d2f70a0ff9cd7240d995ddd35727c922b88a38c92a3751037574b5fed7ae76"
+        }
+      ],
+      "additionalImages": [
+        {
+          "key": "mei-notebook-picture-book-2",
+          "decision": "link-only",
+          "label": {
+            "zh": "绘本实验第 2 篇 · 灯下读书的馆长",
+            "en": "Picture book experiment 2 · Reading by lamplight",
+            "ja": "絵本制作の第2回 · 灯りの下で読書する館長"
+          }
+        }
+      ]
+    }
+  ]
+}

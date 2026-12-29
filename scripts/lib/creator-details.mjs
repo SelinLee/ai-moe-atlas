@@ -14,9 +14,11 @@ export { isCreatorDetail };
 
 // The caption is typeset by the atlas, wholly below the artwork. Fixed strokes
 // avoid a font dependency and never simulate a signature from the source.
-async function creditStrip(width, height, channels, handle) {
+export async function creditStrip(width, height, channels, handle) {
   const glyph = {
     '@': [19, 'M12 6v6c0 4 5 2 5-2C17-1 1-1 1 10c0 6 5 10 13 7M12 9c0-6-7-5-7 1s7 5 7 0'],
+    '甶': [21, 'M11 1 8 5M3 5H18V18H3ZM3 11.5H18M10.5 5V18'],
+    '丶': [12, 'M3 10Q6 12 8 16'],
     Z: [13, 'M1 2h10L1 15h10'],
     i: [5, 'M2 6v9M2 1.8V2'],
     p: [12, 'M1 6v13M1 10.5c0-6.4 9-6.4 9 0s-9 6.4-9 0'],

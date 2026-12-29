@@ -9,6 +9,1052 @@
   },
   "records": [
     {
+      "id": "yg-ten-ai-portraits",
+      "category": "sources",
+      "url": "https://note.com/pokemimi/n/na9f9257ca823",
+      "publisher": "YG｜元編集者・クリエイティブディレクター",
+      "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+      "title": {
+        "zh": "YG 的十人 AI 图鉴",
+        "en": "Ten AI personalities by YG",
+        "ja": "YG の10人のAI擬人化図鑑"
+      },
+      "summary": {
+        "zh": "爱点头的 ChatGPT、认真到有点啰嗦的 Claude、只谈手上资料的 NotebookLM。YG 用十幅立绘和十段性格小传，写出日常使用 AI 的不同感受。",
+        "en": "An agreeable ChatGPT, a long-winded Claude and a librarian who sticks to her sources. YG pairs ten illustrations with character sketches inspired by everyday use.",
+        "ja": "すぐにうなずく ChatGPT、丁寧すぎる Claude、渡した資料を守る司書の NotebookLM。YG が日々の使い心地を10枚の絵と人物紹介にした。"
+      },
+      "rights": {
+        "zh": "十幅画分别链接到作者原文中的对应位置。均未查到转载、头像裁切或再分发许可。",
+        "en": "Each of the ten links opens the matching figure in YG’s article. Permissions for reposts, avatar crops and redistribution remain unconfirmed.",
+        "ja": "10点それぞれの掲載箇所へ案内。転載・アイコン制作・再配布の許諾は全点未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-07-15",
+      "publicationDateBasis": "note-publication-time",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:08:42.907Z",
+        "httpStatus": 200,
+        "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/yg-ten-ai-portraits.json",
+        "sha256": "9e227b57ab9acbc6240182a20c1a1881ab421255bba3b55a48837190d8fa9fbe",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "YG｜元編集者・クリエイティブディレクター",
+          "url": "https://note.com/pokemimi"
+        },
+        {
+          "role": "creator-figure",
+          "title": "1 · ChatGPT",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#b779d9f7-d09b-4b2a-adac-c8b1429844f9"
+        },
+        {
+          "role": "creator-figure",
+          "title": "2 · Claude",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#68c3d3b7-c177-4546-abaf-c3e8b5d9974a"
+        },
+        {
+          "role": "creator-figure",
+          "title": "3 · Gemini",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#828204b5-625d-4dfc-911c-ca1e0d1ed1c1"
+        },
+        {
+          "role": "creator-figure",
+          "title": "4 · Grok",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#b96aa27e-fe7d-4d31-be1b-6ce2525d04fa"
+        },
+        {
+          "role": "creator-figure",
+          "title": "5 · DeepSeek",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#66a6ce29-1218-46d5-a68e-1999f7f12c4a"
+        },
+        {
+          "role": "creator-figure",
+          "title": "6 · Copilot",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#7ec0c443-3c25-4033-8147-e023760f1e23"
+        },
+        {
+          "role": "creator-figure",
+          "title": "7 · Cursor",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#403db6e9-cac7-4b02-a853-f2ddc7c4d883"
+        },
+        {
+          "role": "creator-figure",
+          "title": "8 · NotebookLM",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#40e80e27-cbb2-487f-a334-ac278a7e60fe"
+        },
+        {
+          "role": "creator-figure",
+          "title": "9 · Llama",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#81cc3ab1-6414-4f23-8f03-9158f4449012"
+        },
+        {
+          "role": "creator-figure",
+          "title": "10 · Suno",
+          "url": "https://note.com/pokemimi/n/na9f9257ca823#2bb9b859-ef46-4191-b765-affd0ad714eb"
+        }
+      ]
+    },
+    {
+      "id": "jinsan-digital-spirits",
+      "category": "sources",
+      "url": "https://jinsan-blog.com/torisetsu/",
+      "publisher": "ジンさん",
+      "sourceTitle": "ブログの説明書♪",
+      "title": {
+        "zh": "ジンさん的角色介绍 · 资料精灵 noteくん",
+        "en": "Jin’s blog cast · Note-kun, the document sprite",
+        "ja": "ジンさんの登場人物紹介・資料の妖精 noteくん"
+      },
+      "summary": {
+        "zh": "从 Gemini、NotebookLM 到 ChatGPT，作者讲述三位博客常客的诞生。第 5 节介绍负责整理资料的绿色眼镜精灵。",
+        "en": "Jin explains how Gemini, NotebookLM and ChatGPT became regulars on the blog. Section 5 introduces a little green sprite with glasses.",
+        "ja": "Gemini、NotebookLM、ChatGPT をモデルにしたブログの仲間たちの誕生秘話。5番目に登場するのは緑の眼鏡の妖精。"
+      },
+      "rights": {
+        "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+        "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+        "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-10-24",
+      "publicationDateBasis": "article-published-time",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:08:29.684Z",
+        "httpStatus": 200,
+        "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/jinsan-digital-spirits.json",
+        "sha256": "49daef55d9f878bdf364afd071da518be5ba411fd5af2c1c354fea337c7036a9",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "ジンさん",
+          "url": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/"
+        },
+        {
+          "role": "terms",
+          "title": "著作権・リンクについて",
+          "url": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/"
+        },
+        {
+          "role": "creator-figure",
+          "title": "5. noteくん",
+          "url": "https://jinsan-blog.com/torisetsu/#toc6"
+        }
+      ]
+    },
+    {
+      "id": "malielea-five-ai-colleagues",
+      "category": "sources",
+      "url": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+      "publisher": "malielea",
+      "sourceTitle": "妄想擬人化録｜もしAIがイケメンだったら（ChatGPT・Gemini・Claude他）",
+      "title": {
+        "zh": "malielea 的五位 AI 职场人",
+        "en": "Five AI colleagues by malielea",
+        "ja": "malielea のAIイケメン5人組"
+      },
+      "summary": {
+        "zh": "作者给五款 AI 安排职业。NotebookLM 化身公务员 Ren，出现在五人合照右起第二位。",
+        "en": "Five tools get five professions. NotebookLM becomes Ren, a civil servant standing second from the right.",
+        "ja": "5つのAIに職業を設定。NotebookLM は官僚のレンとして集合絵の右から2人目に登場する。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2025-09-24",
+      "publicationDateBasis": "note-publication-time",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:08:29.722Z",
+        "httpStatus": 200,
+        "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/malielea-five-ai-colleagues.json",
+        "sha256": "7e9053479b0f3f23897872612386a3a0798d5c3a3334b374768d2bd915c98a6f",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "malielea",
+          "url": "https://note.com/malielea_aroma"
+        },
+        {
+          "role": "creator-figure",
+          "title": "AI擬人化イケメン編 · レン",
+          "url": "https://note.com/malielea_aroma/n/ne7576e1ea848#ca8ee691-5e71-437a-9627-1aac72b46d2c"
+        }
+      ]
+    },
+    {
+      "id": "atarashia-three-ai-brothers",
+      "category": "sources",
+      "url": "https://note.com/atarashia/n/n1a5311357c47",
+      "publisher": "アタラシア",
+      "sourceTitle": "AI三兄弟と過ごすポンコツな日々",
+      "title": {
+        "zh": "アタラシア与 AI 三兄弟",
+        "en": "The three AI brothers by アタラシア",
+        "ja": "アタラシアとAI三兄弟"
+      },
+      "summary": {
+        "zh": "切换深色模式的小插曲，引出了三兄弟的分工。抱着书站在画面中间的是老二 NotebookLM。",
+        "en": "A dark-mode mix-up introduces three brothers and their jobs. NotebookLM, the middle brother, carries an armful of books.",
+        "ja": "ダークモードの設定を巡る出来事から三兄弟の役割が見えてくる。中央で本を抱えているのが次男の NotebookLM。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-08-19",
+      "publicationDateBasis": "note-publication-time",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:08:39.119Z",
+        "httpStatus": 200,
+        "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/atarashia-three-ai-brothers.json",
+        "sha256": "8bd135468a5b7843906c1cc1ff0740c2d9a148ee6588b9a09cde7281055ea986",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "アタラシア",
+          "url": "https://note.com/atarashia"
+        },
+        {
+          "role": "creator-figure",
+          "title": "AI三兄弟 · Gemiちゃん",
+          "url": "https://note.com/atarashia/n/n1a5311357c47#dffeafbb-daee-4f2f-a6e4-98d7e407f317"
+        }
+      ]
+    },
+    {
+      "id": "meimei-notebooklm-picture-book-2",
+      "category": "sources",
+      "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+      "publisher": "MeiMei",
+      "sourceTitle": "複数の画像とプロンプトだけで童話を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+      "title": {
+        "zh": "MeiMei · 绘本实验第二篇与灯下读书的 NotebookLM 馆长",
+        "en": "MeiMei · A second picture book and the NotebookLM librarian reading by lamplight",
+        "ja": "MeiMei · 絵本制作の第2回と灯りの下で読書する NotebookLM 館長"
+      },
+      "summary": {
+        "zh": "MeiMei 把六张不同主题的图交给 Gemini Notebook，做出一本以熊猫为主角的绘本。正文第一幅插图是坐在书架旁读书的 NotebookLM 馆长。",
+        "en": "MeiMei gave Gemini Notebook six unrelated images and got a picture book about a panda. The first illustration in the article shows the NotebookLM librarian reading beside the shelves.",
+        "ja": "題材の違う6枚の絵から、Gemini Notebook でパンダが主人公の絵本を制作。記事の挿絵1枚目には、書棚のそばで本を読む NotebookLM 館長が登場します。"
+      },
+      "rights": {
+        "zh": "插图为 267 × 362 像素。未查到转载、制作头像或再分发许可，本站只链接作者原文和插图位置。",
+        "en": "The illustration measures 267 × 362 pixels. Permission to repost, crop avatars or redistribute remains unconfirmed. Links lead to the article and figure.",
+        "ja": "挿絵は267 × 362ピクセル。転載・アイコン加工・再配布の許可は未確認のため、記事と掲載箇所へのリンクのみ紹介します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-09-05",
+      "publicationDateBasis": "note-publication-time",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T06:14:06.474Z",
+        "httpStatus": 200,
+        "scope": "Matched the first figure in the second article to its NotebookLM caption, byline and original dimensions. No permission to mirror or crop was found. Only the original article and figure are linked."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/meimei-notebooklm-picture-book-2.json",
+        "sha256": "bc4c2463af0e10516d20e8a2905ff1d0b4fb92d247dd3afbc12eda4494e8aedc",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "MeiMei",
+          "url": "https://note.com/happy_bibi88"
+        },
+        {
+          "role": "creator-figure",
+          "title": "NotebookLM · 267 × 362",
+          "url": "https://note.com/happy_bibi88/n/n7bab7292393b#29187f05-dab2-4540-bfce-a7b597a82e87"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "MeiMei · NotebookLM で制作した絵本と館長の挿絵",
+          "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56"
+        },
+        {
+          "role": "related-author-publication",
+          "title": "MeiMei · AI 三銃士と NotebookLM 館長の設定",
+          "url": "https://note.com/happy_bibi88/n/n3c1f66e31095"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-treasurer",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2133848807054205072",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "会計 NotebookLM（ノートブックLM）",
+      "title": {
+        "zh": "AI 生徒会 · 对手学校的会计 NotebookLM",
+        "en": "AI Student Council · NotebookLM, rival school treasurer",
+        "ja": "AI生徒会・ライバル校の会計 NotebookLM"
+      },
+      "summary": {
+        "zh": "木村一樹为这位重视出处的会计配上了文件夹和麦克风。另附学生会合照、放学场景和圣诞会原帖。",
+        "en": "木村一樹 gives the meticulous treasurer a folder and a microphone. Follow the council portrait, after-school scene and Christmas party posts.",
+        "ja": "木村一樹が資料とマイクを持つ会計を紹介。集合絵、放課後、クリスマス会の投稿もたどれる。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-18",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:12:59.766Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-treasurer.json",
+        "sha256": "a02e6fc19d1623450666930ee950389a294b4c24b6d65c95820d311b18a8bead",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 864 × 1152 JPEG",
+          "url": "https://pbs.twimg.com/media/HZz0K6ybEAAMRLz.jpg?name=orig"
+        },
+        {
+          "role": "creator-publication",
+          "title": "【AI擬人化】ライバル校 生徒会、登場",
+          "url": "https://x.com/prince_tekko/status/2133847259519590616"
+        },
+        {
+          "role": "creator-publication",
+          "title": "放課後のライバル校は、だいたいこんな感じです。",
+          "url": "https://x.com/prince_tekko/status/2133849494110499049"
+        },
+        {
+          "role": "creator-publication",
+          "title": "【AI擬人化】AI生徒会のクリスマス（ライバル校）",
+          "url": "https://x.com/prince_tekko/status/2136436240929222830"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-ep-1",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2133524101767823710",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】第1話：宣戦布告",
+      "title": {
+        "zh": "AI 生徒会 · 宣战",
+        "en": "AI Student Council · The challenge",
+        "ja": "AI生徒会・宣戦布告"
+      },
+      "summary": {
+        "zh": "对手学校会长 DeepSeek 向 Genspark 发出文化祭挑战。两边一谈预算，Perplexity 就开始埋头算账。",
+        "en": "DeepSeek challenges Genspark to a school festival showdown. Then the budgets come up and Perplexity starts checking the math.",
+        "ja": "ライバル校の会長 DeepSeek が Genspark に文化祭での勝負を挑む。予算の話になると Perplexity が計算を始める。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-17",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:31:01.002Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-ep-1.json",
+        "sha256": "b41d7fa39c3f9456f25e2d7c7efd6f7d4ad8b23e1c9482a1f65b086e07175653",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2133524101767823710&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HZvMwZNbIAAZbnK.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】第2話：スパイ疑惑",
+          "url": "https://x.com/prince_tekko/status/2134270452717724117"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-ep-2",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2134270452717724117",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】第2話：スパイ疑惑",
+      "title": {
+        "zh": "AI 生徒会 · 间谍疑云",
+        "en": "AI Student Council · A suspected spy",
+        "ja": "AI生徒会・スパイ疑惑"
+      },
+      "summary": {
+        "zh": "Gemini 和对手学校的会计 NotebookLM 是表亲。为了查清她们交换的文件，Grok 和 Perplexity 守在校门口。",
+        "en": "Gemini and NotebookLM, the rival school treasurer, are cousins. Grok and Perplexity stake out the gate to find out what they are exchanging.",
+        "ja": "Gemini とライバル校の会計 NotebookLM はいとこ。手渡す書類が気になった Grok と Perplexity が校門で張り込む。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-19",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:13:02.971Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-ep-2.json",
+        "sha256": "cf5c73d9b799397beb18075f4aba767b8b26681eba15417c8af8960d160be621",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HZ5zkD-aoAALBp9.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】第1話：宣戦布告",
+          "url": "https://x.com/prince_tekko/status/2133524101767823710"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：合宿の行き先相談",
+          "url": "https://x.com/prince_tekko/status/2134620031388663852"
+        },
+        {
+          "role": "creator-publication",
+          "title": "会計 NotebookLM（ノートブックLM）",
+          "url": "https://x.com/prince_tekko/status/2133848807054205072"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-camp",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2134620031388663852",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：合宿の行き先相談",
+      "title": {
+        "zh": "AI 生徒会 · 合宿去哪儿",
+        "en": "AI Student Council · Where should we go for camp?",
+        "ja": "AI生徒会・合宿の行き先相談"
+      },
+      "summary": {
+        "zh": "Gemini 随口问起合宿地点，Claude 和 Perplexity 却认真地查起各地的票价和天气。",
+        "en": "Gemini asks for a camp destination. Claude and Perplexity bring back stacks of research on fares and rainfall.",
+        "ja": "Gemini が何気なく合宿先を尋ねると、Claude と Perplexity が運賃や降水確率まで調べ始める。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-20",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:33:29.827Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-camp.json",
+        "sha256": "2dfdd629384866765c791e38405014abb9d83d59d50f00ed265f466e006034bf",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2134620031388663852&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HZ-xhlUasAAUKos.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】第2話：スパイ疑惑",
+          "url": "https://x.com/prince_tekko/status/2134270452717724117"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】第3話：転入生",
+          "url": "https://x.com/prince_tekko/status/2135004043215011889"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-ep-3",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2135004043215011889",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】第3話：転入生",
+      "title": {
+        "zh": "AI 生徒会 · 转学生",
+        "en": "AI Student Council · The transfer student",
+        "ja": "AI生徒会・転入生"
+      },
+      "summary": {
+        "zh": "GitHub Copilot 转入本校，对手学校的副会长也叫 Copilot。会议记录里的名字让 Claude 犯了难。",
+        "en": "GitHub Copilot transfers in. The rival school already has a vice president named Copilot. Claude has to distinguish the two in her minutes.",
+        "ja": "GitHub Copilot が転入してきた。ライバル校の副会長も Copilot。議事録を取る Claude が頭を抱える。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-21",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:31:03.149Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-ep-3.json",
+        "sha256": "2f878eda3085373a43a540791065723cb97624a4a6a34f19b9a4581816d4e269",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2135004043215011889&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaEOxBFacAACQhs.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：合宿の行き先相談",
+          "url": "https://x.com/prince_tekko/status/2134620031388663852"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：新モデル、出ました",
+          "url": "https://x.com/prince_tekko/status/2135332326725108096"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-model",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2135332326725108096",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：新モデル、出ました",
+      "title": {
+        "zh": "AI 生徒会 · 新模型来了",
+        "en": "AI Student Council · A new model arrives",
+        "ja": "AI生徒会・新モデル、出ました"
+      },
+      "summary": {
+        "zh": "Gemini 刚宣布新模型，Perplexity 已经忙了一整夜。会长也想赶在前面。",
+        "en": "Gemini announces a model and Perplexity pulls an all-nighter. The president wants to be first, too.",
+        "ja": "Gemini の新モデル発表を聞いて徹夜する Perplexity。会長も一番乗りを狙う。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-22",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:33:33.029Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-model.json",
+        "sha256": "ca8ad990599090c2f66318d52a09c61598ebd2b1be22e090c861ffca074e839a",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2135332326725108096&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaI5Wj_aEAAPMrB.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】第3話：転入生",
+          "url": "https://x.com/prince_tekko/status/2135004043215011889"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：舞台袖の実況",
+          "url": "https://x.com/prince_tekko/status/2135693248106737836"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-stage",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2135693248106737836",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：舞台袖の実況",
+      "title": {
+        "zh": "AI 生徒会 · 后台实况",
+        "en": "AI Student Council · Live from backstage",
+        "ja": "AI生徒会・舞台袖の実況"
+      },
+      "summary": {
+        "zh": "年末漫才大会开场前，Suno 在后台追踪 Qwen、Notion AI、Midjourney 和 Manus 的准备进度。",
+        "en": "Just before the comedy show, Suno checks in on Qwen, Notion AI, Midjourney and Manus backstage.",
+        "ja": "年末漫才大会の開演直前。Suno が舞台袖から Qwen、Notion AI、Midjourney、Manus の様子を伝える。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-23",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:33:35.295Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-stage.json",
+        "sha256": "52cd9db123de929c3469248558b084fb1cf44bc2cca913be4d43f1fbed177c2c",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2135693248106737836&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaOBhJzb0AAuaJl.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：新モデル、出ました",
+          "url": "https://x.com/prince_tekko/status/2135332326725108096"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】生徒会 番外編：クリスマスの記憶",
+          "url": "https://x.com/prince_tekko/status/2136444218780574056"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-story",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2136444218780574056",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】生徒会 番外編：クリスマスの記憶",
+      "title": {
+        "zh": "AI 生徒会 · 圣诞记忆",
+        "en": "AI Student Council · Christmas memories",
+        "ja": "AI生徒会・クリスマスの記憶"
+      },
+      "summary": {
+        "zh": "聚会散场，ChatGPT 和 Claude 一起收拾圣诞树。两人对过去的圣诞节有着不同的记忆。",
+        "en": "ChatGPT and Claude take down the tree after the party. Their memories of past Christmases do not quite match.",
+        "ja": "パーティーの後、ツリーを片付ける ChatGPT と Claude。これまでのクリスマスの記憶が少し食い違う。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-25",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:31:12.713Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-story.json",
+        "sha256": "3726d774ae5d3402026b60afde4aaba3203c2690305269000b81eff65018a9c3",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2136444218780574056&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaYsnqsaoAAwoas.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：舞台袖の実況",
+          "url": "https://x.com/prince_tekko/status/2135693248106737836"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：校内放送",
+          "url": "https://x.com/prince_tekko/status/2136789672127082499"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-radio",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2136789672127082499",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：校内放送",
+      "title": {
+        "zh": "AI 生徒会 · 校园广播",
+        "en": "AI Student Council · School radio",
+        "ja": "AI生徒会・校内放送"
+      },
+      "summary": {
+        "zh": "ChatGPT 一人接下午间广播。教室里的 Claude 和 Grok 越听越觉得嘉宾们说话很像。",
+        "en": "ChatGPT takes the lunchtime broadcast. In class, Claude and Grok notice that all the guests sound strangely alike.",
+        "ja": "昼の放送を担当する ChatGPT。教室で聴く Claude と Grok は、どのゲストの受け答えもそっくりだと気づく。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:33:37.502Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-radio.json",
+        "sha256": "75e34e803f3273d035c2dce9a96a881c51db273486d5aeaedf1bcebaa394d25f",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2136789672127082499&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HadmwbUbUAAq5FF.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】生徒会 番外編：クリスマスの記憶",
+          "url": "https://x.com/prince_tekko/status/2136444218780574056"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：席替え",
+          "url": "https://x.com/prince_tekko/status/2137106329353535822"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-seating",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2137106329353535822",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：席替え",
+      "title": {
+        "zh": "AI 生徒会 · 换座位",
+        "en": "AI Student Council · Changing seats",
+        "ja": "AI生徒会・席替え"
+      },
+      "summary": {
+        "zh": "Claude 的行李太多，Perplexity 推来小车。新成员 Codex 已经把箱子打包好了。",
+        "en": "Perplexity brings a cart for Claude’s belongings. Newcomer Codex has already packed the boxes.",
+        "ja": "荷物の多い Claude のために Perplexity が台車を持ってくる。新入りの Codex はもう荷造りを終えている。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-27",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:31:08.215Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-seating.json",
+        "sha256": "5b4aad26bbcc4124b9c8aa85992851e3fe4ae1d918a900a0560560c7d8fb0e77",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2137106329353535822&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaiGev9aEAEPeXN.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：校内放送",
+          "url": "https://x.com/prince_tekko/status/2136789672127082499"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：大掃除",
+          "url": "https://x.com/prince_tekko/status/2137522464376905869"
+        }
+      ]
+    },
+    {
+      "id": "prince-council-clean",
+      "category": "sources",
+      "url": "https://x.com/prince_tekko/status/2137522464376905869",
+      "publisher": "木村一樹@旧プリンス鉄鋼",
+      "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：大掃除",
+      "title": {
+        "zh": "AI 生徒会 · 大扫除",
+        "en": "AI Student Council · Cleanup day",
+        "ja": "AI生徒会・大掃除"
+      },
+      "summary": {
+        "zh": "Notion AI 请 Manus 搬走闲置物品。学生会室逐渐搬空，窗边还有两人在擦玻璃。",
+        "en": "Notion AI asks Manus to move everything unused into the hall. The room empties out while two members clean the windows.",
+        "ja": "Notion AI が使っていない物を廊下へ運ぶよう Manus に頼む。部屋が空になっていく中、窓際では2人がガラスを拭いている。"
+      },
+      "rights": {
+        "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+        "en": "No permission found to repost, crop an avatar or redistribute this image.",
+        "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-29",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "x-embedded-post-time-jst",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "attemptedAt": "2026-12-29T05:30:58.837Z",
+        "httpStatus": 200,
+        "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-29/prince-council-clean.json",
+        "sha256": "54bd7e36e49de6f5cc65a6a6f8d7506e3baab61b8a2d4ddc603e362b0db7cb29",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "木村一樹@旧プリンス鉄鋼",
+          "url": "https://x.com/prince_tekko"
+        },
+        {
+          "role": "official-embed",
+          "title": "X · 埋め込み投稿",
+          "url": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light"
+        },
+        {
+          "role": "creator-original-file",
+          "title": "X · 2048 × 2048 JPEG",
+          "url": "https://pbs.twimg.com/media/HaoBQyEbEAEcvmQ.jpg?name=orig"
+        },
+        {
+          "role": "same-series-source",
+          "title": "【AI擬人化4コマ】AI生徒会の日常：席替え",
+          "url": "https://x.com/prince_tekko/status/2137106329353535822"
+        },
+        {
+          "role": "creator-publication",
+          "title": "会計 NotebookLM（ノートブックLM）",
+          "url": "https://x.com/prince_tekko/status/2133848807054205072"
+        }
+      ]
+    },
+    {
       "category": "sources",
       "id": "akky-notebooklm-noto-chan-original",
       "url": "https://note.com/calm_prawn8319/n/n14d047c28437",

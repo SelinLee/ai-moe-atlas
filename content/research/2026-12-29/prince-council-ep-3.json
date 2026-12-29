@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:31:03.149Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2135004043215011889",
+  "sourceTitle": "【AI擬人化4コマ】第3話：転入生",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-21T13:26:45.000Z",
+  "publicationDate": "2026-12-21",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2135004043215011889/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2135004043215011889&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "status": 200,
+    "observedAt": "2026-12-29T05:31:03.149Z",
+    "sha256": "d9ffa460e486bf18fb8891f1a3aec2e13ccf941a150083e15cc885e0cf21f1ff"
+  },
+  "captionCheck": {
+    "id": "princemore/2135004043215011889",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2135004043215011889",
+    "status": 200,
+    "observedAt": "2026-12-29T05:30:58.415Z",
+    "sha256": "5020817029b078443c8fa4c0e9d21057395a75d07a3d31f30cb3b9e756a0b6cc"
+  },
+  "originals": [
+    {
+      "key": "prince-third",
+      "source": "https://pbs.twimg.com/media/HaEOxBFacAACQhs.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2135004043215011889",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:23.265Z",
+      "sha256": "bdd4831fec0a0fc4c73ef2150d621dbf61cd40095b7a530c7657f27ff55f0804",
+      "bytes": 1111606,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "position": 1,
+      "title": "【AI擬人化4コマ】第3話：転入生",
+      "publishedAt": "2026-12-21T13:26:45.000Z",
+      "captionSha256": "ee21d0fddf4b0eac50b8894554f06afacb9f2f8bd265614a3d21e977de3a38da",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2135004043215011889&lang=ja&theme=light",
+      "originalUse": "link-only"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

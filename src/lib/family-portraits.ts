@@ -1,5 +1,7 @@
 import data from '../../content/research/2026-12-26/family-portraits.json';
 import notebook from '../../content/research/2026-12-26/notebook-creator-sources.json';
+import illustrated from '../../content/research/2026-12-29/illustrated-ai-portraits.json';
+import { characters } from './data';
 import { repo } from './paths';
 import type { Locale } from './i18n';
 
@@ -9,14 +11,21 @@ export const artistCredit = (name:string, basis?:string) =>
   basis === individual.scope ? name + ' (@' + individual.handle + ')' : '@' + name;
 const embed = data.checks.find(c => c.id === individual.check)?.url;
 const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
-const proofRoot = repo + '/blob/' + revision + '/content/research/2026-12-26/';
+const proofRoot = repo + '/blob/' + revision + '/content/research/';
+const latestProof = proofRoot + '2026-12-29/illustrated-ai-portraits.json';
 const collections = [
-  { snapshot: data, proof: proofRoot + 'family-portraits.json' },
-  { snapshot: notebook, proof: proofRoot + 'notebook-creator-sources.json' },
+  { snapshot: data, proof: proofRoot + '2026-12-26/family-portraits.json' },
+  { snapshot: notebook, proof: proofRoot + '2026-12-26/notebook-creator-sources.json' },
+  { snapshot: illustrated, proof: latestProof },
 ];
-const files = new Map([...data.files, ...notebook.files].map(file => [file.key, file]));
+const files = new Map([...data.files, ...notebook.files, ...illustrated.files].map(file => [file.key, file]));
+const rechecked = new Map(illustrated.rechecks.flatMap(group => group.images.map(image => [image.key, image.checkedAt] as const)));
 export const portraitSources = new Map(collections.flatMap(({ snapshot, proof }) => snapshot.subjects.map(subject => {
-  const images = subject.images.map((binding, index) => {
+  // Append later sightings without changing published figure numbers or the original review.
+  const additions = illustrated.rechecks.find(r => r.characterId === subject.characterId)?.additionalImages;
+  const notes = additions?.length ? characters.find(c => c.id === subject.characterId)?.provenanceNote
+    : 'notes' in subject ? subject.notes : undefined;
+  const images = [...subject.images, ...(additions ?? [])].map((binding, index) => {
     const file = files.get(binding.key);
     if (!file || file.author !== subject.author) throw new Error('Missing image evidence for ' + binding.key);
     const page = index + 1;
@@ -25,6 +34,8 @@ export const portraitSources = new Map(collections.flatMap(({ snapshot, proof })
       ...file, ...binding, page, id: 'creator-file-' + page,
       // Use the creator's own "Open original" links for these two editions.
       publication: 'site' in file && file.site === 'aimbti' ? file.source : file.post + (anchor ? '#' + anchor : ''),
+      alternatePost: 'embed' in file ? file.embed : undefined,
+      verifiedAt: rechecked.get(file.key) ?? file.checkedAt,
       variant: 'variant' in binding ? binding.variant : null,
     };
   });
@@ -33,11 +44,28 @@ export const portraitSources = new Map(collections.flatMap(({ snapshot, proof })
     (!('sourceKey' in g) || g.sourceKey === detail.key));
   if (detail && !grant) throw new Error('Missing statement for ' + detail.key);
   return [subject.characterId, {
-    ...subject, images, proof, notes: 'notes' in subject ? subject.notes : undefined,
+    ...subject, images, proof, notes,
+    recheck: images.some(image => rechecked.has(image.key)) ? latestProof : undefined,
     detail, grant, embed: grant === individual ? embed : undefined,
   }] as const;
 })));
 export type PortraitSources = NonNullable<ReturnType<typeof portraitSources.get>>;
+
+// A post can contain several designs, and a character can reappear in another
+// post. Link to the exact reviewed figure instead of the author's first page.
+type Appearance = { id:string; page:string; name:Record<Locale,string> };
+export const appearances = new Map<string, Appearance[]>();
+const expanded = illustrated.rechecks.filter(group => group.additionalImages?.length);
+for (const row of [...illustrated.subjects, ...expanded]) {
+  const character = characters.find(c => c.id === row.characterId)!;
+  for (const file of portraitSources.get(character.id)!.images) {
+    const list = appearances.get(file.post) ?? [];
+    if (!list.some(item => item.id === character.id)) {
+      list.push({id:character.id, page:file.id, name:character.name});
+    }
+    appearances.set(file.post, list);
+  }
+}
 
 const specificText = {
   zh: {statement:'本图二创说明', solo:'正面像', file:'作者高清原图', embedded:'查看原帖嵌入版'},
@@ -50,6 +78,11 @@ export function portraitTerms(lang:Locale, basis?:string) {
     : portraitText[lang];
 }
 export const sheetLinks = specificText;
+export const reviewLabels = {
+  zh: {again:'最新复核记录', versions:'查看同家族版本', series:'同篇角色', art:'作者原图'},
+  en: {again:'Latest recheck', versions:'Compare family designs', series:'In the same article', art:'Original art'},
+  ja: {again:'再確認の記録', versions:'同じAIの別デザイン', series:'同じ記事のキャラクター', art:'作者の原画'},
+};
 
 export const portraitText = {
   zh: {

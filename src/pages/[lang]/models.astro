@@ -6,7 +6,7 @@ import { locales, t, type Locale } from '../../lib/i18n';
 import { baselineText } from '../../lib/baselines';
 import { revisionLink, revisionText } from '../../lib/artwork-revisions';
 import { originalReviews, originalLabels } from '../../lib/creator-originals';
-import { portraitText } from '../../lib/family-portraits';
+import { portraitText, reviewLabels } from '../../lib/family-portraits';
 import { families } from '../../lib/family-index';
 import { path, repo } from '../../lib/paths';
 import { familyRoute, whaleText } from '../../lib/whale-text';
@@ -63,14 +63,21 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
           <div><span class="eyebrow">{e.provider}</span><h2>{e.name}</h2></div>
           <span class={`baseline-status ${state}`}>{b[state]}</span>
         </header>
-        {members.length > 1 && <details class="family-members">
+        {members.length > 1 && <details class="family-members" open={state === 'candidate'}>
           <summary>{b.versions} · <span>{members.length}</span></summary>
           <ul>
-            {members.map(({character, words}) => <li data-identity={words}>
-              <a href={characterURL(character.id)}>
+            {members.map(({character, words, reviewed}) => <li data-identity={words}>
+              {reviewed ? <div class="source-option">
+                <a data-family-review data-reviewed-character={character.id} href={characterURL(character.id) + '#creator-gallery'}>
+                  <strong>{character.name[lang]}</strong>
+                  <small>{reviewed.author.split('｜')[0]} · {portraitText[lang].checked} <span class="review-total">· {reviewed.images.length} →</span></small>
+                </a>
+                <a class="source-jump" href={reviewed.images[0].publication} target="_blank" rel="noopener noreferrer"
+                  aria-label={reviewLabels[lang].art + ' · ' + character.name[lang]}>{reviewLabels[lang].art} ↗</a>
+              </div> : <a href={characterURL(character.id)}>
                 <strong>{character.name[lang]}</strong>
                 <small>{character.attribution.map(a => a.name).join(' → ')} · {character.downloadable ? s.downloadable : s.sourceOnly}</small>
-              </a>
+              </a>}
             </li>)}
           </ul>
         </details>}
@@ -97,7 +104,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
             <Icon name="external" size={15}/><span>{b[item.variant]}<small>{item.character.author} · {b.artist}</small></span>
           </a>)}
         </section>}
-        {sourceGroups.map(group => (
+        {!(state === 'candidate' && members.length > 1) && sourceGroups.map(group => (
           <a class="text-link original-review-link" data-family-review data-reviewed-character={group.characterId}
             href={characterURL(group.characterId) + '#creator-gallery'}>
             {(sourceGroups.length > 1 || group.characterId !== c?.id) && <>{group.author.split('｜')[0]} · </>}
@@ -161,6 +168,12 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   .family-members a {display:grid;gap:4px;padding:9px 10px;border-top:1px solid var(--border)}
   .family-members small {font-size:12px;color:var(--muted)}
   .family-members a:hover,.family-members a:focus-visible {background:var(--mint)}
+  .source-option {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-top:1px solid var(--border)}
+  .source-option a {border:none}
+  .source-option .source-jump {color:var(--green);font-size:12px;line-height:1.4;max-width:7.5em}
+  .models-grid[data-single] [data-state=candidate] {grid-column:1/-1}
+  .models-grid[data-single] [data-state=candidate] .family-members ul {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));max-height:none}
+  .models-grid[data-single] .source-option {height:100%}
   .original-review-link {font-size:13px;align-self:start;max-width:100%;overflow-wrap:anywhere}
   .review-total {white-space:nowrap}
   .family-review {border-top:1px solid var(--border);padding-top:12px;margin-top:auto;font-size:13px}

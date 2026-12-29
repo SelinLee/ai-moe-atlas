@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:31:12.713Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2136444218780574056",
+  "sourceTitle": "【AI擬人化4コマ】生徒会 番外編：クリスマスの記憶",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-25T12:49:29.000Z",
+  "publicationDate": "2026-12-25",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2136444218780574056/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2136444218780574056&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "status": 200,
+    "observedAt": "2026-12-29T05:31:12.713Z",
+    "sha256": "7d819fd0caa10f56f7c78fdfea2a26cb4e1bcceb4b6d5d20d19347136e2fb1c8"
+  },
+  "captionCheck": {
+    "id": "princemore/2136444218780574056",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2136444218780574056",
+    "status": 200,
+    "observedAt": "2026-12-29T05:31:00.044Z",
+    "sha256": "79b27cb41455ed7b5b535e79a417d634b04179a632b17b63e99ddb54136d68dd"
+  },
+  "originals": [
+    {
+      "key": "prince-story",
+      "source": "https://pbs.twimg.com/media/HaYsnqsaoAAwoas.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2136444218780574056",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:24.203Z",
+      "sha256": "ee4aceee21cd542e6c2f4062ca2db8f1f2222ba06823a69c84e176456e65ba65",
+      "bytes": 922350,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "position": 1,
+      "title": "【AI擬人化4コマ】生徒会 番外編：クリスマスの記憶",
+      "publishedAt": "2026-12-25T12:49:29.000Z",
+      "captionSha256": "c2368e3589fff9a6b732e39f1ed128c5572c2dd8db42a426405cf505ae537708",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2136444218780574056&lang=ja&theme=light",
+      "originalUse": "link-only"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

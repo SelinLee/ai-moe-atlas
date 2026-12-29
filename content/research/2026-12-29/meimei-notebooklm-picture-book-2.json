@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T06:14:06.474Z",
+  "httpStatus": 200,
+  "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+  "sourceTitle": "複数の画像とプロンプトだけで童話を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+  "publisher": "MeiMei",
+  "creatorProfile": "https://note.com/happy_bibi88",
+  "publishedAt": "2026-09-05T02:05:02.000+09:00",
+  "publicationDate": "2026-09-05",
+  "publicationDateBasis": "note-publication-time",
+  "source": {
+    "id": "secondbook/book2",
+    "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+    "status": 200,
+    "observedAt": "2026-12-29T06:14:06.474Z",
+    "sha256": "b32d8d31cb674f3e789e4802a1c6bf97f1714e55b6e8304f1cf86d9beb6f9bb0",
+    "fragmentCheck": {
+      "observedAt": "2026-12-29T06:15:08.162Z",
+      "anchors": [
+        "29187f05-dab2-4540-bfce-a7b597a82e87"
+      ],
+      "positions": [
+        1
+      ]
+    }
+  },
+  "captionCheck": {
+    "id": "secondbook/book2meta",
+    "url": "https://note.com/api/v3/notes/n7bab7292393b",
+    "status": 200,
+    "observedAt": "2026-12-29T06:14:06.478Z",
+    "sha256": "3f8a99fbdc1aa6fa4c769067dcd0e3b70024aeaea35302f5275f7eb2264fa9be"
+  },
+  "originals": [
+    {
+      "key": "mei-notebook-picture-book-2",
+      "source": "https://assets.st-note.com/img/1788541256-Zjb1ORK0hwXFfy5UYLTINi2W.png",
+      "post": "https://note.com/happy_bibi88/n/n7bab7292393b",
+      "anchor": "29187f05-dab2-4540-bfce-a7b597a82e87",
+      "position": 1,
+      "status": 200,
+      "checkedAt": "2026-12-29T06:14:32.122Z",
+      "sha256": "eb79cefa6572be8fc4915cfa49cac8cccbcc9ed7cbc4eec1f12085cb0da79a47",
+      "bytes": 54815,
+      "width": 267,
+      "height": 362,
+      "format": "png",
+      "alpha": false,
+      "author": "MeiMei",
+      "kind": "portrait",
+      "title": "複数の画像とプロンプトだけで童話を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+      "publishedAt": "2026-09-05T02:05:02.000+09:00",
+      "originalUse": "link-only"
+    }
+  ],
+  "scope": "Matched the first figure in the second article to its NotebookLM caption, byline and original dimensions. No permission to mirror or crop was found. Only the original article and figure are linked."
+}

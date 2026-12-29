@@ -233,10 +233,11 @@ try {
       const subject = portraitSubjects.find(subject => subject.characterId === id);
       const binding = subject?.images.every(file => file.decision === 'link-only') && subject.images[0];
       const original = !registered && binding && portraitFiles.get(binding.key);
-      assert.equal(row.uploadCover, registered ?? (original ? original.source : undefined), row.href);
+      const article = original?.articleOnly ? original.post + '#' + original.anchor : undefined;
+      assert.equal(row.uploadCover, registered ?? article ?? (original ? original.source : undefined), row.href);
       if (original) {
         const source = original.anchor ? original.post + '#' + original.anchor : original.post;
-        assert.equal(row.uploadCoverSource, source, row.href);
+        assert.equal(row.uploadCoverSource, article ? undefined : source, row.href);
         assert.equal(row.uploadCoverLabel, {zh:'出处配图',en:'Source artwork',ja:'出典の画像'}[lang]);
         assert.equal(row.image ?? row.avatarDetail ?? row.externalCover, undefined, row.href);
       }
@@ -279,9 +280,14 @@ try {
       for (const row of index.filter(row => row.categories[0] === 'characters' && row.uploadCover && !coversByPublication.has(row.sourceHref))) {
         const card = artworkPage.locator('.character-card').filter({ has: artworkPage.locator(`h2 a[href="${row.href}"]`) });
         assert.equal(await card.locator('.upload-cover-link').getAttribute('href'), row.uploadCover);
-        assert.equal(await card.locator('.cover-source-link').getAttribute('href'), row.uploadCoverSource);
+        if (row.uploadCoverSource) {
+          assert.equal(await card.locator('.cover-source-link').getAttribute('href'), row.uploadCoverSource);
+        } else {
+          assert.equal(row.uploadCover, 'https://jinsan-blog.com/torisetsu/#toc6');
+          assert.equal(await card.locator('.cover-source-link, a[href*="/wp-content/"]').count(), 0);
+        }
         await checkSourceArt(card, row);
-        coverKinds.set('from-creator-gallery', row);
+        coverKinds.set(row.uploadCoverSource ? 'from-creator-gallery' : 'article-only', row);
       }
       for (const row of coverKinds.values()) {
         await artworkPage.goto(new URL(row.href, root).href);
@@ -340,7 +346,16 @@ try {
     }
     const signedRows = index.filter(row=>row.avatarDetail);
     const creatorDetails = reviews.filter(isCreatorDetail);
-    assert.equal(signedRows.length, 2 * signed.bindings.length + creatorDetails.length);
+    const senseRows = signedRows.filter(row=>row.avatarDetail.characterId === 'fuh-sensenova');
+    assert.equal(senseRows.length, 2);
+    assert(senseRows.some(row=>row.href.endsWith('/characters/fuh-sensenova/')));
+    assert(senseRows.some(row=>row.href.endsWith('#fuh-sensenova-original')));
+    for (const row of senseRows) {
+      assert(!row.image && !row.externalCover && !row.action?.download);
+      assert(row.avatarDetail.credit.includes('@甶丶 · CC BY-NC-SA 4.0'));
+      assert(row.avatarDetail.src.endsWith('/avatar-excerpts/fuh-sensenova.png'));
+    }
+    assert.equal(signedRows.length, 2 * signed.bindings.length + creatorDetails.length + senseRows.length);
     for (const {characterId, avatarExcerpt} of creatorDetails) {
       const matches = signedRows.filter(row => row.avatarDetail.characterId === characterId);
       assert.equal(matches.length, 1);

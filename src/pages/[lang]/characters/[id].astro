@@ -38,7 +38,8 @@ const model=characterModel(c.id);
 const portrait=avatarExcerpts.get(c.id);
 const avatar=avatarText[lang];
 const sources=portraitSources.get(c.id);
-const displayTerms=portrait?.kind==='detail' ? portraitTerms(lang, portrait.basis) : avatar;
+const displayTerms=portrait?.kind==='detail' ? portraitTerms(lang, portrait.basis)
+  : portrait?.kind==='gallery' ? {...avatar,changes:avatar.galleryChanges} : avatar;
 const originalReview=originalReviews.get(c.id);
 const designSet=designEditions.get(c.id);
 const galleryPages=fileByCharacter.get(c.id);

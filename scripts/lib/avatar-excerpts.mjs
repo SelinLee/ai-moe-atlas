@@ -2,7 +2,10 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import sharp from 'sharp';
-import { isCreatorDetail } from '../../src/lib/usage-policy.mjs';
+import { isCreatorDetail, matchesGalleryGrant, senseNova } from '../../src/lib/usage-policy.mjs';
+import { pinnedCreatorGallery } from '../../src/lib/creator-gallery.mjs';
+import { creditStrip } from './creator-details.mjs';
+import gallery from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json' with { type: 'json' };
 import { blobUrl, linesUrl } from '../../src/lib/original-review.mjs';
 
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -13,6 +16,18 @@ const creditWidth = 340, creditHeight = 60;
 // original eligible for packs, social cards, other crops, or a canvas.
 export function reviewedSource(snapshot, review) {
   const { characterId, avatarExcerpt: a } = review;
+  if (a.basis === 'creator-gallery-license') {
+    assert(matchesGalleryGrant(review), 'Unreviewed gallery artwork, attribution or region');
+    const page = pinnedCreatorGallery('sensenova', gallery).pages.find(p => p.page === a.sourcePage);
+    const file = gallery.files.find(f => f.path === senseNova.path);
+    assert(page?.kind === 'chibi' && page.variant === 'fantasy' && file?.hasAlpha &&
+      page.sha256 === a.sourceSha256 && file.sourceSha256 === page.sha256 &&
+      page.url === blobUrl(senseNova, senseNova.path) && gallery.publisher === senseNova.publisher);
+    assert.equal(gallery.licenseDocument.url, blobUrl(senseNova, '版权与授权.md'));
+    assert.equal(gallery.licenseDocument.sourceSha256, a.termsSha256);
+    assert.equal(review.evidenceUrl, linesUrl(senseNova, '角色/sensenova/设定.md', 'L5-L7'));
+    return { publisher:senseNova, family:{entity:'sensenova'}, file:{...page, path:file.path}, signature:null };
+  }
   const publisher = snapshot.sources.primary;
   const family = snapshot.families.find(f => f.characterId === characterId);
   const edition = family?.editions.find(e => e.id === 'current');
@@ -36,37 +51,40 @@ export function reviewedSource(snapshot, review) {
   return { publisher, family, file, signature };
 }
 
-// The source and its entire credit stay at native resolution. Only the
-// empty margin left of the credit is padded. No paint, masks or resampling.
+// Keep a signed source's entire credit strip. For an unsigned source only,
+// typeset the creator below the native square, preserving all RGBA channels.
 export async function renderExcerpt(snapshot, review, bytes) {
   const { file, publisher, signature } = reviewedSource(snapshot, review);
   const { left, top, size } = review.avatarExcerpt.region;
   assert.equal(sha256(bytes), file.sha256, 'Original SHA-256 mismatch');
   const original = sharp(bytes);
   const meta = await original.metadata();
+  const channels = signature ? 3 : 4;
   assert.deepEqual([meta.format, meta.width, meta.height, meta.channels, meta.space, meta.depth, !!meta.hasProfile],
-    ['png', file.width, file.height, 3, 'srgb', 'uchar', false]);
+    ['png', file.width, file.height, channels, 'srgb', 'uchar', false]);
   const face = await original.clone().extract({ left, top, width: size, height: size }).raw().toBuffer();
-  const credit = await original.clone().extract(signature).raw().toBuffer();
-  const footer = Buffer.alloc(size * creditHeight * 3, 255);
-  for (let y = 0; y < creditHeight; y++) {
-    credit.copy(footer, ((y + 1) * size - creditWidth) * 3, y * creditWidth * 3, (y + 1) * creditWidth * 3);
+  const credit = signature ? await original.clone().extract(signature).raw().toBuffer()
+    : await creditStrip(size, creditHeight, channels, publisher.publisher);
+  const footer = signature ? Buffer.alloc(size * creditHeight * channels, 255) : credit;
+  if (signature) for (let y = 0; y < creditHeight; y++) {
+    credit.copy(footer, ((y + 1) * size - creditWidth) * channels, y * creditWidth * channels, (y + 1) * creditWidth * channels);
   }
-  const raw = { width: size, height: size + creditHeight, channels: 3 };
+  const raw = { width: size, height: size + creditHeight, channels };
   const pixels = Buffer.concat([face, footer]);
   const sourceUrl = blobUrl(publisher, file.path);
   const xmp = `<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
 <rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
 <dc:creator><rdf:Seq><rdf:li>@${publisher.publisher}</rdf:li></rdf:Seq></dc:creator>
 <dc:source>${sourceUrl}</dc:source><cc:attributionURL rdf:resource="${publisher.profile}"/>
-<dc:description><rdf:Alt><rdf:li xml:lang="x-default">头像局部 · Avatar detail · アイコンの一部. Native pixels (${left}, ${top}, ${size} × ${size}) and original signature below. Source SHA-256 ${file.sha256}.</rdf:li></rdf:Alt></dc:description>
+<dc:description><rdf:Alt><rdf:li xml:lang="x-default">头像局部 · Avatar detail · アイコンの一部. Native pixels (${left}, ${top}, ${size} × ${size}) and ${signature ? 'original signature' : 'credit typeset by the atlas'} below. Source SHA-256 ${file.sha256}.</rdf:li></rdf:Alt></dc:description>
 <dc:rights><rdf:Alt><rdf:li xml:lang="x-default">@${publisher.publisher} · CC BY-NC-SA 4.0 · ${license}</rdf:li></rdf:Alt></dc:rights>
 <cc:license rdf:resource="${license}"/></rdf:Description></rdf:RDF></x:xmpmeta>`;
   const png = await sharp(pixels, { raw }).withXmp(xmp).png({ compressionLevel: 9 }).toBuffer();
   assert((await sharp(png).raw().toBuffer()).equals(pixels), 'Pixel mismatch after encoding');
   return { png, output: {
     path: 'avatar-excerpts/' + review.characterId + '.png', width: raw.width, height: raw.height,
-    bytes: png.length, sha256: sha256(png), regionSha256: sha256(face), signatureSha256: sha256(credit),
+    bytes: png.length, sha256: sha256(png), regionSha256: sha256(face),
+    [signature ? 'signatureSha256' : 'creditSha256']: sha256(credit),
   } };
 }
 
@@ -89,15 +107,21 @@ export async function assertAvatarExcerpts(snapshot, reviews, baselines, directo
     assert(png.length === output.bytes && sha256(png) === output.sha256, 'Unreviewed excerpt bytes');
     const image = sharp(png);
     const meta = await image.metadata();
+    const channels = signature ? 3 : 4;
     assert.deepEqual([meta.format, meta.channels, meta.width, meta.height, output.width, output.height],
-      ['png', 3, size, size + signature.height, size, size + signature.height], 'Excerpt dimensions changed');
+      ['png', channels, size, size + creditHeight, size, size + creditHeight], 'Excerpt dimensions changed');
     for (const text of [blobUrl(publisher, file.path), publisher.profile, '@' + publisher.publisher, license,
       file.sha256, `(${left}, ${top}, ${size} × ${size})`]) {
       assert(meta.xmp?.toString().includes(text), 'Missing embedded credit or mismatched source region');
     }
     const pixels = await image.raw().toBuffer();
-    const faceEnd = size * size * 3;
+    const faceEnd = size * size * channels;
     assert.equal(sha256(pixels.subarray(0, faceEnd)), output.regionSha256, 'Portrait pixels changed');
+    if (!signature) {
+      assert.equal(sha256(pixels.subarray(faceEnd)), output.creditSha256, 'Typeset credit changed');
+      assert(meta.xmp.toString().includes('credit typeset by the atlas'), 'Missing credit method');
+      continue;
+    }
     const rows = [];
     for (let y = 0; y < signature.height; y++) {
       const start = faceEnd + y * size * 3;

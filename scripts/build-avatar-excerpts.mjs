@@ -17,7 +17,7 @@ for (const review of reviews.filter(r => r.avatarExcerpt && !isCreatorDetail(r))
   assert(a.decision === 'allowed' && a.scope === 'avatar-detail-only');
   const { file } = reviewedSource(snapshot, review);
   const { png, output: info } = await renderExcerpt(snapshot, review, await readFile(join(originals, file.path)));
-  for (const key of ['path', 'width', 'height', 'regionSha256', 'signatureSha256']) {
+  for (const key of ['path', 'width', 'height', 'regionSha256', a.signature ? 'signatureSha256' : 'creditSha256']) {
     assert.equal(info[key], a.output[key], review.characterId + ' ' + key);
   }
   if (output) {

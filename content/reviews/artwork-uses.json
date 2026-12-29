@@ -8998,8 +8998,8 @@
   },
   {
     "characterId": "senpibi-notebook-nooton",
-    "reviewedAt": "2026-12-26",
-    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (senpibi-notebook-nooton). Earlier review: The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename. A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Rechecked 1 original file and publication terms. Links only. See content/research/2026-12-26/family-portraits.json (senpibi-notebook-nooton). Earlier review: The author names の～とん as the NotebookLM personification. The following article serves the identical image; Google verifies the NotebookLM product rename. A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json. Rechecked the same original bytes and reviewed current public statements in content/research/2026-12-29/illustrated-ai-portraits.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
@@ -17293,8 +17293,8 @@
   },
   {
     "characterId": "notebooklm-noto-chan",
-    "reviewedAt": "2026-12-26",
-    "reviewBasis": "Reviewed the artist’s original post, public profile and available comments. 4 images are linked at the original figures. No artwork license or permission for avatar edits was found. See content/research/2026-12-26/family-portraits.json (notebooklm-noto-chan). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Reviewed the artist’s original post, public profile and available comments. 4 images are linked at the original figures. No artwork license or permission for avatar edits was found. See content/research/2026-12-26/family-portraits.json (notebooklm-noto-chan). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json. Rechecked the same original bytes and reviewed current public statements in content/research/2026-12-29/illustrated-ai-portraits.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/calm_prawn8319/n/n14d047c28437",
@@ -17539,8 +17539,8 @@
   },
   {
     "characterId": "aimbti-notebooklm",
-    "reviewedAt": "2026-12-26",
-    "reviewBasis": "The two editions of AI × MBTI credit 导演梅林君 and identify NotebookLM at number 23. We verified both original WebP files, the creator’s profile and the view and save links. The site offers no clear grant for standalone reposts, avatar edits or redistribution. See content/research/2026-12-26/family-portraits.json (aimbti-notebooklm). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json.",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "The two editions of AI × MBTI credit 导演梅林君 and identify NotebookLM at number 23. We verified both original WebP files, the creator’s profile and the view and save links. The site offers no clear grant for standalone reposts, avatar edits or redistribution. See content/research/2026-12-26/family-portraits.json (aimbti-notebooklm). A follow-up check of the creator’s current pages and terms is retained in content/research/2026-12-26/notebook-creator-sources.json. Rechecked the same original bytes and reviewed current public statements in content/research/2026-12-29/illustrated-ai-portraits.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://aimbti.art/",
@@ -17985,8 +17985,8 @@
   },
   {
     "characterId": "mei-notebooklm-chief-librarian",
-    "reviewedAt": "2026-12-26",
-    "reviewBasis": "Compared the two original articles and creator profile, checked five figures and reviewed permission for each. See content/research/2026-12-26/notebook-creator-sources.json.",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "The five figures in content/research/2026-12-26/notebook-creator-sources.json match the earlier check. A third post explicitly identifies a sixth image as NotebookLM. All six remain link-only. See content/research/2026-12-29/illustrated-ai-portraits.json.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://note.com/happy_bibi88/n/n3c1f66e31095",
@@ -18366,7 +18366,7 @@
   {
     "characterId": "fuh-sensenova",
     "reviewedAt": "2026-12-29",
-    "reviewBasis": "Verified all fourteen creator-published PNGs against a fixed Git revision, the author inventory and checksum list. The artist credits their independent design and identifies the recast product motifs. The illustrated branding has separately scoped rights.",
+    "reviewBasis": "Verified all fourteen creator-published PNGs against a fixed Git revision, the author inventory and checksum list. The artist credits their independent design and identifies the recast product motifs. The illustrated branding has separately scoped rights. Gallery page 5 has a separate noncommercial avatar review for the unmarked square only. Artist credit is typeset below. See the pinned design, the artist’s permission at lines 63–92 and the source hash.",
     "artworks": [],
     "evidence": [],
     "evidenceUrl": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E8%A7%92%E8%89%B2/sensenova/%E8%AE%BE%E5%AE%9A.md?plain=1#L5-L7",
@@ -18441,6 +18441,1184 @@
           "zh": "原设与图件署名甶丶。作者有权许可的部分采用 CC BY-NC-SA 4.0。商汤、日日新与小浣熊相关标识的使用条件另行核对。",
           "en": "Credit 甶丶 for the design and artwork. The artist applies CC BY-NC-SA 4.0 to the rights they hold. SenseTime, SenseNova and raccoon-related marks have separate terms.",
           "ja": "原案と絵のクレジットは甶丶。作者が許諾できる範囲は CC BY-NC-SA 4.0 です。商湯、日日新、アライグマに関連するマークの条件は別途確認してください。"
+        }
+      }
+    },
+    "avatarExcerpt": {
+      "decision": "allowed",
+      "scope": "avatar-detail-only",
+      "basis": "creator-gallery-license",
+      "sourcePage": 5,
+      "sourceSha256": "cf0e6b3e8bc0fff2bfe707073b508f9462e2ae25fd343e38e393c207845356d6",
+      "permission": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92",
+      "termsSha256": "0c984b68ae3e68010223385e74527b94d5415f5bf5547b337b65906e99a77fb5",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "region": {
+        "left": 366,
+        "top": 408,
+        "size": 464
+      },
+      "reviewedAt": "2026-12-29",
+      "inspection": {
+        "zh": "取自玄幻 Q 版的脸部和衣领。画面起于小浣熊发夹下方，止于腰饰上方，避开裙面和手持圆盘上的标识。原图没有独立签名条，本站将 @甶丶 排在图下。",
+        "en": "The face and collar come from the fantasy chibi. The square lies below the raccoon clip and above the belt ornament, clear of marks on the skirt and disk. The original has no signature strip. The atlas typeset @甶丶 below the image.",
+        "ja": "ファンタジー版のちびキャラから顔と襟元を原寸で切り出しました。アライグマの髪留めより下、腰飾りより上で、スカートと円盤のマークは含みません。独立した署名欄のない原画なので、画像の下に当サイトで @甶丶 と組みました。"
+      },
+      "output": {
+        "path": "avatar-excerpts/fuh-sensenova.png",
+        "width": 464,
+        "height": 524,
+        "bytes": 471072,
+        "sha256": "20ec9164a99b10174c459f1faf8bf6f0ae269b88c454e871218c934faade0e8d",
+        "regionSha256": "0d61bbd567632f307e9ec8df33b765f5d15ec3663e8b0f08ec96ca18982ef922",
+        "creditSha256": "0a8a5a648672b6a02277d167d9bd62545186e2e3afcce17d83356258532e6086"
+      }
+    }
+  },
+  {
+    "characterId": "prince-notebooklm-treasurer",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the profile, three group scenes and two comics to the same creator using platform oEmbed and native media metadata for each post. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+    "attribution": [
+      {
+        "name": "木村一樹@旧プリンス鉄鋼",
+        "url": "https://x.com/prince_tekko",
+        "role": "original-character",
+        "publication": "https://x.com/prince_tekko/status/2133848807054205072"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "jinsan-notebooklm-note-kun",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "The creator identifies the character in section 5. The blog copyright notice explicitly bars unauthorized republication of text and images. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+    "attribution": [
+      {
+        "name": "ジンさん",
+        "url": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+        "role": "original-character",
+        "publication": "https://jinsan-blog.com/torisetsu/"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "social-cover": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "full-portrait": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "intro-card": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "lineup-card": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      },
+      "readme-demo": {
+        "decision": "prohibited",
+        "conditions": {
+          "zh": "作者禁止擅自转载图文。本站仅链接原文。",
+          "en": "The author prohibits unauthorized republication of text and images. Source link only.",
+          "ja": "作者は文章・画像の無断転載を禁止しています。原文へのリンクのみです。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "malielea-notebooklm-ren",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Compared the fourth written profile with the name over the fourth figure from the left. Checked the published article and creator profile. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+    "attribution": [
+      {
+        "name": "malielea",
+        "url": "https://note.com/malielea_aroma",
+        "role": "original-character",
+        "publication": "https://note.com/malielea_aroma/n/ne7576e1ea848"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "atarashia-notebooklm-gemi",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the author’s description of the second brother to the middle figure, marked LM. Checked the article, original figure and profile. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/atarashia/n/n1a5311357c47",
+    "attribution": [
+      {
+        "name": "アタラシア",
+        "url": "https://note.com/atarashia",
+        "role": "original-character",
+        "publication": "https://note.com/atarashia/n/n1a5311357c47"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-chatgpt-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 1 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-claude-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 2 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-gemini-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 3 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-grok-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 4 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-deepseek-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 5 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-copilot-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 6 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-cursor-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 7 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-notebooklm-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 8 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-llama-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 9 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      }
+    }
+  },
+  {
+    "characterId": "yg-suno-portrait",
+    "reviewedAt": "2026-12-29",
+    "reviewBasis": "Matched the named section to figure 10 of 10 and its original bytes in YG’s post. Checked the post and creator profile for usage terms. See content/research/2026-12-29/illustrated-ai-portraits.json.",
+    "artworks": [],
+    "evidence": [],
+    "evidenceUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "uses": {
+      "featured": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "social-cover": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "avatar-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "full-portrait": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "technical-canvas": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "intro-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "lineup-card": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
+        }
+      },
+      "readme-demo": {
+        "decision": "unconfirmed",
+        "conditions": {
+          "zh": "未查到这张图的转载、头像裁切或再分发许可。",
+          "en": "No permission found to repost, crop an avatar or redistribute this image.",
+          "ja": "この画像の転載・アイコンへの切り抜き・再配布の許諾は未確認です。"
         }
       }
     }

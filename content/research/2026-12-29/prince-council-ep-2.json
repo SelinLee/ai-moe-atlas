@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:13:02.971Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2134270452717724117",
+  "sourceTitle": "【AI擬人化4コマ】第2話：スパイ疑惑",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-19T12:51:43.000Z",
+  "publicationDate": "2026-12-19",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2134270452717724117/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "observedAt": "2026-12-29T05:13:02.971Z",
+    "status": 200,
+    "sha256": "15a5669cd75fbfaafa363456f643ff887af074f77742f630eb227c5994504d6d"
+  },
+  "captionCheck": {
+    "id": "fuzhu/prince",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2134270452717724117",
+    "status": 200,
+    "observedAt": "2026-12-29T05:11:39.247Z",
+    "sha256": "6f8f25ff5beb31abef80aab203ef11ac26fb3a2f5cd4373cdfc8363a83652655"
+  },
+  "originals": [
+    {
+      "key": "prince-comic",
+      "source": "https://pbs.twimg.com/media/HZ5zkD-aoAALBp9.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2134270452717724117",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:22.256Z",
+      "sha256": "9de49d7f2c8bee25a5df2e51833bbb98724f8149df23f5177007a1ab214be9d9",
+      "bytes": 1230284,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "originalUse": "link-only",
+      "title": "【AI擬人化4コマ】第2話：スパイ疑惑",
+      "position": 1,
+      "publishedAt": "2026-12-19T12:51:43.000Z",
+      "captionSha256": "e41f9a77ba1a5cf7635a74f0a0f4434dd8c11d98cd81ed93999a6d40d1c6e861",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

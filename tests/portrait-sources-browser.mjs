@@ -5,16 +5,22 @@ import { readFile } from 'node:fs/promises';
 const json = async name => JSON.parse(await readFile('content/' + name + '.json', 'utf8'));
 const data = await json('research/2026-12-26/family-portraits');
 const notebook = await json('research/2026-12-26/notebook-creator-sources');
+const illust = await json('research/2026-12-29/illustrated-ai-portraits');
+for (const row of illust.rechecks) {
+  const subject = [...data.subjects, ...notebook.subjects].find(s => s.characterId === row.characterId);
+  subject.images.push(...(row.additionalImages ?? []));
+}
+const latest = new Map(illust.rechecks.flatMap(x => x.images.map(f => [f.key,f.checkedAt])));
 const reviews = await json('reviews/artwork-uses');
-export const portraitSubjects = [...data.subjects, ...notebook.subjects];
-export const portraitFiles = new Map([...data.files, ...notebook.files].map(f => [f.key, f]));
+export const portraitSubjects = [...data.subjects, ...notebook.subjects, ...illust.subjects];
+export const portraitFiles = new Map([...data.files, ...notebook.files, ...illust.files].map(f => [f.key, f]));
 
 export async function checkPortraitSources(browser, root, lang, width) {
   const page = await browser.newPage({viewport:{width,height:844}, colorScheme:lang === 'ja' ? 'dark' : 'light'});
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('request', r => {
-    if (r.resourceType() === 'image' && /(?:pbs\.twimg\.com|aimbti\.art|pximg\.net|assets\.st-note\.com|hdslb\.com|st-hatena\.com|pixai\.art|raw\.githubusercontent\.com)/.test(r.url()))
+    if (r.resourceType() === 'image' && new URL(r.url()).protocol.startsWith('http') && new URL(r.url()).origin !== new URL(root).origin)
       errors.push('Unexpected artwork request ' + new URL(r.url()).hostname);
   });
   try {
@@ -24,8 +30,19 @@ export async function checkPortraitSources(browser, root, lang, width) {
       const panel = page.locator('#creator-gallery[open]');
       assert.equal(await panel.count(),1);
       assert.equal(await panel.getAttribute('data-source-set'),s.characterId);
-      const proofFile = notebook.subjects.includes(s) ? 'notebook-creator-sources.json' : 'family-portraits.json';
-      assert.ok((await panel.locator('a.record').getAttribute('href')).endsWith('/' + proofFile));
+      const proofFile = illust.subjects.includes(s) ? '2026-12-29/illustrated-ai-portraits.json'
+        : notebook.subjects.includes(s) ? '2026-12-26/notebook-creator-sources.json' : '2026-12-26/family-portraits.json';
+      assert.ok((await panel.locator('a.record').first().getAttribute('href')).endsWith('/' + proofFile));
+      const recheck = panel.locator('a[data-recheck]');
+      assert.equal(await recheck.count(), s.images.some(f => latest.has(f.key)) ? 1 : 0);
+      if (await recheck.count()) assert((await recheck.getAttribute('href')).endsWith('/2026-12-29/illustrated-ai-portraits.json'));
+      const files = s.images.map(i => portraitFiles.get(i.key));
+      assert.deepEqual(await panel.locator('li time').evaluateAll(ts => ts.map(t => t.dateTime)),
+        files.map(f => latest.get(f.key) ?? f.checkedAt));
+      assert.deepEqual(await panel.locator('[data-post-alternative]').evaluateAll(nodes => nodes.map(a => a.href)),
+        files.map(f => f.embed).filter(Boolean));
+      assert.equal(await panel.locator('iframe,video,picture,source').count(), 0);
+      for (const f of files.filter(f => f.articleOnly)) assert.equal(await page.locator('a[href="' + f.source + '"]').count(),0);
       assert.equal(await panel.locator('img, [download]').count(), 0);
       assert.equal(await page.locator('a[href*="/packs/"], a[href*="/collected/"]').count(),0);
       const listed = await panel.locator('[data-source-key]').evaluateAll(nodes => nodes.map(n => ({

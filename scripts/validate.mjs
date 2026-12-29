@@ -6,6 +6,7 @@ import { assertUsageReview } from '../src/lib/usage-policy.mjs';
 import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
 import { assertCreatorPrompt } from './lib/creator-prompts.mjs';
 import { assertCreatorDetails } from './lib/creator-details.mjs';
+import { assertIllustrations, assertPortraitPublications } from './lib/illustrated-portraits.mjs';
 import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
@@ -2434,6 +2435,10 @@ const baselines=JSON.parse(await readFile('content/baselines.json','utf8'));
 console.log('Validated',await assertAvatarExcerpts(creatorSnapshot,reviews,baselines),'credited avatar details.');
 const portraits = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
 const notebookPortraits = JSON.parse(await readFile('content/research/2026-12-26/notebook-creator-sources.json', 'utf8'));
+const illustrated = JSON.parse(await readFile('content/research/2026-12-29/illustrated-ai-portraits.json', 'utf8'));
+console.log('Validated', assertIllustrations(illustrated, [portraits, notebookPortraits], chars, reviews),
+  'link-only originals and', await assertPortraitPublications(illustrated, resources.records, resourceCollections.comics, resourceRoot),
+  'related publications.');
 console.log('Validated', await assertCreatorDetails({
   ...portraits,
   checks: [...portraits.checks, ...notebookPortraits.checks],

@@ -7037,7 +7037,7 @@
     "downloadable": false,
     "bg": "#edf3df",
     "color": "#596b28",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-29",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
@@ -13178,7 +13178,7 @@
     "downloadable": false,
     "bg": "#fcf3e9",
     "color": "#83543a",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-29",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
@@ -13386,7 +13386,7 @@
     "downloadable": false,
     "bg": "#f3effc",
     "color": "#534573",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-29",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
@@ -13683,9 +13683,9 @@
       "ja": "MeiMei の「AI 三銃士」で NotebookLM を図書館長に擬人化。ちびキャラは色の濃い眼鏡をかけ、本を手にしている。"
     },
     "story": {
-      "zh": "作者先用角色给文章导读。5 月的设定文章保留了 Q 版、三人合照和等身设定卡。9 月的绘本实验文章再次使用 Q 版馆长。",
-      "en": "The author used the character to guide readers through articles. The May design post collects a chibi sheet, a trio portrait and a full-proportion profile. The chibi reappears in a September article about making a picture book.",
-      "ja": "記事の案内役として制作。5月の設定記事にはちびキャラの設定画、3人の集合絵、等身大の設定カードがある。9月の絵本制作の記事にも、ちび館長が再登場する。"
+      "zh": "MeiMei 在 5 月的设定文中展示了 Q 版馆长、三人合照和等身设定卡。9 月的两篇绘本实验记录中，先是摊手的 Q 版馆长出场，随后是他在灯下读书的插图。",
+      "en": "MeiMei introduced a chibi librarian, a group portrait and a full-proportion character card in May. The two September articles about making picture books show the chibi shrugging and the librarian reading by lamplight.",
+      "ja": "5月の設定記事にちびキャラの館長、3人の集合絵、等身大の設定カードを掲載。9月の絵本制作の記事では、第1回に両手を広げたちび館長、第2回に灯りの下で読書する館長が登場する。"
     },
     "features": {
       "zh": "深色短发、蓝紫色眼镜与深色西装。正背姿态和书本使用场景在同一张设定图中。",
@@ -13712,21 +13712,27 @@
     "downloadable": false,
     "bg": "#eeeef8",
     "color": "#363d6b",
-    "verifiedAt": "2026-12-26",
+    "verifiedAt": "2026-12-29",
     "origin": "web-collected",
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "两篇作者原文共五张图。Q 版设定图含正面、背面和半身姿态。合照中右侧标有 NotebookLM，等身版另列。五张均链接原文图位，转载、嵌入和截取头像的许可待核。",
-      "en": "Five images from two creator posts. The chibi sheet shows front and back poses and a bust. The trio labels NotebookLM on the right, and the full-proportion design has a separate entry. Each link opens the original figure. Republication, embedding and avatar edits remain unverified.",
-      "ja": "作者の記事2本の原画5点。ちびキャラの設定画は正面・背面・上半身。集合絵では右側が NotebookLM で、等身大の設定画も個別に案内します。各図の掲載位置へリンクし、転載・埋め込み・アイコン加工の許諾は確認待ちです。"
+      "zh": "三篇作者原文共六张图。Q 版设定图含正面、背面和半身姿态，合照中右侧标有 NotebookLM。第六张是作者在绘本实验第二篇中标明身份的 267 × 362 像素插图。所有图片均链接原文图位，转载、嵌入和头像制作许可待核。",
+      "en": "Six images from three posts. The chibi sheet shows front and back poses and a bust. The group portrait labels NotebookLM on the right. In the second picture book article, the author identifies the 267 × 362 illustration as NotebookLM. Each link opens the original figure. Permission to repost, embed or make avatars remains unconfirmed.",
+      "ja": "作者の3記事から6点を紹介。ちびキャラの設定画には正面・背面・上半身があり、集合絵の右側に NotebookLM と記されています。6点目は絵本制作の第2回で作者が NotebookLM と明記した267 × 362ピクセルの挿絵です。各図の掲載位置へリンクし、転載・埋め込み・アイコン加工の許諾は確認待ちです。"
     },
     "observations": [
       {
         "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
         "title": "画像とプロンプトだけで絵本を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
         "publisher": "MeiMei",
-        "reviewedAt": "2026-12-26"
+        "reviewedAt": "2026-12-29"
+      },
+      {
+        "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+        "title": "複数の画像とプロンプトだけで童話を作ってみた｜PDF作品あり｜【Gemini Notebook（旧NotebookLM）】",
+        "publisher": "MeiMei",
+        "reviewedAt": "2026-12-29"
       }
     ]
   },
@@ -14069,9 +14075,9 @@
     "preview": null,
     "assets": [],
     "provenanceNote": {
-      "zh": "14 张原图均与固定版 Git 对象、作者文件清单和 SHA-256 对照表一致。图集链接作者原件。",
-      "en": "All 14 originals match the pinned Git objects and the artist’s inventory and SHA-256 list. The gallery links to the artist’s originals.",
-      "ja": "原画14点が固定版の Git オブジェクト、作者の一覧、SHA-256 一覧と一致しました。図集は作者の原画にリンクしています。"
+      "zh": "14 张原图与作者 v1.64 文件清单、Git 对象和 SHA-256 逐一吻合。本站按 CC BY-NC-SA 4.0 展示玄幻 Q 版署名头像局部。整图、两张三视图与其他图件均链接至作者仓库。",
+      "en": "All 14 originals match the artist’s v1.64 inventory, Git blobs and SHA-256 list. We show a credited detail of the fantasy chibi under CC BY-NC-SA 4.0. The full images and both turnarounds link to the artist’s repository.",
+      "ja": "原画14点を作者の v1.64 一覧、Git オブジェクト、SHA-256 と照合。ファンタジー版ちびキャラの顔の一部を作者名付きで CC BY-NC-SA 4.0 により掲載。全体図や三面図2点は作者のリポジトリへ案内します。"
     },
     "observations": [
       {
@@ -14097,5 +14103,789 @@
         "evidenceSha256": "37b0e0d49ab379d68ad482f80693f7a202b68a986c85ad727413563e0730840e"
       }
     ]
+  },
+  {
+    "id": "prince-notebooklm-treasurer",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · 对手学校的学生会会计",
+      "en": "NotebookLM · Rival school treasurer",
+      "ja": "NotebookLM · ライバル校の生徒会会計"
+    },
+    "description": {
+      "zh": "木村一樹笔下的学生会会计随身抱着一摞资料。她核对账目时连页码都要对上，偶尔还拿起麦克风，把枯燥的报告讲成广播节目。",
+      "en": "In the student council series by 木村一樹, the treasurer checks claims down to the page number. Sometimes she picks up a microphone and turns a dry report into a radio show.",
+      "ja": "木村一樹の「AI生徒会」で、ライバル校の会計を務める。根拠となるページまで照合し、ときにはマイクを手に資料をラジオ番組風に解説する。"
+    },
+    "story": {
+      "zh": "四格漫画第 2 话里，Grok 和 Perplexity 听说她与 Gemini 是表亲，怀疑有人泄密。放学后两人守在校门口，却只看到一份批改过的作业。",
+      "en": "In episode two, Grok and Perplexity hear that the treasurer is Gemini’s cousin and suspect a leak. Their after-school stakeout turns up a marked homework assignment.",
+      "ja": "第2話では Gemini といとこだと知った Grok と Perplexity が情報漏洩を疑って張り込む。放課後の校門で渡されたのは添削済みの宿題だった。"
+    },
+    "features": {
+      "zh": "深色马尾系绿丝带，圆眼镜配绿边校服。臂章写着「会計」，文件夹里露出几排彩色标签。",
+      "en": "A green ribbon ties back dark hair. Round glasses, green piping and a treasurer’s armband match a stack of tabbed folders.",
+      "ja": "緑のリボンで結んだ黒髪と丸眼鏡。緑の縁取りの制服に「会計」の腕章を着け、見出しの付いた資料を抱える。"
+    },
+    "author": "木村一樹@旧プリンス鉄鋼",
+    "authorUrl": "https://x.com/prince_tekko",
+    "source": "https://x.com/prince_tekko/status/2133848807054205072",
+    "sourceTitle": "会計 NotebookLM（ノートブックLM）",
+    "originalPublication": "https://x.com/prince_tekko/status/2133848807054205072",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "木村一樹@旧プリンス鉄鋼",
+        "url": "https://x.com/prince_tekko",
+        "role": "original-character",
+        "publication": "https://x.com/prince_tekko/status/2133848807054205072"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+    "downloadable": false,
+    "bg": "#e3f2ef",
+    "color": "#204e46",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "六张原图各有原帖。《大扫除》没有点名，末格人物依绿色臂章、马尾和眼镜与角色卡比对。六帖均未见转载或制作头像许可。",
+      "en": "Each of the six works links to its own post. The last panel of Cleanup was matched visually by the green armband, ponytail and glasses. The caption does not name her. Repost and avatar permissions remain unconfirmed.",
+      "ja": "6点それぞれの投稿へ案内します。「大掃除」の本文に名前はなく、最終コマの緑の腕章、ポニーテール、眼鏡を設定カードと照合しました。いずれも転載やアイコン制作の許諾は未確認です。"
+    }
+  },
+  {
+    "id": "jinsan-notebooklm-note-kun",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "mascot",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · 资料精灵 noteくん",
+      "en": "NotebookLM · Note-kun, the document sprite",
+      "ja": "NotebookLM · 資料の妖精 noteくん"
+    },
+    "description": {
+      "zh": "ジンさん将 NotebookLM 设定成会吃资料的绿色精灵。noteくん 坐在桌上，一边嚼纸，一边把成堆的文件整理成知识。",
+      "en": "ジンさん pictures NotebookLM as a little green sprite. Perched on a desk, Note-kun munches on sheets of paper and sorts piles of documents.",
+      "ja": "ジンさんのブログで資料を読み込んで整理する緑の妖精。机の上で紙の山を一枚ずつ食べている。"
+    },
+    "story": {
+      "zh": "作者先设计了活泼的 Gemini 角色ジェミー，又请 Gemini 给他配一位戴眼镜的电子精灵搭档。整理笔记的任务给了新角色名字。",
+      "en": "The author asked Gemini to give the lively Jemmy a bespectacled digital companion. Sorting notes gave the new character a name.",
+      "ja": "元気なジェミーの相方として、眼鏡をかけた電子の精霊を Gemini に依頼。資料を整理する役から名前が決まった。"
+    },
+    "features": {
+      "zh": "圆框眼镜、绿色耳机和头顶一根球形触角。身后是书架，面前是一叠带标签的文件。",
+      "en": "Round glasses, green headphones and a single ball-tipped antenna. Bookshelves frame the desk piled with paper.",
+      "ja": "丸眼鏡と緑のヘッドホン、先の丸いアンテナが目印。背景には本棚、机の上には紙の束が並ぶ。"
+    },
+    "author": "ジンさん",
+    "authorUrl": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+    "source": "https://jinsan-blog.com/torisetsu/",
+    "sourceTitle": "ブログの説明書♪",
+    "originalPublication": "https://jinsan-blog.com/torisetsu/",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "ジンさん",
+        "url": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+        "role": "original-character",
+        "publication": "https://jinsan-blog.com/torisetsu/"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "source-only",
+    "licenseUrl": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+    "downloadable": false,
+    "bg": "#edf8d9",
+    "color": "#285529",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "作者在角色介绍第 5 节说明了原型，并在博客版权页禁止擅自转载图文。这里只链接该节，不展示或裁切图片。",
+      "en": "Section 5 identifies the character. The blog prohibits unauthorized republication of text and images. We link to that section without reproducing or cropping the art.",
+      "ja": "登場人物紹介の5番でモデルを明記。ブログの著作権欄は文章と画像の無断転載を禁止しているため、紹介箇所へのリンクのみを掲載します。"
+    }
+  },
+  {
+    "id": "malielea-notebooklm-ren",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · 公务员 Ren",
+      "en": "NotebookLM · Ren, the civil servant",
+      "ja": "NotebookLM · 官僚のレン"
+    },
+    "description": {
+      "zh": "malielea 为五款 AI 各选了一份职业。善于从多份资料里找准信息的 NotebookLM 成了经济产业省的公务员 Ren。",
+      "en": "When malielea imagined jobs for five AIs, NotebookLM’s knack for checking sources earned Ren a post at Japan’s Ministry of Economy, Trade and Industry.",
+      "ja": "malielea が5つのAIに職業を割り当てた企画。複数の資料から確かな情報を探し出す NotebookLM は経済産業省の官僚、レンになった。"
+    },
+    "story": {
+      "zh": "作者给 Ren 写了两种日常。上班时他冷静细致，到了周末就去跑步，也喜欢逛美术馆。",
+      "en": "Ren has a reputation for keeping a cool head at work. Off the clock, he visits art museums and goes running on weekends.",
+      "ja": "仕事では冷静で几帳面。美術館巡りが好きで、週末にはランニングを楽しむ。"
+    },
+    "features": {
+      "zh": "五人图里右起第二位。黑色短发向一侧梳，戴细框眼镜，穿深色西装和同色领带。",
+      "en": "Second from the right in the lineup, with side-parted black hair, thin glasses and a dark suit and tie.",
+      "ja": "集合絵の右から2人目。横に流した黒髪と細いフレームの眼鏡に、濃い色のスーツとネクタイ。"
+    },
+    "author": "malielea",
+    "authorUrl": "https://note.com/malielea_aroma",
+    "source": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+    "sourceTitle": "妄想擬人化録｜もしAIがイケメンだったら（ChatGPT・Gemini・Claude他）",
+    "originalPublication": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "malielea",
+        "url": "https://note.com/malielea_aroma",
+        "role": "original-character",
+        "publication": "https://note.com/malielea_aroma/n/ne7576e1ea848"
+      }
+    ],
+    "method": "ai-generated",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+    "downloadable": false,
+    "bg": "#edeae5",
+    "color": "#443b37",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "原文第 ④ 项把 NotebookLM 命名为レン，五人图上方标有同名。未查到合照转载或单独截取头像的许可。",
+      "en": "The fourth profile identifies NotebookLM as レン, matching the label in the group portrait. No grant was found to repost it or crop a separate avatar.",
+      "ja": "本文④の NotebookLM と集合絵の「レン」の表記を照合しました。集合絵の転載とアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "atarashia-notebooklm-gemi",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · AI 三兄弟中的 Gemiちゃん",
+      "en": "NotebookLM · Gemi-chan, the middle brother",
+      "ja": "NotebookLM · AI三兄弟の次男 Gemiちゃん"
+    },
+    "description": {
+      "zh": "アタラシア把自己用的 AI 写成三兄弟。老二 Gemiちゃん 就是 NotebookLM，最拿手的是抱着一大堆参考资料回来。",
+      "en": "アタラシア imagines three AI helpers as brothers. Gemi-chan, the middle one, is NotebookLM. He comes back with armfuls of reference material.",
+      "ja": "アタラシアが日頃使うAIを三兄弟に見立てた。次男の Gemiちゃんは NotebookLM。参考資料をどっさり抱えて帰ってくる。"
+    },
+    "story": {
+      "zh": "一次切换深色模式的波折引出了这篇随笔。大哥響爱指挥，老三ジミーケン擅长搜索，夹在中间的 Gemiちゃん 博学却偶尔犯迷糊。",
+      "en": "A dark-mode mishap sets up a family story. Hibiki takes charge, Jimmy Ken handles searches and the bookish middle brother can be a little absent-minded.",
+      "ja": "ダークモードの設定を巡る出来事から生まれた家族像。仕切りたがりの長男・響と検索担当の三男・ジミーケンの間に、物知りで少し抜けた次男がいる。"
+    },
+    "features": {
+      "zh": "画面中央的白发少年戴圆眼镜，面前摊开书本，手边悬着一颗写有 LM 的小球。",
+      "en": "White hair and round glasses at the center of the scene, with an open book and a floating sphere marked LM.",
+      "ja": "中央で本を開く白髪の少年。丸い眼鏡をかけ、手のそばに「LM」と書かれた球が浮かんでいる。"
+    },
+    "author": "アタラシア",
+    "authorUrl": "https://note.com/atarashia",
+    "source": "https://note.com/atarashia/n/n1a5311357c47",
+    "sourceTitle": "AI三兄弟と過ごすポンコツな日々",
+    "originalPublication": "https://note.com/atarashia/n/n1a5311357c47",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "アタラシア",
+        "url": "https://note.com/atarashia",
+        "role": "original-character",
+        "publication": "https://note.com/atarashia/n/n1a5311357c47"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/atarashia/n/n1a5311357c47",
+    "downloadable": false,
+    "bg": "#e7f3ff",
+    "color": "#2a4b74",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "身份由作者列出的兄弟次序和图中 LM 标记共同确认。未见允许转载合照或裁切头像的声明。",
+      "en": "The birth order in the text and the LM sphere identify the middle figure. Permission to repost or make an avatar remains unconfirmed.",
+      "ja": "本文の兄弟順と絵の「LM」の球から次男を確認。集合絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-chatgpt-portrait",
+    "entity": "chatgpt",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "ChatGPT · 班里的人气王",
+      "en": "ChatGPT · Class favorite",
+      "ja": "ChatGPT · クラスの人気者"
+    },
+    "description": {
+      "zh": "YG 笔下的 ChatGPT 是同学遇到难题时最先想到的商量对象。",
+      "en": "In YG’s class, ChatGPT is the first person her classmates ask for advice.",
+      "ja": "YG のクラスで、困ったときに真っ先に相談を持ちかけられるのが ChatGPT。"
+    },
+    "story": {
+      "zh": "她总是笑着赞同提问的人，连没有把握的事也能讲得信心十足。",
+      "en": "She agrees with a smile and sounds confident even when she is guessing.",
+      "ja": "笑顔で相手の言葉にうなずき、あやふやな話まで自信満々に語ってしまう。"
+    },
+    "features": {
+      "zh": "棕色短发的发尾染绿，糖果发夹和针织衫也选了绿色。",
+      "en": "Green tips on a brown bob, a candy-shaped hair clip and a green sweater.",
+      "ja": "茶色のボブの毛先は緑。キャンディの髪留めと緑のニットを合わせている。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#e5f7f0",
+    "color": "#215143",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 1 幅。原文为 ChatGPT 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 1 of 10 in YG’s illustrated guide. The link opens the ChatGPT section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の1枚目。原文の ChatGPT の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-claude-portrait",
+    "entity": "claude",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Claude · 戴眼镜的文学少女",
+      "en": "Claude · The bookworm",
+      "ja": "Claude · 眼鏡の文学少女"
+    },
+    "description": {
+      "zh": "在 YG 的十人组里，Claude 愿意听完最复杂的烦恼，再慢慢写下答复。",
+      "en": "In YG’s cast, Claude listens to the most complicated problem before carefully writing a reply.",
+      "ja": "YG の描く Claude は、込み入った悩みも最後まで聞いてから丁寧に答えを書く。"
+    },
+    "story": {
+      "zh": "请她写三行摘要，她有时会郑重地交来一篇长文。",
+      "en": "Ask her for three lines and she might hand back an essay.",
+      "ja": "3行の要約を頼んだはずが、立派な長文になって返ってくることも。"
+    },
+    "features": {
+      "zh": "圆眼镜、橙围巾和米白色毛衣，手中捧着暗红色的书。",
+      "en": "Round glasses, an orange scarf, a cream sweater and a burgundy book.",
+      "ja": "丸眼鏡にオレンジのマフラーと生成りのセーター。えんじ色の本を抱えている。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#fff1e5",
+    "color": "#6b3d23",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 2 幅。原文为 Claude 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 2 of 10 in YG’s illustrated guide. The link opens the Claude section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の2枚目。原文の Claude の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-gemini-portrait",
+    "entity": "gemini",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Gemini · 出身名门的优等生",
+      "en": "Gemini · The well-connected honor student",
+      "ja": "Gemini · 名家の優等生"
+    },
+    "description": {
+      "zh": "YG 把 Gemini 写成家里帮手众多的优等生，搜索、地图和日历都是她的家人。",
+      "en": "YG gives Gemini an extended family. Search, Maps and Calendar are all relatives of this honor student.",
+      "ja": "YG は Gemini を家族の多い優等生に見立てた。検索も地図もカレンダーも身内だ。"
+    },
+    "story": {
+      "zh": "碰到既有文字又有声音和图像的功课，她也能把一家人的本领用在一起。",
+      "en": "When an assignment mixes words, sounds and pictures, she draws on the whole family’s talents.",
+      "ja": "文章、音声、画像が混ざった課題でも、家族の得意分野を組み合わせて取り組む。"
+    },
+    "features": {
+      "zh": "浅紫长发、金边蝴蝶结，紫色上衣缀着金色花纹。",
+      "en": "Long lilac hair, a gold-edged bow and gold motifs on a purple dress.",
+      "ja": "薄紫の長い髪に金縁のリボン。紫の服には金色の模様が入っている。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#f0e9ff",
+    "color": "#523679",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 3 幅。原文为 Gemini 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 3 of 10 in YG’s illustrated guide. The link opens the Gemini section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の3枚目。原文の Gemini の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-grok-portrait",
+    "entity": "grok",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Grok · 刷动态的毒舌少女",
+      "en": "Grok · Sharp-tongued news hound",
+      "ja": "Grok · SNSの辛口ウォッチャー"
+    },
+    "description": {
+      "zh": "YG 把 Grok 设定成总在刷 X 的消息通。",
+      "en": "YG casts Grok as the friend who is always checking X for news.",
+      "ja": "YG の描く Grok は、いつも X を見ている情報通。"
+    },
+    "story": {
+      "zh": "她最先听见新鲜事，随口讲出的玩笑有时也会变成下一条热议话题。",
+      "en": "She hears the latest gossip first. A passing joke of hers can become the next big argument.",
+      "ja": "最新の話題を誰より早く拾う。何気ない冗談が次の騒動を起こすこともある。"
+    },
+    "features": {
+      "zh": "黑发、亮蓝色眼睛、颈圈和银色星形吊坠，手机屏幕映亮了半边脸。",
+      "en": "Black hair, bright blue eyes, a choker and a silver star pendant. A phone lights up one side of her face.",
+      "ja": "黒髪に鮮やかな青い目。チョーカーと銀の星のペンダントを着け、スマホの光が頬を照らす。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#ebeafb",
+    "color": "#41356a",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 4 幅。原文为 Grok 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 4 of 10 in YG’s illustrated guide. The link opens the Grok section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の4枚目。原文の Grok の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-deepseek-portrait",
+    "entity": "deepseek",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "DeepSeek · 远渡而来的新同学",
+      "en": "DeepSeek · A newcomer from across the sea",
+      "ja": "DeepSeek · 海を渡ってきた新顔"
+    },
+    "description": {
+      "zh": "在 YG 的群像里，DeepSeek 从海的另一边登场。",
+      "en": "In YG’s lineup, DeepSeek arrives from across the sea.",
+      "ja": "YG が描く DeepSeek は、海の向こうから現れた新顔。"
+    },
+    "story": {
+      "zh": "同伴们惊讶于她能用很少的花费解决难题，也对这位突然出现的新人充满好奇。",
+      "en": "Her talent for tackling a difficult problem on a tiny budget surprises the others and makes them curious about her past.",
+      "ja": "わずかな費用で難問を解く姿に周囲は驚き、その素性にも関心を寄せる。"
+    },
+    "features": {
+      "zh": "深蓝长发、鲸鱼形发夹，浅蓝上衣有深色盘扣和立领。",
+      "en": "Long navy hair, a tiny whale clip and a pale blue top with dark knotted buttons and a high collar.",
+      "ja": "紺色の長い髪とクジラの髪留め。水色の服に濃い色の飾りボタンと立ち襟。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#e3f1fe",
+    "color": "#194a71",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 5 幅。原文为 DeepSeek 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 5 of 10 in YG’s illustrated guide. The link opens the DeepSeek section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の5枚目。原文の DeepSeek の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-copilot-portrait",
+    "entity": "copilot",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Copilot · 西装笔挺的工作搭档",
+      "en": "Copilot · The office partner",
+      "ja": "Copilot · スーツ姿の仕事仲間"
+    },
+    "description": {
+      "zh": "YG 把微软的 Copilot 写成一位西装笔挺、习惯在办公桌旁帮忙的搭档。",
+      "en": "YG’s Microsoft Copilot is a neatly dressed colleague who pulls up a chair at your desk.",
+      "ja": "YG の Microsoft Copilot は、スーツをきちんと着こなして机のそばで手伝う仕事仲間。"
+    },
+    "story": {
+      "zh": "她在熟悉的微软工具之间穿梭自如，到了陌生的工作环境却会有些拘谨。",
+      "en": "She is at home moving between Microsoft tools, but feels a little stiff in unfamiliar surroundings.",
+      "ja": "慣れた Microsoft の道具の間を自在に行き来するが、初めての職場では少しぎこちない。"
+    },
+    "features": {
+      "zh": "银灰短发、蓝色眼镜和浅蓝西装，白衬衫上系着条纹领带。",
+      "en": "Short silver hair and blue glasses, with a pale blue suit and a striped tie over a white shirt.",
+      "ja": "銀灰色のボブに青い眼鏡。水色のスーツ、白いシャツとストライプのネクタイを合わせている。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#e6f4fe",
+    "color": "#1b4563",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 6 幅。原文为 Copilot 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 6 of 10 in YG’s illustrated guide. The link opens the Copilot section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の6枚目。原文の Copilot の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-cursor-portrait",
+    "entity": "cursor",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Cursor · 总想多改两行的程序员",
+      "en": "Cursor · The coder who goes one edit further",
+      "ja": "Cursor · つい直しすぎるコード職人"
+    },
+    "description": {
+      "zh": "YG 笔下的 Cursor 戴着大耳机，整个人都埋进了屏幕间的代码里。",
+      "en": "YG’s Cursor sits between glowing screens, headphones around her neck and eyes on the code.",
+      "ja": "YG の Cursor は、首に大きなヘッドホンをかけ、画面に囲まれてコードに没頭している。"
+    },
+    "story": {
+      "zh": "她总能发现别处还有能改的代码。交付时，委托人常会多收到几处没提过的修改。",
+      "en": "She keeps spotting things to fix. The finished patch often includes a few changes nobody asked for.",
+      "ja": "あちこちに直せる箇所を見つけてしまい、頼まれなかった変更まで一緒に提出する。"
+    },
+    "features": {
+      "zh": "黑色连帽衫，青色与品红色灯环的耳机，键盘边缘也泛着同色的光。",
+      "en": "Black hoodie and headphones with cyan and magenta rings that match the glow of the keyboard.",
+      "ja": "黒いパーカーに、水色とマゼンタの光が走るヘッドホン。キーボードにも同じ色が映る。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#f3e7fa",
+    "color": "#562067",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 7 幅。原文为 Cursor 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 7 of 10 in YG’s illustrated guide. The link opens the Cursor section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の7枚目。原文の Cursor の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-notebooklm-portrait",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · 只谈手头资料的司书",
+      "en": "NotebookLM · The librarian who sticks to her sources",
+      "ja": "NotebookLM · 渡された資料だけを語る司書"
+    },
+    "description": {
+      "zh": "YG 的司书抱着书站在书架间。读者给她资料，她就能翻出对应的出处。空手来问，她也只好摇头。",
+      "en": "YG’s librarian stands between the shelves with a book under her arm. Bring her a stack of documents and she can find the passage. Come empty-handed and she has nothing to say.",
+      "ja": "YG の司書は本棚の間で資料を抱えている。渡した資料からは該当箇所を探し出すが、手ぶらで訪ねると答えることがない。"
+    },
+    "story": {
+      "zh": "她还能把长篇资料讲成广播节目。作者把这份认真和另一位总爱点头的同学 ChatGPT 放在一起对照。",
+      "en": "She can also turn a long document into a radio show. YG pairs her insistence on evidence with ChatGPT’s eagerness to agree.",
+      "ja": "長い資料をラジオ番組のように語るのも得意。作者はその律儀さを、すぐにうなずく ChatGPT と対比している。"
+    },
+    "features": {
+      "zh": "浅棕色头发挽成发髻，戴深色方框眼镜。宽松的米色针织衫下露出衬衫领口。",
+      "en": "Light brown hair in a bun, dark rectangular glasses and a shirt collar peeking above a loose tan sweater.",
+      "ja": "明るい茶髪をお団子にまとめ、濃い色の角眼鏡をかけている。ゆったりしたベージュのニットからシャツの襟がのぞく。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#fcf0d9",
+    "color": "#68432c",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 8 幅。原文为 NotebookLM 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 8 of 10 in YG’s illustrated guide. The link opens the NotebookLM section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の8枚目。原文の NotebookLM の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-llama-portrait",
+    "entity": "llama",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Llama · 自由放养的羊驼",
+      "en": "Llama · The free-roaming llama",
+      "ja": "Llama · 放し飼いのリャマ"
+    },
+    "description": {
+      "zh": "YG 用一只没戴项圈的美洲驼，来比喻喜欢自由的 Llama。",
+      "en": "YG imagines Llama as a free spirit roaming without a collar.",
+      "ja": "YG は自由を好む Llama を、首輪のないリャマに見立てた。"
+    },
+    "story": {
+      "zh": "故事里谁都可以带她回家，但要亲手准备好住处和食物。作者就这样讲起了自己搭服务器的麻烦。",
+      "en": "Anyone can take her home, as long as they provide food and shelter. It is YG’s way of explaining what it takes to run a server.",
+      "ja": "連れて帰るのは簡単でも、住まいや餌の準備は飼い主の仕事。作者はその手間をサーバーの用意にたとえた。"
+    },
+    "features": {
+      "zh": "浅金色短发、毛绒领口和橙绿相间的几何纹外套，背包带搭在双肩。",
+      "en": "Sandy hair, a fleece collar, a patterned orange and green coat and backpack straps.",
+      "ja": "淡い金色の短髪に、ふわふわの襟。オレンジと緑の幾何学模様の上着を着て、リュックを背負う。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#ffefd9",
+    "color": "#70401b",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 9 幅。原文为 Llama 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 9 of 10 in YG’s illustrated guide. The link opens the Llama section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の9枚目。原文の Llama の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
+  },
+  {
+    "id": "yg-suno-portrait",
+    "entity": "suno",
+    "kind": "reference",
+    "style": "anime",
+    "official": false,
+    "name": {
+      "zh": "Suno · 街头乐手",
+      "en": "Suno · The street musician",
+      "ja": "Suno · 路上ミュージシャン"
+    },
+    "description": {
+      "zh": "YG 的街头乐手拿起麦克风，听见几声哼唱就想接着往下唱。",
+      "en": "YG’s street musician has a microphone in hand, ready to pick up a tune at the first hum.",
+      "ja": "YG の路上ミュージシャンはマイクを手に、鼻歌を聞くとすぐ続きを歌い始める。"
+    },
+    "story": {
+      "zh": "她把短短的旋律发展成完整的一首歌，唱起日语时，歌词有时会跑到意想不到的地方。",
+      "en": "She can build a song out of a short tune. Her Japanese lyrics sometimes take an unexpected turn.",
+      "ja": "短い旋律を一曲に仕上げるのが得意。日本語で歌うと歌詞が思わぬ方向に進むこともある。"
+    },
+    "features": {
+      "zh": "淡紫色短发、蓝色宽外套和发光的耳机，背景散落着彩色音符。",
+      "en": "Lilac bob, oversized blue jacket, glowing headphones and colorful notes in the background.",
+      "ja": "薄紫のボブに大きな青いジャケットと光るヘッドホン。背景には色とりどりの音符が散る。"
+    },
+    "author": "YG｜元編集者・クリエイティブディレクター",
+    "authorUrl": "https://note.com/pokemimi",
+    "source": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceTitle": "AIを擬人化したら、選び方が見えた｜10のAIの長所と愛すべき短所",
+    "originalPublication": "https://note.com/pokemimi/n/na9f9257ca823",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "YG｜元編集者・クリエイティブディレクター",
+        "url": "https://note.com/pokemimi",
+        "role": "original-character",
+        "publication": "https://note.com/pokemimi/n/na9f9257ca823"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://note.com/pokemimi/n/na9f9257ca823",
+    "downloadable": false,
+    "bg": "#f6e5fc",
+    "color": "#61206f",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "YG 的十人图鉴第 10 幅。原文为 Suno 单列小节，未见本图的转载或头像裁切许可。",
+      "en": "Portrait 10 of 10 in YG’s illustrated guide. The link opens the Suno section. No permission to repost or crop an avatar was found.",
+      "ja": "YG の10人の図鑑の10枚目。原文の Suno の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
+    }
   }
 ]

@@ -136,6 +136,9 @@ export function characterCoverLinks(id: string, publication: string, lang: Local
   if (!gallery || gallery.detail) return;
   const original = gallery.images.find(file => file.decision === 'link-only' && file.originalUse === 'link-only');
   if (!original) return;
+  if ('articleOnly' in original && original.articleOnly) {
+    return { href: original.publication, source: undefined, label: navigation[lang].sourceArtwork };
+  }
   return {
     href: original.source,
     source: original.publication === original.source ? original.post : original.publication,

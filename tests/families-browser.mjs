@@ -12,6 +12,7 @@ const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const characters = await read('content/characters.json');
 const baselines = await read('content/baselines.json');
 const portraits = await read('content/research/2026-12-26/family-portraits.json');
+const cyberAngels = await read('content/research/2026-12-27/godmew-cyber-angels-character-review.json');
 const detailCount = (await read('content/reviews/artwork-uses.json')).filter(r => r.avatarExcerpt?.decision === 'allowed').length;
 const originals = new Map();
 const packSizes = new Map();
@@ -40,7 +41,9 @@ try {
       const subjects = portraitSubjects.filter(s => s.entity === id);
       const items = subjects.flatMap(s => s.images);
       const card = page.locator('[data-baseline="' + id + '"]');
-      assert.equal(Number(await card.locator('[data-linked-count]').getAttribute('data-linked-count')), items.length);
+      // The family count also includes creator galleries outside the portrait registry.
+      const additional = id === 'chatgpt' ? cyberAngels.files.length : 0;
+      assert.equal(Number(await card.locator('[data-linked-count]').getAttribute('data-linked-count')), items.length + additional, id);
       const links = await card.locator('[data-reviewed-character]').evaluateAll(nodes =>
         nodes.map(a => [a.dataset.reviewedCharacter, a.href, Number(a.querySelector('.review-total').innerText.match(/\d+/)[0])]));
       assert.deepEqual(links.sort(), subjects.map(s =>
@@ -69,9 +72,9 @@ try {
     const namazu = visible.locator('[data-avatar-excerpt="makita-namazu"]');
     assert.match(await namazu.innerText(), /牧田.*@NKBR990/);
     assert.equal(await namazu.locator('[data-avatar-grant]').getAttribute('href'), portraits.artworkStatement.url);
-    assert.equal(await visible.count(), 13);
+    assert.equal(await visible.count(), 14);
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=portrait])').count(), 0);
-    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 13);
+    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 14);
     const saved = page.url();
     assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
     await page.reload();
@@ -101,6 +104,26 @@ try {
     assert.ok(await visible.count() > 0);
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=candidate])').count(), 0);
     assert.equal(await visible.locator('img').count(), 0);
+    const notebook = page.locator('[data-baseline="gemini-notebook"]:visible');
+    assert.equal(await notebook.locator('[data-linked-count]').getAttribute('data-linked-count'), '23');
+    assert.equal(await notebook.locator('.source-jump:visible').count(), 9);
+    await query.fill('NotebookLM YG');
+    const librarian = notebook.locator('.source-jump:visible');
+    assert.equal(await librarian.count(), 1);
+    assert.equal(await librarian.getAttribute('href'), 'https://note.com/pokemimi/n/na9f9257ca823#40e80e27-cbb2-487f-a334-ac278a7e60fe');
+    await query.fill('NotebookLM');
+    assert.equal(await notebook.locator('.source-jump:visible').count(), 9);
+    assert(await fits());
+    await page.goto(root + 'characters/fuh-sensenova/');
+    const excerpt = page.locator('[data-avatar-excerpt="fuh-sensenova"]');
+    assert.equal(await excerpt.count(), 1);
+    assert.equal(await excerpt.locator('a[href="https://creativecommons.org/licenses/by-nc-sa/4.0/"]').count(),1);
+    assert.equal(await page.locator('[data-gallery-page]').count(),14);
+    await excerpt.locator('.proof summary').click();
+    await excerpt.locator('a[href="#creator-file-5"]').click();
+    assert.equal(await page.locator(':target').getAttribute('data-artwork-kind'),'chibi');
+    assert.equal(await page.locator('a[download],a[href*="/packs/"]').count(),0);
+    assert(await fits());
     await page.goto(root + 'catalog/?kind=portrait');
     assert.equal(await page.locator('#catalog [data-card]:visible').count(), detailCount);
     assert.equal(await page.locator('[data-avatar-excerpt]:visible').count(), detailCount);

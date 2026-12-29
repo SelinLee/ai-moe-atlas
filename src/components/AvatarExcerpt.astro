@@ -32,7 +32,8 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
     </div>
     <div>
       <a href={source.publication} {...external}>{item.kind === 'detail' ? item.source.label[lang] : s.source} ↗</a>
-      {item.kind === 'signed' && <a href={item.license} {...external}>CC BY-NC-SA 4.0</a>}
+      {item.kind !== 'detail' && <a href={item.license} {...external}>CC BY-NC-SA 4.0</a>}
+      {item.kind === 'gallery' && <a href={item.repository} {...external}>{s.repository} ↗</a>}
       {(detail || item.kind === 'detail') && <a href={item.permission} data-avatar-grant {...external}>{item.kind === 'detail' ? t.statement : s.grant} ↗</a>}
     </div>
   </figcaption>
@@ -49,6 +50,7 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
 </figure>
 <style>
   .avatar-excerpt {display:grid;gap:9px;min-width:0;margin:0;overflow-wrap:anywhere}
+  [data-avatar-basis=gallery] img {background:#fff;object-fit:scale-down}
   .picture {display:flex;justify-content:center;padding:10px;background:light-dark(#edf4f2,#233531);border-radius:10px}
   .picture img {display:block;height:200px;width:100%;object-fit:contain}
   [data-avatar-basis=detail] .picture img {object-fit:scale-down}

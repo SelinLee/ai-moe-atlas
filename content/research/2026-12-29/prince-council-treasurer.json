@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:12:59.766Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2133848807054205072",
+  "sourceTitle": "会計 NotebookLM（ノートブックLM）",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-18T08:56:15.000Z",
+  "publicationDate": "2026-12-18",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2133848807054205072/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "observedAt": "2026-12-29T05:12:59.766Z",
+    "status": 200,
+    "sha256": "1b7b628a22eef244b0c8839c0f0f2b877d5f7eed7c541e91eb2eaa9aee47151a"
+  },
+  "captionCheck": {
+    "id": "prince/notebook",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2133848807054205072",
+    "status": 200,
+    "observedAt": "2026-12-29T05:12:54.890Z",
+    "sha256": "8acff2d854d35f4b8d7ba7f4170306cd44f3d9fc8815d20cbe4f9e35a5a32ee6"
+  },
+  "originals": [
+    {
+      "key": "prince-card",
+      "source": "https://pbs.twimg.com/media/HZz0K6ybEAAMRLz.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2133848807054205072",
+      "width": 864,
+      "height": 1152,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:21.116Z",
+      "sha256": "b4b1651cc581059661fd87c539b61395f9413317c65e333382882959116cb106",
+      "bytes": 219259,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "design",
+      "originalUse": "link-only",
+      "title": "会計 NotebookLM（ノートブックLM）",
+      "position": 1,
+      "publishedAt": "2026-12-18T08:56:15.000Z",
+      "captionSha256": "93c610b724c0265b1f8100ea9f29a6c361038beb3f582b8ee4641ff46659a34b",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

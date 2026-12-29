@@ -25,16 +25,18 @@ export async function checkOriginals(browser, root, lang, width) {
     assert((await p.goto(root + 'models/?state=candidate&views=external')).ok());
     await p.waitForSelector('[data-family-filter="candidate"][aria-pressed=true]');
     const candidates = p.locator('[data-baseline]:visible');
-    assert.deepEqual(await candidates.evaluateAll(rows => rows.map(r => r.dataset.baseline)), ['sensenova']);
-    assert.equal(await candidates.locator('[data-sheet="external"]').count(), 2);
-    assert.equal(await candidates.locator('[data-linked-count]').getAttribute('data-linked-count'), '14');
+    assert.equal(await candidates.count(), 0);
     assert.equal(await p.locator('[data-avatar-excerpt]:visible').count(), 0);
     await p.click('[data-family-filter="portrait"]');
     await p.waitForSelector('[data-family-filter="portrait"][aria-pressed=true]');
     assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
     const visibleFamilies = await p.locator('[data-avatar-excerpt]:visible').evaluateAll(avatars =>
       avatars.map(a => a.closest('[data-baseline]').dataset.baseline).sort());
-    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno', 'sakana-namazu'].sort());
+    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno', 'sakana-namazu', 'sensenova'].sort());
+    const sense = p.locator('[data-baseline="sensenova"]:visible');
+    assert.equal(await sense.locator('[data-sheet="external"]').count(), 2);
+    assert.equal(await sense.locator('[data-linked-count]').getAttribute('data-linked-count'), '14');
+    assert.match(await sense.locator('[data-avatar-excerpt]').innerText(), /@甶丶/);
     const links = await p.locator('[data-family-review]').evaluateAll(nodes =>
       Object.fromEntries(nodes.map(a => [a.closest('[data-baseline]').dataset.baseline, a.href])));
     for (const family of batch.families) {

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-29 · 商湯日日新娘のアイコンと NotebookLM の9種類
+
+商湯日日新娘のちびキャラから 464 × 464 ピクセルを透明度ごと保ち、下に作者名を添えました。CC BY-NC-SA 4.0 で非営利掲載し、素材集には含めません。代表画像の掲載は61組になりました。 [商湯日日新娘・ファンタジー版ちびキャラ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#avatar-detail) · [作者の許諾とクレジット条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
+
+キャラクター14件と原画20点の出典を追加。NotebookLM は新たに5種類10点と MeiMei の挿絵1点を追加し、既存12点の SHA-256 は一致しました。残り9点は YG の司書と同じ記事の挿絵です。木村一樹の「AI生徒会」から12月17日〜28日の4コマ10本を投稿順に収録し、第2話と「大掃除」を会計の NotebookLM に関連付けました。話数は作者が明記した3本だけに付けています。 [NotebookLM の9種類を比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM) · [YG の10人図鑑](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yg-ten-ai-portraits) · [AI生徒会の4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics&q=prince-council) · [原画と再確認の記録](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
 ### 2026-12-29 · 商湯日日新娘の原画と既収録25件のカバー確認
 
 甶丶による v1.64 の商湯日日新娘を追加しました。透過立ち絵6点、3000 × 1950 の三面図2点、設定画2点、ちびキャラ2点、アイコン2点の計14点です。3960 × 3420 の成長比較図にカバーから移動できます。固定版の Git オブジェクト、寸法、SHA-256 は作者の一覧と一致しました。作者が許諾できる範囲は CC BY-NC-SA 4.0 です。ブランドマークには個別の条件が適用されます。 [原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#creator-gallery) · [原作とカバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-sensenova-original) · [照合記録](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)

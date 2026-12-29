@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-29 · A credited SenseNova avatar and nine NotebookLM designs
+
+The 464 × 464 SenseNova detail preserves the original RGBA pixels and adds the artist’s name below. The site displays it noncommercially under CC BY-NC-SA 4.0 and excludes it from download packs. 61 families now have a design on display. [SenseNova · Fantasy chibi](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#avatar-detail) · [Artist’s terms and attribution](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
+
+Added 14 character entries and checked 20 originals. Five new NotebookLM designs account for ten images. A follow-up by MeiMei adds another librarian illustration. The 12 earlier files still match their hashes. The other nine additions are YG’s companions to the librarian, each linked to its own figure. Ten AI Student Council comics by 木村一樹 from December 17–28 now appear in posting order. Episode 2 and Cleanup Day link to the treasurer. Only three posts carry episode numbers from the author. [Compare nine NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [YG’s ten portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yg-ten-ai-portraits) · [AI Student Council comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics&q=prince-council) · [Originals and rechecks](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
 ### 2026-12-29 · SenseNova Girl originals and 25 existing cover checks
 
 Added 甶丶’s SenseNova Girl from v1.64. The 14 originals include six transparent portraits, two 3000 × 1950 turnarounds, two design sheets, two chibis and two avatars. The 3960 × 3420 comparison sheet is the cover link. The pinned Git objects, dimensions and SHA-256 hashes match the author inventory. The artist applies CC BY-NC-SA 4.0 to the rights they hold. Product marks have separate terms. [Character gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#creator-gallery) · [Original and cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-sensenova-original) · [File verification](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)

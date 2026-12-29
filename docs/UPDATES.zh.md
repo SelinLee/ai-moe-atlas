@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-29 · 商汤日日新娘署名头像与 NotebookLM 九个版本
+
+商汤日日新娘采用 464 × 464 的玄幻 Q 版局部，保留原透明像素，另在画面下排印作者名。按 CC BY-NC-SA 4.0 非商业展示，不进下载包。现有 61 个家族可直接查看代表形象。 [商汤日日新娘 · 玄幻 Q 版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#avatar-detail) · [作者许可与署名要求](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
+
+新增 14 个角色条目，核对 20 张作者原图。NotebookLM 新增 5 个版本的 10 张图，另补一张 MeiMei 的读书插图。已有 12 张的 SHA-256 未变。另 9 张是 YG 同篇图鉴中的其他 AI，均按作者原文的图位分别链接。木村一樹的《AI 生徒会》收录 12 月 17 日至 28 日间的 10 篇四格，其中第 2 话和《大扫除》关联到会计版 NotebookLM。仅给作者明确编号的三篇标话数。 [比较 NotebookLM 的 9 个版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM) · [YG 的十人图鉴](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yg-ten-ai-portraits) · [AI 生徒会四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics&q=prince-council) · [原图与复核记录](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
 ### 2026-12-29 · 商汤日日新娘原设与 25 条既有封面的出处复核
 
 收录甶丶 v1.64 的商汤日日新娘原设。14 张原图包括六张透明立绘、两张 3000 × 1950 三视图、两张设定图、两张 Q 版和两张头像。3960 × 3420 的成长对照图作为封面入口。逐件核对固定版 Git 对象、尺寸及 SHA-256，全部与作者清单一致。作者对有权许可的内容采用 CC BY-NC-SA 4.0，相关品牌标识的条件另计。 [角色图集](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#creator-gallery) · [原作封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-sensenova-original) · [逐图核验](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)

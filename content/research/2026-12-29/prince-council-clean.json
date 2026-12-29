@@ -1,0 +1,51 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:30:58.837Z",
+  "httpStatus": 200,
+  "url": "https://x.com/prince_tekko/status/2137522464376905869",
+  "sourceTitle": "【AI擬人化4コマ】AI生徒会の日常：大掃除",
+  "publisher": "木村一樹@旧プリンス鉄鋼",
+  "creatorProfile": "https://x.com/prince_tekko",
+  "publishedAt": "2026-12-28T12:14:03.000Z",
+  "publicationDate": "2026-12-28",
+  "publicationDateBasis": "x-embedded-post-time-jst",
+  "source": {
+    "id": "x2137522464376905869/widget",
+    "url": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light",
+    "endpoint": "https://cdn.syndication.twimg.com/tweet-result",
+    "observedAt": "2026-12-29T05:30:58.837Z",
+    "status": 200,
+    "sha256": "1a3ed49bcba1b63a893887e90c937b97a6d851e15c1c5c75b48adf42851d171b"
+  },
+  "captionCheck": {
+    "id": "princemore/2137522464376905869",
+    "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Fprince_tekko%2Fstatus%2F2137522464376905869",
+    "status": 200,
+    "observedAt": "2026-12-29T05:30:55.442Z",
+    "sha256": "efa752375bdfa732d48ebd00147c19b81e38dd203d55d4938fbcec6c9c11cc43"
+  },
+  "originals": [
+    {
+      "key": "prince-clean",
+      "source": "https://pbs.twimg.com/media/HaoBQyEbEAEcvmQ.jpg?name=orig",
+      "post": "https://x.com/prince_tekko/status/2137522464376905869",
+      "width": 2048,
+      "height": 2048,
+      "status": 200,
+      "checkedAt": "2026-12-29T05:31:22.679Z",
+      "sha256": "9100984a3abaa85f045b0a3a63e959d2f2ad7cf34f8b56e1b9e47fb659a76591",
+      "bytes": 1100113,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "木村一樹@旧プリンス鉄鋼",
+      "kind": "comic",
+      "originalUse": "link-only",
+      "title": "【AI擬人化4コマ】AI生徒会の日常：大掃除",
+      "position": 1,
+      "publishedAt": "2026-12-28T12:14:03.000Z",
+      "captionSha256": "cb48510f9ad16c6c48467438d28a6a978e9ff70232106b2475ba1ceb04b78498",
+      "embed": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light"
+    }
+  ],
+  "scope": "Matched the public X embed to oEmbed, the creator profile URL, the post text hash and original media. The HTTP status refers to the embed response."
+}

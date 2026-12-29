@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:08:29.684Z",
+  "httpStatus": 200,
+  "url": "https://jinsan-blog.com/torisetsu/",
+  "sourceTitle": "ブログの説明書♪",
+  "publisher": "ジンさん",
+  "creatorProfile": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+  "publishedAt": "2026-10-24T01:28:24+09:00",
+  "publicationDate": "2026-10-24",
+  "publicationDateBasis": "article-published-time",
+  "source": {
+    "id": "first/yure",
+    "url": "https://jinsan-blog.com/torisetsu/",
+    "status": 200,
+    "observedAt": "2026-12-29T05:08:29.684Z",
+    "sha256": "2b8910aa583858cf62e9c2a1f9daa162f03913992465f6987129d265b8dee526",
+    "fragmentCheck": {
+      "observedAt": "2026-12-29T05:20:51.900Z",
+      "anchors": [
+        "toc6"
+      ],
+      "positions": [
+        5
+      ]
+    }
+  },
+  "originals": [
+    {
+      "key": "jin-note",
+      "source": "https://jinsan-blog.com/wp-content/uploads/2026/10/1000005808.png",
+      "post": "https://jinsan-blog.com/torisetsu/",
+      "anchor": "toc6",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:14:58.107Z",
+      "sha256": "f5aa37099b25f8c8c69e7ce8b966a3a48cb6ebfacc511848db859bb6dc228f30",
+      "bytes": 2159608,
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "alpha": false,
+      "author": "ジンさん",
+      "kind": "design",
+      "originalUse": "link-only",
+      "articleOnly": true,
+      "position": 5,
+      "publishedAt": "2026-10-24T01:28:24+09:00"
+    }
+  ],
+  "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished.",
+  "terms": {
+    "id": "other/jinlegal",
+    "url": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+    "status": 200,
+    "observedAt": "2026-12-29T05:10:45.989Z",
+    "sha256": "dbf8dffdf4ea5c999f0d5716ad3a5ef2098ff1c74970ed3b77b438ba8c5ce838"
+  }
+}

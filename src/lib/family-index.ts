@@ -43,6 +43,7 @@ export const families = baselines.map(baseline => {
     creatorGalleries.get(c.id)?.pages.length ?? 0), 0);
   const identities = members.map(c => ({
     character: c,
+    reviewed: baseline.state === 'candidate' ? portraitSources.get(c.id) : undefined,
     words: searchText(characterIdentity(c) +
       (revision?.characterId === c.id ? ' ' + revision.terms.join(' ') : '')),
   }));

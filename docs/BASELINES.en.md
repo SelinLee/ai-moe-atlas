@@ -6,7 +6,7 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 29, 2026 · 60 of 62 families have a design on display. 35 have downloads, 25 have credited avatar details and two have source links only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 29, 2026 · 61 of 62 families have a design on display. 35 have downloads, 26 have credited avatar details and one has source links only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
 
 <a id="avatar-details"></a>
 ### Credited avatar details
@@ -35,7 +35,7 @@ Each unmarked square keeps its original pixels. We added @ZipZipPipe below the p
 | [Midjourney](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-midjourney/#avatar-detail) | [Pixiv · Image 13 · 1152 × 2048](https://www.pixiv.net/artworks/150718881) | (426, 167) | 276 |
 | [Suno](https://selinlee.github.io/ai-moe-atlas/en/characters/zipzippipe-suno/#avatar-detail) | [Bilibili · Image 1 · 1152 × 2048](https://www.bilibili.com/opus/1271629650487935008) | (395, 111) | 271 |
 
-The register covers 109 files. It includes 22 by ZipZipPipe, 56 by Green_Thursday, eleven for Sakana Namazu, six GPT-OSS images by larcgpt, one Christmas Suno illustration, five NotebookLM images from せんぴび and あっきーたん, and eight by 导演梅林君. Each version retains its own credits and terms. [Image register](../content/research/2026-12-26/family-portraits.json)
+The first December 26 register covers 109 files. It includes 22 by ZipZipPipe, 56 by Green_Thursday, eleven for Sakana Namazu, six GPT-OSS images by larcgpt, one Christmas Suno illustration, five NotebookLM images from せんぴび and あっきーたん, and eight by 导演梅林君. Each version retains its own credits and terms. [Image register](../content/research/2026-12-26/family-portraits.json)
 
 #### Two editions of AI × MBTI by 导演梅林君
 
@@ -66,13 +66,27 @@ The SVG uses a 300 × 300 canvas. The reply is preserved as UTF-8 text. Previews
 - [Sakana Namazu](https://selinlee.github.io/ai-moe-atlas/en/characters/links-lt-namazu-leonis/#creator-gallery) · りんくす published turnarounds on May 30 and June 2. The Tsukuyomi Academy profile identifies Namazu as an independent fan creation. The artist allows use of the prompts. Image reposts and avatar crops remain unconfirmed.
 - [Sakana Namazu · 燕猫 · Catfish and the follow-up](https://selinlee.github.io/ai-moe-atlas/en/characters/note-sakana-namazu-catfish/#creator-gallery) · Three images in two posts, including a joke about a catfish having tea with Fugu. No repost or avatar permission was found.
 
-#### [Two families under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+#### [SenseNova · Fantasy chibi](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#avatar-detail) · Credited avatar detail
 
-- [SenseNova · 甶丶](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#creator-gallery) · All 14 v1.64 originals are verified, including Song–Ming fantasy and spatial-vision turnarounds. Display terms for the SenseTime, SenseNova and raccoon-related marks remain under review. [File verification](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
+From the v1.64 fantasy chibi by 甶丶, the atlas took a 464 × 464 square at (366, 408) from the top left. The frame excludes the hair clip, belt ornament and marks on the skirt and disk. Transparency is intact and the credit @甶丶 sits below the image. The detail is shared under CC BY-NC-SA 4.0. No marks were erased and no pixels redrawn or enlarged. Both turnarounds and all other full works remain on the artist’s site.
+
+[Original image 5](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#creator-file-5) · [Artist’s terms and attribution](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92) · [14 originals](../content/research/2026-12-29/fuh-sensenova-v164-originals.json)
+
+#### [One family still under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
+
+[Compare nine NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [Originals and rechecks](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
+The nine designs link to 23 images. The 12 earlier files still match their hashes. The 11 additions include six student council works, four other designs and another illustration by MeiMei. ジンさん prohibits unauthorized reposts. Permissions to repost or make avatars remain unconfirmed for the others. The next review will check for new creator statements or individual grants.
+
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
 - [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · Two portraits and two class scenes from the same article. The design is separate from Nooton by せんぴび. Repost and avatar permissions remain unconfirmed.
 - [NotebookLM · Stereo Bookworm by 导演梅林君](https://selinlee.github.io/ai-moe-atlas/en/characters/aimbti-notebooklm/#creator-gallery) · Both INTP sheets include a main figure, outfit views and three expressions.
-- [NotebookLM · MeiMei’s Chief Librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/mei-notebooklm-chief-librarian/#creator-gallery) · Five images from two author posts, including the chibi and full-proportion designs. The NotebookLM family now links 12 original images from four creators. [Image review](../content/research/2026-12-26/notebook-creator-sources.json)
+- [NotebookLM · MeiMei’s Chief Librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/mei-notebooklm-chief-librarian/#creator-gallery) · Six images from three posts, including the chibi, the full-proportion design and [the librarian reading by lamplight](https://note.com/happy_bibi88/n/n7bab7292393b#29187f05-dab2-4540-bfce-a7b597a82e87). [First five images](../content/research/2026-12-26/notebook-creator-sources.json)
+- [NotebookLM · 木村一樹@旧プリンス鉄鋼](https://selinlee.github.io/ai-moe-atlas/en/characters/prince-notebooklm-treasurer/#creator-gallery) · The rival school treasurer. One profile, three group scenes and two comics.
+- [NotebookLM · ジンさん](https://selinlee.github.io/ai-moe-atlas/en/characters/jinsan-notebooklm-note-kun/#creator-gallery) · Note-kun, the document sprite. The link opens section 5 of the blog.
+- [NotebookLM · malielea](https://selinlee.github.io/ai-moe-atlas/en/characters/malielea-notebooklm-ren/#creator-gallery) · Ren, the civil servant, second from the right.
+- [NotebookLM · アタラシア](https://selinlee.github.io/ai-moe-atlas/en/characters/atarashia-notebooklm-gemi/#creator-gallery) · Gemi-chan, the middle brother.
+- [NotebookLM · YG](https://selinlee.github.io/ai-moe-atlas/en/characters/yg-notebooklm-portrait/#creator-gallery) · The librarian, eighth in a set of ten.
 
 #### 甶丶 · 10 details with the original signature
 
