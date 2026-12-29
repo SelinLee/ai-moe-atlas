@@ -74,9 +74,9 @@
 
 #### [仅余 1 个家族待核](https://selinlee.github.io/ai-moe-atlas/zh/models/?state=candidate)
 
-[比较 NotebookLM 的 9 个版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM) · [原图与复核记录](../content/research/2026-12-29/illustrated-ai-portraits.json)
+[比较 NotebookLM 的 10 个版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM) · [逐图核验记录](../content/research/2026-12-29/notebooklm-image-rights.json) · [此前 23 张图的出处](../content/research/2026-12-29/illustrated-ai-portraits.json)
 
-9 位作者的 23 张图均已核对。本轮复查的 12 张原件哈希未变。新增 11 张，包括 6 张学生会作品、另外 4 位作者的版本和 MeiMei 的一幅读书插图。ジンさん禁止擅自转载，其他作品尚未查到明确的转载或头像制作许可。下一步优先核对作者的新说明和逐图授权。
+10 个版本共 34 张图。原有 23 张的 SHA-256 全部吻合。ジンさん禁止擅自转载，其余 9 个版本尚未查到明确的转载或头像制作许可。仅保留原作链接。下一轮优先复查作者的新声明和逐图授权。
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび在多篇文章中使用同一张 Nooton 图。博客未见允许转载或制作头像的说明。
 - [NotebookLM · あっきーたん · 读书女仆](https://selinlee.github.io/ai-moe-atlas/zh/characters/notebooklm-noto-chan/#creator-gallery) · 两张单人图与两张同文合照。未见授权转载或制作头像，和せんぴび的“の～とん”分别记录。
@@ -87,6 +87,11 @@
 - [NotebookLM · malielea](https://selinlee.github.io/ai-moe-atlas/zh/characters/malielea-notebooklm-ren/#creator-gallery) · 公务员 Ren，五人合照右起第二位。
 - [NotebookLM · アタラシア](https://selinlee.github.io/ai-moe-atlas/zh/characters/atarashia-notebooklm-gemi/#creator-gallery) · AI 三兄弟中间的 Gemiちゃん。
 - [NotebookLM · YG](https://selinlee.github.io/ai-moe-atlas/zh/characters/yg-notebooklm-portrait/#creator-gallery) · 只谈手头资料的司书，十人图鉴第 8 幅。
+- [NotebookLM · HIRO3 · 书桌后的小司书](https://selinlee.github.io/ai-moe-atlas/zh/characters/hiro3-gemini-notebook/#creator-gallery) · 图鉴主图、资料室地图和九期封面。青绿色的小书在不同场景中查找出处、讲解资料、提醒读者注意分享权限。
+
+[「筆醬」合绘原帖](https://cheerupbaby.com/viewtopic.php?p=2972#p2972) · 图中左下角是 NotebookLM，正文列为第 4 项。tt 是发帖人。原画作者待核，单列为线索，不计入 34 张图。
+
+打开任一张图下方的「确认本图用途」，可核对原帖、完整图名、尺寸和 SHA-256，分别说明是否允许本站非商业展示署名整图或署名头像局部。头像仅可按原像素截取天然无标区域，标明局部，不去标、不重绘。两项都不包含下载包。 [查看逐图确认示例](https://selinlee.github.io/ai-moe-atlas/zh/contribute/?artwork=hiro3-notebook-ep09#rights-title)
 
 #### 甶丶 · 10 款保留原署名的头像
 

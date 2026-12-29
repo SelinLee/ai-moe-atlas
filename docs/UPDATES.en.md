@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### 2026-12-29 · NotebookLM illustrations and a way to confirm rights for individual images
+
+HIRO3 presents Gemini Notebook as a private reading room. We added links to two 1400 × 934 illustrations and nine 1983 × 793 covers. Each web thumbnail and its larger cover count once. All 23 earlier files matched their hashes. We found no permission in the 29 comments and replies across three posts. [HIRO3 · The little librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/hiro3-gemini-notebook/#creator-gallery) · [Image-by-image review](../content/research/2026-12-29/notebooklm-image-rights.json)
+
+All 34 images across ten designs remain source links. A separate group picture awaits illustrator verification. The atlas still displays representative artwork for 61 families. [Compare ten NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [Group picture featuring 筆醬](https://cheerupbaby.com/viewtopic.php?p=2972#p2972)
+
+Choose “Confirm rights for this image” to review its post, full title, dimensions and SHA-256. You can specify whether the atlas may display a credited full image or a credited avatar detail for noncommercial use. The latter uses a naturally unmarked area at native resolution, labeled as a detail. No marks are removed, nothing is redrawn, and neither option covers download packs. [See an example confirmation form](https://selinlee.github.io/ai-moe-atlas/en/contribute/?artwork=hiro3-notebook-ep09#rights-title)
+
 ### 2026-12-29 · A credited SenseNova avatar and nine NotebookLM designs
 
 The 464 × 464 SenseNova detail preserves the original RGBA pixels and adds the artist’s name below. The site displays it noncommercially under CC BY-NC-SA 4.0 and excludes it from download packs. 61 families now have a design on display. [SenseNova · Fantasy chibi](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#avatar-detail) · [Artist’s terms and attribution](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)

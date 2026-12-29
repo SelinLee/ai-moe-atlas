@@ -11,7 +11,7 @@ const earlier = ['family-portraits', 'notebook-creator-sources'].map(k => load('
 const chars = load('characters'), uses = load('reviews/artwork-uses');
 const check = (next = batch, reviews = uses) => assertIllustrations(next, earlier, chars, reviews);
 
-test('Nine NotebookLM designs link to 23 original images with no licensed preview', () => {
+test('The first nine NotebookLM designs retain their 23 original image links without a licensed preview', () => {
   assert.equal(check(), 20);
   const subjects = [...earlier,batch].flatMap(d => d.subjects).filter(s => s.entity === 'gemini-notebook');
   assert.equal(new Set(subjects.map(s => s.author)).size, 9);

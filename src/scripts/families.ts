@@ -4,6 +4,7 @@ const filters = [...document.querySelectorAll<HTMLButtonElement>('[data-family-f
 const cards = [...document.querySelectorAll<HTMLElement>('[data-baseline]')].map(card => ({
   card, members: [...card.querySelectorAll<HTMLElement>('[data-identity]')],
   versions: card.querySelector<HTMLDetailsElement>('.family-members'),
+  pending: card.querySelector<HTMLElement>('[data-pending-source]'),
 }));
 const query = document.querySelector<HTMLInputElement>('#family-query')!;
 const sheets = document.querySelector<HTMLSelectElement>('#family-sheets')!;
@@ -15,7 +16,7 @@ let state = 'all', typing = false;
 
 function update(write?: 'pushState' | 'replaceState') {
   const terms = normalizeSearch(query.value.trim()).split(/\s+/).filter(Boolean);
-  const matches = cards.filter(({card, members, versions}) => {
+  const matches = cards.filter(({card, members, versions, pending}) => {
     // Family words can match across the group. Artist and character terms
     // must refer to the same design, even when a family has many illustrators.
     const specific = terms.filter(term => !card.dataset.keywords!.includes(term));
@@ -24,7 +25,10 @@ function update(write?: 'pushState' | 'replaceState') {
       member.hidden = !specific.every(term => member.dataset.identity!.includes(term));
       if (!member.hidden) hits++;
     }
+    // A publisher-only lead is searchable without increasing the design count.
+    if (pending) pending.hidden = !specific.every(term => pending.dataset.pendingSource!.includes(term));
     if (versions) {
+      versions.hidden = hits === 0;
       versions.querySelector('summary span')!.textContent = String(hits);
       if (specific.length && hits) {
         versions.open = true;
@@ -34,7 +38,7 @@ function update(write?: 'pushState' | 'replaceState') {
         delete versions.dataset.revealed;
       }
     }
-    const matchesText = specific.length === 0 || hits > 0;
+    const matchesText = specific.length === 0 || hits > 0 || pending?.hidden === false;
     const matchesSheets = !sheets.value || card.dataset.views?.split(' ').includes(sheets.value);
     card.hidden = !matchesText || !matchesSheets || (state !== 'all' && card.dataset.state !== state);
     return !card.hidden;

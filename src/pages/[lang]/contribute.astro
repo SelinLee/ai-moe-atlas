@@ -4,10 +4,37 @@ import { locales, t, type Locale } from '../../lib/i18n';
 import { repo, path } from '../../lib/paths';
 import { characters, entities } from '../../lib/data';
 import { usePurposes } from '../../lib/contribution.mjs';
+import { portraitSources } from '../../lib/family-portraits';
 export function getStaticPaths(){return locales.map(lang=>({params:{lang}}));}
 const lang = Astro.params.lang as Locale, s = t(lang);
 const guide = lang === 'zh' ? 'CONTRIBUTING.md' : `docs/CONTRIBUTING.${lang}.md`;
 const absolute = (route: string) => new URL(path(route), Astro.site).href;
+const imageChoices = [...portraitSources].flatMap(([id, group]) => group.images
+  .filter(f => f.permission)
+  .map(f => ({
+    entry: absolute(`${lang}/characters/${id}/`), key: f.key, anchor: f.id, sha256: f.sha256,
+    label: `${f.label[lang]} · ${f.width} × ${f.height}`, post: f.coverPost ?? f.publication,
+  })));
+const imageCopy = {
+  zh: {
+    image: '本次说明针对哪张图？', none: '仅说明条目信息，不指定图片', check: '核对图名和出处',
+    full: '本站非商业展示署名整图', avatar: '本站非商业展示署名头像局部',
+    hint: '仅限所选图片。头像按原像素截取天然无标区域，注明局部，保留署名，不去标、不重绘。两项均不含下载包。',
+    missing: '未找到链接中的图片，请重新选择条目和图片。', scope: '请选择本次说明涵盖的用途。',
+  },
+  en: {
+    image: 'Which image does this statement cover?', none: 'Entry information only, no specific image', check: 'Review the image and source',
+    full: 'Credited full image on this noncommercial site', avatar: 'Credited avatar detail on this noncommercial site',
+    hint: 'This image only. An avatar uses a naturally unmarked area at native resolution, labeled as a detail with credit. No marks are removed and nothing is redrawn. Neither option includes download packs.',
+    missing: 'Image not found. Please select the entry and image again.', scope: 'Select the uses covered by your statement.',
+  },
+  ja: {
+    image: 'どの画像についてのご申告ですか？', none: '項目の情報のみ、画像の指定なし', check: '対象画像と出典を確認',
+    full: '当サイトでの非営利・クレジット付きの全体掲載', avatar: '当サイトでの非営利・クレジット付きのアイコン部分掲載',
+    hint: '選んだ画像のみが対象です。アイコンには元から透かしのない部分を原寸で切り出し、作者名と部分掲載である旨を添えます。透かしの除去や描き直しはせず、どちらもダウンロード素材集には含めません。',
+    missing: 'リンク先の画像が見つかりません。項目と画像を選び直してください。', scope: '対象の用途を選んでください。',
+  },
+}[lang];
 const config = { lang, purposes: usePurposes, openingLead: s.openingLead, openingCorrection: s.openingCorrection, openingRights: s.openingRights, fillRequired: s.fillRequired };
 ---
 <Layout lang={lang} title={s.contribute} description={s.contributeIntro} active="contribute" route="contribute/">
@@ -97,6 +124,18 @@ const config = { lang, purposes: usePurposes, openingLead: s.openingLead, openin
           {characters.map(c=><option value={absolute(`${lang}/characters/${c.id}/`)}>{c.name[lang]}</option>)}
         </select>
       </div>
+      <div id="artwork-field" hidden data-choices={JSON.stringify(imageChoices)}>
+        <div class="form-group">
+          <label for="rights-artwork">{imageCopy.image}</label>
+          <select id="rights-artwork" disabled><option value="">{imageCopy.none}</option></select>
+          <div data-artwork-summary hidden>
+            <strong data-file-label></strong>
+            <a class="text-link" data-inspect-artwork target="_blank" rel="noopener noreferrer">{imageCopy.check} ↗</a>
+            <details><summary>SHA-256</summary><code data-file-hash></code></details>
+          </div>
+        </div>
+      </div>
+      <p class="notice" id="artwork-missing" hidden>{imageCopy.missing}</p>
       <div class="form-group">
         <label for="rights-role">{s.rightsRole}</label>
         <select id="rights-role" name="role" required>
@@ -108,6 +147,13 @@ const config = { lang, purposes: usePurposes, openingLead: s.openingLead, openin
       </div>
       <fieldset class="form-group">
         <legend>{s.rightsScope}</legend>
+        <div id="picture-uses" hidden data-required={imageCopy.scope}>
+          <div class="studio-check-list">
+            <label class="studio-check"><input type="checkbox" name="scope" value="original-display" disabled/>{imageCopy.full}</label>
+            <label class="studio-check"><input type="checkbox" name="scope" value="avatar-detail-only" disabled/>{imageCopy.avatar}</label>
+          </div>
+          <p class="subtle">{imageCopy.hint}</p>
+        </div>
         <div class="studio-check-list">{config.purposes.map(p=><label class="studio-check"><input type="checkbox" name="scope" value={p}/>{s[`use${p[0].toUpperCase()}${p.slice(1).replace(/-(\w)/g,(_m,c)=>c.toUpperCase())}` as keyof typeof s]}</label>)}</div>
         <p class="subtle">{s.rightsScopeHint}</p>
       </fieldset>
@@ -144,8 +190,21 @@ const config = { lang, purposes: usePurposes, openingLead: s.openingLead, openin
   </section>
   </div>
 </Layout>
+<style>
+  #artwork-field {min-width:0}
+  #rights-title {scroll-margin-top:96px}
+  [data-artwork-summary] {font-size:.9rem;overflow-wrap:anywhere}
+  [data-file-label] {display:block;line-height:1.5}
+  [data-artwork-summary] details {color:var(--muted);font-size:.83rem;margin-top:4px}
+  [data-artwork-summary] summary {cursor:pointer;width:fit-content}
+  [data-artwork-summary] code {display:block;user-select:all;line-height:1.6}
+  #picture-uses {padding:12px 14px;background:var(--mint);border-radius:10px;margin-bottom:10px}
+  #picture-uses .subtle {font-size:.85rem;margin-top:8px;line-height:1.6}
+</style>
 <script>
   import { collectFields, forms, issueURL } from '../../lib/contribution.mjs';
+  import { setupArtworkField } from '../../scripts/artwork-field';
+  const checkArtwork = setupArtworkField();
   const config = JSON.parse(document.querySelector<HTMLElement>('#contribute-forms')!.dataset.config!) as { openingLead: string; openingCorrection: string; openingRights: string; fillRequired: string };
   const setup = [
     { id: 'lead', form: 'lead', message: config.openingLead },
@@ -163,6 +222,7 @@ const config = { lang, purposes: usePurposes, openingLead: s.openingLead, openin
       }
       const missing = forms[form].required.find(name => !(values[name] ?? '').trim());
       if (missing) { status.textContent = config.fillRequired; (element.elements.namedItem(missing) as HTMLElement | null)?.focus(); return; }
+      if (form === 'rights' && !checkArtwork(values)) return;
       status.textContent = message;
       // Only the whitelisted fields of this template are carried over.
       window.open(issueURL(forms[form].template, collectFields(form, values)), '_blank', 'noopener,noreferrer');

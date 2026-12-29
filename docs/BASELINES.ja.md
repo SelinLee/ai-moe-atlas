@@ -74,9 +74,9 @@
 
 #### [確認中の1組](https://selinlee.github.io/ai-moe-atlas/ja/models/?state=candidate)
 
-[NotebookLM の9種類を比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM) · [原画と再確認の記録](../content/research/2026-12-29/illustrated-ai-portraits.json)
+[NotebookLM の10種類を比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM) · [画像ごとの確認記録](../content/research/2026-12-29/notebooklm-image-rights.json) · [既存の23点の出典](../content/research/2026-12-29/illustrated-ai-portraits.json)
 
-9名の原画23点を確認。既存12点のハッシュは変わらず、生徒会の6点、他の作者4名の各1点、MeiMei の読書の挿絵を追加しました。ジンさんは無断転載を禁止しています。他の作品も転載やアイコン制作の許諾は未確認です。今後は作者の新しい説明と作品ごとの許諾を優先して確認します。
+10種類、計34点の原画にリンクしています。既存の23点はすべて SHA-256 が一致しました。ジンさんは無断転載を禁止しています。ほかの9種類も転載・アイコン利用の明示的な許諾は未確認です。次回は作者の新しい告知と個別の許諾を優先して確認します。
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴびさんの複数の記事で同一の Nooton の画像を確認しました。転載やアイコン利用の明示的な許可は見つかっていません。
 - [NotebookLM · あっきーたん · 読書メイド](https://selinlee.github.io/ai-moe-atlas/ja/characters/notebooklm-noto-chan/#creator-gallery) · 単独2点と同じ記事の集合画2点です。せんぴびさんの「の～とん」とは別作品で、転載・アイコン作成の許可は未確認です。
@@ -87,6 +87,11 @@
 - [NotebookLM · malielea](https://selinlee.github.io/ai-moe-atlas/ja/characters/malielea-notebooklm-ren/#creator-gallery) · 官僚のレン。集合絵の右から2人目。
 - [NotebookLM · アタラシア](https://selinlee.github.io/ai-moe-atlas/ja/characters/atarashia-notebooklm-gemi/#creator-gallery) · AI三兄弟の中央にいる次男 Gemiちゃん。
 - [NotebookLM · YG](https://selinlee.github.io/ai-moe-atlas/ja/characters/yg-notebooklm-portrait/#creator-gallery) · 資料に忠実な司書。10枚のうち8枚目。
+- [NotebookLM · HIRO3・机の向こうの小さな司書](https://selinlee.github.io/ai-moe-atlas/ja/characters/hiro3-gemini-notebook/#creator-gallery) · 連載トップ、資料室の地図、全9話の表紙。青緑の本が出典を調べ、資料を解説し、共有設定の確認を促します。
+
+[「筆醬」の集合絵の元投稿](https://cheerupbaby.com/viewtopic.php?p=2972#p2972) · 左下のキャラクターは、本文の4番で NotebookLM と紹介されています。投稿者は tt です。作画者を確認中のため、34点とは別に記録しています。
+
+「この絵の利用条件を知らせる」から、元投稿、図名、寸法、SHA-256 を確認できます。当サイトでの非営利の全体掲載とアイコン部分掲載について、それぞれ許可の有無を申告できます。いずれもクレジット付きです。アイコンは元から透かしのない部分を原寸で切り出し、部分掲載と明記します。透かしの除去や描き直しはせず、どちらもダウンロード素材集には含めません。 [画像別の確認フォーム例](https://selinlee.github.io/ai-moe-atlas/ja/contribute/?artwork=hiro3-notebook-ep09#rights-title)
 
 #### 甶丶 · 原画の署名を残した10点
 

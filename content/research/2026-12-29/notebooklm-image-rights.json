@@ -1,0 +1,1360 @@
+{
+  "reviewedAt": "2026-12-29",
+  "method": "isolated-headless-google-chrome",
+  "entity": "gemini-notebook",
+  "scope": "Compared the original bytes and posting context of 23 earlier files. Checked public creator pages, image metadata and applicable comment threads. The 9 X covers and their smaller series versions count once each. The separate forum lead identifies its publisher only.",
+  "processing": "Original bytes retained privately. No crop, retouch, enlargement, site copy or downloadable asset. An accessible file or a save button is not permission.",
+  "checks": [
+    {
+      "id": "creators_senprofile",
+      "url": "https://cent-p2b2.hatenablog.com/about",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:07.648Z",
+      "sha256": "8716c1c0e4d52942be0939bc35bc9d735e3ecf0f2af152b4e3f6ba6bfb797bb8"
+    },
+    {
+      "id": "creators_senblog",
+      "url": "https://cent-p2b2.hatenablog.com/",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:09.713Z",
+      "sha256": "203ce5dd07cfff18ccd5e4a7659f0fb37f229fea55b109b16008e21d8e3769c5"
+    },
+    {
+      "id": "creators_senpibi",
+      "url": "https://cent-p2b2.hatenablog.com/entry/2026/07/11/043612",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:05.487Z",
+      "sha256": "5598f6af55a1194de9595f98bb2fab5af5b6cac704dd3372fb8f042fdf3c8e8f"
+    },
+    {
+      "id": "creators_akkyprofile",
+      "url": "https://note.com/calm_prawn8319",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:11.825Z",
+      "sha256": "ff3e84e9f07bc7ef98cf3d326ebc229a026753d675a03c2617f4c769e6b5f3f3"
+    },
+    {
+      "id": "creators_akky",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:11.331Z",
+      "sha256": "275f94318d0bf52956a9fea6044dfd5c329951f214b5a20f63af9eaa95e4f728"
+    },
+    {
+      "id": "creators_merlin",
+      "url": "https://aimbti.art/",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:16.914Z",
+      "sha256": "92533f4c08fee901890b9521b150efde6740ecab66cea4d03ae5cb04cb86f696"
+    },
+    {
+      "id": "creators_cute",
+      "url": "https://aimbti.art/cute",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:17.427Z",
+      "sha256": "9855ab65913e3dbf78117581af96d125ba6a461863296565bd3c820cee1c5c0c"
+    },
+    {
+      "id": "creators_meiprofile",
+      "url": "https://note.com/happy_bibi88",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:15.833Z",
+      "sha256": "baabebc5b30a1e989f0394e02ba9065499efd68c7da71480948be44623caaa40"
+    },
+    {
+      "id": "creators_mei",
+      "url": "https://note.com/happy_bibi88/n/n3c1f66e31095",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:15.374Z",
+      "sha256": "3a9c1e429cb5d1301158732bb2f9f0b1bb2a586c4659412191947eee980e2e6e"
+    },
+    {
+      "id": "creators_meibook",
+      "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:16.157Z",
+      "sha256": "731acfe475009a082d3e3e42dc6ac5898544f9a48061e267c0ba209d251c890b"
+    },
+    {
+      "id": "secondbook_book2",
+      "url": "https://note.com/happy_bibi88/n/n7bab7292393b",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:26.826Z",
+      "sha256": "47c01bc4755cbfaad11446d1a42a39b44bea4ae3f0885cb980c084c2646e3c67"
+    },
+    {
+      "id": "x-2133848807054205072",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133848807054205072&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2133848807054205072",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:20.113Z",
+      "sha256": "1b7b628a22eef244b0c8839c0f0f2b877d5f7eed7c541e91eb2eaa9aee47151a"
+    },
+    {
+      "id": "x-2133847259519590616",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133847259519590616&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2133847259519590616",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:22.727Z",
+      "sha256": "174220b3ee423b3f433e5ba988cbcc6ffb757b199cc0819214ccf594121c23c5"
+    },
+    {
+      "id": "x-2133849494110499049",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2133849494110499049&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2133849494110499049",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:25.666Z",
+      "sha256": "c5d068bc0f67c2c461a98a1637249796a5fb64784e15f2b542552e2d975ec6e0"
+    },
+    {
+      "id": "x-2134270452717724117",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2134270452717724117&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2134270452717724117",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:30.184Z",
+      "sha256": "15a5669cd75fbfaafa363456f643ff887af074f77742f630eb227c5994504d6d"
+    },
+    {
+      "id": "x-2136436240929222830",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2136436240929222830&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2136436240929222830",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:33.117Z",
+      "sha256": "8035bfcef9d157c0b8b1e90c09fc2d82c12d9e2db0228afa2adbc92c8e81caf6"
+    },
+    {
+      "id": "x-2137522464376905869",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2137522464376905869&lang=ja&theme=light",
+      "post": "https://x.com/prince_tekko/status/2137522464376905869",
+      "account": "prince_tekko",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:09:35.747Z",
+      "sha256": "1a3ed49bcba1b63a893887e90c937b97a6d851e15c1c5c75b48adf42851d171b"
+    },
+    {
+      "id": "other_jinlegal",
+      "url": "https://jinsan-blog.com/%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%83%BB%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85/",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:21.746Z",
+      "sha256": "84b5d39f77f701898af05d10640a4560ce0d26927ac0d6f82716c4e63d77bdc1"
+    },
+    {
+      "id": "other_jinuser",
+      "url": "https://jinsan-blog.com/%E9%81%8B%E5%96%B6%E8%80%85%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:21.752Z",
+      "sha256": "5627e14233ac2bd8ae0a6c1f62dde31c0318bf97a6b5462f2efe7bad78d7b8fe"
+    },
+    {
+      "id": "first_yure",
+      "url": "https://jinsan-blog.com/torisetsu/",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:18.380Z",
+      "sha256": "5bd31f0d8fb149273102c41e7c93f72df02511f8f80e70c74f70804f7e566fce"
+    },
+    {
+      "id": "other_malielea_aroma",
+      "url": "https://note.com/malielea_aroma",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:24.816Z",
+      "sha256": "6737dbcf97a79f7ed5370546680d4a0cc199159a6e3d0104fcf29242e9915e56"
+    },
+    {
+      "id": "first_mali",
+      "url": "https://note.com/malielea_aroma/n/ne7576e1ea848",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:19.511Z",
+      "sha256": "a453a23a62855e4124ffd2990edf72b44cd5c583ee3aa8af6dabd4431efca5c4"
+    },
+    {
+      "id": "other_atarashia",
+      "url": "https://note.com/atarashia",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:24.342Z",
+      "sha256": "214aa9d0665f57a79bfc868c456511b2b1ee1b3c92b261680711a3737e3a84b5"
+    },
+    {
+      "id": "first_trio",
+      "url": "https://note.com/atarashia/n/n1a5311357c47",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:20.010Z",
+      "sha256": "6e069383e8b9ed47a8a9fb7d3435402a67cda856a10ae38252b9db3d556910ff"
+    },
+    {
+      "id": "other_pokemimi",
+      "url": "https://note.com/pokemimi",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:23.364Z",
+      "sha256": "97ddb40b5e22cf3ce68b6dbf1fb81f87c6140cc472ee2a7a8f05198535c1e3ba"
+    },
+    {
+      "id": "first_ten",
+      "url": "https://note.com/pokemimi/n/na9f9257ca823",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:35:20.539Z",
+      "sha256": "dc8eae46dac1fc4df62ed5933d3b200192e23c7bf8f435a79d56a71da32429d2"
+    },
+    {
+      "id": "hiro3-series",
+      "url": "https://shogakusei.com/series/gemininotebook/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:07:10.632Z",
+      "sha256": "d54fe45f23c0f59e4c7fe2f993e79ef3326fc134c578870eac107e89962fd43b"
+    },
+    {
+      "id": "hiro3-profile",
+      "url": "https://shogakusei.com/about/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:07:11.518Z",
+      "sha256": "8ad1f2ca9c6bac0d359959b2ce86c214d494f511dba7df7de49f58140cfcf77f"
+    },
+    {
+      "id": "hiro3-ep01",
+      "url": "https://shogakusei.com/series/gemininotebook/ep01/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:08.915Z",
+      "sha256": "2760fa785c47ef66a5c29f9623453f78c670e34e27f54da750bf8ac8f32cd351"
+    },
+    {
+      "id": "x-2126096463180829016",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2126096463180829016&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2126096463180829016",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:50:03.653Z",
+      "sha256": "2baafc24b0ffccc1b3a9313fd2439ba2941ff522eaec1d1d9fea51220069a1fa"
+    },
+    {
+      "id": "hiro3-ep02",
+      "url": "https://shogakusei.com/series/gemininotebook/ep02/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:12.929Z",
+      "sha256": "eaeb1444757cf45a833e219626d5680a128ea004743cbc5b3ee464c038894e77"
+    },
+    {
+      "id": "x-2126135261113598350",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2126135261113598350&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2126135261113598350",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:18.963Z",
+      "sha256": "8fadcc642409aa99bd959acc6c521d7058d5a54cc746e8f32175646a67123abb"
+    },
+    {
+      "id": "hiro3-ep03",
+      "url": "https://shogakusei.com/series/gemininotebook/ep03/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:12.933Z",
+      "sha256": "04e2b090f27b418d207ee9dc3ddd36b375a4e9f010d80f358fb969504af3c4ff"
+    },
+    {
+      "id": "x-2131299672300069104",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131299672300069104&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131299672300069104",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:50:05.856Z",
+      "sha256": "e7222fb4864799d4ad6b1b5c402b4ccbb133c82bf3cb2058bbba3e7f5ccd833f"
+    },
+    {
+      "id": "hiro3-ep04",
+      "url": "https://shogakusei.com/series/gemininotebook/ep04/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:12.934Z",
+      "sha256": "5202cafb8b45f507de6f9e627d7241c770e5a36dcc17688b45ea23a13112537b"
+    },
+    {
+      "id": "x-2131342253289525435",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131342253289525435&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131342253289525435",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:21.065Z",
+      "sha256": "70f9654cbece89989d090e5c30d340f22131b76d539fa10f5bd552a3a1c49b72"
+    },
+    {
+      "id": "hiro3-ep05",
+      "url": "https://shogakusei.com/series/gemininotebook/ep05/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:14.481Z",
+      "sha256": "46675955b5d56712cd8f3893bcd6e8a21b101027dd4ffad4f560358930e5d27a"
+    },
+    {
+      "id": "x-2131374406530372079",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131374406530372079&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131374406530372079",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:23.151Z",
+      "sha256": "e8b7a3e33c893bec23540a2b7bf370ae18451a0c227ec8d852b89ad57b4b6b67"
+    },
+    {
+      "id": "hiro3-ep06",
+      "url": "https://shogakusei.com/series/gemininotebook/ep06/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:14.518Z",
+      "sha256": "9a6b144c42ef0fdb250e46e7820fdebf70025f09122c83c0dc1f11cee2a4ff56"
+    },
+    {
+      "id": "x-2131406003354861985",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131406003354861985&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131406003354861985",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:27.020Z",
+      "sha256": "b417372a9c6ef6873b8a4f03a76ba4f6a1c11b2e16b568dc17c60d03d4e8bad8"
+    },
+    {
+      "id": "hiro3-ep07",
+      "url": "https://shogakusei.com/series/gemininotebook/ep07/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:14.574Z",
+      "sha256": "6517d83c3c850bbebb2f7969cd7d03bce18f21b8ecd0ebdd3e777411d5c090c2"
+    },
+    {
+      "id": "x-2131573252590088463",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131573252590088463&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131573252590088463",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:28.892Z",
+      "sha256": "48f2a058a786141fdea940aca4092307dccb56dd09319551b9ebefda370b15be"
+    },
+    {
+      "id": "hiro3-ep08",
+      "url": "https://shogakusei.com/series/gemininotebook/ep08/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:15.464Z",
+      "sha256": "c916a5cfcc46ee9594891345c80a5b5d3a655816d006a1ed354d127d79ebe9ff"
+    },
+    {
+      "id": "x-2131594135048179867",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131594135048179867&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131594135048179867",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:30.697Z",
+      "sha256": "d619f0e1208995b1f92afbca484ccb41d049a876b3ffa68530d24c5232983709"
+    },
+    {
+      "id": "hiro3-ep09",
+      "url": "https://shogakusei.com/series/gemininotebook/ep09/",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:05:15.623Z",
+      "sha256": "fa7b2c2c3c43b5476624a239fc9e0689a23d7e560cf604048394a5d321e3317f"
+    },
+    {
+      "id": "x-2131616132352311663",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=2131616132352311663&lang=ja&theme=light",
+      "post": "https://x.com/engineer_num1/status/2131616132352311663",
+      "account": "engineer_num1",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:50:07.952Z",
+      "sha256": "178acd6e57af619223a2714927a8c2f35345b729f9f4a91bfd9f734e159b8ea0"
+    },
+    {
+      "id": "tt-post",
+      "url": "https://cheerupbaby.com/viewtopic.php?p=2972#p2972",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:43:58.288Z",
+      "sha256": "ae1d1535b0b2917a8f3b38ccb9507137ffdbe0196f2867b856295853bca283a3"
+    },
+    {
+      "id": "tt-topic",
+      "url": "https://cheerupbaby.com/viewtopic.php?t=1574",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:07:12.770Z",
+      "sha256": "c510529d2ae4250dda68a0b105b4166f464e31100e7a8ff6a094c72b33419c3f"
+    }
+  ],
+  "commentChecks": [
+    {
+      "postCheck": "creators_akky",
+      "url": "https://note.com/calm_prawn8319/n/n14d047c28437/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:51.328Z",
+      "publicThreads": 0,
+      "commentsIncludingReplies": 0,
+      "endpoint": "https://note.com/api/v3/notes/n14d047c28437/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "a0dfde2571d7c551f80c5551902516ed88a659d5c5ce1c43e0e7396c37be828a",
+      "permissionFound": false
+    },
+    {
+      "postCheck": "creators_mei",
+      "url": "https://note.com/happy_bibi88/n/n3c1f66e31095/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:51.336Z",
+      "publicThreads": 5,
+      "commentsIncludingReplies": 17,
+      "endpoint": "https://note.com/api/v3/notes/n3c1f66e31095/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "66760d62d3d23ea79ffc28e02b098eb22258f85632b5acb99ad96279d1df1748",
+      "expandedThreads": [
+        {
+          "replyCount": 4,
+          "sha256": "612acb4398c42b930419f8b88c2a84c90251e38289dd7ab04ca0797ce29c5a30",
+          "checkedAt": "2026-12-29T08:55:02.201Z"
+        },
+        {
+          "replyCount": 3,
+          "sha256": "aa07a91a706e7edaa517845ad35e2a3cd3c10d70e6b91e2d42a99db0dd45ed87",
+          "checkedAt": "2026-12-29T08:55:02.201Z"
+        },
+        {
+          "replyCount": 3,
+          "sha256": "80523bc2bf0f02169525d3b80e39d141ad12b42a28dc419755ba8622659c55bf",
+          "checkedAt": "2026-12-29T08:55:59.132Z"
+        }
+      ],
+      "permissionFound": false
+    },
+    {
+      "postCheck": "creators_meibook",
+      "url": "https://note.com/happy_bibi88/n/ndf8dc4692c56/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:51.336Z",
+      "publicThreads": 0,
+      "commentsIncludingReplies": 0,
+      "endpoint": "https://note.com/api/v3/notes/ndf8dc4692c56/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "a0dfde2571d7c551f80c5551902516ed88a659d5c5ce1c43e0e7396c37be828a",
+      "permissionFound": false
+    },
+    {
+      "postCheck": "secondbook_book2",
+      "url": "https://note.com/happy_bibi88/n/n7bab7292393b/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:54.022Z",
+      "publicThreads": 1,
+      "commentsIncludingReplies": 2,
+      "endpoint": "https://note.com/api/v3/notes/n7bab7292393b/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "5cd6cdb60ad9d7675d03a19b05e9595dc5eb720975cfe20873fae61abc5cd4ba",
+      "permissionFound": false
+    },
+    {
+      "postCheck": "first_mali",
+      "url": "https://note.com/malielea_aroma/n/ne7576e1ea848/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:52.871Z",
+      "publicThreads": 5,
+      "commentsIncludingReplies": 10,
+      "endpoint": "https://note.com/api/v3/notes/ne7576e1ea848/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "5e25ff65a9e7662f1c7df0d644758faf8dc55c23bd81f21b78cb2bbe21cd375f",
+      "permissionFound": false
+    },
+    {
+      "postCheck": "first_trio",
+      "url": "https://note.com/atarashia/n/n1a5311357c47/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:53.497Z",
+      "publicThreads": 0,
+      "commentsIncludingReplies": 0,
+      "endpoint": "https://note.com/api/v3/notes/n1a5311357c47/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "a0dfde2571d7c551f80c5551902516ed88a659d5c5ce1c43e0e7396c37be828a",
+      "permissionFound": false
+    },
+    {
+      "postCheck": "first_ten",
+      "url": "https://note.com/pokemimi/n/na9f9257ca823/comments?sort=newest",
+      "checkedAt": "2026-12-29T08:48:53.907Z",
+      "publicThreads": 0,
+      "commentsIncludingReplies": 0,
+      "endpoint": "https://note.com/api/v3/notes/na9f9257ca823/note_comments?page=1&size=30",
+      "status": 200,
+      "sha256": "a0dfde2571d7c551f80c5551902516ed88a659d5c5ce1c43e0e7396c37be828a",
+      "permissionFound": false
+    }
+  ],
+  "rechecks": [
+    {
+      "characterId": "senpibi-notebook-nooton",
+      "notes": {
+        "zh": "博客多次使用同一张「の～とん」。文章和作者简介都没有说明能否转载或截取头像。",
+        "en": "The same Nōton illustration appears in several posts. Neither the posts nor the author profile grants repost or avatar rights.",
+        "ja": "複数の記事で同じ「の～とん」の絵を確認しました。記事とプロフィールに転載・アイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "creators_senprofile",
+        "creators_senblog"
+      ],
+      "images": [
+        {
+          "key": "senpibi-notebook-nooton-1",
+          "postCheck": "creators_senpibi",
+          "sha256": "568930f97a510180ad69cdbb116730efca80188787be40096f1964b1e871ff33",
+          "checkedAt": "2026-12-29T08:41:05.394Z",
+          "status": 200,
+          "bytes": 1064960,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "notebooklm-noto-chan",
+      "notes": {
+        "zh": "原文有四幅独立插图。原帖、作者简介和公开评论区均未见转载或制作头像的许可。",
+        "en": "The post contains four separate illustrations. The post, profile and public comments give no permission for reposts or avatar crops.",
+        "ja": "原記事の挿絵は4点です。記事、プロフィール、公開コメントに転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "creators_akkyprofile"
+      ],
+      "images": [
+        {
+          "key": "akky-notebook-14",
+          "postCheck": "creators_akky",
+          "sha256": "dfdd360742b90e49efdce1698d17248c7985c8d0f5c7045e1dda88043fd7d1c7",
+          "checkedAt": "2026-12-29T08:41:51.049Z",
+          "status": 200,
+          "bytes": 64228,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "akky-notebook-15",
+          "postCheck": "creators_akky",
+          "sha256": "1661957349b3eb56a3a895c7fc2839995e68e0cec3a245379d5caacb721165d7",
+          "checkedAt": "2026-12-29T08:41:51.060Z",
+          "status": 200,
+          "bytes": 318840,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "akky-notebook-16",
+          "postCheck": "creators_akky",
+          "sha256": "668ddb81e72bc0fab40bd226874c968dd70075c7a59d802dd3ef08606256b6d9",
+          "checkedAt": "2026-12-29T08:41:52.592Z",
+          "status": 200,
+          "bytes": 522556,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "akky-notebook-17",
+          "postCheck": "creators_akky",
+          "sha256": "363706d0856c08d15cd23bf98926639cfeb14a74f27f5c38b70e4a4d05812147",
+          "checkedAt": "2026-12-29T08:41:54.342Z",
+          "status": 200,
+          "bytes": 578226,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "aimbti-notebooklm",
+      "notes": {
+        "zh": "经典版和萌版都能在作者网站打开并保存原图。页面没有说明能否转载或制作头像。小红书的笔记内容本次未能核实。",
+        "en": "The creator’s site offers both the classic and chibi files for saving. Reposting and avatar crops are unspecified. We could not verify the Xiaohongshu posts.",
+        "ja": "通常版とちび版の原画は作者サイトで開いて保存できます。転載やアイコン利用の許諾は未確認です。小紅書の投稿内容は今回確認できませんでした。"
+      },
+      "otherChecks": [
+        "creators_merlin",
+        "creators_cute"
+      ],
+      "images": [
+        {
+          "key": "merlin-notebooklm-classic",
+          "postCheck": "creators_merlin",
+          "sha256": "c3ac9eb13a85adc8c6e3ac3e7e1a033026fedbe0b016e26132825bf5fca3bcdc",
+          "checkedAt": "2026-12-29T08:41:12.302Z",
+          "status": 200,
+          "bytes": 1892232,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "merlin-notebooklm-cute",
+          "postCheck": "creators_cute",
+          "sha256": "cfdc3300f0046828bc4842c69301f17d692b00d541a25c37b71649fdeffd7511",
+          "checkedAt": "2026-12-29T08:41:12.475Z",
+          "status": 200,
+          "bytes": 2014526,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "mei-notebooklm-chief-librarian",
+      "notes": {
+        "zh": "《AI 三剑客》和两篇绘本共六张图。复核三篇文章及 19 条公开评论和回复，未找到转载或制作头像的许可。",
+        "en": "Six images appear in the trio feature and two picture-book posts. We checked all three posts and 19 public comments and replies. No repost or avatar permission was found.",
+        "ja": "「AI三銃士」と絵本の2記事で計6点。3記事と公開コメント・返信19件を確認しました。転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "creators_meiprofile"
+      ],
+      "images": [
+        {
+          "key": "mei-notebook-6",
+          "postCheck": "creators_mei",
+          "sha256": "221ecf91d5b9d887bd62871ed07ffe49aba3a9bef8dd0788b613fc56af2d6a3f",
+          "checkedAt": "2026-12-29T08:41:55.157Z",
+          "status": 200,
+          "bytes": 708018,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "mei-notebook-7",
+          "postCheck": "creators_mei",
+          "sha256": "73e837c8f92a73a17c54ad8605a96f630c60654c008fe7acc57b8788afaccf1e",
+          "checkedAt": "2026-12-29T08:41:55.465Z",
+          "status": 200,
+          "bytes": 722293,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "mei-notebook-8",
+          "postCheck": "creators_mei",
+          "sha256": "0027d969815d041f90456a13a3e16a3dcfae41c23fd01788b655ef64082458db",
+          "checkedAt": "2026-12-29T08:41:56.120Z",
+          "status": 200,
+          "bytes": 807211,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "mei-notebook-11",
+          "postCheck": "creators_mei",
+          "sha256": "116ce261e94c6aa2ae1c27e73beed3c504f2fd80108c9cf880e805998a69efb7",
+          "checkedAt": "2026-12-29T08:41:56.656Z",
+          "status": 200,
+          "bytes": 900781,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "mei-notebook-picture-book-1",
+          "postCheck": "creators_meibook",
+          "sha256": "18d2f70a0ff9cd7240d995ddd35727c922b88a38c92a3751037574b5fed7ae76",
+          "checkedAt": "2026-12-29T08:41:56.965Z",
+          "status": 200,
+          "bytes": 1988967,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "mei-notebook-picture-book-2",
+          "postCheck": "secondbook_book2",
+          "sha256": "eb79cefa6572be8fc4915cfa49cac8cccbcc9ed7cbc4eec1f12085cb0da79a47",
+          "checkedAt": "2026-12-29T08:42:03.549Z",
+          "status": 200,
+          "bytes": 54815,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "prince-notebooklm-treasurer",
+      "notes": {
+        "zh": "已逐一核对作者的六条原帖，包括会计设定图和两篇四格。各帖均未见转载或制作头像的许可。",
+        "en": "We checked all six posts, including the treasurer design and two comic strips. None specifies permission to repost or make an avatar.",
+        "ja": "会計の設定画や4コマ2作品を含む6件の元投稿を確認しました。転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [],
+      "images": [
+        {
+          "key": "prince-card",
+          "postCheck": "x-2133848807054205072",
+          "sha256": "b4b1651cc581059661fd87c539b61395f9413317c65e333382882959116cb106",
+          "checkedAt": "2026-12-29T08:41:18.043Z",
+          "status": 200,
+          "bytes": 219259,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "prince-group",
+          "postCheck": "x-2133847259519590616",
+          "sha256": "7f22ca747c64a4ea31ec4e24b8097f807bd7bd3ff2aa9c6e80239df69ec4c7e7",
+          "checkedAt": "2026-12-29T08:41:20.635Z",
+          "status": 200,
+          "bytes": 1025885,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "prince-school",
+          "postCheck": "x-2133849494110499049",
+          "sha256": "65c18f686ad48ead39aa2724ed7322611b893904f87758d93810b6d2d089edec",
+          "checkedAt": "2026-12-29T08:41:23.514Z",
+          "status": 200,
+          "bytes": 1155205,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "prince-comic",
+          "postCheck": "x-2134270452717724117",
+          "sha256": "9de49d7f2c8bee25a5df2e51833bbb98724f8149df23f5177007a1ab214be9d9",
+          "checkedAt": "2026-12-29T08:41:24.873Z",
+          "status": 200,
+          "bytes": 1230284,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "prince-party",
+          "postCheck": "x-2136436240929222830",
+          "sha256": "e97b28628bf04fcb7593564ed88a9f31be19a99c468ed39fb02bd57468008497",
+          "checkedAt": "2026-12-29T08:41:26.438Z",
+          "status": 200,
+          "bytes": 1521532,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "prince-clean",
+          "postCheck": "x-2137522464376905869",
+          "sha256": "9100984a3abaa85f045b0a3a63e959d2f2ad7cf34f8b56e1b9e47fb659a76591",
+          "checkedAt": "2026-12-29T08:41:27.880Z",
+          "status": 200,
+          "bytes": 1100113,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "jinsan-notebooklm-note-kun",
+      "notes": {
+        "zh": "作者在网站声明中禁止擅自转载文字和图片。未见这幅画的头像使用许可。",
+        "en": "The site prohibits unauthorized reproduction of text and images. We found no permission to use this illustration as an avatar.",
+        "ja": "サイトは文章と画像の無断転載を禁止しています。この絵をアイコンに使う許諾も未確認です。"
+      },
+      "otherChecks": [
+        "other_jinlegal",
+        "other_jinuser"
+      ],
+      "images": [
+        {
+          "key": "jin-note",
+          "postCheck": "first_yure",
+          "sha256": "f5aa37099b25f8c8c69e7ce8b966a3a48cb6ebfacc511848db859bb6dc228f30",
+          "checkedAt": "2026-12-29T08:41:57.937Z",
+          "status": 200,
+          "bytes": 2159608,
+          "repost": "prohibited-without-consent",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "malielea-notebooklm-ren",
+      "notes": {
+        "zh": "这幅合绘中包含 Ren。原帖、作者简介及 10 条公开评论和回复均未说明可转载或截取头像。",
+        "en": "Ren appears in this group illustration. We checked the post, profile and ten public comments and replies. None grants repost or avatar rights.",
+        "ja": "集合絵に Ren が登場します。原記事、プロフィール、公開コメント・返信10件に転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "other_malielea_aroma"
+      ],
+      "images": [
+        {
+          "key": "male-2",
+          "postCheck": "first_mali",
+          "sha256": "044c2541d8fb885fd73b27a63914f23f7ab02fd150083d7dfab3d6942e5e7538",
+          "checkedAt": "2026-12-29T08:41:59.806Z",
+          "status": 200,
+          "bytes": 1110210,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "atarashia-notebooklm-gemi",
+      "notes": {
+        "zh": "已核对三兄弟合绘、文章和作者简介。未见转载或制作头像的许可。",
+        "en": "The three-brother illustration, article and author profile give no permission to repost or make an avatar.",
+        "ja": "三兄弟の集合絵と記事、作者のプロフィールを確認しました。転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "other_atarashia"
+      ],
+      "images": [
+        {
+          "key": "trio-1",
+          "postCheck": "first_trio",
+          "sha256": "d2d54d908335816ad91f273195cec5d477ff0d1b820fd9504c1c9daf8a45a284",
+          "checkedAt": "2026-12-29T08:42:01.117Z",
+          "status": 200,
+          "bytes": 883963,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    },
+    {
+      "characterId": "yg-notebooklm-portrait",
+      "notes": {
+        "zh": "作者图鉴第八幅是 NotebookLM。原帖与作者简介均未见该图的转载或头像许可。",
+        "en": "Image eight in the creator’s guide depicts NotebookLM. No repost or avatar permission was found in the article or profile.",
+        "ja": "図鑑の8枚目が NotebookLM です。記事とプロフィールに、この絵の転載やアイコン利用の許諾は見当たりません。"
+      },
+      "otherChecks": [
+        "other_pokemimi"
+      ],
+      "images": [
+        {
+          "key": "yg-8",
+          "postCheck": "first_ten",
+          "sha256": "2ee3f4dbc5d84d52120a6256549b7fe06b5bf8816bca22197fbe23bcbf937ba6",
+          "checkedAt": "2026-12-29T08:42:02.807Z",
+          "status": 200,
+          "bytes": 607751,
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "key": "hiro3-notebook-hero",
+      "author": "HIRO3",
+      "kind": "illustration",
+      "title": "小学生でもわかるGemini Notebookのイメージ",
+      "post": "https://shogakusei.com/series/gemininotebook/",
+      "anchor": "main",
+      "source": "https://shogakusei.com/media/gemininotebook/hero.webp?v=1weitqsdqy",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:47:26.252Z",
+      "sha256": "b5141f50bd38f012085435e144dbd42f5e9c10eecf0bf4bc6f55dead8cb3128c",
+      "bytes": 88650,
+      "width": 1400,
+      "height": 934,
+      "format": "webp",
+      "alpha": false,
+      "check": "hiro3-series",
+      "originalUse": "link-only"
+    },
+    {
+      "key": "hiro3-notebook-map",
+      "author": "HIRO3",
+      "kind": "illustration",
+      "title": "Gemini Notebookでできることマップ",
+      "post": "https://shogakusei.com/series/gemininotebook/",
+      "anchor": "map",
+      "source": "https://shogakusei.com/media/gemininotebook/map.webp?v=2eumtqsdqy",
+      "status": 200,
+      "checkedAt": "2026-12-29T08:48:54.138Z",
+      "sha256": "15b17bff3b35cd0baf63e8c6586bf3c985fdb3f728f7201672d1327fbed8ffdc",
+      "bytes": 112558,
+      "width": 1400,
+      "height": 934,
+      "format": "webp",
+      "alpha": false,
+      "check": "hiro3-series",
+      "originalUse": "link-only"
+    },
+    {
+      "key": "hiro3-notebook-ep01",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookって何？自分の資料をAIに読ませると、どこまでできるか",
+      "post": "https://shogakusei.com/series/gemininotebook/ep01/",
+      "edition": "ep01",
+      "publicationDate": "2026-11-27",
+      "coverPost": "https://x.com/engineer_num1/status/2126096463180829016",
+      "coverPostCheck": "x-2126096463180829016",
+      "postedAt": "2026-11-26T23:31:12.000Z",
+      "source": "https://pbs.twimg.com/media/HX5TYeUagAALTFu.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:08.894Z",
+      "sha256": "cfb621dd8ef79810b8108c2d6993e1d3adbfd20e0994a074f86d83c894fb1334",
+      "bytes": 252492,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep01",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep01/cover.webp?v=1ne2tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:54.401Z",
+        "sha256": "3249b4689ff9206634055789129b9b7781ba36ff13f262bbd5155e7ca0f24150",
+        "bytes": 76970,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep02",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookの最初の1冊の作り方！資料の入れ方と、入らないときの代わり",
+      "post": "https://shogakusei.com/series/gemininotebook/ep02/",
+      "edition": "ep02",
+      "publicationDate": "2026-11-27",
+      "coverPost": "https://x.com/engineer_num1/status/2126135261113598350",
+      "coverPostCheck": "x-2126135261113598350",
+      "postedAt": "2026-11-27T02:05:22.000Z",
+      "source": "https://pbs.twimg.com/media/HX5eckpaYAAGLpo.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:42.897Z",
+      "sha256": "c7d73f59d742d606cdead746f9fc4f39585668c0e513099523d773dc4bab1f10",
+      "bytes": 240998,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep02",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep02/cover.webp?v=1h14tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:54.549Z",
+        "sha256": "95c29230e72a54baf8b87fbf793470ce92c5b4c53c889e1ba6a9935955d878fb",
+        "bytes": 68728,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep03",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookへの聞き方！答えを番号で確かめ、資料の外の答えを見分ける",
+      "post": "https://shogakusei.com/series/gemininotebook/ep03/",
+      "edition": "ep03",
+      "publicationDate": "2026-12-11",
+      "coverPost": "https://x.com/engineer_num1/status/2131299672300069104",
+      "coverPostCheck": "x-2131299672300069104",
+      "postedAt": "2026-12-11T08:06:54.000Z",
+      "source": "https://pbs.twimg.com/media/HX5eg2nawAAbSt5.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:42.919Z",
+      "sha256": "f4e7e557dfd179e9892652829be979548bed06f0e80d898280031a822edc5593",
+      "bytes": 269917,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep03",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep03/cover.webp?v=1sr8tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.242Z",
+        "sha256": "3858c677132358b90e98e84222e8b2a22467177e5209a72a62213c9515f35f55",
+        "bytes": 83924,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep04",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookに資料を集めてもらう：手元に資料がないときの探し方と選び方",
+      "post": "https://shogakusei.com/series/gemininotebook/ep04/",
+      "edition": "ep04",
+      "publicationDate": "2026-12-11",
+      "coverPost": "https://x.com/engineer_num1/status/2131342253289525435",
+      "coverPostCheck": "x-2131342253289525435",
+      "postedAt": "2026-12-11T10:56:06.000Z",
+      "source": "https://pbs.twimg.com/media/HX5ejEBbEAA9VRo.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:42.961Z",
+      "sha256": "39226833cef8fd62f4ee0bf2ada2690173a597c1a1a6973748a8a4af1b138713",
+      "bytes": 239624,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep04",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep04/cover.webp?v=1jb4tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.399Z",
+        "sha256": "de53faf92270379ef019687dc7b93d59f1af3cef0edaaea646392aaa1fd660d9",
+        "bytes": 71680,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep05",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookの音声解説：資料を耳で聞ける音声の作り方と、聞いて確かめる点",
+      "post": "https://shogakusei.com/series/gemininotebook/ep05/",
+      "edition": "ep05",
+      "publicationDate": "2026-12-11",
+      "coverPost": "https://x.com/engineer_num1/status/2131374406530372079",
+      "coverPostCheck": "x-2131374406530372079",
+      "postedAt": "2026-12-11T13:03:52.000Z",
+      "source": "https://pbs.twimg.com/media/HX5elT7aoAAF9Dg.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:46.369Z",
+      "sha256": "8da839dc58d231bbf5b789d5f5d82449fb1a1d932773a6539d74ebe0769940a2",
+      "bytes": 244888,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep05",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep05/cover.webp?v=1l4utqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.431Z",
+        "sha256": "4ed6d8faa890d807f7b294bcbc762b55b635ed7bf56c015495e662de7ef81f0c",
+        "bytes": 74046,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep06",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookで資料から動画とスライドと図解を作る。見せる前に確かめること",
+      "post": "https://shogakusei.com/series/gemininotebook/ep06/",
+      "edition": "ep06",
+      "publicationDate": "2026-12-12",
+      "coverPost": "https://x.com/engineer_num1/status/2131406003354861985",
+      "coverPostCheck": "x-2131406003354861985",
+      "postedAt": "2026-12-11T15:09:25.000Z",
+      "source": "https://pbs.twimg.com/media/HX5enlgbkAAvxiJ.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:46.636Z",
+      "sha256": "e2590b18e572ffebe899835b205fbd2e0943f15e2f08f8255a26061d75b148c4",
+      "bytes": 240167,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep06",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep06/cover.webp?v=1hf6tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.897Z",
+        "sha256": "b857030082822fcef9a80d0378c6133178b8d820f5d3d6385deef6e0fdc7f977",
+        "bytes": 69234,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep07",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookで資料からカード・クイズ・表を作る。覚える前に確かめること",
+      "post": "https://shogakusei.com/series/gemininotebook/ep07/",
+      "edition": "ep07",
+      "publicationDate": "2026-12-12",
+      "coverPost": "https://x.com/engineer_num1/status/2131573252590088463",
+      "coverPostCheck": "x-2131573252590088463",
+      "postedAt": "2026-12-12T02:14:00.000Z",
+      "source": "https://pbs.twimg.com/media/HX5eqW8aYAA1TZJ.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:47.190Z",
+      "sha256": "268dd76d9a755fe508ea14fb1ee47e5bf75afbd5b75d653b3daee1cb270f6e4b",
+      "bytes": 223518,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep07",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep07/cover.webp?v=1enqtqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.939Z",
+        "sha256": "6ab6d3585c7c0e24823d923acaf7f7e17b1eb2b72c6c08cbea6b475bddc70c06",
+        "bytes": 65654,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep08",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookはどこで使う？Geminiアプリ・スマホ・AIモード・データ分析の違い",
+      "post": "https://shogakusei.com/series/gemininotebook/ep08/",
+      "edition": "ep08",
+      "publicationDate": "2026-12-12",
+      "coverPost": "https://x.com/engineer_num1/status/2131594135048179867",
+      "coverPostCheck": "x-2131594135048179867",
+      "postedAt": "2026-12-12T03:36:59.000Z",
+      "source": "https://pbs.twimg.com/media/HX5eswIboAA_95I.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:47.812Z",
+      "sha256": "8b16d6dcd6e30cc0894c1add076ad8042804a318c2871ede9d697503e7f5ba5a",
+      "bytes": 237887,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep08",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep08/cover.webp?v=1gl8tqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:56.967Z",
+        "sha256": "1187144dda23af255f2a808357dceef6e6e12a8fff7fe3bea56f2eb035303242",
+        "bytes": 68156,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    },
+    {
+      "key": "hiro3-notebook-ep09",
+      "author": "HIRO3",
+      "kind": "cover",
+      "title": "【小学生でもわかる】Gemini Notebookを人に見せる前に。共有の範囲・料金と上限・データの扱い",
+      "post": "https://shogakusei.com/series/gemininotebook/ep09/",
+      "edition": "ep09",
+      "publicationDate": "2026-12-12",
+      "coverPost": "https://x.com/engineer_num1/status/2131616132352311663",
+      "coverPostCheck": "x-2131616132352311663",
+      "postedAt": "2026-12-12T05:04:24.000Z",
+      "source": "https://pbs.twimg.com/media/HX5evZ3aIAAf7PJ.jpg?name=orig",
+      "status": 200,
+      "checkedAt": "2026-12-29T09:01:47.920Z",
+      "sha256": "433fdb7acf5b8f060bf3591546dee09e437416a2d2e11862a6cc29de56174e14",
+      "bytes": 253606,
+      "width": 1983,
+      "height": 793,
+      "format": "jpeg",
+      "alpha": false,
+      "check": "hiro3-ep09",
+      "originalUse": "link-only",
+      "siteVersion": {
+        "source": "https://shogakusei.com/media/gemininotebook/ep09/cover.webp?v=1lkqtqsdqy",
+        "status": 200,
+        "checkedAt": "2026-12-29T08:48:57.441Z",
+        "sha256": "16dd3b5ab2961764ded575ab630b58434d77180bcff92766a39e459fed030049",
+        "bytes": 74618,
+        "width": 1200,
+        "height": 480,
+        "format": "webp",
+        "alpha": false
+      }
+    }
+  ],
+  "subjects": [
+    {
+      "characterId": "hiro3-gemini-notebook",
+      "entity": "gemini-notebook",
+      "author": "HIRO3",
+      "profile": "https://shogakusei.com/about/",
+      "profileCheck": "hiro3-profile",
+      "termsUrl": "https://shogakusei.com/series/gemininotebook/",
+      "termsCheck": "hiro3-series",
+      "notes": {
+        "zh": "HIRO3 的系列导读、资料室地图和九期封面都画了这本小司书。封面按作者 X 原帖的尺寸记录。未查到转载或制作头像的许可。",
+        "en": "HIRO3’s guide, reading room map and nine article covers feature the same little librarian. Cover sizes come from the original X posts. Reposting and avatar rights remain unconfirmed.",
+        "ja": "HIRO3 の連載トップ、資料室の地図、全9話の表紙に同じ小さな司書が登場します。表紙の寸法は X の元投稿で確認しました。転載・アイコン利用の許諾は未確認です。"
+      },
+      "images": [
+        {
+          "key": "hiro3-notebook-hero",
+          "label": {
+            "zh": "系列主图 · 会说话的笔记本",
+            "en": "Series illustration · The talking notebook",
+            "ja": "シリーズのメイン画像・話すノート"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-map",
+          "label": {
+            "zh": "资料室地图 · 书桌后的司书",
+            "en": "Reading room map · Behind the desk",
+            "ja": "資料室の地図・机の向こうの司書"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep01",
+          "label": {
+            "zh": "第 1 期 · 把资料交给笔记本",
+            "en": "Part 1 · Meet the notebook",
+            "ja": "第1話・ノートに資料を渡す"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep02",
+          "label": {
+            "zh": "第 2 期 · 装进第一批资料",
+            "en": "Part 2 · Add the first sources",
+            "ja": "第2話・最初の資料を入れる"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep03",
+          "label": {
+            "zh": "第 3 期 · 用放大镜查出处",
+            "en": "Part 3 · Check the sources",
+            "ja": "第3話・虫眼鏡で出典を確かめる"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep04",
+          "label": {
+            "zh": "第 4 期 · 搬来一摞新书",
+            "en": "Part 4 · A fresh stack of books",
+            "ja": "第4話・新しい本を運ぶ"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep05",
+          "label": {
+            "zh": "第 5 期 · 戴上耳机听讲解",
+            "en": "Part 5 · Listen to an audio overview",
+            "ja": "第5話・ヘッドホンで音声解説を聞く"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep06",
+          "label": {
+            "zh": "第 6 期 · 把要点画成图",
+            "en": "Part 6 · Draw a diagram",
+            "ja": "第6話・図にまとめる"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep07",
+          "label": {
+            "zh": "第 7 期 · 出题考考你",
+            "en": "Part 7 · Time for a quiz",
+            "ja": "第7話・クイズを出す"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep08",
+          "label": {
+            "zh": "第 8 期 · 从手机到电脑",
+            "en": "Part 8 · From phone to computer",
+            "ja": "第8話・スマホからパソコンへ"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        },
+        {
+          "key": "hiro3-notebook-ep09",
+          "label": {
+            "zh": "第 9 期 · 分享之前先上锁",
+            "en": "Part 9 · Check the lock before sharing",
+            "ja": "第9話・共有前に鍵を確認する"
+          },
+          "repost": "unconfirmed",
+          "avatar": "unconfirmed",
+          "decision": "link-only"
+        }
+      ]
+    }
+  ],
+  "pending": {
+    "entity": "gemini-notebook",
+    "id": "cheerupbaby-notebooklm-bi",
+    "post": "https://cheerupbaby.com/viewtopic.php?p=2972#p2972",
+    "check": "tt-post",
+    "topic": "tt-topic",
+    "title": "Fan Art 大語言模型「擬人化」",
+    "publisher": "tt",
+    "profile": "https://cheerupbaby.com/memberlist.php?mode=viewprofile&u=2",
+    "originalCreator": null,
+    "publicationDate": "2025-03-27",
+    "character": "筆醬",
+    "item": 4,
+    "source": "https://cheerupbaby.com/download/file.php?id=10590",
+    "status": 200,
+    "checkedAt": "2026-12-29T08:46:36.661Z",
+    "sha256": "0762d57de003c6b4f070bd9e2906cecf4cb338f69c9910b914d7bb73c83e2e5c",
+    "bytes": 2575666,
+    "width": 1024,
+    "height": 1536,
+    "format": "png",
+    "alpha": false,
+    "repost": "unconfirmed",
+    "avatar": "unconfirmed",
+    "decision": "link-only",
+    "notes": {
+      "zh": "合绘左下角的「筆醬」戴圆框眼镜，梳着长辫。帖中第 4 项标明她是 NotebookLM。tt 是发帖人，原画作者与使用许可仍待确认。",
+      "en": "The braided girl in round glasses at the lower left is 筆醬. Entry 4 identifies her as NotebookLM. The poster is tt. Illustrator credit and permission are unconfirmed.",
+      "ja": "左下の丸眼鏡と三つ編みの「筆醬」は、本文の4番で NotebookLM と紹介されています。投稿者は tt です。作画者と利用許諾は未確認です。"
+    }
+  }
+}

@@ -14887,5 +14887,61 @@
       "en": "Portrait 10 of 10 in YG’s illustrated guide. The link opens the Suno section. No permission to repost or crop an avatar was found.",
       "ja": "YG の10人の図鑑の10枚目。原文の Suno の挿絵にリンクします。この絵の転載やアイコンへの切り抜きの許諾は未確認です。"
     }
+  },
+  {
+    "id": "hiro3-gemini-notebook",
+    "entity": "gemini-notebook",
+    "kind": "reference",
+    "style": "mascot",
+    "official": false,
+    "name": {
+      "zh": "NotebookLM · 书桌后的小司书",
+      "en": "NotebookLM · The little librarian",
+      "ja": "NotebookLM・机の向こうの小さな司書"
+    },
+    "description": {
+      "zh": "HIRO3 把 Gemini Notebook 比作一间私人资料室。书桌后面的小司书，自己就是一本摊开的书。",
+      "en": "HIRO3 imagines Gemini Notebook as a private reading room. The little librarian behind the desk is an open book.",
+      "ja": "HIRO3 が「自分だけの資料室」にたとえた Gemini Notebook。机の向こうにいる小さな司書は、開いた本の姿をしています。"
+    },
+    "story": {
+      "zh": "第 3 期，它举起放大镜，陪读者找答案的出处。到了第 5 期，桌上多了一支麦克风。给人分享笔记之前，它又在第 9 期搬来一把大锁。",
+      "en": "In part 3 the librarian holds up a magnifying glass to check a source. A microphone turns up on the desk in part 5. In part 9 a large padlock is a reminder to check who can see a shared notebook.",
+      "ja": "第3話では虫眼鏡を手に出典を確かめ、第5話では机にマイクを置いて音声解説を担当します。第9話では、共有前の確認を促す大きな南京錠と一緒に登場します。"
+    },
+    "features": {
+      "zh": "圆眼睛长在左右两页上，青绿色的书封和手脚连成一体。九张封面里，它常站在红衣小读者的右边。",
+      "en": "Round eyes sit on facing pages. The arms and feet match the teal cover. In the nine cover illustrations it often appears to the right of the reader in red.",
+      "ja": "見開きの左右に丸い目が一つずつ。手足は表紙と同じ青緑色です。全9話の表紙では、赤い服の読者の右側によく登場します。"
+    },
+    "author": "HIRO3",
+    "authorUrl": "https://shogakusei.com/about/",
+    "source": "https://shogakusei.com/series/gemininotebook/",
+    "sourceTitle": "小学生でもわかる Gemini Notebook",
+    "originalPublication": "https://shogakusei.com/series/gemininotebook/",
+    "sourceStatus": "creator-published",
+    "attribution": [
+      {
+        "name": "HIRO3",
+        "url": "https://shogakusei.com/about/",
+        "role": "publisher",
+        "publication": "https://shogakusei.com/series/gemininotebook/"
+      }
+    ],
+    "method": "not-disclosed",
+    "license": "source-only",
+    "licenseUrl": "https://shogakusei.com/series/gemininotebook/",
+    "downloadable": false,
+    "bg": "#ebf7ed",
+    "color": "#086962",
+    "verifiedAt": "2026-12-29",
+    "origin": "web-collected",
+    "preview": null,
+    "assets": [],
+    "provenanceNote": {
+      "zh": "「小司书」是本站依据图鉴比喻使用的称呼。HIRO3 署名为连载作者和发布者。未见独立画师署名或本组插画的转载、头像裁切授权。",
+      "en": "“Little librarian” is our descriptive name based on the guide’s analogy. HIRO3 wrote and published the series. We found no separate illustrator credit or permission to repost the illustrations or crop avatars.",
+      "ja": "「小さな司書」は連載のたとえを元にした当サイトの呼び名です。連載の執筆・公開は HIRO3。別途の作画者名や、転載・アイコン用の切り抜き許諾は確認できませんでした。"
+    }
   }
 ]

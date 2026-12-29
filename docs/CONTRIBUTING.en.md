@@ -22,6 +22,8 @@ The lead form on the website asks only for the original artwork URL and the rela
 
 The confirmation form lists every purpose the atlas reviews. Unselected purposes stay unconfirmed and never gain permission automatically. A maintainer verifies each submission before the use record changes, and unverified decisions are never published. Do not put identity documents, private contacts, or other sensitive personal data in a public form.
 
+Choose “Confirm rights for this image” to review its post, full title, dimensions and SHA-256. You can specify whether the atlas may display a credited full image or a credited avatar detail for noncommercial use. The latter uses a naturally unmarked area at native resolution, labeled as a detail. No marks are removed, nothing is redrawn, and neither option covers download packs. [See an example confirmation form](https://selinlee.github.io/ai-moe-atlas/en/contribute/?artwork=hiro3-notebook-ep09#rights-title)
+
 Only faithful dimensions, canvas, and format adjustments are included. No generative redesign, automatic cutouts, or neural upscaling. Do not remove watermarks or credits. Interpolation is not recovered detail. New originals require new IDs/versions, not overwrites. Removal may require handling repository history, releases, and deployment caches, not just hiding a link.
 
 [Collection manual](COLLECTION.en.md) · [Artwork terms](../RIGHTS.md)

@@ -17,6 +17,11 @@ body:
     validations:
       required: true
   - type: input
+    id: artwork
+    attributes:
+      label: Specific image / 指定图片 / 対象の画像
+      description: "Only this file / 仅此图 / この画像のみ · Source, file key and SHA-256"
+  - type: input
     id: role
     attributes:
       label: Your role / 你的身份 / あなたの立場
@@ -27,7 +32,7 @@ body:
     id: scope
     attributes:
       label: Uses covered by this statement / 本声明涵盖的用途 / 対象となる用途
-      description: Pre-filled from the form. Edit freely. Unlisted uses stay unconfirmed.
+      description: "original-display = 署名展示整图 / credited full image / クレジット付き全体掲載 · avatar-detail-only = 仅署名头像局部 / credited avatar detail only / クレジット付きアイコン部分のみ. Unlisted uses stay unconfirmed."
   - type: input
     id: decision
     attributes:

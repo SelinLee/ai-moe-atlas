@@ -6,7 +6,8 @@ import { locales, t, type Locale } from '../../lib/i18n';
 import { baselineText } from '../../lib/baselines';
 import { revisionLink, revisionText } from '../../lib/artwork-revisions';
 import { originalReviews, originalLabels } from '../../lib/creator-originals';
-import { portraitText, reviewLabels } from '../../lib/family-portraits';
+import { imageTerms, pendingPortrait, portraitText, reviewLabels } from '../../lib/family-portraits';
+import { searchText } from '../../lib/search-text';
 import { families } from '../../lib/family-index';
 import { path, repo } from '../../lib/paths';
 import { familyRoute, whaleText } from '../../lib/whale-text';
@@ -20,6 +21,8 @@ const counts = Object.fromEntries(states.map(state => [
 const localCount = families.filter(f => f.local.length).length;
 const externalCount = families.filter(f => f.external.length).length;
 const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
+const lead = pendingPortrait;
+const leadWords = searchText([lead.character, '笔酱', lead.publisher, lead.title, 'Cheer Up Baby'].join(' '));
 ---
 <Layout {lang} title={b.title} description={b.intro} active="models" route="models/">
   <section class="page-heading">
@@ -81,6 +84,12 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
             </li>)}
           </ul>
         </details>}
+        {lead.entity === e.id && <aside class="unverified" data-pending-source={leadWords}>
+          <h3>{imageTerms[lang].pending} · {lead.character}</h3>
+          <p>{lead.notes[lang]}</p>
+          <a href={lead.post} target="_blank" rel="noopener noreferrer">{imageTerms[lang].post} ↗</a>
+          <a href={lead.proof} target="_blank" rel="noopener noreferrer">{lead.width} × {lead.height} · SHA-256 ↗</a>
+        </aside>}
         {revision && <a class="text-link" data-revision-link={revision.version} href={revisionLink(lang, revision)}>
           {revisionText[lang].related} · {revision.publisher} {revision.version} →
         </a>}
@@ -163,6 +172,10 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   .family-views a:hover {background:var(--mint)}
   .family-views small {display:block;color:var(--muted);font-size:11px}
   .family-members {border:1px solid var(--border);border-radius:8px;font-size:13px}
+  .unverified {border-inline-start:3px solid var(--border);padding:4px 12px;font-size:13px;line-height:1.65}
+  .unverified h3 {font-weight:650}
+  .unverified a {display:inline-block;color:var(--green);margin-inline-end:15px;margin-top:4px}
+  .unverified a:hover {text-decoration:underline}
   .family-members summary {color:var(--green);padding:9px 10px;cursor:pointer;font-weight:600}
   .family-members ul {max-height:240px;overflow-y:auto;margin:0;padding:0;list-style:none}
   .family-members a {display:grid;gap:4px;padding:9px 10px;border-top:1px solid var(--border)}
@@ -172,7 +185,7 @@ const characterURL = (id: string) => path(`${lang}/characters/${id}/`);
   .source-option a {border:none}
   .source-option .source-jump {color:var(--green);font-size:12px;line-height:1.4;max-width:7.5em}
   .models-grid[data-single] [data-state=candidate] {grid-column:1/-1}
-  .models-grid[data-single] [data-state=candidate] .family-members ul {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));max-height:none}
+  .models-grid[data-single] [data-state=candidate] .family-members ul {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(330px,50%)),1fr));max-height:none}
   .models-grid[data-single] .source-option {height:100%}
   .original-review-link {font-size:13px;align-self:start;max-width:100%;overflow-wrap:anywhere}
   .review-total {white-space:nowrap}

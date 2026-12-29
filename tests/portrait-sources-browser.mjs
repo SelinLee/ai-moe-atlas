@@ -6,14 +6,15 @@ const json = async name => JSON.parse(await readFile('content/' + name + '.json'
 const data = await json('research/2026-12-26/family-portraits');
 const notebook = await json('research/2026-12-26/notebook-creator-sources');
 const illust = await json('research/2026-12-29/illustrated-ai-portraits');
+const rights = await json('research/2026-12-29/notebooklm-image-rights');
 for (const row of illust.rechecks) {
   const subject = [...data.subjects, ...notebook.subjects].find(s => s.characterId === row.characterId);
   subject.images.push(...(row.additionalImages ?? []));
 }
-const latest = new Map(illust.rechecks.flatMap(x => x.images.map(f => [f.key,f.checkedAt])));
+const latest = new Map([...illust.rechecks, ...rights.rechecks].flatMap(x => x.images.map(f => [f.key,f.checkedAt])));
 const reviews = await json('reviews/artwork-uses');
-export const portraitSubjects = [...data.subjects, ...notebook.subjects, ...illust.subjects];
-export const portraitFiles = new Map([...data.files, ...notebook.files, ...illust.files].map(f => [f.key, f]));
+export const portraitSubjects = [...data.subjects, ...notebook.subjects, ...illust.subjects, ...rights.subjects];
+export const portraitFiles = new Map([...data.files, ...notebook.files, ...illust.files, ...rights.files].map(f => [f.key, f]));
 
 export async function checkPortraitSources(browser, root, lang, width) {
   const page = await browser.newPage({viewport:{width,height:844}, colorScheme:lang === 'ja' ? 'dark' : 'light'});
@@ -30,13 +31,22 @@ export async function checkPortraitSources(browser, root, lang, width) {
       const panel = page.locator('#creator-gallery[open]');
       assert.equal(await panel.count(),1);
       assert.equal(await panel.getAttribute('data-source-set'),s.characterId);
-      const proofFile = illust.subjects.includes(s) ? '2026-12-29/illustrated-ai-portraits.json'
+      const proofFile = rights.subjects.includes(s) ? '2026-12-29/notebooklm-image-rights.json'
+        : illust.subjects.includes(s) ? '2026-12-29/illustrated-ai-portraits.json'
         : notebook.subjects.includes(s) ? '2026-12-26/notebook-creator-sources.json' : '2026-12-26/family-portraits.json';
       assert.ok((await panel.locator('a.record').first().getAttribute('href')).endsWith('/' + proofFile));
       const recheck = panel.locator('a[data-recheck]');
       assert.equal(await recheck.count(), s.images.some(f => latest.has(f.key)) ? 1 : 0);
-      if (await recheck.count()) assert((await recheck.getAttribute('href')).endsWith('/2026-12-29/illustrated-ai-portraits.json'));
+      if (await recheck.count()) assert((await recheck.getAttribute('href')).endsWith(
+        s.entity === rights.entity ? '/2026-12-29/notebooklm-image-rights.json' : '/2026-12-29/illustrated-ai-portraits.json'));
       const files = s.images.map(i => portraitFiles.get(i.key));
+      assert.deepEqual(await panel.locator('[data-cover-post]').evaluateAll(nodes => nodes.map(a => a.href)),
+        files.map(f => f.coverPost).filter(Boolean));
+      const decisions = rights.rechecks.find(row => row.characterId === s.characterId) ?? rights.subjects.find(row => row.characterId === s.characterId);
+      assert.deepEqual(await panel.locator('[data-repost]').evaluateAll(nodes => nodes.map(n =>
+        [n.dataset.repost, n.dataset.avatarUse])), decisions?.images.map(f => [f.repost, f.avatar]) ?? []);
+      assert.deepEqual(await panel.locator('[data-confirm-image]').evaluateAll(nodes => nodes.map(a => a.href)),
+        decisions?.images.map(f => root + 'contribute/?artwork=' + f.key + '#rights-title') ?? []);
       assert.deepEqual(await panel.locator('li time').evaluateAll(ts => ts.map(t => t.dateTime)),
         files.map(f => latest.get(f.key) ?? f.checkedAt));
       assert.deepEqual(await panel.locator('[data-post-alternative]').evaluateAll(nodes => nodes.map(a => a.href)),

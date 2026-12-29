@@ -19,6 +19,7 @@ await page.addInitScript(() => {
   window.open = url => { window.__opened.push(String(url)); return null; };
 });
 const opened = async index => new URL((await page.evaluate(() => window.__opened))[index]);
+const review = JSON.parse(await readFile('content/research/2026-12-29/notebooklm-image-rights.json', 'utf8'));
 try {
   for (const lang of ['zh', 'en', 'ja']) {
     console.log(`Contribute ${lang}: lead, correction and rights forms`);
@@ -67,12 +68,49 @@ try {
     // Unselected uses are never implied by a confirmation.
     assert.equal(await page.locator('#rights-form input[value="lineup-card"]').isChecked(), false);
     // Every purpose the atlas reviews is offered in the confirmation form.
-    assert.equal(await page.locator('#rights-form input[name=scope]').count(), 8);
+    assert.equal(await page.locator('#rights-form input[name=scope]:enabled').count(), 8);
+    assert.equal(await page.locator('#picture-uses input:disabled').count(), 2);
     await page.screenshot({ path: `.qa/contribute-${lang}.png`, fullPage: true });
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(`${origin}/${lang}/contribute/`, { waitUntil: 'domcontentloaded' });
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1), false, `Mobile overflow: ${lang}/contribute/`);
     await page.screenshot({ path: `.qa/contribute-${lang}-mobile.png`, fullPage: false });
+    const file = review.files.at(-1);
+    const entry = `https://selinlee.github.io/ai-moe-atlas/${lang}/characters/hiro3-gemini-notebook/`;
+    const entryForm = `${origin}/${lang}/contribute/?artwork=`;
+    await page.goto(entryForm + file.key + '&role=creator&scope=featured&decision=allowed&evidence=forged#rights-title');
+    assert.equal(await page.inputValue('#rights-entry'), entry);
+    assert.equal(await page.inputValue('#rights-artwork'), file.key);
+    assert.equal(await page.locator('#rights-artwork option').count(), 12);
+    assert.equal(await page.locator('[data-inspect-artwork]').getAttribute('href'), entry + '#creator-file-11');
+    assert.equal(await page.locator('[data-file-label]').textContent(), review.subjects[0].images.at(-1).label[lang] + ' · 1983 × 793');
+    await page.locator('[data-artwork-summary] summary').click();
+    assert.equal(await page.locator('[data-file-hash]').innerText(), file.sha256);
+    assert.equal(await page.locator('#picture-uses input:enabled').count(), 2);
+    assert.equal(await page.locator('#rights-form input:checked').count(), 0);
+    for (const key of ['role', 'decision', 'evidence']) assert.equal(await page.inputValue('#rights-' + key), '');
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    await page.selectOption('#rights-role', 'creator');
+    await page.selectOption('#rights-decision', 'allowed');
+    await page.fill('#rights-evidence', 'Example for local tests only.');
+    await page.click('#rights-form [type=submit]');
+    assert.equal(await page.evaluate(() => window.__opened.length), 0);
+    await page.check('#rights-form input[value="avatar-detail-only"]');
+    await page.click('#rights-form [type=submit]');
+    const draft = await opened(0);
+    assert.equal(draft.searchParams.get('scope'), 'avatar-detail-only');
+    assert.equal(draft.searchParams.get('entry'), entry + '#creator-file-11');
+    assert.equal(draft.searchParams.get('artwork'), [file.key, file.coverPost, 'SHA-256 ' + file.sha256].join(' · '));
+    await page.selectOption('#rights-artwork', review.files[0].key);
+    assert.equal(await page.inputValue('#rights-decision'), '');
+    assert.equal(await page.inputValue('#rights-evidence'), '');
+    assert.equal(await page.locator('#rights-form input:checked').count(), 0);
+    await page.selectOption('#rights-entry', {index:1});
+    assert.equal(await page.locator('#picture-uses input:disabled').count(), 2);
+    assert.equal(await page.locator('[data-file-hash]').textContent(), '');
+    await page.goto(entryForm + 'invalid&entry=' + encodeURIComponent(entry) + '#rights-title');
+    assert.equal(await page.inputValue('#rights-entry'), '');
+    assert(await page.locator('#artwork-missing').isVisible());
     await page.setViewportSize({ width: 1440, height: 1100 });
   }
   // Templates carry every field the page composes.

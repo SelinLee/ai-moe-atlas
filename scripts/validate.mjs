@@ -7,6 +7,7 @@ import { assertAvatarExcerpts } from './lib/avatar-excerpts.mjs';
 import { assertCreatorPrompt } from './lib/creator-prompts.mjs';
 import { assertCreatorDetails } from './lib/creator-details.mjs';
 import { assertIllustrations, assertPortraitPublications } from './lib/illustrated-portraits.mjs';
+import { assertNotebookImageRights } from './lib/notebook-image-rights.mjs';
 import { assertCreatorOriginals, assertRepresentativeSources } from './lib/creator-originals.mjs';
 import { assertCandidateReport } from './lib/candidates.mjs';
 import { assertResources, assertResourceCollections, readEvidence, readInteractiveStars } from './lib/resources.mjs';
@@ -2436,6 +2437,9 @@ console.log('Validated',await assertAvatarExcerpts(creatorSnapshot,reviews,basel
 const portraits = JSON.parse(await readFile('content/research/2026-12-26/family-portraits.json', 'utf8'));
 const notebookPortraits = JSON.parse(await readFile('content/research/2026-12-26/notebook-creator-sources.json', 'utf8'));
 const illustrated = JSON.parse(await readFile('content/research/2026-12-29/illustrated-ai-portraits.json', 'utf8'));
+const notebookRights = JSON.parse(await readFile('content/research/2026-12-29/notebooklm-image-rights.json', 'utf8'));
+console.log('Validated', assertNotebookImageRights(notebookRights, [portraits, notebookPortraits, illustrated], chars, reviews),
+  'NotebookLM image records and one separate publisher lead.');
 console.log('Validated', assertIllustrations(illustrated, [portraits, notebookPortraits], chars, reviews),
   'link-only originals and', await assertPortraitPublications(illustrated, resources.records, resourceCollections.comics, resourceRoot),
   'related publications.');

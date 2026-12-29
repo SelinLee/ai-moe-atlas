@@ -1,6 +1,7 @@
 import data from '../../content/research/2026-12-26/family-portraits.json';
 import notebook from '../../content/research/2026-12-26/notebook-creator-sources.json';
 import illustrated from '../../content/research/2026-12-29/illustrated-ai-portraits.json';
+import notebookReview from '../../content/research/2026-12-29/notebooklm-image-rights.json';
 import { characters } from './data';
 import { repo } from './paths';
 import type { Locale } from './i18n';
@@ -13,13 +14,19 @@ const embed = data.checks.find(c => c.id === individual.check)?.url;
 const revision = import.meta.env.PUBLIC_ATLAS_PAGES_PACK_REVISION || 'main';
 const proofRoot = repo + '/blob/' + revision + '/content/research/';
 const latestProof = proofRoot + '2026-12-29/illustrated-ai-portraits.json';
+const notebookProof = proofRoot + '2026-12-29/notebooklm-image-rights.json';
+export const pendingPortrait = { ...notebookReview.pending, proof: notebookProof };
 const collections = [
   { snapshot: data, proof: proofRoot + '2026-12-26/family-portraits.json' },
   { snapshot: notebook, proof: proofRoot + '2026-12-26/notebook-creator-sources.json' },
   { snapshot: illustrated, proof: latestProof },
+  { snapshot: notebookReview, proof: notebookProof },
 ];
-const files = new Map([...data.files, ...notebook.files, ...illustrated.files].map(file => [file.key, file]));
+const files = new Map([...data.files, ...notebook.files, ...illustrated.files, ...notebookReview.files].map(file => [file.key, file]));
 const rechecked = new Map(illustrated.rechecks.flatMap(group => group.images.map(image => [image.key, image.checkedAt] as const)));
+// Match by the file key, including later additions to an older gallery.
+const permissions = new Map([...notebookReview.rechecks, ...notebookReview.subjects]
+  .flatMap(group => group.images.map(item => [item.key, item] as const)));
 export const portraitSources = new Map(collections.flatMap(({ snapshot, proof }) => snapshot.subjects.map(subject => {
   // Append later sightings without changing published figure numbers or the original review.
   const additions = illustrated.rechecks.find(r => r.characterId === subject.characterId)?.additionalImages;
@@ -30,12 +37,15 @@ export const portraitSources = new Map(collections.flatMap(({ snapshot, proof })
     if (!file || file.author !== subject.author) throw new Error('Missing image evidence for ' + binding.key);
     const page = index + 1;
     const anchor = 'anchor' in file ? file.anchor : '';
+    const permission = permissions.get(file.key);
     return {
       ...file, ...binding, page, id: 'creator-file-' + page,
       // Use the creator's own "Open original" links for these two editions.
       publication: 'site' in file && file.site === 'aimbti' ? file.source : file.post + (anchor ? '#' + anchor : ''),
       alternatePost: 'embed' in file ? file.embed : undefined,
-      verifiedAt: rechecked.get(file.key) ?? file.checkedAt,
+      coverPost: 'coverPost' in file ? file.coverPost : undefined,
+      permission,
+      verifiedAt: permission && 'checkedAt' in permission ? permission.checkedAt : rechecked.get(file.key) ?? file.checkedAt,
       variant: 'variant' in binding ? binding.variant : null,
     };
   });
@@ -43,13 +53,33 @@ export const portraitSources = new Map(collections.flatMap(({ snapshot, proof })
   const grant = detail && statements.find(g => g.author === subject.author && g.url === subject.termsUrl &&
     (!('sourceKey' in g) || g.sourceKey === detail.key));
   if (detail && !grant) throw new Error('Missing statement for ' + detail.key);
+  const followUp = notebookReview.rechecks.find(r => r.characterId === subject.characterId);
   return [subject.characterId, {
     ...subject, images, proof, notes,
-    recheck: images.some(image => rechecked.has(image.key)) ? latestProof : undefined,
+    recheck: followUp ? notebookProof : images.some(image => rechecked.has(image.key)) ? latestProof : undefined,
+    reviewNote: followUp?.notes,
     detail, grant, embed: grant === individual ? embed : undefined,
   }] as const;
 })));
 export type PortraitSources = NonNullable<ReturnType<typeof portraitSources.get>>;
+
+export const imageTerms = {
+  zh: {
+    unknown: '转载与头像裁切均待授权', restricted: '禁止擅自转载，头像裁切待授权',
+    confirm: '确认本图用途', cover: '高清封面原帖', review: '本次复核',
+    pending: '原画作者待核', post: '查看原帖',
+  },
+  en: {
+    unknown: 'Repost and avatar rights unconfirmed', restricted: 'No unauthorized reposts. Avatar rights unconfirmed.',
+    confirm: 'Confirm rights for this image', cover: 'Original cover post', review: 'Latest review',
+    pending: 'Illustrator unverified', post: 'View post',
+  },
+  ja: {
+    unknown: '転載・アイコン利用の許諾は未確認', restricted: '無断転載禁止。アイコン利用の許諾は未確認',
+    confirm: 'この絵の利用条件を知らせる', cover: '高解像度の表紙の元投稿', review: '今回の確認内容',
+    pending: '作画者を確認中', post: '元投稿を見る',
+  },
+};
 
 // A post can contain several designs, and a character can reappear in another
 // post. Link to the exact reviewed figure instead of the author's first page.

@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-29 · NotebookLM 新增一组插画和逐图用途确认入口
+
+HIRO3 的图鉴把 Gemini Notebook 比作一间私人资料室。新增两张 1400 × 934 的插画和九张 1983 × 793 的封面。每期封面与网页缩图按同一作品记录。原有 23 张图的校验值未变，三篇文章下的 29 条评论和回复中也未见授权。 [HIRO3 · 书桌后的小司书](https://selinlee.github.io/ai-moe-atlas/zh/characters/hiro3-gemini-notebook/#creator-gallery) · [逐图核验记录](../content/research/2026-12-29/notebooklm-image-rights.json)
+
+10 个版本的 34 张图均保留来源链接。另有一张合绘待核实原画作者。站内代表形象仍覆盖 61 个家族。 [比较 NotebookLM 的 10 个版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM) · [「筆醬」合绘原帖](https://cheerupbaby.com/viewtopic.php?p=2972#p2972)
+
+打开任一张图下方的「确认本图用途」，可核对原帖、完整图名、尺寸和 SHA-256，分别说明是否允许本站非商业展示署名整图或署名头像局部。头像仅可按原像素截取天然无标区域，标明局部，不去标、不重绘。两项都不包含下载包。 [查看逐图确认示例](https://selinlee.github.io/ai-moe-atlas/zh/contribute/?artwork=hiro3-notebook-ep09#rights-title)
+
 ### 2026-12-29 · 商汤日日新娘署名头像与 NotebookLM 九个版本
 
 商汤日日新娘采用 464 × 464 的玄幻 Q 版局部，保留原透明像素，另在画面下排印作者名。按 CC BY-NC-SA 4.0 非商业展示，不进下载包。现有 61 个家族可直接查看代表形象。 [商汤日日新娘 · 玄幻 Q 版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#avatar-detail) · [作者许可与署名要求](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)

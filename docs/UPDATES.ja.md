@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-29 · NotebookLM の挿絵を追加し、画像別に利用条件を申告できるようにしました
+
+HIRO3 は Gemini Notebook を「自分だけの資料室」にたとえています。1400 × 934 の挿絵2点と1983 × 793 の表紙9点へのリンクを追加しました。各話の縮小画像と表紙は合わせて1点としています。既存の23点のハッシュは変わらず、3記事の公開コメントと返信29件にも許諾は見当たりませんでした。 [HIRO3・机の向こうの小さな司書](https://selinlee.github.io/ai-moe-atlas/ja/characters/hiro3-gemini-notebook/#creator-gallery) · [画像ごとの確認記録](../content/research/2026-12-29/notebooklm-image-rights.json)
+
+10種類34点はすべてリンクのみです。ほかに作画者を確認中の集合絵が1点あります。代表画像を掲載しているのは引き続き61ファミリーです。 [NotebookLM の10種類を比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM) · [「筆醬」の集合絵の元投稿](https://cheerupbaby.com/viewtopic.php?p=2972#p2972)
+
+「この絵の利用条件を知らせる」から、元投稿、図名、寸法、SHA-256 を確認できます。当サイトでの非営利の全体掲載とアイコン部分掲載について、それぞれ許可の有無を申告できます。いずれもクレジット付きです。アイコンは元から透かしのない部分を原寸で切り出し、部分掲載と明記します。透かしの除去や描き直しはせず、どちらもダウンロード素材集には含めません。 [画像別の確認フォーム例](https://selinlee.github.io/ai-moe-atlas/ja/contribute/?artwork=hiro3-notebook-ep09#rights-title)
+
 ### 2026-12-29 · 商湯日日新娘のアイコンと NotebookLM の9種類
 
 商湯日日新娘のちびキャラから 464 × 464 ピクセルを透明度ごと保ち、下に作者名を添えました。CC BY-NC-SA 4.0 で非営利掲載し、素材集には含めません。代表画像の掲載は61組になりました。 [商湯日日新娘・ファンタジー版ちびキャラ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#avatar-detail) · [作者の許諾とクレジット条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)

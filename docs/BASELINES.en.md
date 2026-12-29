@@ -74,9 +74,9 @@ From the v1.64 fantasy chibi by 甶丶, the atlas took a 464 × 464 square at (3
 
 #### [One family still under review](https://selinlee.github.io/ai-moe-atlas/en/models/?state=candidate)
 
-[Compare nine NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [Originals and rechecks](../content/research/2026-12-29/illustrated-ai-portraits.json)
+[Compare ten NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [Image-by-image review](../content/research/2026-12-29/notebooklm-image-rights.json) · [Sources for the earlier 23 images](../content/research/2026-12-29/illustrated-ai-portraits.json)
 
-The nine designs link to 23 images. The 12 earlier files still match their hashes. The 11 additions include six student council works, four other designs and another illustration by MeiMei. ジンさん prohibits unauthorized reposts. Permissions to repost or make avatars remain unconfirmed for the others. The next review will check for new creator statements or individual grants.
+The ten designs link to 34 images. All 23 earlier files still match their SHA-256 hashes. ジンさん prohibits unauthorized reposts. We found no explicit permission to repost or make avatars for the other nine designs. The next review will check for new statements and individual permissions.
 
 - [Gemini Notebook / NotebookLM](https://selinlee.github.io/ai-moe-atlas/en/characters/senpibi-notebook-nooton/#creator-gallery) · せんぴび uses the same Nooton file in multiple posts. The blog gives no clear permission to repost it or make avatars.
 - [NotebookLM · あっきーたん · Reading maid](https://selinlee.github.io/ai-moe-atlas/en/characters/notebooklm-noto-chan/#creator-gallery) · Two portraits and two class scenes from the same article. The design is separate from Nooton by せんぴび. Repost and avatar permissions remain unconfirmed.
@@ -87,6 +87,11 @@ The nine designs link to 23 images. The 12 earlier files still match their hashe
 - [NotebookLM · malielea](https://selinlee.github.io/ai-moe-atlas/en/characters/malielea-notebooklm-ren/#creator-gallery) · Ren, the civil servant, second from the right.
 - [NotebookLM · アタラシア](https://selinlee.github.io/ai-moe-atlas/en/characters/atarashia-notebooklm-gemi/#creator-gallery) · Gemi-chan, the middle brother.
 - [NotebookLM · YG](https://selinlee.github.io/ai-moe-atlas/en/characters/yg-notebooklm-portrait/#creator-gallery) · The librarian, eighth in a set of ten.
+- [NotebookLM · HIRO3 · The little librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/hiro3-gemini-notebook/#creator-gallery) · The guide illustration, reading room map and nine covers show a teal book checking sources, explaining material and reminding readers to review sharing settings.
+
+[Group picture featuring 筆醬](https://cheerupbaby.com/viewtopic.php?p=2972#p2972) · Entry 4 identifies the character at the lower left as NotebookLM. The poster is tt. The illustrator remains unverified, so this lead is separate from the 34 images.
+
+Choose “Confirm rights for this image” to review its post, full title, dimensions and SHA-256. You can specify whether the atlas may display a credited full image or a credited avatar detail for noncommercial use. The latter uses a naturally unmarked area at native resolution, labeled as a detail. No marks are removed, nothing is redrawn, and neither option covers download packs. [See an example confirmation form](https://selinlee.github.io/ai-moe-atlas/en/contribute/?artwork=hiro3-notebook-ep09#rights-title)
 
 #### 甶丶 · 10 details with the original signature
 

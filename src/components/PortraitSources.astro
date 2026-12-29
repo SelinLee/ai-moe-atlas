@@ -1,5 +1,5 @@
 ---
-import { appearances, artistCredit, portraitTerms, reviewLabels, sheetLinks, type PortraitSources } from '../lib/family-portraits';
+import { appearances, artistCredit, imageTerms, portraitTerms, reviewLabels, sheetLinks, type PortraitSources } from '../lib/family-portraits';
 import { path } from '../lib/paths';
 import type { Locale } from '../lib/i18n';
 
@@ -7,6 +7,7 @@ interface Props { group: PortraitSources; lang: Locale }
 const { group, lang } = Astro.props;
 const { grant } = group;
 const t = portraitTerms(lang, grant?.scope);
+const terms = imageTerms[lang];
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const views = group.images.filter(f => f.kind === 'views');
 const related = appearances.get(group.images[0].post)?.filter(c => c.id !== group.characterId);
@@ -20,6 +21,10 @@ const related = appearances.get(group.images[0].post)?.filter(c => c.id !== grou
     {group.embed && <a href={group.embed} {...external}>{sheetLinks[lang].embedded} ↗</a>}
   </div>
   {group.notes && <p>{group.notes[lang]}</p>}
+  {group.reviewNote && <details class="review-note">
+    <summary>{terms.review}</summary>
+    <p>{group.reviewNote[lang]}</p>
+  </details>}
   {grant && !group.embed && <p>{grant.context[lang]}</p>}
   {grant && 'quote' in grant && <blockquote lang="ja" cite={grant.url}>{grant.quote}</blockquote>}
   {views.length > 0 && <nav>{views.map(f => <a href={'#' + f.id}>{f.label[lang]} ↓</a>)}</nav>}
@@ -27,9 +32,15 @@ const related = appearances.get(group.images[0].post)?.filter(c => c.id !== grou
     {group.images.map(f => <li id={f.id} data-artwork-kind={f.kind} data-source-key={f.key} data-use={f.decision}>
       <a class="file" href={f.publication} data-gallery-page={f.page} {...external}>{f.label[lang]} ↗</a>
       {f.alternatePost && <a href={f.alternatePost} data-post-alternative {...external}>{sheetLinks[lang].embedded} ↗</a>}
+      {f.coverPost && <a href={f.coverPost} data-cover-post {...external}>{terms.cover} ↗</a>}
       {group.embed && f.key === group.detail?.key && <a href={f.source} data-original-link {...external}>{sheetLinks[lang].file} ↗</a>}
       <small>{f.width} × {f.height} · {f.format.toUpperCase()}</small>
-      <small>{f.decision === 'detail-only' ? t.detail : t.links}</small>
+      {f.permission ? <>
+        <small data-repost={f.permission.repost} data-avatar-use={f.permission.avatar}>
+          {f.permission.repost === 'prohibited-without-consent' ? terms.restricted : terms.unknown}
+        </small>
+        <a class="confirm" data-confirm-image={f.key} href={path(`${lang}/contribute/?artwork=${encodeURIComponent(f.key)}#rights-title`)}>{terms.confirm} →</a>
+      </> : <small>{f.decision === 'detail-only' ? t.detail : t.links}</small>}
       {f.decision === 'detail-only' && <a href="#avatar-framing">{t.method} ↑</a>}
       <details class="fingerprint">
         <summary>{t.hashes}</summary>
@@ -58,6 +69,8 @@ const related = appearances.get(group.images[0].post)?.filter(c => c.id !== grou
   li {display:flex;flex-direction:column;align-items:flex-start;padding:14px;gap:5px;scroll-margin-top:24px;border:1px solid var(--border);border-radius:12px;font-size:.92rem;min-width:0}
   li:target {border-color:var(--green);background:var(--mint)}
   .file {font-weight:650;line-height:1.5}
+  .confirm,.review-note {font-size:.86rem}
+  .review-note {margin-block:10px}
   small,.fingerprint,.record {font-size:.83rem}
   .record {display:inline-block;margin-inline-end:14px}
   .series {border-top:1px solid var(--border);margin-top:12px;padding-top:12px;font-size:.9rem}
