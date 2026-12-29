@@ -48,13 +48,29 @@ export function setupArtworkField() {
     showImage();
   }
 
-  entry.addEventListener('change', () => showChoices());
-  select.addEventListener('change', showImage);
+  // A copied URL or language switch should open the image now on screen.
+  // Keep only the public image key, never any part of a rights declaration.
+  function syncImageLink() {
+    const file = selected();
+    if (!file && !new URLSearchParams(location.search).has('artwork')) return;
+    const url = new URL(location.pathname, location.origin);
+    if (file) url.searchParams.set('artwork', file.key);
+    url.hash = 'rights-title';
+    history.replaceState(history.state, '', url);
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('.language-switch a')) {
+      link.search = url.search;
+      link.hash = url.hash;
+    }
+  }
+
+  entry.addEventListener('change', () => { showChoices(); syncImageLink(); });
+  select.addEventListener('change', () => { showImage(); syncImageLink(); });
   const key = new URLSearchParams(location.search).get('artwork');
   const file = choices.find(choice => choice.key === key);
   if (file) entry.value = file.entry;
   showChoices(file?.key);
   notice.hidden = !key || !!file;
+  if (file) syncImageLink();
 
   return (values: Record<string, string>) => {
     const file = selected();

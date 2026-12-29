@@ -79,6 +79,7 @@ try {
     const entry = `https://selinlee.github.io/ai-moe-atlas/${lang}/characters/hiro3-gemini-notebook/`;
     const entryForm = `${origin}/${lang}/contribute/?artwork=`;
     await page.goto(entryForm + file.key + '&role=creator&scope=featured&decision=allowed&evidence=forged#rights-title');
+    assert.equal(page.url(), entryForm + file.key + '#rights-title');
     assert.equal(await page.inputValue('#rights-entry'), entry);
     assert.equal(await page.inputValue('#rights-artwork'), file.key);
     assert.equal(await page.locator('#rights-artwork option').count(), 12);
@@ -105,7 +106,22 @@ try {
     assert.equal(await page.inputValue('#rights-decision'), '');
     assert.equal(await page.inputValue('#rights-evidence'), '');
     assert.equal(await page.locator('#rights-form input:checked').count(), 0);
+    const first = review.files[0];
+    assert.equal(page.url(), entryForm + first.key + '#rights-title');
+    const languages = page.locator('.language-switch a');
+    assert.deepEqual(await languages.evaluateAll(links => links.map(a => a.search + a.hash)),
+      ['zh','en','ja'].map(() => '?artwork=' + first.key + '#rights-title'));
+    const next = lang === 'zh' ? 'ja' : 'zh';
+    const switchLink = page.locator(`.language-switch a[href*="/${next}/contribute/"]`);
+    await switchLink.click();
+    await page.waitForURL(`${origin}/${next}/contribute/?artwork=${first.key}#rights-title`);
+    assert.equal(await page.inputValue('#rights-artwork'), first.key);
+    assert.equal(await page.locator('[data-file-hash]').textContent(), first.sha256);
+    assert.equal(await page.inputValue('#rights-role'), '');
+    assert.equal(await page.locator('#rights-form input:checked').count(), 0);
     await page.selectOption('#rights-entry', {index:1});
+    assert.equal(new URL(page.url()).search, '');
+    assert.deepEqual(await languages.evaluateAll(links => links.map(a => a.search)), ['', '', '']);
     assert.equal(await page.locator('#picture-uses input:disabled').count(), 2);
     assert.equal(await page.locator('[data-file-hash]').textContent(), '');
     await page.goto(entryForm + 'invalid&entry=' + encodeURIComponent(entry) + '#rights-title');
