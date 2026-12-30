@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 蚂蚁百灵新版原图、灵光娘原设与四篇 NotebookLM 原文封面
+
+核对甶丶 v1.69 的 24 张原图，其中蚂蚁百灵 13 张，灵光娘 11 张。图鉴接入百灵新版立绘、三视图等原图，以及灵光娘原设和 4050 × 1960 的姐妹合照。逐图记录固定版本、尺寸与 SHA-256。作者有权许可的部分采用 CC BY-NC-SA 4.0，相关品牌标识另核。馆藏下载仍提供早前审核的四张图。 [蚂蚁百灵原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [灵光娘原设](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-lingguang-v169-original)
+
+为 YG、malielea、アタラシア和 MeiMei 的四篇已收录原文补上封面入口。逐篇核对作者、发布日期和 1240 × 649 题图，页面加载和直接打开取得相同的 SHA-256。四张封面均链接至原站，角色原图继续逐件核对使用许可。 [YG 原文封面](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yg-ten-ai-portraits) · [NotebookLM 角色版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM)
+
 ### 2026-12-30 · 到期点赞复查
 
 复查 103 条到期投稿，更新 100 条官方累计点赞。另 3 条投稿因平台返回受限状态，保留上次有效快照并记录本次响应。GitHub 首页展示前十名，网站完整榜单共 3,294 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)

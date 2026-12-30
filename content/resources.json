@@ -42,8 +42,8 @@
         "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
       },
       "evidence": {
-        "path": "content/research/2026-12-29/yg-ten-ai-portraits.json",
-        "sha256": "9e227b57ab9acbc6240182a20c1a1881ab421255bba3b55a48837190d8fa9fbe",
+        "path": "content/research/2026-12-30/yg-ten-ai-portraits-original-header.json",
+        "sha256": "d8e5cc1140c6d7db17aef4c7dc2a67642d8efdb24085bef142540d5d444f8519",
         "kind": "browser-metadata-extract"
       },
       "relations": [
@@ -194,8 +194,8 @@
         "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
       },
       "evidence": {
-        "path": "content/research/2026-12-29/malielea-five-ai-colleagues.json",
-        "sha256": "7e9053479b0f3f23897872612386a3a0798d5c3a3334b374768d2bd915c98a6f",
+        "path": "content/research/2026-12-30/malielea-five-ai-colleagues-original-header.json",
+        "sha256": "54d08e2a43dc901bf39fe7cd04707aa90925ef7cf80f74edad734a8bb1ad7930",
         "kind": "browser-metadata-extract"
       },
       "relations": [
@@ -245,8 +245,8 @@
         "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished."
       },
       "evidence": {
-        "path": "content/research/2026-12-29/atarashia-three-ai-brothers.json",
-        "sha256": "8bd135468a5b7843906c1cc1ff0740c2d9a148ee6588b9a09cde7281055ea986",
+        "path": "content/research/2026-12-30/atarashia-three-ai-brothers-original-header.json",
+        "sha256": "8d0137239ef465f78ead7c23dc7329b8e549316fd2afbb7ec7618ba8ca3b5463",
         "kind": "browser-metadata-extract"
       },
       "relations": [
@@ -296,8 +296,8 @@
         "scope": "Matched the first figure in the second article to its NotebookLM caption, byline and original dimensions. No permission to mirror or crop was found. Only the original article and figure are linked."
       },
       "evidence": {
-        "path": "content/research/2026-12-29/meimei-notebooklm-picture-book-2.json",
-        "sha256": "bc4c2463af0e10516d20e8a2905ff1d0b4fb92d247dd3afbc12eda4494e8aedc",
+        "path": "content/research/2026-12-30/meimei-notebooklm-picture-book-2-original-header.json",
+        "sha256": "ad438b09d4b5fc8d2a9a414ba66f72e8abfe52fde43c45cbb15ec548caf3cb9e",
         "kind": "browser-metadata-extract"
       },
       "relations": [
@@ -98513,6 +98513,11 @@
           "role": "creator-gallery",
           "title": "AI 娘角色图鉴 · FUZHU STUDIO",
           "url": "https://fuzhu-ai-chan.github.io/ai-chan-designs/"
+        },
+        {
+          "role": "creator-revision",
+          "title": "甶丶 · 蚂蚁百灵 v1.69",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md"
         }
       ],
       "evidence": {
@@ -291994,6 +291999,263 @@
           "role": "ordered-playlist-entry",
           "title": "2. 【肥鱼小剧场】计划通大肥鱼",
           "url": "https://www.bilibili.com/video/BV13T1JzuEep/"
+        }
+      ]
+    },
+    {
+      "id": "fuh-ant-ling-v169-original",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+      "title": {
+        "zh": "蚂蚁百灵 · 甶丶 v1.69 翻新原画",
+        "en": "Ant Ling · 甶丶’s v1.69 artwork",
+        "ja": "蚂蚁百灵 · 甶丶の v1.69 原画"
+      },
+      "sourceTitle": "Ling（蚂蚁百灵）（蚂蚁集团 百灵大模型）",
+      "summary": {
+        "zh": "v1.69 翻新奇幻大档、科幻中档与科幻大档三张立绘。新版图集可查 13 张原画。本站原素材包保留较早版本的两张立绘和两张三视图。",
+        "en": "v1.69 updates the large fantasy portrait and the medium and large tech portraits. The current gallery links 13 originals. The atlas pack contains two portraits and two turnarounds from the earlier edition.",
+        "ja": "v1.69 では幻想版の大形態とSF版の中・大形態の立ち絵を更新。現行図集は原画13点に案内し、素材集には旧版の立ち絵2点と三面図2点を収録しています。"
+      },
+      "rights": {
+        "zh": "原设与画作署名甶丶。作者对有权许可的内容采用 CC BY-NC-SA 4.0，品牌标识及其他第三方权利另计。图鉴提供固定原图链接。",
+        "en": "Credit 甶丶 for the designs and artwork. CC BY-NC-SA 4.0 applies to the rights the artist holds. Brand marks and other third-party rights have separate terms. The atlas links to the pinned originals.",
+        "ja": "原案と絵のクレジットは甶丶。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。ブランドマークなど第三者の権利には個別の条件があります。図鑑では固定版の原画にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "publicationDateBasis": "creator-changelog",
+      "evidence": {
+        "path": "content/research/2026-12-30/fuh-ant-ling-v169-original.json",
+        "sha256": "5c08707c71dc1f6d2f3ed9f27fd5e8142ce64481726a82d7206e90e739894928",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T07:23:43.105Z",
+        "scope": "Verified the creator’s pinned PNGs against the Git tree, inventory and SHA-256 list. Licensing and authorship were checked in the pinned design notes and artwork terms."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Bilibili",
+          "url": "https://space.bilibili.com/1758596086"
+        },
+        {
+          "role": "creator-revision",
+          "title": "甶丶 · v1.69",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/1949ead7978b59562da5d06385e78068f0df112b"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L41"
+        },
+        {
+          "role": "license-scope",
+          "title": "甶丶 · Artwork license scope",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling a 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20a%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling b 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling 三视图 拼接版 科技.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ling%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E6%8B%BC%E6%8E%A5%E7%89%88%20%E7%A7%91%E6%8A%80.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling 三视图 拼接版 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/02_%E4%B8%89%E8%A7%86%E5%9B%BE/ling%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E6%8B%BC%E6%8E%A5%E7%89%88%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/ling%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/04_Q%E7%89%88/ling%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/04_Q%E7%89%88/ling%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/05_%E5%A4%B4%E5%83%8F/ling%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "ling 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/05_%E5%A4%B4%E5%83%8F/ling%20%E5%A4%B4%E5%83%8F%20b.png"
+        },
+        {
+          "role": "earlier-design-edition",
+          "title": "甶丶 · 蚂蚁百灵早期固定版",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md"
+        },
+        {
+          "role": "related-creator-publication",
+          "title": "甶丶 · LingGuang 姐妹设定",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/%E8%AE%BE%E5%AE%9A.md"
+        }
+      ]
+    },
+    {
+      "id": "fuh-lingguang-v169-original",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/%E8%AE%BE%E5%AE%9A.md",
+      "title": {
+        "zh": "灵光娘 · 甶丶原作与姐妹合照",
+        "en": "LingGuang Girl · 甶丶’s originals and family portrait",
+        "ja": "灵光娘 · 甶丶の原画と姉妹の集合絵"
+      },
+      "sourceTitle": "LingGuang（灵光娘 · 蚂蚁集团全模态个人 AI 助理）",
+      "summary": {
+        "zh": "作者把百灵设定中共享意识的影子独立成角，分别绘制影门魔术师和棱镜辅臂管家。固定版 11 张图含两张三视图、Q 版、头像及最新版姐妹全家福。",
+        "en": "The artist turns Ant Ling’s sentient shadow into a character of her own, with a shadow-door magician and a prism-armed attendant design. The 11 pinned files include turnarounds, chibis, avatars and the updated family portrait.",
+        "ja": "百灵と意識を共有する影を独立したキャラクターとして描き、影の扉を開く奇術師とプリズムの補助腕を持つ執事の2系統を設定しています。固定版11点には三面図、ちびキャラ、アイコン、更新版の姉妹集合絵を含みます。"
+      },
+      "rights": {
+        "zh": "原设与画作署名甶丶。作者对有权许可的内容采用 CC BY-NC-SA 4.0，品牌标识及其他第三方权利另计。图鉴提供固定原图链接。",
+        "en": "Credit 甶丶 for the designs and artwork. CC BY-NC-SA 4.0 applies to the rights the artist holds. Brand marks and other third-party rights have separate terms. The atlas links to the pinned originals.",
+        "ja": "原案と絵のクレジットは甶丶。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。ブランドマークなど第三者の権利には個別の条件があります。図鑑では固定版の原画にリンクします。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "publicationDateBasis": "creator-changelog",
+      "evidence": {
+        "path": "content/research/2026-12-30/fuh-lingguang-v169-original.json",
+        "sha256": "a1b27df067b40f5055784a60ae74995b37278cb8667923ee727e62b330e03e49",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T07:23:43.114Z",
+        "scope": "Verified the creator’s pinned PNGs against the Git tree, inventory and SHA-256 list. Licensing and authorship were checked in the pinned design notes and artwork terms."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Bilibili",
+          "url": "https://space.bilibili.com/1758596086"
+        },
+        {
+          "role": "creator-revision",
+          "title": "甶丶 · v1.69",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/1949ead7978b59562da5d06385e78068f0df112b"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L64"
+        },
+        {
+          "role": "license-scope",
+          "title": "甶丶 · Artwork license scope",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang a 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/01_%E7%AB%8B%E7%BB%98/lingguang%20a%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang b 科幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/01_%E7%AB%8B%E7%BB%98/lingguang%20b%20%E7%A7%91%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 三视图 科幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/02_%E4%B8%89%E8%A7%86%E5%9B%BE/lingguang%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/lingguang%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 蚂蚁百灵姐妹1比1全家福.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/lingguang%20%E8%9A%82%E8%9A%81%E7%99%BE%E7%81%B5%E5%A7%90%E5%A6%B91%E6%AF%941%E5%85%A8%E5%AE%B6%E7%A6%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 双线1比1对照.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/lingguang%20%E5%8F%8C%E7%BA%BF1%E6%AF%941%E5%AF%B9%E7%85%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/04_Q%E7%89%88/lingguang%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/04_Q%E7%89%88/lingguang%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/05_%E5%A4%B4%E5%83%8F/lingguang%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "lingguang 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/05_%E5%A4%B4%E5%83%8F/lingguang%20%E5%A4%B4%E5%83%8F%20b.png"
+        },
+        {
+          "role": "related-creator-publication",
+          "title": "甶丶 · Ant Ling v1.69",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md"
         }
       ]
     }

@@ -3419,9 +3419,9 @@
       "ja": "甶丶 の設定資料は幻想側と科技側の二つの姿を紹介。"
     },
     "story": {
-      "zh": "固定档核对 13 张原图，包括六张立绘、两张三视图、补充设定、Q 版和头像。本站包内放入两套大形态立绘。",
-      "en": "The fixed archive contains 13 verified originals: six portraits, two turnarounds, supplementary art, chibi images and avatars. The atlas pack includes the two large-form portraits.",
-      "ja": "固定版の原画13枚を照合。立ち絵6枚、三面図2枚、補足設定、ちびキャラ、アイコンを収録。図鑑のパックには大形態の立ち絵2枚を収録。"
+      "zh": "v1.69 翻新奇幻大档、科幻中档与科幻大档三张立绘。新版图集可查 13 张原画。本站原素材包保留较早版本的两张立绘和两张三视图。",
+      "en": "v1.69 updates the large fantasy portrait and the medium and large tech portraits. The current gallery links 13 originals. The atlas pack contains two portraits and two turnarounds from the earlier edition.",
+      "ja": "v1.69 では幻想版の大形態とSF版の中・大形態の立ち絵を更新。現行図集は原画13点に案内し、素材集には旧版の立ち絵2点と三面図2点を収録しています。"
     },
     "features": {
       "zh": "两套造型均有黑色触角、不闭合的圆环和与本体共享意识的影子。",
@@ -3448,7 +3448,7 @@
     "downloadable": true,
     "bg": "#e9ecfa",
     "color": "#343e80",
-    "verifiedAt": "2026-12-19",
+    "verifiedAt": "2026-12-30",
     "origin": "web-collected",
     "preview": "collected/fuh-ant-ling-dual-forms/tech-portrait/preview.webp",
     "assets": [
@@ -3486,9 +3486,9 @@
       }
     ],
     "provenanceNote": {
-      "zh": "作者固定版设定列出 13 张原图，已逐图核对尺寸与 SHA-256。角色页按双形态和补充设定提供原图入口，已审核的两张立绘与两张三视图可从素材包下载。使用时保留甶丶的署名和水印。",
-      "en": "The illustrator’s pinned design sheet lists 13 originals, all checked for native dimensions and SHA-256. The gallery links both forms and the design notes. The pack contains the two reviewed portraits and two turnarounds. Retain the 甶丶 credit and watermark.",
-      "ja": "作者の固定版設定で原画13点の原寸と SHA-256 を確認。両形態と補足設定は各原画へのリンクから、確認済みの立ち絵と三面図各2点は素材集から参照できます。甶丶の署名と透かしを保持してください。"
+      "zh": "角色图集链接作者 v1.69 的 13 张原图，均已核对尺寸与 SHA-256。素材包保留已审核的较早版两套立绘与两张三视图，使用时保留原有署名和水印。",
+      "en": "The gallery links 13 author originals from v1.69, verified by native dimensions and SHA-256. The pack keeps the reviewed earlier portraits and turnarounds. Retain the original credit and watermark.",
+      "ja": "図集は寸法と SHA-256 を照合した作者の v1.69 原画13点へ案内します。素材集は確認済みの旧版の立ち絵と三面図を収録。既存の署名と透かしを保持してください。"
     },
     "observations": [
       {
@@ -3514,6 +3514,30 @@
         "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/8ab02ec9823d9da92b5616452c3e84d86f5aa8db/%E8%A7%92%E8%89%B2/ling/05_%E5%A4%B4%E5%83%8F/ling%20%E5%A4%B4%E5%83%8F%20b.png",
         "publisher": "甶丶",
         "reviewedAt": "2026-12-15"
+      },
+      {
+        "title": "蚂蚁百灵 · 甶丶 v1.69 翻新原画",
+        "publisher": "甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "reviewedAt": "2026-12-30",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "5c08707c71dc1f6d2f3ed9f27fd5e8142ce64481726a82d7206e90e739894928"
+      },
+      {
+        "title": "灵光娘 · 甶丶原作与姐妹合照",
+        "publisher": "甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/%E8%AE%BE%E5%AE%9A.md",
+        "reviewedAt": "2026-12-30",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "a1b27df067b40f5055784a60ae74995b37278cb8667923ee727e62b330e03e49"
+      },
+      {
+        "title": "lingguang 蚂蚁百灵姐妹1比1全家福.png",
+        "publisher": "甶丶",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/lingguang/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/lingguang%20%E8%9A%82%E8%9A%81%E7%99%BE%E7%81%B5%E5%A7%90%E5%A6%B91%E6%AF%941%E5%85%A8%E5%AE%B6%E7%A6%8F.png",
+        "reviewedAt": "2026-12-30",
+        "evidenceKind": "browser-metadata-extract",
+        "evidenceSha256": "a1b27df067b40f5055784a60ae74995b37278cb8667923ee727e62b330e03e49"
       }
     ]
   },

@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · Updated Ant Ling artwork, original LingGuang designs, and four NotebookLM article covers
+
+Verified 24 original images in FUZHU’s v1.69 release, 13 for Ant Ling and 11 for LingGuang. The atlas links to Ant Ling’s updated standees and turnarounds, LingGuang’s original design notes, and the 4050 × 1960 portrait of the sisters. Each image has a pinned revision, dimensions, and SHA-256. CC BY-NC-SA 4.0 covers the parts the artist can license. Brand marks have separate terms. The archive download contains four previously reviewed images. [Ant Ling gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [LingGuang design notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-lingguang-v169-original)
+
+Added cover links to four articles already listed under YG, malielea, Atarashia, and MeiMei. We verified each byline, publication date, and 1240 × 649 header image. The header loaded in the article and opened on its own returned the same SHA-256. The cover links open at the source. Reuse terms for the character artwork are tracked image by image. [YG article cover](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yg-ten-ai-portraits) · [NotebookLM character designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM)
+
 ### December 30, 2026 · Scheduled like-count refresh
 
 Checked 103 scheduled uploads and refreshed 100 official cumulative counts. Three uploads returned unavailable status codes, so their entries retain the last valid counts and link to the latest responses. The GitHub README lists the top ten, and the site includes all 3,294 ranked uploads. [Full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like observations](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)

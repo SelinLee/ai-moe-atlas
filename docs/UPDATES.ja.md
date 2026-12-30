@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · Ant Ling の新版原画、LingGuang の原設定、NotebookLM 関連記事4本のカバー
+
+甶丶の v1.69 版から、Ant Ling 13点と LingGuang 11点、計24点の原画を確認しました。Ant Ling の新版立ち絵や三面図、LingGuang の原設定、4050 × 1960 の姉妹の集合絵にリンクしました。画像ごとに固定版、寸法、SHA-256 を記録しています。作者が許諾できる部分には CC BY-NC-SA 4.0 が適用されます。ブランド標章には個別の条件があります。アーカイブの配布物は確認済みの旧版4点です。 [Ant Ling 原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [LingGuang 原設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-lingguang-v169-original)
+
+収録済みの YG、malielea、アタラシア、MeiMei の記事4本にカバーへのリンクを追加しました。著者、公開日、1240 × 649 のカバー画像を確認し、記事内で読み込まれた画像と直接開いた画像の SHA-256 が一致しました。カバーは掲載元へのリンクで案内し、キャラクター原画の利用条件は画像ごとに確認します。 [YG の記事カバー](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yg-ten-ai-portraits) · [NotebookLM のキャラクター比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM)
+
 ### 2026-12-30 · 期限を迎えた高評価の再確認
 
 確認時期を迎えた103件のうち100件で公式の累計高評価数を更新しました。取得制限の応答があった3件は直近の有効値を保持し、今回の応答も記録しています。GitHub の README には上位10件、サイトには全3,294件を掲載しています。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [高評価の確認記録](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)

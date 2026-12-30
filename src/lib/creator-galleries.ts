@@ -14,7 +14,7 @@ import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-
 import nanoBananaFiles from '../../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json';
 import klingFiles from '../../content/research/2026-12-17/fuh-kling-complete-original-set.json';
 import hunyuanFiles from '../../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json';
-import lingFiles from '../../content/research/2026-12-19/fuh-ant-ling-dual-forms-pinned-gallery.json';
+import lingFiles from '../../content/research/2026-12-30/fuh-ant-ling-v169-original.json';
 import unisoundFiles from '../../content/research/2026-12-19/fuh-unisound-dual-forms-pinned-gallery.json';
 import gemmaFiles from '../../content/research/2026-12-19/fuh-gemma-dual-forms-pinned-gallery.json';
 import stepfunFiles from '../../content/research/2026-12-19/fuh-stepfun-dual-forms-pinned-gallery.json';

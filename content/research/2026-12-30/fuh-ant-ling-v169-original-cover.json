@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The creator lists this exact image in the verified pinned design notes.",
+  "sources": [
+    {
+      "id": "fuh-ant-ling-v169-original",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+      "publisher": "甶丶",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/fuh-ant-ling-v169-original.json",
+        "sha256": "5c08707c71dc1f6d2f3ed9f27fd5e8142ce64481726a82d7206e90e739894928",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/ling/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "7db4ed8089549da3533c2ddb3dbadafb47367e15ca3de3e165a7b79a8cfc42d8",
+        "gitBlobSha": "7e94559b3d77a1b3534294379433e5a361d3f48f",
+        "commit": "1949ead7978b59562da5d06385e78068f0df112b",
+        "bytes": 1487,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T07:23:43.105Z"
+      },
+      "image": {
+        "path": "角色/ling/01_立绘/ling b 大.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20b%20%E5%A4%A7.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/01_%E7%AB%8B%E7%BB%98/ling%20b%20%E5%A4%A7.png",
+        "sourceSha256": "2935248e830b0f73b84c5722730a34a010e80193f95c7427d5e30a187521d23a",
+        "gitBlobSha": "2fa6a73cdabb7a870c2948c86f3a51e771059c15",
+        "commit": "1949ead7978b59562da5d06385e78068f0df112b",
+        "bytes": 1412150,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T07:23:47.057Z",
+        "width": 1344,
+        "height": 1792,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "artworkRoster": {
+        "line": 31,
+        "text": "- `01_立绘/ling b 大.png`"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      }
+    }
+  ]
+}

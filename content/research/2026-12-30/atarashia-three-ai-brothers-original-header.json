@@ -1,0 +1,97 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "accessedAt": "2026-12-29T05:08:39.119Z",
+  "httpStatus": 200,
+  "url": "https://note.com/atarashia/n/n1a5311357c47",
+  "sourceTitle": "AI三兄弟と過ごすポンコツな日々",
+  "publisher": "アタラシア",
+  "creatorProfile": "https://note.com/atarashia",
+  "publishedAt": "2026-08-19T21:45:27.000+09:00",
+  "publicationDate": "2026-08-19",
+  "publicationDateBasis": "note-publication-time",
+  "source": {
+    "id": "first/trio",
+    "url": "https://note.com/atarashia/n/n1a5311357c47",
+    "status": 200,
+    "observedAt": "2026-12-29T05:08:39.119Z",
+    "sha256": "c0498e501b96efd9ed6bec0602cb07735f8b9e36af511e1a5fca5565f7fefe0a",
+    "fragmentCheck": {
+      "observedAt": "2026-12-29T05:20:38.001Z",
+      "anchors": [
+        "dffeafbb-daee-4f2f-a6e4-98d7e407f317"
+      ],
+      "positions": [
+        1
+      ]
+    }
+  },
+  "captionCheck": {
+    "id": "other/n1a5311357c47",
+    "url": "https://note.com/api/v3/notes/n1a5311357c47",
+    "status": 200,
+    "observedAt": "2026-12-29T05:11:06.020Z",
+    "sha256": "6fae1ff10dc251f4ebbd00021262d494dd08671a7fdc6b6ecaf71cf0d5e07236"
+  },
+  "originals": [
+    {
+      "key": "trio-1",
+      "source": "https://assets.st-note.com/img/1787144198-YA4WdQhMJw7ufF59kyVsoeiX.jpg",
+      "post": "https://note.com/atarashia/n/n1a5311357c47",
+      "anchor": "dffeafbb-daee-4f2f-a6e4-98d7e407f317",
+      "position": 1,
+      "title": "AI三兄弟と過ごすポンコツな日々",
+      "status": 200,
+      "checkedAt": "2026-12-29T05:15:06.252Z",
+      "sha256": "d2d54d908335816ad91f273195cec5d477ff0d1b820fd9504c1c9daf8a45a284",
+      "bytes": 883963,
+      "width": 2688,
+      "height": 1600,
+      "format": "jpeg",
+      "alpha": false,
+      "author": "アタラシア",
+      "kind": "group",
+      "originalUse": "link-only",
+      "publishedAt": "2026-08-19T21:45:27.000+09:00"
+    }
+  ],
+  "scope": "Checked the article, profile and figure location against the original image bytes. Neither article text nor images are republished.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-29/atarashia-three-ai-brothers.json",
+    "sha256": "8bd135468a5b7843906c1cc1ff0740c2d9a148ee6588b9a09cde7281055ea986",
+    "kind": "browser-metadata-extract"
+  },
+  "headerScope": "Compared the article’s author and publication time with its earlier evidence and verified the cover at the displayed responsive URL. The displayed response and direct browser navigation return identical image bytes. The cover is linked at source.",
+  "htmlSha256": "a8e410d55dfac45057f7a58e97104247a32bc3a2c0c64640ba16c7b5139c160c",
+  "cover": {
+    "metadata": {
+      "canonical": "https://note.com/atarashia/n/n1a5311357c47",
+      "title": "AI三兄弟と過ごすポンコツな日々",
+      "publisherUrl": "https://note.com/atarashia",
+      "share": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?fit=bounds&quality=85&width=1280",
+      "declared": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?width=1200",
+      "current": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?width=1240"
+    },
+    "pageObservedAt": "2026-12-30T07:24:10.497Z",
+    "rendered": {
+      "url": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?width=1240",
+      "httpStatus": 200,
+      "sha256": "02c8d63c3c990c14a77d4e4e483e6d10493efbdec3ee7cfdac566d3e77580bfd"
+    },
+    "direct": {
+      "url": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?width=1240",
+      "httpStatus": 200,
+      "sha256": "02c8d63c3c990c14a77d4e4e483e6d10493efbdec3ee7cfdac566d3e77580bfd"
+    },
+    "image": {
+      "url": "https://assets.st-note.com/production/uploads/images/305061598/rectangle_large_type_2_c9face487512dc7d42656a4a5856a231.jpeg?width=1240",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T07:26:15.024Z",
+      "sha256": "02c8d63c3c990c14a77d4e4e483e6d10493efbdec3ee7cfdac566d3e77580bfd",
+      "bytes": 201608,
+      "width": 1240,
+      "height": 649,
+      "format": "webp"
+    },
+    "usage": "external-link-only"
+  }
+}
