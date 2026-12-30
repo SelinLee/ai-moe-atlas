@@ -5,6 +5,9 @@ import nemotronPost from '../../content/research/2026-12-13/fuh-nemotron-pixiv-g
 import nemotronFiles from '../../content/research/2026-11-27/fuh-nemotron-dual-forms-original.json';
 import workbuddyPost from '../../content/research/2026-12-13/fuh-workbuddy-pixiv-github-comparison.json';
 import workbuddyFiles from '../../content/research/2026-11-27/fuh-workbuddy-dual-forms-original.json';
+import workbuddyCurrentFiles from '../../content/research/2026-12-30/fuh-workbuddy-v170-original.json';
+import mossFiles from '../../content/research/2026-12-30/fuh-moss-v170-original.json';
+import codexFiles from '../../content/research/2026-12-30/fuh-codex-v170-original.json';
 import happyWanFiles from '../../content/research/2026-12-15/fuzhu-happywan-character-design-complete-artwork.json';
 import mercuryFiles from '../../content/research/2026-12-15/fuh-mercury-original-complete-artwork.json';
 import minicpmFiles from '../../content/research/2026-12-15/fuh-minicpm-original.json';
@@ -14,7 +17,7 @@ import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-
 import nanoBananaFiles from '../../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json';
 import klingFiles from '../../content/research/2026-12-17/fuh-kling-complete-original-set.json';
 import hunyuanFiles from '../../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json';
-import lingFiles from '../../content/research/2026-12-30/fuh-ant-ling-v169-original.json';
+import lingFiles from '../../content/research/2026-12-30/fuh-ant-ling-v170-original.json';
 import unisoundFiles from '../../content/research/2026-12-19/fuh-unisound-dual-forms-pinned-gallery.json';
 import gemmaFiles from '../../content/research/2026-12-19/fuh-gemma-dual-forms-pinned-gallery.json';
 import stepfunFiles from '../../content/research/2026-12-19/fuh-stepfun-dual-forms-pinned-gallery.json';
@@ -28,7 +31,21 @@ import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-v163
 import shizhiMuse from '../../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json';
 import senseNovaFiles from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json';
 
-export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery> & { terms?: string }>([
+type GalleryPage = {
+  page: number; kind: string; variant: string | null; url: string;
+  width: number; height: number; sha256: string;
+};
+
+const workbuddyEarlier: { pages: GalleryPage[] } = creatorGallery('workbuddy', workbuddyPost, workbuddyFiles);
+const workbuddyCurrent = pinnedCreatorGallery('workbuddy', workbuddyCurrentFiles);
+// Keep the published file anchors in Pixiv order across editions.
+const workbuddyPages = workbuddyEarlier.pages.map(earlier => {
+  const current = workbuddyCurrent.pages.find(page => page.kind === earlier.kind && page.variant === earlier.variant);
+  if (!current) throw new Error('Missing current WorkBuddy artwork for page ' + earlier.page);
+  return { ...current, page: earlier.page };
+});
+
+export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery> & { terms?: string; earlier?: GalleryPage[] }>([
   ['shizhi-muse', {
     source: 'archive',
     url: shizhiMuse.publication,
@@ -49,7 +66,12 @@ export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery
   ['fuh-hermes-olympian', recheckedCreatorGallery('hermes', hermesFiles, recheck.galleries.find(g => g.id === 'fuh-hermes-olympian'))],
   ['fuh-mai-dual-forms', creatorGallery('mai', maiPost, maiFiles)],
   ['fuh-nemotron-dual-forms', creatorGallery('nemotron', nemotronPost, nemotronFiles)],
-  ['fuh-workbuddy-dual-forms', creatorGallery('workbuddy', workbuddyPost, workbuddyFiles)],
+  ['fuh-workbuddy-dual-forms', {
+    ...workbuddyCurrent, pages: workbuddyPages,
+    earlier: workbuddyEarlier.pages.filter((page, index) => page.sha256 !== workbuddyPages[index].sha256),
+  }],
+  ['fuh-moss', pinnedCreatorGallery('moss', mossFiles)],
+  ['fuh-codex-mechanical-dragon', pinnedCreatorGallery('codex', codexFiles)],
   ['fuh-happywan-shadow-lantern', pinnedCreatorGallery('wan', happyWanFiles)],
   ['fuh-mercury-silver-racer', pinnedCreatorGallery('mercury', mercuryFiles)],
   ['fuh-minicpm-stargazer', pinnedCreatorGallery('minicpm', minicpmFiles)],

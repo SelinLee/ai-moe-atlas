@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The artist lists the exact PNG in the checked, pinned design notes.",
+  "sources": [
+    {
+      "id": "fuh-workbuddy-v170-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/fuh-workbuddy-v170-original.json",
+        "sha256": "263ad934b7b5eeb51ea6f87d414b1aed06abc50aa14da1325033cfc2a2170541",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/workbuddy/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/workbuddy/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "ddc20f895409c40655e81effc0bc08a90be5827466aa975e3fb9da4652532696",
+        "gitBlobSha": "df3ff1d617776982df8ec580ea84c814caab3bfb",
+        "commit": "555431ab9909290339f1e0e68ab7d7d9cef4d90a",
+        "bytes": 2273,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T08:38:24.521Z"
+      },
+      "image": {
+        "path": "角色/workbuddy/01_立绘/workbuddy b 大.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/workbuddy/01_%E7%AB%8B%E7%BB%98/workbuddy%20b%20%E5%A4%A7.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/workbuddy/01_%E7%AB%8B%E7%BB%98/workbuddy%20b%20%E5%A4%A7.png",
+        "sourceSha256": "85db48991c54b142655bc75b78db4bc958775e9959fb38e8825db8403a4181aa",
+        "gitBlobSha": "36ca7019d16372c86d3a170378c83b3b3ed56ff3",
+        "commit": "555431ab9909290339f1e0e68ab7d7d9cef4d90a",
+        "bytes": 2167720,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T08:38:51.319Z",
+        "width": 1344,
+        "height": 1792,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "artworkRoster": {
+        "line": 41,
+        "text": "- `01_立绘/workbuddy b 大.png`"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      }
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 补齐百灵等四个已收录角色的原图出处
+
+核对甶丶仓库 v1.70 固定版的 57 张原图，逐张记录来源、尺寸、SHA-256 和作者授权。百灵的两张三视图、Q 版、双头像和补充设定共 6 张换稿，新增 4 张来源封面的入口。WorkBuddy 可从同一角色页查看新版及早期 Pixiv 版，MOSS 的 4 张社区征集稿单独标注，Codex 补上科技侧小、中、大三档对照。作者有权许可的部分采用 CC BY-NC-SA 4.0，品牌标识等第三方权利另计。 [百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/#creator-gallery) · [MOSS](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/#creator-gallery) · [Codex](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-codex-mechanical-dragon/#creator-gallery)
+
+复查 NotebookLM 的 10 个已收录形象出处及相关使用说明，继续提供作者来源链接，待确认逐图展示授权。本轮榜单没有到期复查项，网站榜单共 3,351 条，其中 41 条仍沿用上次成功取得的点赞数。 [NotebookLM 复查记录](../content/research/2026-12-30/notebooklm-original-permission-recheck.json) · [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation)
+
 ### 2026-12-30 · 更新 11 组合集，补齐 57 条二创与《AI GIRLS》第 66 条
 
 按作者顺序更新《睡前童话》《家养 AI》《AI GIRLS》等 11 组合集，并新接入真誠最高《我的大肥鱼宇宙》和 Dariean《神鲸奶爸》。58 条新增投稿均核对原封面，57 条二创记录官方累计点赞，全榜增至 3,351 条。《丑照》作为《AI GIRLS》第 66 条投稿接入漫画目录。《神鲸奶爸》的合集配图来自第一条投稿，目录标明了出处。 [《睡前童话》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#claude-bedtime-tales-playlist) · [《我的大肥鱼宇宙》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-my-fat-fish-universe-playlist) · [《神鲸奶爸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-dariean-divine-whale-dad-playlist) · [《AI GIRLS · 丑照》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-66-original)

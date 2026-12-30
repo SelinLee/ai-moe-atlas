@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The artist lists the exact PNG in the checked, pinned design notes.",
+  "sources": [
+    {
+      "id": "fuh-moss-v170-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/fuh-moss-v170-original.json",
+        "sha256": "b1961b7d69da939d67d530277e514bf9508810201e4165bc5b82613d860abc61",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/moss/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/moss/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "5d1e25540e8c6077d77397227ac167e058cfcda6b7f2862ab2fd6f2228da6dc4",
+        "gitBlobSha": "b435e50fb0d1a547ffab5212311c0ff441ae5be1",
+        "commit": "555431ab9909290339f1e0e68ab7d7d9cef4d90a",
+        "bytes": 1729,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T08:38:25.341Z"
+      },
+      "image": {
+        "path": "角色/moss/01_立绘/moss b 大.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20b%20%E5%A4%A7.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/555431ab9909290339f1e0e68ab7d7d9cef4d90a/%E8%A7%92%E8%89%B2/moss/01_%E7%AB%8B%E7%BB%98/moss%20b%20%E5%A4%A7.png",
+        "sourceSha256": "1fb3550919260e9270a893ba60a93eb98a8e3000b94375e8630fb0500b966dbf",
+        "gitBlobSha": "29fb13c0bd68740357d6eaa6273cd682b77eccf8",
+        "commit": "555431ab9909290339f1e0e68ab7d7d9cef4d90a",
+        "bytes": 3658318,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T08:38:45.375Z",
+        "width": 1664,
+        "height": 2496,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "artworkRoster": {
+        "line": 27,
+        "text": "- `01_立绘/moss b 大.png`"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      }
+    }
+  ]
+}

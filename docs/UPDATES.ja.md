@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · 蚂蚁百灵など収録済み4キャラクターの原画出典を補完
+
+甶丶の v1.70 固定版の画像57点について、出典・寸法・SHA-256・作者の利用条件を個別に確認しました。百灵は三面図、ちびキャラ、アイコン、補足設定の計6点が更新され、4件の出典ページに表紙画像へのリンクを追加しました。WorkBuddy では現行版と以前の Pixiv 版を参照できます。MOSS はコミュニティ公募への応募作4点を明記し、Codex はテクノロジー側の小・中・大3形態の比較図を追加しました。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。ブランドマークなど第三者の権利には個別の条件があります。 [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/#creator-gallery) · [MOSS](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/#creator-gallery) · [Codex](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-codex-mechanical-dragon/#creator-gallery)
+
+NotebookLM の収録済みデザイン10件の出典と関連する利用条件を再確認しました。掲載許可の確認が済むまでは作者の出典へ案内します。今回のランキングに再確認期限を迎えた投稿はありません。ランキングは3,351件です。そのうち41件には前回取得できたいいね数を掲載しています。 [NotebookLM の再確認記録](../content/research/2026-12-30/notebooklm-original-permission-recheck.json) · [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation)
+
 ### 2026-12-30 · 合集11組を更新し、動画57本と「AI GIRLS」第66投稿を追加
 
 「寝る前の童話」「家の AI」「AI GIRLS」など11組を作者順に更新し、真誠最高の「私の大きな魚ユニバース」と Dariean の「神クジラパパ」も収録しました。追加した58本は元のカバーを照合し、うち動画57本は公式の累計高評価数を記録。全ランキングは3,351件です。「写りの悪い写真」は「AI GIRLS」第66投稿として漫画一覧に追加。「神クジラパパ」のカバーには先頭の投稿の画像を使い、出典を明記しています。 [寝る前の童話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#claude-bedtime-tales-playlist) · [私の大きな魚ユニバース](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-my-fat-fish-universe-playlist) · [神クジラパパ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-dariean-divine-whale-dad-playlist) · [AI GIRLS · 写りの悪い写真](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-66-original)
