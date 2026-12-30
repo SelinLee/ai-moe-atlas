@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The cover link opens the fixed sprite sheet. The selected contributor’s artwork-specific terms remain linked.",
+  "sources": [
+    {
+      "id": "codex-pet-codex-dragon-orient37",
+      "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+      "sourceUrl": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+      "publisher": "orient37",
+      "kind": "pinned-interactive-artwork",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/codex-pet-codex-dragon-orient37-december-30-source.json",
+        "sha256": "d851c7d6b0c508ae8e10e1385087655d7cefc4f7c0cec32198cf48a07409015c",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "pets/codex-dragon-girl--orient37/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "dd8704d75c4324c63ab33734d2973286d6a694b9",
+        "sha256": "7df3d0c5678fdbc876d14dde1b528f8db54c9661f9898fc30522e4a9e6253928",
+        "bytes": 1577,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:58.445Z"
+      },
+      "image": {
+        "path": "pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "f352a50369fe59cb8065a3ec3ad614e7dc9c7e1c",
+        "sha256": "021cfc6292264ea4f648d49593f89e0dbeea5bd0aa0d60939e7da86fb4aee3f4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.188Z",
+        "bytes": 2175616,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true,
+        "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp"
+      }
+    }
+  ]
+}

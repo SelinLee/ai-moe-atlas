@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The cover link opens the fixed sprite sheet. The selected contributor’s artwork-specific terms remain linked.",
+  "sources": [
+    {
+      "id": "codex-pet-clawd-godxxy1229",
+      "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+      "sourceUrl": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+      "publisher": "godxxy1229",
+      "kind": "pinned-interactive-artwork",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/codex-pet-clawd-godxxy1229-december-30-source.json",
+        "sha256": "6d67187cb3418f4e647a3303171ad0e37da0eea7cbf3005410ff7e64760557dd",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "pets/clawd--godxxy1229/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "42b1af8fafde99251113c0c87b377975333b5687",
+        "sha256": "0ab611213c479ed16ded0a582c4b2353404c9e09fd09863f333f3a8a9679d43c",
+        "bytes": 1548,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:58.096Z"
+      },
+      "image": {
+        "path": "pets/clawd--godxxy1229/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "d40752af646353e47952526436d342f2a69478e8",
+        "sha256": "657cc48a74cf3567095f43a1c6d27095759bc7f4139ff9c1c739d9f0ce2363e2",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.199Z",
+        "bytes": 32776,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true,
+        "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp"
+      }
+    }
+  ]
+}

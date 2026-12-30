@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 收录 Codex 社区桌宠图集与 6 个投稿版本
+
+Awesome Codex Pet 的固定目录有 416 份投稿。本批逐件核对其中 8 套 AI 角色桌宠的 WebP 原图、运行时清单、署名和使用条件，为项目入口及 6 个独立版本接入封面链接，并在三语 GitHub 首页的桌宠分类增加直达链接。Codex 居家龙娘与两款 GPT 龙娘分别保留制作人署名，ZipZipPipe 的角色署名来自社区请求，参考图出处和许可仍待确认。 [Codex 桌宠图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#legeling-awesome-codex-pet) · [逐件核验记录](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)
+
+已收录的 Agent Pet 与 Ethan-Wang-dev 大肥鱼桌宠补上各自的目录投稿入口。XiangWang 的 Claude V1 投稿校验值与固定版文件实测值有差异，两者均已记录。另查阅《One Last Kiss》原帖和三份历史索引，仍缺可核验的原投稿封面，保留上次有效的累计点赞。 [Agent Pet](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#xiangking-agent-pet) · [Ethan 的大肥鱼](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#ethan-wang-whale-codex-pet) · [封面复查记录](../content/research/2026-12-30/one-last-kiss-historical-cover-recheck.json)
+
 ### 2026-12-30 · 补齐 MiMo 与点点原画，更新百灵和 Claude 娘挂件出处
 
 新增 MiMo 兔娘和小红书点点娘的完整作者图集，各为 14 张和 13 张。连同蚂蚁百灵 v1.71 的 13 张共核对 40 张，逐图保留固定版出处、尺寸、SHA-256 和授权依据，并新增 3 个封面入口。百灵的三张透明图经像素对照确认只做平移，另在奇幻中档立绘清除 123 个残留像素。作者有权许可的部分采用 CC BY-NC-SA 4.0。 [MiMo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mimo/#creator-gallery) · [点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/#creator-gallery) · [百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery)
@@ -448,7 +454,7 @@ Claude、Gemini、GPT、千问的角色卡新增 4 张 400 × 400 原版头像�
 
 **[🎬 动画与视频二创](#animations)** · [如果聊天窗口就是她的整个世界](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大肥鱼的合租日常 · 第二季 1–6 集合集](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第十一夜 · 不情愿的龙](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
-**[🐾 桌宠与交互项目](#desktop-pets)** · [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D 编程桌宠](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
+**[🐾 桌宠与交互项目](#desktop-pets)** · [Codex 桌宠图集](https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md) · [dsh-TUI · Deepy 像素鲸鱼](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Kimi 娘 · Windows 任务提醒桌宠](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 **[📚 作者作品与出处](#sources)** · [上善无形 · 鲸鱼娘原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini 家族合照](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコ出图对照](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 

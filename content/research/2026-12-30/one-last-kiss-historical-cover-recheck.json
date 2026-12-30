@@ -1,0 +1,75 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "scope": "Checked public historical index pages and the original One Last Kiss video page for an exact published cover. Current cover and likes evidence remain separate.",
+  "result": "The three historical pages corroborate the exact video link but declare no title-matched cover image. The Bilibili page currently has no public video post.",
+  "sources": [
+    {
+      "url": "https://www.yaobufei.com/radar/item.php?id=2000246487&kind=video&platform=bilibili",
+      "finalUrl": "https://www.yaobufei.com/radar/item.php?id=2000246487&kind=video&platform=bilibili",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:25:35.824Z",
+      "sha256": "40c66aefc73b3be770724e252b8a8308f5e87e363c7c35a5b7bd06c8d8cbdfae",
+      "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界 · 热点详情 · 耀具宝应有尽有",
+      "exactVideoLinks": [
+        {
+          "href": "https://www.bilibili.com/video/BV1iR1TzmEis",
+          "label": "去B站看原始榜单",
+          "images": []
+        },
+        {
+          "href": "https://www.bilibili.com/video/BV1iR1TzmEis",
+          "label": "直接去B站看",
+          "images": []
+        }
+      ],
+      "imageMetadata": []
+    },
+    {
+      "url": "https://explain.nul-een.com/?post=4267",
+      "finalUrl": "https://explain.nul-een.com/?post=4267",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:25:41.175Z",
+      "sha256": "7426e9c63fd476ee590f4ad79c4560c85598df4b2065dc07535cca6f02657563",
+      "title": "热榜（2026年11月29日 15：15 北京时间）",
+      "exactVideoLinks": [
+        {
+          "href": "https://www.bilibili.com/video/BV1iR1TzmEis",
+          "label": "查看原文",
+          "images": []
+        },
+        {
+          "href": "https://www.bilibili.com/video/BV1iR1TzmEis",
+          "label": "查看原文",
+          "images": []
+        }
+      ],
+      "imageMetadata": []
+    },
+    {
+      "url": "https://ai2022.vip/?post=4298",
+      "finalUrl": "https://ai2022.vip/?post=4298",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:25:46.757Z",
+      "sha256": "268946bcb526e1640e54e8a54aea24055c7d3aa5109d33cd50fe72d8cde8a5fd",
+      "title": "热榜（2026年12月01日 04：45 北京时间）",
+      "exactVideoLinks": [
+        {
+          "href": "https://www.bilibili.com/video/BV1iR1TzmEis",
+          "label": "查看原文",
+          "images": []
+        }
+      ],
+      "imageMetadata": []
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "finalUrl": "https://www.bilibili.com/video/BV1iR1TzmEis/",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:25:35.869Z",
+      "sha256": "156e2c3a2167e153bd933cd322a7786e85d185cc511a445537a2647507639d71",
+      "title": "视频去哪了呢？_哔哩哔哩_bilibili",
+      "exactVideoLinks": [],
+      "imageMetadata": []
+    }
+  ]
+}

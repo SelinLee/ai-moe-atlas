@@ -1,0 +1,66 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "repository": "legeling/awesome-codex-pet",
+  "revision": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+  "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+  "publisher": "godxxy1229",
+  "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas.",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:26:00.035Z",
+  "files": [
+    {
+      "path": "pets/clawd--godxxy1229/pet.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "86307a628871528d73d5d26e9e64f9e582d7230e",
+      "sha256": "01e753332adb54fb0022a3722484c2208b06ce9a6f1e349696fab8c8efef12f0",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:00.035Z",
+      "bytes": 266,
+      "manifest": {
+        "id": "clawd--godxxy1229",
+        "displayName": "Clawd",
+        "description": "An unofficial Claude-inspired companion for Codex. https://github.com/godxxy1229/clawd-codex-pet",
+        "spritesheetPath": "spritesheet.webp",
+        "spriteVersionNumber": 2,
+        "kind": "creature"
+      }
+    },
+    {
+      "path": "pets/clawd--godxxy1229/submission.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "42b1af8fafde99251113c0c87b377975333b5687",
+      "sha256": "0ab611213c479ed16ded0a582c4b2353404c9e09fd09863f333f3a8a9679d43c",
+      "bytes": 1548,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:58.096Z"
+    },
+    {
+      "path": "pets/clawd--godxxy1229/spritesheet.webp",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "d40752af646353e47952526436d342f2a69478e8",
+      "sha256": "657cc48a74cf3567095f43a1c6d27095759bc7f4139ff9c1c739d9f0ce2363e2",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:00.199Z",
+      "bytes": 32776,
+      "width": 1536,
+      "height": 2288,
+      "format": "webp",
+      "hasAlpha": true
+    }
+  ],
+  "spriteVersion": 2,
+  "artworkTerms": {
+    "line": 27,
+    "text": "\"license\": \"Non-commercial use only. Clawd character copyright: Anthropic. No affiliation or endorsement. No license to the underlying character rights is asserted.\","
+  },
+  "declaredSha256": null,
+  "declaredHashMatches": null,
+  "notes": "Manually authored SVG adaptation and animation using permitted Clawd reference shapes. Final SVG frames are rasterized without an image-generation tool. Character source: https://www.anthropic.com. Reference artwork is not included."
+}

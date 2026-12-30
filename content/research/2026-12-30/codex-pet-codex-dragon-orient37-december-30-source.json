@@ -1,0 +1,93 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "repository": "legeling/awesome-codex-pet",
+  "revision": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+  "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+  "publisher": "orient37",
+  "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas.",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:26:00.032Z",
+  "files": [
+    {
+      "path": "pets/codex-dragon-girl--orient37/pet.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "aefff84ecc55f454413624cf0fb6fecf4f1e9ab4",
+      "sha256": "1549cd9d4fbda5172cd9ad454fa2848854b34391360b1a417f6233fa67cde045",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:00.032Z",
+      "bytes": 305,
+      "manifest": {
+        "id": "codex-dragon-girl--orient37",
+        "displayName": "Codex龙娘·居家版",
+        "description": "白色长卷发、淡紫龙角与龙尾的居家裙装伙伴。参考社区请求 #246，独立 AI 制作的非商业 V2 演绎。",
+        "spriteVersionNumber": 2,
+        "spritesheetPath": "spritesheet.webp"
+      }
+    },
+    {
+      "path": "pets/codex-dragon-girl--orient37/submission.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "dd8704d75c4324c63ab33734d2973286d6a694b9",
+      "sha256": "7df3d0c5678fdbc876d14dde1b528f8db54c9661f9898fc30522e4a9e6253928",
+      "bytes": 1577,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:58.445Z"
+    },
+    {
+      "path": "pets/codex-dragon-girl--orient37/spritesheet.webp",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "f352a50369fe59cb8065a3ec3ad614e7dc9c7e1c",
+      "sha256": "021cfc6292264ea4f648d49593f89e0dbeea5bd0aa0d60939e7da86fb4aee3f4",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:01.188Z",
+      "bytes": 2175616,
+      "width": 1536,
+      "height": 2288,
+      "format": "webp",
+      "hasAlpha": true
+    }
+  ],
+  "spriteVersion": 2,
+  "artworkTerms": {
+    "line": 14,
+    "text": "\"license\": \"仅限非商业使用。角色创作署名按请求保留为 ZipZipPipe；不宣称拥有原角色或参考图的权利，也不为参考图授予额外许可。\","
+  },
+  "declaredSha256": null,
+  "declaredHashMatches": null,
+  "request": {
+    "url": "https://github.com/legeling/awesome-codex-pet/issues/246",
+    "title": "[Request]: ZipZipPipe创作的GPT龙娘或者Codex龙娘",
+    "sha256": "af3a5577eca623ae81400837d483993f036394115fd961ea085791d8ada55dc3",
+    "createdAt": "2026-10-06T00:04:37Z",
+    "originalProvided": false,
+    "credit": "ZipZipPipe (reported in the request; exact reference attribution remains unverified)",
+    "authorComments": {
+      "orient37": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6050992305",
+        "author": "orient37",
+        "createdAt": "2026-10-08T02:33:54Z",
+        "sha256": "51ed894bbbde4742ffa1e7d68f3486efe14e4d04302b811b7ce57f0244f44cd5"
+      },
+      "tenghuan123": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6051838234",
+        "author": "tenghuan123",
+        "createdAt": "2026-10-08T03:55:02Z",
+        "sha256": "7e7f30502dd02e03c0a284ae8c3830ee94b7d586780234e69d224c28156fe515"
+      },
+      "legeling": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6056717925",
+        "author": "legeling",
+        "createdAt": "2026-10-08T09:18:21Z",
+        "sha256": "44b5d39ad81a3cb7b9bff283f81b14d9f91c93de2f89cc62e3aee5ee877c9cdb"
+      }
+    }
+  },
+  "notes": "请求由无 GitHub 账号的表单提交。原作未提供；参考图的具体绘制者和原始发布页面未确认。参考图仅用于视觉参考，不随包提交。最终像素使用 AI 生成。"
+}

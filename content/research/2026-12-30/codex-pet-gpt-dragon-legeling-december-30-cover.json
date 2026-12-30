@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The cover link opens the fixed sprite sheet. The selected contributor’s artwork-specific terms remain linked.",
+  "sources": [
+    {
+      "id": "codex-pet-gpt-dragon-legeling",
+      "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/pet.json",
+      "sourceUrl": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json",
+      "publisher": "legeling",
+      "kind": "pinned-interactive-artwork",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/codex-pet-gpt-dragon-legeling-december-30-source.json",
+        "sha256": "7b1cdb49d3b426ca65448447cc6952b94cf763e077ea8552547fc4dcb99fdf3a",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "pets/gpt-dragon-girl--legeling/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "b78011dfe06e8cf5f9b223279f1ce7015e7947fa",
+        "sha256": "0e6a733f5c6dc3ba97e759b9effa31d4a087e528d84dd1c8329945cbc30a551e",
+        "bytes": 2073,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:23:00.582Z"
+      },
+      "image": {
+        "path": "pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "fcc2babc715ef8e3098debf4db164c152c6aefcc",
+        "sha256": "9b9ad2880739d98436902aa4f84e4f5120b376717d58c9f4b105e9a7f4152e85",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:02.923Z",
+        "bytes": 2540576,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true,
+        "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp"
+      }
+    }
+  ]
+}

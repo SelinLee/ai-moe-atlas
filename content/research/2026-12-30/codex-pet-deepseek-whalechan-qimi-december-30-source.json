@@ -1,0 +1,65 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "repository": "legeling/awesome-codex-pet",
+  "revision": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+  "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+  "publisher": "qishichuan",
+  "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas.",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:26:01.551Z",
+  "files": [
+    {
+      "path": "pets/deepseek-whalechan--qimi/pet.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "a907944e04f538e5287912fd61d3aee81c9ed390",
+      "sha256": "e532eabdada51624868d7416ead5ffb09f1af881080787161c91e3b814e4b74e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:01.551Z",
+      "bytes": 265,
+      "manifest": {
+        "id": "deepseek-whalechan--qimi",
+        "displayName": "蓝色大肥鱼·Q版女仆",
+        "description": "蓝色大肥鱼风格的Q版女仆鲸鱼娘，带有笔记本、鲸鱼鳍耳和鲸尾。",
+        "spriteVersionNumber": 2,
+        "spritesheetPath": "spritesheet.webp"
+      }
+    },
+    {
+      "path": "pets/deepseek-whalechan--qimi/submission.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "4d4a4cd61d9f67aa6a3af5292b5c8402334a646a",
+      "sha256": "01d2e467bab9de0b3db930dd9fe927879e37336e6aebd926f9ecfa6179b6b16f",
+      "bytes": 2381,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:59.880Z"
+    },
+    {
+      "path": "pets/deepseek-whalechan--qimi/spritesheet.webp",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "c21ecd38a10c78b8c0d3b81d9ddb4c13515960e2",
+      "sha256": "f44e16e58c4a20a2717824df8f1f2d9f11f684717cad68083656bba955c5e680",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:02.808Z",
+      "bytes": 2865702,
+      "width": 1536,
+      "height": 2288,
+      "format": "webp",
+      "hasAlpha": true
+    }
+  ],
+  "spriteVersion": 2,
+  "artworkTerms": {
+    "line": 33,
+    "text": "\"license\": \"Independent AI-generated community interpretation; non-commercial use only. Commercial use is prohibited.\","
+  },
+  "declaredSha256": "f44e16e58c4a20a2717824df8f1f2d9f11f684717cad68083656bba955c5e680",
+  "declaredHashMatches": true,
+  "notes": "The final runtime spritesheet was independently AI-generated and assembled with the Codex Hatch Pet v2 workflow. The current row1 is a framewise horizontal mirror of the approved row2 for directional consistency. No pixels from the Douyin reference video or existing DeepSeek artwork were directly reused."
+}

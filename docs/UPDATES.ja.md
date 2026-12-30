@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · Codex ペット図集とコミュニティ投稿6件を収録
+
+Awesome Codex Pet の固定版には416件の投稿があります。今回は AI キャラクターのペット8種について、WebP 原画、実行用マニフェスト、クレジット、個別の利用条件を確認しました。図集サンプルと個別投稿6件に表紙リンクを追加し、3言語の GitHub README のデスクトップペット欄から図集へ案内します。Codex 龍娘の部屋着版と GPT 龍娘の2版は制作担当者を明記。ZipZipPipe のクレジットはコミュニティのリクエストに基づき、参照画像の出典と利用条件は確認中です。 [Codex ペット図集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#legeling-awesome-codex-pet) · [個別の照合記録](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)
+
+収録済みの Agent Pet と Ethan-Wang-dev の大肥魚に、図集の投稿リンクを追加しました。XiangWang の Claude V1 は記載の SHA-256 と固定版画像の実測値に差異があり、両方を記録しました。『One Last Kiss』の原投稿と3件の過去の索引も再確認。原投稿の表紙は確認待ちで、ランキングには前回取得できたいいね数を掲載しています。 [Agent Pet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#xiangking-agent-pet) · [Ethan の大肥魚](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#ethan-wang-whale-codex-pet) · [表紙の再確認記録](../content/research/2026-12-30/one-last-kiss-historical-cover-recheck.json)
+
 ### 2026-12-30 · MiMo と点点の原画を補完し、百灵と Claude 娘ウィジェットの出典を更新
 
 MiMo うさぎ娘の画像14点と小紅書 点点娘の画像13点を、作者の完全な図集として追加しました。蚂蚁百灵 v1.71 の13点と合わせて40点の固定版出典・寸法・SHA-256・利用条件を個別に確認し、表紙リンクを3件追加しました。百灵の透過画像3点は、画素比較で平行移動を確認し、幻想版の中型立ち絵では残留画素123個の除去も確認しました。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。 [MiMo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mimo/#creator-gallery) · [点点](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/#creator-gallery) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery)
@@ -448,7 +454,7 @@ Claude、Gemini、GPT、千問のキャラクターカードに400 × 400ピク�
 
 **[🎬 アニメ・動画二次創作](#animations)** · [チャット画面が彼女の世界のすべてだったら](https://www.bilibili.com/video/BV1xCai6aE9g/) · [大きな魚のシェア生活 · 第2期1〜6話まとめ](https://www.bilibili.com/video/BV14F1uzPEPH/) · [第11夜 · 嫌々ながらの竜](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
-**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D コーディングペット](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
+**[🐾 ペット・インタラクティブ作品](#desktop-pets)** · [Codex ペット図集](https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md) · [dsh-TUI · ピクセルクジラ Deepy](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Kimi 娘 · Windows タスク通知ペット](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 **[📚 作者の作品と出典](#sources)** · [上善无形 · クジラ娘の原作](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini ファミリー集合絵](https://www.bilibili.com/opus/1273349110528737288) · [カワムラ · ヨシコの描き比べ](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 

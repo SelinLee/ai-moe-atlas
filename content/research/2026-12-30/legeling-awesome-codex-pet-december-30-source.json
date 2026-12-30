@@ -1,0 +1,524 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "repository": "legeling/awesome-codex-pet",
+  "revision": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+  "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md",
+  "publisher": "legeling",
+  "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas.",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:22:56.221Z",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "ec3babc3200539a98a911f4457e2292160bf90d0",
+      "sha256": "a239462484d6ca9357a9b497d8f2caccca88f40b3c5f2b5fffa5ea4df9eadd7d",
+      "bytes": 63737,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:56.221Z"
+    },
+    {
+      "path": "ASSETS-LICENSE.md",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/ASSETS-LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/ASSETS-LICENSE.md",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "0e2b52dd7a88e943d01b8a0378f7d228342513d2",
+      "sha256": "cd1c58a8ffbe9b938104d07d42079932422277c597b5cb31494a5cc65f6c302f",
+      "bytes": 578,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:56.997Z"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/LICENSE",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "42f022f8ad8cb0b9e49bc75cd733275ad59501a3",
+      "sha256": "c9cd135bd3777540377ac8ed3acfc1ae678a2c7670f163e5facbb5c4937f3ddb",
+      "bytes": 1069,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:56.571Z"
+    },
+    {
+      "path": "pets/deepseek-girl--legeling/submission.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "eaddc50c97bb5d71e0cbb09b4654941a008f08da",
+      "sha256": "93f30c3b88532b9e5ddc2b52d830ef3890e041b2bb628d8ba2bc20a8a2a0f3ae",
+      "bytes": 1945,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:59.512Z"
+    }
+  ],
+  "catalogCount": 416,
+  "layoutDocumentation": {
+    "line": 603,
+    "text": "Use `pet-slug--author-slug` so multiple authors can ship variants of the same character. A v1 submission may omit `spriteVersionNumber` and must provide a `1536x1872` WebP. A v2 submission must set `spriteVersionNumber: 2` and provide a `1536x2288` WebP."
+  },
+  "assetDefault": {
+    "line": 3,
+    "text": "Unless a specific pet folder says otherwise, pet assets and generated preview images in this repository are licensed under Creative Commons Attribution-NonCommercial 4.0 International."
+  },
+  "codeDefault": {
+    "line": 11,
+    "text": "Code, scripts, and documentation infrastructure are covered separately by the repository [MIT License](./LICENSE)."
+  },
+  "request": {
+    "url": "https://github.com/legeling/awesome-codex-pet/issues/246",
+    "title": "[Request]: ZipZipPipe创作的GPT龙娘或者Codex龙娘",
+    "sha256": "af3a5577eca623ae81400837d483993f036394115fd961ea085791d8ada55dc3",
+    "createdAt": "2026-10-06T00:04:37Z",
+    "originalProvided": false,
+    "credit": "ZipZipPipe (reported in the request; exact reference attribution remains unverified)",
+    "authorComments": {
+      "orient37": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6050992305",
+        "author": "orient37",
+        "createdAt": "2026-10-08T02:33:54Z",
+        "sha256": "51ed894bbbde4742ffa1e7d68f3486efe14e4d04302b811b7ce57f0244f44cd5"
+      },
+      "tenghuan123": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6051838234",
+        "author": "tenghuan123",
+        "createdAt": "2026-10-08T03:55:02Z",
+        "sha256": "7e7f30502dd02e03c0a284ae8c3830ee94b7d586780234e69d224c28156fe515"
+      },
+      "legeling": {
+        "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6056717925",
+        "author": "legeling",
+        "createdAt": "2026-10-08T09:18:21Z",
+        "sha256": "44b5d39ad81a3cb7b9bff283f81b14d9f91c93de2f89cc62e3aee5ee877c9cdb"
+      }
+    }
+  },
+  "captured": [
+    {
+      "slug": "claude--xiangking",
+      "submission": {
+        "path": "pets/claude--xiangking/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "057d574030d6396fe35c5007c1dc9c8105d809f2",
+        "sha256": "f7a81444bf6e46e70f4c91c7902813d96b12f24adc6c35134ccf116413fca76e",
+        "bytes": 866,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:57.702Z"
+      },
+      "manifest": {
+        "path": "pets/claude--xiangking/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "1b5ef273c2a2626a59fd56e883bf742c8e6a9e0b",
+        "sha256": "97ee97ffbde845db4476e15d1ae6817c16e6facd76257500707c7220209e125b",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.011Z",
+        "bytes": 243,
+        "manifest": {
+          "id": "claude--xiangking",
+          "displayName": "Claude",
+          "description": "A tiny orange blocky digital pet with stubby side arms, short legs, and expressive pixel-art poses.",
+          "spritesheetPath": "spritesheet.webp",
+          "kind": "character"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/claude--xiangking/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "7cdeacc5bfff5fc07b82a704a17a6661a3e7657d",
+        "sha256": "ddab2df6b9f7c52267f6baad85d4c3a5ccceccae6ac1b0f325e97bb5348e0e75",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.077Z",
+        "bytes": 1641488,
+        "width": 1536,
+        "height": 1872,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 1,
+      "declaredSha256": "7526ef8cd736c3ac4fcb6ea97bedc98e52ef2b0d06f6749201df119a3f0ae3be",
+      "declaredHashMatches": false
+    },
+    {
+      "slug": "clawd--godxxy1229",
+      "submission": {
+        "path": "pets/clawd--godxxy1229/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "42b1af8fafde99251113c0c87b377975333b5687",
+        "sha256": "0ab611213c479ed16ded0a582c4b2353404c9e09fd09863f333f3a8a9679d43c",
+        "bytes": 1548,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:58.096Z"
+      },
+      "manifest": {
+        "path": "pets/clawd--godxxy1229/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "86307a628871528d73d5d26e9e64f9e582d7230e",
+        "sha256": "01e753332adb54fb0022a3722484c2208b06ce9a6f1e349696fab8c8efef12f0",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.035Z",
+        "bytes": 266,
+        "manifest": {
+          "id": "clawd--godxxy1229",
+          "displayName": "Clawd",
+          "description": "An unofficial Claude-inspired companion for Codex. https://github.com/godxxy1229/clawd-codex-pet",
+          "spritesheetPath": "spritesheet.webp",
+          "spriteVersionNumber": 2,
+          "kind": "creature"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/clawd--godxxy1229/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "d40752af646353e47952526436d342f2a69478e8",
+        "sha256": "657cc48a74cf3567095f43a1c6d27095759bc7f4139ff9c1c739d9f0ce2363e2",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.199Z",
+        "bytes": 32776,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": null,
+      "declaredHashMatches": null
+    },
+    {
+      "slug": "codex-dragon-girl--orient37",
+      "submission": {
+        "path": "pets/codex-dragon-girl--orient37/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "dd8704d75c4324c63ab33734d2973286d6a694b9",
+        "sha256": "7df3d0c5678fdbc876d14dde1b528f8db54c9661f9898fc30522e4a9e6253928",
+        "bytes": 1577,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:58.445Z"
+      },
+      "manifest": {
+        "path": "pets/codex-dragon-girl--orient37/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "aefff84ecc55f454413624cf0fb6fecf4f1e9ab4",
+        "sha256": "1549cd9d4fbda5172cd9ad454fa2848854b34391360b1a417f6233fa67cde045",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.032Z",
+        "bytes": 305,
+        "manifest": {
+          "id": "codex-dragon-girl--orient37",
+          "displayName": "Codex龙娘·居家版",
+          "description": "白色长卷发、淡紫龙角与龙尾的居家裙装伙伴。参考社区请求 #246，独立 AI 制作的非商业 V2 演绎。",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "f352a50369fe59cb8065a3ec3ad614e7dc9c7e1c",
+        "sha256": "021cfc6292264ea4f648d49593f89e0dbeea5bd0aa0d60939e7da86fb4aee3f4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.188Z",
+        "bytes": 2175616,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": null,
+      "declaredHashMatches": null
+    },
+    {
+      "slug": "dafeiyu--ethan-wang-dev",
+      "submission": {
+        "path": "pets/dafeiyu--ethan-wang-dev/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "7f556849736dfaa509ed33de54198ad4732c2ec4",
+        "sha256": "d28c97f540198d03bd4928defa93d6167d379cc0c5e42aeab5fa36aefd70a98e",
+        "bytes": 2680,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:59.158Z"
+      },
+      "manifest": {
+        "path": "pets/dafeiyu--ethan-wang-dev/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "81fc1d9bd20472996561bab644aeb06d0ba21e34",
+        "sha256": "e771db7d712fb833cbb6625d408bfa7cc3b5d2bb955e5e4302e5576616d2acd3",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.047Z",
+        "bytes": 320,
+        "manifest": {
+          "id": "dafeiyu--ethan-wang-dev",
+          "displayName": "大肥鱼",
+          "description": "大肥鱼 Q 版 9 态桌宠（V1 标准图集），含侧身左右奔跑、敲代码、思考冒泡、光环庆祝、满屏红心跃动与报错叹气等动作。",
+          "spriteVersionNumber": 1,
+          "spritesheetPath": "spritesheet.webp"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/dafeiyu--ethan-wang-dev/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "f0863540245be12fa7714a8136a17dcfbd497082",
+        "sha256": "71ee36b7f465157d04780fb19c600cfa82dbe1b2c43e446e3c0e74904a00f7cf",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:00.923Z",
+        "bytes": 689926,
+        "width": 1536,
+        "height": 1872,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 1,
+      "declaredSha256": "71ee36b7f465157d04780fb19c600cfa82dbe1b2c43e446e3c0e74904a00f7cf",
+      "declaredHashMatches": true
+    },
+    {
+      "slug": "deepseek-girl--legeling",
+      "submission": {
+        "path": "pets/deepseek-girl--legeling/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "eaddc50c97bb5d71e0cbb09b4654941a008f08da",
+        "sha256": "93f30c3b88532b9e5ddc2b52d830ef3890e041b2bb628d8ba2bc20a8a2a0f3ae",
+        "bytes": 1945,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:59.512Z"
+      },
+      "manifest": {
+        "path": "pets/deepseek-girl--legeling/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "8d697dc02fe141c211a36ad32d42c3776ded2ccb",
+        "sha256": "d494a1a819e22512c9f861a5d01feaee3c528cca663f72b0726dc5712921cb5e",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.543Z",
+        "bytes": 260,
+        "manifest": {
+          "id": "deepseek-girl--legeling",
+          "displayName": "DeepSeek Girl",
+          "description": "聪明亲切的蓝鲸少女，带着鲸鳍与大鲸尾陪你完成任务。",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp",
+          "kind": "character"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/deepseek-girl--legeling/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "e8a4e05cb6beb8ee147f96d60e1190989192137f",
+        "sha256": "7f7f3f80a729772961394c56be0f4f0b1d9b7213bbe85859cb1a5316f5f51a71",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.860Z",
+        "bytes": 2988472,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": "7f7f3f80a729772961394c56be0f4f0b1d9b7213bbe85859cb1a5316f5f51a71",
+      "declaredHashMatches": true
+    },
+    {
+      "slug": "deepseek-whalechan--qimi",
+      "submission": {
+        "path": "pets/deepseek-whalechan--qimi/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "4d4a4cd61d9f67aa6a3af5292b5c8402334a646a",
+        "sha256": "01d2e467bab9de0b3db930dd9fe927879e37336e6aebd926f9ecfa6179b6b16f",
+        "bytes": 2381,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:59.880Z"
+      },
+      "manifest": {
+        "path": "pets/deepseek-whalechan--qimi/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "a907944e04f538e5287912fd61d3aee81c9ed390",
+        "sha256": "e532eabdada51624868d7416ead5ffb09f1af881080787161c91e3b814e4b74e",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.551Z",
+        "bytes": 265,
+        "manifest": {
+          "id": "deepseek-whalechan--qimi",
+          "displayName": "蓝色大肥鱼·Q版女仆",
+          "description": "蓝色大肥鱼风格的Q版女仆鲸鱼娘，带有笔记本、鲸鱼鳍耳和鲸尾。",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "c21ecd38a10c78b8c0d3b81d9ddb4c13515960e2",
+        "sha256": "f44e16e58c4a20a2717824df8f1f2d9f11f684717cad68083656bba955c5e680",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:02.808Z",
+        "bytes": 2865702,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": "f44e16e58c4a20a2717824df8f1f2d9f11f684717cad68083656bba955c5e680",
+      "declaredHashMatches": true
+    },
+    {
+      "slug": "gpt-dragon-girl--legeling",
+      "submission": {
+        "path": "pets/gpt-dragon-girl--legeling/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "b78011dfe06e8cf5f9b223279f1ce7015e7947fa",
+        "sha256": "0e6a733f5c6dc3ba97e759b9effa31d4a087e528d84dd1c8329945cbc30a551e",
+        "bytes": 2073,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:23:00.582Z"
+      },
+      "manifest": {
+        "path": "pets/gpt-dragon-girl--legeling/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "0b67b3fa2749e65aa879a0e6008bbb16dad5edeb",
+        "sha256": "0e6f1d980ebb621f6546b555c67872d5b840fcc2b1c00b4e655cb0840811bded",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.551Z",
+        "bytes": 337,
+        "manifest": {
+          "id": "gpt-dragon-girl--legeling",
+          "displayName": "GPT Dragon Girl",
+          "description": "An independently AI-generated chibi interpretation of ZipZipPipe’s white-and-lavender winged dragon girl with nine task animations and sixteen clockwise look directions.",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "fcc2babc715ef8e3098debf4db164c152c6aefcc",
+        "sha256": "9b9ad2880739d98436902aa4f84e4f5120b376717d58c9f4b105e9a7f4152e85",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:02.923Z",
+        "bytes": 2540576,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": "9b9ad2880739d98436902aa4f84e4f5120b376717d58c9f4b105e9a7f4152e85",
+      "declaredHashMatches": true
+    },
+    {
+      "slug": "gpt-dragon-girl--tenghuan123",
+      "submission": {
+        "path": "pets/gpt-dragon-girl--tenghuan123/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "37d70cb17f86171c5663d0524f7af3e245ee4ce7",
+        "sha256": "291c3d9c55f4d44336c38890e90e663d7fdb37ffecd592bbe8f74aab5357d802",
+        "bytes": 1903,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:23:00.951Z"
+      },
+      "manifest": {
+        "path": "pets/gpt-dragon-girl--tenghuan123/pet.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/pet.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/pet.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "51295496c63f5678b9b9ec1e4042c143dab276cf",
+        "sha256": "7fa8c74625c6aa0e863480ee2e3eb534c1987e549d9f8a7048cb49d10abf7be4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:01.622Z",
+        "bytes": 238,
+        "manifest": {
+          "id": "gpt-dragon-girl--tenghuan123",
+          "displayName": "GPT龙娘",
+          "description": "白发紫瞳、龙角龙翼的浅紫色 GPT 龙娘，陪伴 Codex 工作。",
+          "spriteVersionNumber": 2,
+          "spritesheetPath": "spritesheet.webp"
+        }
+      },
+      "spritesheet": {
+        "path": "pets/gpt-dragon-girl--tenghuan123/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/spritesheet.webp",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "63399d2b6d1880fd1b4378ad997452337f7a5b71",
+        "sha256": "c81fc40e1d922cf7b7a8eec1d56f67d251f5488d2e69cc243dba056e42c0f1a5",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:02.846Z",
+        "bytes": 2974310,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true
+      },
+      "version": 2,
+      "declaredSha256": "c81fc40e1d922cf7b7a8eec1d56f67d251f5488d2e69cc243dba056e42c0f1a5",
+      "declaredHashMatches": true
+    }
+  ],
+  "upstreamComparisons": [
+    {
+      "id": "xiangking-agent-pet",
+      "slug": "claude--xiangking",
+      "upstream": {
+        "url": "https://github.com/xiangking/Claude-style-Codex-pet/blob/225d30f92b9f79d0bfec69ee9ac77dff3a1f25dd/claude/spritesheet.webp",
+        "gitBlobSha": "5391a3e5bafb9316d850fe073d79454540af766f",
+        "bytes": 1139116
+      },
+      "sameGitBlob": false
+    },
+    {
+      "id": "ethan-wang-whale-codex-pet",
+      "slug": "dafeiyu--ethan-wang-dev",
+      "upstream": {
+        "url": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/e09e9bba419ae070cea155a0911bf724006fe12b/dafeiyu.codex-pet/spritesheet.webp",
+        "gitBlobSha": "445246daa1c8003b606ab43552d3f66e3786c9f7",
+        "bytes": 2731612
+      },
+      "sameGitBlob": false
+    }
+  ]
+}

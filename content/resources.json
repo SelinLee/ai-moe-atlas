@@ -92685,9 +92685,9 @@
         "ja": "Agent Pet · Codex アトラスのインポート"
       },
       "summary": {
-        "zh": "Tauri 桌宠载入 Codex 兼容图集，响应本地 WebSocket 及多种编码工具状态。",
-        "en": "A Tauri app loads Codex-compatible atlases and reacts to local WebSocket messages and several coding tools.",
-        "ja": "Codex 互換アトラスを読み込む Tauri 製ペット。ローカル WebSocket や複数の開発ツールに対応。"
+        "zh": "Tauri 桌宠载入 Codex 兼容图集，响应本地 WebSocket 及多种编码工具状态。 另可查看同作者的 Claude V1 投稿版。目录标注的 SHA-256 与固定版图集实测值有差异，两份校验记录见收录日志。",
+        "en": "A Tauri app loads Codex-compatible atlases and reacts to local WebSocket messages and several coding tools. The author’s Claude V1 catalogue submission is linked separately. Its listed SHA-256 differs from the observed digest of the pinned sheet. Both checksums are recorded in the review log.",
+        "ja": "Codex 互換アトラスを読み込む Tauri 製ペット。ローカル WebSocket や複数の開発ツールに対応。 同じ作者の Claude V1 投稿版も参照できます。記載の SHA-256 と固定版画像の実測値には差異があり、両方の値を確認記録に残しています。"
       },
       "rights": {
         "zh": "代码为 MIT。内置 Claude 形象的发布要求见独立素材说明。",
@@ -92706,6 +92706,21 @@
           "role": "pinned-document",
           "title": "ASSETS.md",
           "url": "https://github.com/xiangking/agent-pet/blob/de49036a61090ffeaf7c1b3a1720653ad67f61ef/ASSETS.md"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "XiangWang · Claude V1 · Codex Pet catalogue",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/submission.json"
+        },
+        {
+          "role": "catalogue-sprite-sheet",
+          "title": "XiangWang · Claude V1 · Fixed WebP",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/spritesheet.webp"
+        },
+        {
+          "role": "creator-version-file",
+          "title": "XiangWang · Claude V1 · Upstream file",
+          "url": "https://github.com/xiangking/Claude-style-Codex-pet/blob/225d30f92b9f79d0bfec69ee9ac77dff3a1f25dd/claude/spritesheet.webp"
         }
       ],
       "addedAt": "2026-11-27",
@@ -277452,9 +277467,9 @@
         "ja": "大肥魚 · Codex と Orca 向け9状態ペット"
       },
       "summary": {
-        "zh": "为 Codex 与 Orca 打包的鲸鱼娘桌宠。作者说明九种响应状态由十三段小动作组成，可查看预览、精灵图和发行入口。",
-        "en": "A Whale Girl pet packaged for Codex and Orca. The author documents nine response states using thirteen short animations and provides a preview, sprite sheet and release.",
-        "ja": "Codex と Orca 向けのクジラ娘ペット。作者は13種類の短い動作を9つの反応状態に組み合わせており、プレビュー、スプライトシート、配布版を公開しています。"
+        "zh": "为 Codex 与 Orca 打包的鲸鱼娘桌宠。作者说明九种响应状态由十三段小动作组成，可查看预览、精灵图和发行入口。 补充同作者在社区目录提交的 V1 图集入口，社区投稿与项目发行分别保留出处。",
+        "en": "A Whale Girl pet packaged for Codex and Orca. The author documents nine response states using thirteen short animations and provides a preview, sprite sheet and release. The author’s V1 catalogue submission and project releases have separate source links.",
+        "ja": "Codex と Orca 向けのクジラ娘ペット。作者は13種類の短い動作を9つの反応状態に組み合わせており、プレビュー、スプライトシート、配布版を公開しています。 同作者の V1 投稿版とプロジェクト配布版は、それぞれの出典を参照できます。"
       },
       "rights": {
         "zh": "作者将代码与打包脚本列为 MIT。角色和动画源自 PC2005-cloud 的桌宠项目，发布说明列明 CC BY-NC-SA 4.0，并保留上善无形原设、ZipZipPipe 形象设计和项目改编署名。",
@@ -277522,6 +277537,21 @@
           "role": "creator-sprite-sheet",
           "title": "Ethan-Wang-dev · Sprite sheet",
           "url": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/9a5954e44841a7ba491afa9c494d892d8d5addf4/dafeiyu.codex-pet/spritesheet.webp"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "Ethan-Wang-dev · DaFeiYu V1 · Codex Pet catalogue",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/submission.json"
+        },
+        {
+          "role": "catalogue-sprite-sheet",
+          "title": "Ethan-Wang-dev · DaFeiYu V1 · Fixed WebP",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/spritesheet.webp"
+        },
+        {
+          "role": "creator-version-file",
+          "title": "Ethan-Wang-dev · DaFeiYu V1 · Upstream file",
+          "url": "https://github.com/Ethan-Wang-dev/deepseek-whale-codex-pet/blob/e09e9bba419ae070cea155a0911bf724006fe12b/dafeiyu.codex-pet/spritesheet.webp"
         }
       ]
     },
@@ -299014,6 +299044,499 @@
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/diandian/05_%E5%A4%B4%E5%83%8F/dots%20%E5%A4%B4%E5%83%8F%20b.png"
         }
       ]
+    },
+    {
+      "id": "legeling-awesome-codex-pet",
+      "category": "interactive",
+      "publisher": "legeling",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md",
+      "title": {
+        "zh": "Awesome Codex Pet · 社区桌宠图集",
+        "en": "Awesome Codex Pet · Community desktop-pet atlas",
+        "ja": "Awesome Codex Pet · コミュニティのデスクトップペット図集"
+      },
+      "summary": {
+        "zh": "作者目录在固定版本中有 416 份投稿。本批核对了其中 8 套 AI 角色桌宠的原图、运行时清单和逐件声明。封面链接打开 legeling 的 DeepSeek 娘图集样本。",
+        "en": "The pinned community catalogue lists 416 submissions. This atlas review checks eight AI-character pets, with sprite sheets, runtime manifests and item-specific terms. The cover link opens legeling’s DeepSeek Girl sample.",
+        "ja": "固定版のコミュニティ図集には416件の投稿があります。今回は AI キャラクターのペット8種について原画・実行用マニフェスト・個別の利用条件を照合。表紙リンクは legeling の DeepSeek 娘サンプルを開きます。"
+      },
+      "rights": {
+        "zh": "目录默认素材许可为 CC BY-NC 4.0，文件夹另有声明时以逐件条款为准。项目代码采用 MIT。角色原设和第三方标识的权利另计。",
+        "en": "The catalogue defaults to CC BY-NC 4.0 for artwork and uses individual terms when the submission specifies them. Project code uses MIT. Original character designs and third-party marks have separate terms.",
+        "ja": "既定の素材条件は CC BY-NC 4.0 で、投稿の個別条件がある場合はそちらが適用されます。コードは MIT。原キャラクターデザインと第三者の標章には別の条件があります。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json",
+        "sha256": "e1e53ca0f6bd074e5225b34187997ca70318b845f3561f3f117bfd8cfe2acdd8",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "source-repository",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet"
+        },
+        {
+          "role": "catalogue-artwork-policy",
+          "title": "Catalogue asset terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/ASSETS-LICENSE.md"
+        },
+        {
+          "role": "code-license",
+          "title": "MIT · Repository code",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/LICENSE"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "legeling · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "legeling",
+          "url": "https://github.com/legeling"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "Claude · XiangWang",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/claude--xiangking/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "Clawd · godxxy1229",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "Codex龙娘·居家版 · orient37（AI 辅助制作）",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "大肥鱼 · Ethan-Wang-dev",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/dafeiyu--ethan-wang-dev/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "蓝色大肥鱼·Q版女仆 · qimi",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "GPT Dragon Girl · legeling",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json"
+        },
+        {
+          "role": "catalogue-submission",
+          "title": "GPT龙娘 · tenghuan123",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/submission.json"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:22:56.221Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-clawd-godxxy1229",
+      "category": "interactive",
+      "publisher": "godxxy1229",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/pet.json",
+      "title": {
+        "zh": "Clawd · godxxy1229 像素桌宠",
+        "en": "Clawd · godxxy1229’s pixel desktop pet",
+        "ja": "Clawd · godxxy1229 のドット絵デスクトップペット"
+      },
+      "summary": {
+        "zh": "独立制作的 V2 像素版，含键盘输入、放大镜检查动作和 16 个环视方向。",
+        "en": "An independent V2 pixel-sprite edition with typing, magnifier review and 16 look directions.",
+        "ja": "独立制作の V2 ドット絵版。タイピング、虫眼鏡を使う動作と16方向の視線を収録。"
+      },
+      "rights": {
+        "zh": "投稿仅限非商业使用，注明 Clawd 原角色权利归 Anthropic。",
+        "en": "The contributor states noncommercial use only and credits Anthropic for the underlying Clawd character.",
+        "ja": "投稿者の条件は非商用のみ。Clawd の原キャラクターの権利者として Anthropic を記載。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-clawd-godxxy1229-december-30-source.json",
+        "sha256": "6d67187cb3418f4e647a3303171ad0e37da0eea7cbf3005410ff7e64760557dd",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "godxxy1229 · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/clawd--godxxy1229/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "godxxy1229",
+          "url": "https://github.com/godxxy1229"
+        },
+        {
+          "role": "source-publication",
+          "title": "Creator or request source",
+          "url": "https://github.com/godxxy1229/clawd-codex-pet"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:00.035Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-codex-dragon-orient37",
+      "category": "interactive",
+      "publisher": "orient37",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/pet.json",
+      "title": {
+        "zh": "Codex 龙娘 · orient37 居家版",
+        "en": "Codex Dragon Girl · orient37’s lounge outfit",
+        "ja": "Codex 龍娘 · orient37 の部屋着版"
+      },
+      "summary": {
+        "zh": "第 246 号请求衍生的 V2 桌宠。orient37 用 AI 辅助制作白裙、毛绒拖鞋和淡紫龙尾的版本。",
+        "en": "orient37 used AI assistance to make a V2 sprite for request #246, with a white dress, fluffy slippers and a pale lavender tail.",
+        "ja": "リクエスト #246 向けに orient37 が AI を使って制作した V2 版。白いワンピース、ふわふわのスリッパ、淡い紫の尾が特徴。"
+      },
+      "rights": {
+        "zh": "投稿仅限非商业使用。ZipZipPipe 的署名来自请求，参考图原帖及具体授权仍待确认。",
+        "en": "The contributor states noncommercial use only. The request credits ZipZipPipe. The exact reference image’s original post and terms are still unverified.",
+        "ja": "投稿者の条件は非商用のみ。ZipZipPipe のクレジットは制作リクエストに基づきます。参照画像の原投稿と利用条件は確認中です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-codex-dragon-orient37-december-30-source.json",
+        "sha256": "d851c7d6b0c508ae8e10e1385087655d7cefc4f7c0cec32198cf48a07409015c",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "orient37（AI 辅助制作） · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/codex-dragon-girl--orient37/spritesheet.webp"
+        },
+        {
+          "role": "community-request",
+          "title": "Community request #246",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246"
+        },
+        {
+          "role": "creator-submission-statement",
+          "title": "orient37 · Production statement",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6050992305"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:00.032Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-deepseek-girl-legeling",
+      "category": "interactive",
+      "publisher": "legeling",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+      "title": {
+        "zh": "DeepSeek 娘 · legeling V2 桌宠",
+        "en": "DeepSeek Girl · legeling’s V2 desktop pet",
+        "ja": "DeepSeek 娘 · legeling の V2 デスクトップペット"
+      },
+      "summary": {
+        "zh": "legeling 独立生成的蓝发鲸鱼女仆 V2 桌宠，文件包含运行时清单、逐项授权说明和分帧图集。",
+        "en": "legeling independently generated this blue-haired whale-maid V2 pet. The submission includes a runtime manifest, item-specific terms and a sprite sheet.",
+        "ja": "legeling が独自に生成した青髪のクジラメイド V2 ペット。実行用マニフェスト、個別の利用条件、スプライトシートを収録。"
+      },
+      "rights": {
+        "zh": "作者注明图集为独立生成，仅限非商业使用。角色和品牌相关权益另计。",
+        "en": "The contributor describes the sprites as independently generated and for noncommercial use only. Character and brand rights have separate terms.",
+        "ja": "作者は独自生成のスプライトとして非商用利用のみを指定。キャラクターやブランドの権利には個別の条件があります。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-deepseek-girl-legeling-december-30-source.json",
+        "sha256": "63dc06348abec81be3463adb306dec16655445b9861b2492e7f572d0876dd756",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "legeling · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "legeling",
+          "url": "https://github.com/legeling"
+        },
+        {
+          "role": "source-publication",
+          "title": "Creator or request source",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/83"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:01.543Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-deepseek-whalechan-qimi",
+      "category": "interactive",
+      "publisher": "qishichuan",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+      "title": {
+        "zh": "蓝色大肥鱼 · qimi Q 版女仆",
+        "en": "Blue Fat Fish · qimi’s chibi maid",
+        "ja": "青い大肥魚 · qimi のちびメイド"
+      },
+      "summary": {
+        "zh": "qimi 独立生成的 V2 图集。角色带笔记本、鲸鳍和鲸尾，有九组任务动作与 16 个环视方向。",
+        "en": "qimi independently generated this V2 sprite sheet. The chibi has a notebook, whale fins and tail, nine task animations and 16 look directions.",
+        "ja": "qimi が独自に生成した V2 スプライト。ノート、クジラのひれと尾を持ち、9種類の動作と16方向の視線を収録。"
+      },
+      "rights": {
+        "zh": "投稿仅限非商业使用。发布说明称参考画面未直接进入图集，角色、标识及参考作品的权利另计。",
+        "en": "The contributor states noncommercial use only and says reference pixels were not copied into the sheet. Rights in the character, marks and reference works have separate terms.",
+        "ja": "投稿者の条件は非商用のみ。参照画像の画素は直接使用していないと説明され、キャラクター、標章、参照作品の権利には個別の条件があります。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-deepseek-whalechan-qimi-december-30-source.json",
+        "sha256": "ea370d046f2bee464318486da9f01bd99396252954ba017283a708b40bd49f70",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "qimi · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "qimi",
+          "url": "https://github.com/qishichuan"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:01.551Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-gpt-dragon-legeling",
+      "category": "interactive",
+      "publisher": "legeling",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/pet.json",
+      "title": {
+        "zh": "GPT 龙娘 · legeling 白紫翼龙版",
+        "en": "GPT Dragon Girl · legeling’s white-and-lavender edition",
+        "ja": "GPT 龍娘 · legeling の白と淡紫の翼竜版"
+      },
+      "summary": {
+        "zh": "legeling 为第 246 号请求独立制作的 V2 Q 版，取白紫翼龙造型。",
+        "en": "legeling made this independent white-and-lavender winged chibi V2 for request #246.",
+        "ja": "legeling がリクエスト #246 向けに独立制作した、白と淡紫の翼を持つちびキャラ V2 版。"
+      },
+      "rights": {
+        "zh": "投稿仅限非商业使用。ZipZipPipe 的署名来自请求，参考图原帖及具体授权仍待确认。",
+        "en": "The contributor states noncommercial use only. The request credits ZipZipPipe. The exact reference image’s original post and terms are still unverified.",
+        "ja": "投稿者の条件は非商用のみ。ZipZipPipe のクレジットは制作リクエストに基づきます。参照画像の原投稿と利用条件は確認中です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-gpt-dragon-legeling-december-30-source.json",
+        "sha256": "7b1cdb49d3b426ca65448447cc6952b94cf763e077ea8552547fc4dcb99fdf3a",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "legeling · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--legeling/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "legeling",
+          "url": "https://github.com/legeling"
+        },
+        {
+          "role": "community-request",
+          "title": "Community request #246",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246"
+        },
+        {
+          "role": "creator-submission-statement",
+          "title": "legeling · Production statement",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6056717925"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:01.551Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
+    },
+    {
+      "id": "codex-pet-gpt-dragon-tenghuan123",
+      "category": "interactive",
+      "publisher": "tenghuan123",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/pet.json",
+      "title": {
+        "zh": "GPT 龙娘 · tenghuan123 Q 版",
+        "en": "GPT Dragon Girl · tenghuan123’s chibi edition",
+        "ja": "GPT 龍娘 · tenghuan123 のちびキャラ版"
+      },
+      "summary": {
+        "zh": "tenghuan123 为第 246 号请求独立制作的 V2 图集，含九组动画和 16 个环视方向。",
+        "en": "tenghuan123 made an independent V2 sprite sheet for request #246 with nine animations and 16 look directions.",
+        "ja": "tenghuan123 がリクエスト #246 向けに独立制作した V2 版。9種類の動作と16方向の視線を収録。"
+      },
+      "rights": {
+        "zh": "投稿仅限非商业使用。ZipZipPipe 的署名来自请求，参考图原帖及具体授权仍待确认。",
+        "en": "The contributor states noncommercial use only. The request credits ZipZipPipe. The exact reference image’s original post and terms are still unverified.",
+        "ja": "投稿者の条件は非商用のみ。ZipZipPipe のクレジットは制作リクエストに基づきます。参照画像の原投稿と利用条件は確認中です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": null,
+      "evidence": {
+        "path": "content/research/2026-12-30/codex-pet-gpt-dragon-tenghuan123-december-30-source.json",
+        "sha256": "cc4082b0a5214d1ffdb01150890333c3179546f5c497cd19dc1f70c8aee05ca1",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "catalogue-source",
+          "title": "legeling · Awesome Codex Pet",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "tenghuan123 · Submission and artwork terms",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/submission.json"
+        },
+        {
+          "role": "sprite-sheet",
+          "title": "spritesheet.webp",
+          "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/gpt-dragon-girl--tenghuan123/spritesheet.webp"
+        },
+        {
+          "role": "contributor-profile",
+          "title": "tenghuan123",
+          "url": "https://github.com/tenghuan123"
+        },
+        {
+          "role": "community-request",
+          "title": "Community request #246",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246"
+        },
+        {
+          "role": "creator-submission-statement",
+          "title": "tenghuan123 · Production statement",
+          "url": "https://github.com/legeling/awesome-codex-pet/issues/246#issuecomment-6051838234"
+        }
+      ],
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T09:26:01.622Z",
+        "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
+      }
     }
   ],
   "interactiveStarEvidence": {

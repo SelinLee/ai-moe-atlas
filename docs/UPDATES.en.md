@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · Codex Pet Atlas and six community submissions
+
+The pinned Awesome Codex Pet catalogue lists 416 submissions. This batch checks the original WebP sprite sheets, runtime manifests, credits and individual terms for eight AI-character pets. Seven cover links lead to the catalogue sample and six separate submissions. Each GitHub README now links to the catalogue from its desktop-pet section. The Codex lounge-outfit version and two GPT Dragon Girl editions retain their separate maker credits. The community request credits ZipZipPipe, and verification of the exact reference image’s source and terms remains open. [Codex Pet Atlas](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#legeling-awesome-codex-pet) · [Item-by-item evidence](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)
+
+Added catalogue submission links to the existing Agent Pet and Ethan-Wang-dev Fat Fish listings. The observed digest of XiangWang’s pinned Claude V1 sheet differs from the listed SHA-256, and both values are recorded. Rechecked the original One Last Kiss post and three historical indexes. The original upload cover is still unverified, and the ranking continues to use the last successful like count. [Agent Pet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#xiangking-agent-pet) · [Ethan’s Fat Fish](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#ethan-wang-whale-codex-pet) · [Cover recheck](../content/research/2026-12-30/one-last-kiss-historical-cover-recheck.json)
+
 ### December 30, 2026 · Original MiMo and Diandian galleries, plus Ant Ling and the Claude Girl widget
 
 Added the complete galleries for MiMo Rabbit Girl and Xiaohongshu Diandian with 14 and 13 files respectively. With 13 more for Ant Ling v1.71, this batch verifies 40 files against their pinned sources, dimensions, SHA-256 checksums and individual terms, with three new cover links. Pixel comparison confirmed that three transparent Ant Ling images were shifted and that 123 stray pixels were removed from the medium fantasy portrait. CC BY-NC-SA 4.0 applies to the rights held by the artist. [MiMo](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-mimo/#creator-gallery) · [Diandian](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-dots-note/#creator-gallery) · [Ant Ling](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/#creator-gallery)
@@ -448,7 +454,7 @@ Blue Fat Fish is the first family guide, connecting 9 character entries, 8 credi
 
 **[🎬 Animation & fan videos](#animations)** · [What If the Chat Window Were Her Whole World?](https://www.bilibili.com/video/BV1xCai6aE9g/) · [Fat Fish’s Shared Apartment · Season 2 compilation](https://www.bilibili.com/video/BV14F1uzPEPH/) · [Night Eleven · The Reluctant Dragon](https://www.bilibili.com/video/BV1B51XzkEVV/)
 
-**[🐾 Pets & interactive projects](#desktop-pets)** · [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Copiwaifu · Live2D coding companion](https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
+**[🐾 Pets & interactive projects](#desktop-pets)** · [Codex Pet Atlas](https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/README.md) · [dsh-TUI · Deepy the Pixel Whale](https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md) · [Kimi Girl · Windows Task Companion](https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md)
 
 **[📚 Creator works & sources](#sources)** · [Shangshan · Whale Girl original](https://www.bilibili.com/opus/1231977657712771073) · [ZipZipPipe · Gemini family illustration](https://www.bilibili.com/opus/1273349110528737288) · [Kawamura · Drawing Yoshiko](https://note.com/chatgpt_ysd/n/n8f944ccfc36e)
 

@@ -1,0 +1,46 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The cover link opens the fixed sprite sheet. The selected contributor’s artwork-specific terms remain linked.",
+  "sources": [
+    {
+      "id": "codex-pet-deepseek-whalechan-qimi",
+      "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/pet.json",
+      "sourceUrl": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+      "publisher": "qishichuan",
+      "kind": "pinned-interactive-artwork",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/codex-pet-deepseek-whalechan-qimi-december-30-source.json",
+        "sha256": "ea370d046f2bee464318486da9f01bd99396252954ba017283a708b40bd49f70",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "pets/deepseek-whalechan--qimi/submission.json",
+        "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/submission.json",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "4d4a4cd61d9f67aa6a3af5292b5c8402334a646a",
+        "sha256": "01d2e467bab9de0b3db930dd9fe927879e37336e6aebd926f9ecfa6179b6b16f",
+        "bytes": 2381,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:22:59.880Z"
+      },
+      "image": {
+        "path": "pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "url": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp",
+        "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+        "gitBlobSha": "c21ecd38a10c78b8c0d3b81d9ddb4c13515960e2",
+        "sha256": "f44e16e58c4a20a2717824df8f1f2d9f11f684717cad68083656bba955c5e680",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T09:26:02.808Z",
+        "bytes": 2865702,
+        "width": 1536,
+        "height": 2288,
+        "format": "webp",
+        "hasAlpha": true,
+        "publication": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-whalechan--qimi/spritesheet.webp"
+      }
+    }
+  ]
+}

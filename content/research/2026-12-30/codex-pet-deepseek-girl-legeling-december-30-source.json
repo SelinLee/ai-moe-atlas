@@ -1,0 +1,66 @@
+{
+  "method": "github-rest-tree-and-isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "repository": "legeling/awesome-codex-pet",
+  "revision": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+  "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+  "publisher": "legeling",
+  "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas.",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:26:01.543Z",
+  "files": [
+    {
+      "path": "pets/deepseek-girl--legeling/pet.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/pet.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "8d697dc02fe141c211a36ad32d42c3776ded2ccb",
+      "sha256": "d494a1a819e22512c9f861a5d01feaee3c528cca663f72b0726dc5712921cb5e",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:01.543Z",
+      "bytes": 260,
+      "manifest": {
+        "id": "deepseek-girl--legeling",
+        "displayName": "DeepSeek Girl",
+        "description": "聪明亲切的蓝鲸少女，带着鲸鳍与大鲸尾陪你完成任务。",
+        "spriteVersionNumber": 2,
+        "spritesheetPath": "spritesheet.webp",
+        "kind": "character"
+      }
+    },
+    {
+      "path": "pets/deepseek-girl--legeling/submission.json",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/submission.json",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "eaddc50c97bb5d71e0cbb09b4654941a008f08da",
+      "sha256": "93f30c3b88532b9e5ddc2b52d830ef3890e041b2bb628d8ba2bc20a8a2a0f3ae",
+      "bytes": 1945,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:22:59.512Z"
+    },
+    {
+      "path": "pets/deepseek-girl--legeling/spritesheet.webp",
+      "rawUrl": "https://raw.githubusercontent.com/legeling/awesome-codex-pet/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp",
+      "url": "https://github.com/legeling/awesome-codex-pet/blob/e22c45b23aaecc16062e28846460e7cf9d90aec3/pets/deepseek-girl--legeling/spritesheet.webp",
+      "commit": "e22c45b23aaecc16062e28846460e7cf9d90aec3",
+      "gitBlobSha": "e8a4e05cb6beb8ee147f96d60e1190989192137f",
+      "sha256": "7f7f3f80a729772961394c56be0f4f0b1d9b7213bbe85859cb1a5316f5f51a71",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T09:26:01.860Z",
+      "bytes": 2988472,
+      "width": 1536,
+      "height": 2288,
+      "format": "webp",
+      "hasAlpha": true
+    }
+  ],
+  "spriteVersion": 2,
+  "artworkTerms": {
+    "line": 21,
+    "text": "\"license\": \"Independent AI-generated community interpretation; non-commercial use only. Commercial use is prohibited.\","
+  },
+  "declaredSha256": "7f7f3f80a729772961394c56be0f4f0b1d9b7213bbe85859cb1a5316f5f51a71",
+  "declaredHashMatches": true,
+  "notes": "The final runtime spritesheet was independently AI-generated and assembled with the Codex Hatch Pet v2 workflow. No brand artwork or reference pixels are included directly."
+}
