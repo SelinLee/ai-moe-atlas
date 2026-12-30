@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 更正 GLM 旗舰原画署名，补齐鲸鱼女仆与 Grok 的改版设定
+
+甶丶确认旧档案中的 GLM 旗舰图出自 ZipZipPipe，并在 v1.65 将它从衍生区撤下。图鉴更正署名，原画入口回到《AI娘化》第 7 张，现行对照列出甶丶重绘的 GLM-Flash、GLM-5.4 和 GLM-5.5。 [GLM 对照与署名](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)
+
+另补齐甶丶的鲸鱼女仆 Flash、Pro 双形态及 Grok 日蚀双形态。三组共核对 11 张图，含三张对照封面及一张旧版 Flash，逐件记录固定版本、尺寸与 SHA-256。Grok 4.8、Grok 5 和 GLM-5.5 标作作者的前瞻设计。目录列出各组的原设与改版署名，原画和改版各按对应的权利说明查看。 [鲸鱼女仆双形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-deepseek-v167-two-forms-comparison) · [Grok 日蚀双形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-grok-v166-two-forms-comparison)
+
 ### 2026-12-30 · 蚂蚁百灵新版原图、灵光娘原设与四篇 NotebookLM 原文封面
 
 核对甶丶 v1.69 的 24 张原图，其中蚂蚁百灵 13 张，灵光娘 11 张。图鉴接入百灵新版立绘、三视图等原图，以及灵光娘原设和 4050 × 1960 的姐妹合照。逐图记录固定版本、尺寸与 SHA-256。作者有权许可的部分采用 CC BY-NC-SA 4.0，相关品牌标识另核。馆藏下载仍提供早前审核的四张图。 [蚂蚁百灵原图](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [灵光娘原设](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-lingguang-v169-original)
@@ -1456,7 +1462,7 @@ IceLeach 的大肥鱼口吻条目增加 ZipZipPipe 设计出处预览，链接�
 
 收录 IceLeach 的大肥鱼口吻说明、角色笔记和场景台词。图鉴提供固定版原文入口，提示词转载条件待核。 [IceLeach · 大肥鱼口吻](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
-收录甶丶的 Gemini 十三形态合照与 13 张单人立绘，并把三张衍生立绘连回 ZipZipPipe 对应的 Argon、Carbon、Hydrogen。GLM 三形态对照补齐四张单人立绘，含未列入合照的经典旗舰版。 [Gemini 十三形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM 对照与四张立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)
+收录甶丶的 Gemini 十三形态合照与 13 张单人立绘，并把三张衍生立绘连回 ZipZipPipe 对应的 Argon、Carbon、Hydrogen。GLM 三形态对照附三张单人改版立绘。旧档案曾附经典旗舰图，甶丶于 12 月 29 日确认该图出自 ZipZipPipe。 [Gemini 十三形态](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM 对照与立绘](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 Gemini Pro 校园制服的两次投稿已核对为同一张 PNG。保留一个条目并附两次投稿及蓝色大肥鱼的收录页。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#qinv-gemini-school-uniform-source) · [校验记录](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 

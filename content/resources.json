@@ -231655,22 +231655,23 @@
     {
       "id": "fuh-glm-three-forms-comparison",
       "category": "sources",
-      "publisher": "甶丶",
-      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_GLM%E4%B8%89%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
       "title": {
         "zh": "GLM 娘 · 甶丶三形态对照",
-        "en": "GLM Girl · 甶丶’s Three-Form Comparison",
-        "ja": "GLM 娘 · 甶丶の三形態比較"
+        "en": "GLM Girl · Three variants by 甶丶",
+        "ja": "GLM 娘 · 甶丶の3形態比較"
       },
+      "sourceTitle": "GLM 智谱娘（狐耳女仆 · 3 档）衍生改版说明",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_GLM%E4%B8%89%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "publisher": "甶丶",
       "summary": {
-        "zh": "甶丶的三形态对照图展示 GLM-Flash、GLM-5.4 和 GLM-5.5。条目另附三款单人立绘，以及未入合照的经典旗舰造型。原角色设计署名 ZipZipPipe。",
-        "en": "甶丶’s lineup shows GLM-Flash, GLM-5.4 and GLM-5.5. The entry also links their individual portraits and the classic flagship design, which is separate from the lineup. Original character design by ZipZipPipe.",
-        "ja": "甶丶の比較図には GLM-Flash、GLM-5.4、GLM-5.5 が登場します。単体の立ち絵3点と、比較図に含まれないクラシック旗艦版も掲載。原キャラクターデザインは ZipZipPipe。"
+        "zh": "固定版收录 GLM-Flash、GLM-5.4、GLM-5.5 的并排图与三张单独立绘。作者在 v1.65 说明中确认旧目录的经典旗舰图是 ZipZipPipe 原画，并从衍生区撤下。原画入口指向《AI娘化》第 7 张。GLM-5.5 是作者的前瞻设计。",
+        "en": "The pinned edition links the GLM-Flash, GLM-5.4 and GLM-5.5 lineup and three individual portraits. In v1.65, the artist identified the older flagship file as ZipZipPipe’s original and removed it from the variant folder. The original link points to page 7 of AI娘化. GLM-5.5 is a speculative design.",
+        "ja": "固定版の比較図と単体立ち絵3点に GLM-Flash、GLM-5.4、GLM-5.5 を収録。作者は v1.65 で旧版の旗艦イラストが ZipZipPipe の原画だと確認し、派生作品フォルダから削除しました。原画は「AI娘化」の7枚目から確認できます。GLM-5.5 は先行イメージです。"
       },
       "rights": {
-        "zh": "ZipZipPipe 原设，甶丶绘制衍生形态。发布说明要求保留双方署名，并将衍生图按 CC BY-NC-SA 4.0 共享。目录提供作者的固定版图档。",
-        "en": "Original design by ZipZipPipe and variants by 甶丶. The publication credits both creators and states CC BY-NC-SA 4.0 for the variant artwork. The catalog links to the pinned file.",
-        "ja": "キャラクター原案は ZipZipPipe、派生形態は 甶丶。公開時の説明では両者のクレジットを求め、派生画像に CC BY-NC-SA 4.0 を明記しています。図鑑は固定版の画像にリンクします。"
+        "zh": "原设 ZipZipPipe，改版绘制甶丶。甶丶对其有权许可的衍生图注明 CC BY-NC-SA 4.0，禁止商用。ZipZipPipe 原作按作者的署名和非商用条件使用，改绘许可仍待核。本站提供固定版链接。",
+        "en": "Original design by ZipZipPipe and variants by 甶丶. 甶丶 states CC BY-NC-SA 4.0 for derivative artwork they can license and prohibits commercial use. ZipZipPipe’s original terms require credit and noncommercial use. Broader adaptation permission remains unverified. The atlas links to the pinned release.",
+        "ja": "原案は ZipZipPipe、派生版は甶丶。甶丶が許諾できる派生画像は CC BY-NC-SA 4.0 で、商用利用は不可。ZipZipPipe の原画は著作者名の明記と非商用利用が条件で、改変許可は未確認です。図鑑は固定版へのリンクを掲載します。"
       },
       "usage": "source-only",
       "downloadable": false,
@@ -231681,20 +231682,15 @@
         "result": "metadata-verified",
         "method": "isolated-headless-google-chrome",
         "httpStatus": 200,
-        "attemptedAt": "2026-12-15T08:40:56.702Z",
-        "scope": "Inspected the pinned 3550 × 2100 image and read the author’s design notes and terms. The source credits ZipZipPipe for the initial GLM Girl design and 甶丶 for these variants. The atlas links to the pinned artwork."
+        "attemptedAt": "2026-12-30T07:44:45.688Z",
+        "scope": "Verified the pinned artwork against the Git tree, author inventory and SHA-256 list. Read the edition-specific credits and rights separately from the upstream work. Version names are fan-design labels. The atlas links to the creator archive."
       },
       "evidence": {
-        "path": "content/research/2026-12-15/fuh-glm-three-forms-comparison.json",
-        "kind": "browser-metadata-extract",
-        "sha256": "644752273e43d28ab401fbf17db93431f3d358329f61ebbe8fa3937854d76c39"
+        "path": "content/research/2026-12-30/fuh-glm-three-forms-comparison-provenance.json",
+        "sha256": "009335a6d00618ecde29b00551e6f148e9fc8add0a28551de6771bbed39a00aa",
+        "kind": "browser-metadata-extract"
       },
       "relations": [
-        {
-          "role": "design-notes",
-          "title": "GLM · 衍生改版说明",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/%E8%AF%B4%E6%98%8E.md"
-        },
         {
           "role": "original-character",
           "title": "ZipZipPipe · AI娘化 · #7",
@@ -231702,38 +231698,43 @@
         },
         {
           "role": "artwork-terms",
-          "title": "版权与授权",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md"
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L12"
         },
         {
           "role": "source-changelog",
-          "title": "v1.32.1 · CHANGELOG.md",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/CHANGELOG.md"
+          "title": "v1.65",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/c1a2a6a364236e118d15d25871c3b8124e344165"
         },
         {
-          "role": "creator-variant-portrait",
-          "title": "甶丶 · GLM-Flash",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_flash_%E7%AB%8B%E7%BB%98.png"
+          "role": "design-notes",
+          "title": "GLM 智谱娘（狐耳女仆 · 3 档）衍生改版说明",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/%E8%AF%B4%E6%98%8E.md"
         },
         {
-          "role": "creator-variant-portrait",
-          "title": "甶丶 · GLM flagship",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_%E6%97%97%E8%88%B0_%E7%AB%8B%E7%BB%98.png"
-        },
-        {
-          "role": "creator-variant-portrait",
+          "role": "creator-file",
           "title": "甶丶 · GLM-5.4",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_5_4_%E7%AB%8B%E7%BB%98.png"
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_5_4_%E7%AB%8B%E7%BB%98.png"
         },
         {
-          "role": "creator-variant-portrait",
+          "role": "creator-file",
           "title": "甶丶 · GLM-5.5",
-          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_5_5_%E7%AB%8B%E7%BB%98.png"
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_5_5_%E7%AB%8B%E7%BB%98.png"
         },
         {
-          "role": "atlas-source-review",
-          "title": "AI Moe Atlas · Four GLM portraits",
-          "url": "https://github.com/SelinLee/ai-moe-atlas/blob/main/content/research/2026-12-16/fuh-glm-four-variant-portraits.json"
+          "role": "creator-file",
+          "title": "甶丶 · GLM-Flash",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/glm_flash_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "earlier-design-edition",
+          "title": "甶丶 · 12-15 对照档案",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_GLM%E4%B8%89%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png"
+        },
+        {
+          "role": "attribution-correction",
+          "title": "甶丶 · GLM 旗舰原画归属更正",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/glm/%E8%AF%B4%E6%98%8E.md?plain=1#L9"
         }
       ]
     },
@@ -292256,6 +292257,163 @@
           "role": "related-creator-publication",
           "title": "甶丶 · Ant Ling v1.69",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A7%92%E8%89%B2/ling/%E8%AE%BE%E5%AE%9A.md"
+        }
+      ]
+    },
+    {
+      "id": "fuh-deepseek-v167-two-forms-comparison",
+      "category": "sources",
+      "title": {
+        "zh": "鲸鱼女仆 · 甶丶的 Flash 与 Pro 双形态",
+        "en": "Whale Maid · Flash and Pro designs by 甶丶",
+        "ja": "クジラメイド · 甶丶の Flash と Pro の2形態"
+      },
+      "sourceTitle": "DeepSeek 娘（鲸鱼女仆 · 双档）衍生改版说明",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/deepseek/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_DeepSeek%E5%8F%8C%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "publisher": "甶丶",
+      "summary": {
+        "zh": "甶丶以鲸鱼女仆为基础翻新 V4.1-Flash，新增 V4 Pro 形态。作者档案附两张透明立绘、3000 × 2160 并排图和旧版 Flash。形态名称沿用作者发布的同人设定。",
+        "en": "甶丶 reworked V4.1-Flash and added a V4 Pro design based on the Whale Maid. The artist’s release includes two transparent portraits, a 3000 × 2160 lineup, and the archived Flash portrait. The version names are the artist’s fan-design labels.",
+        "ja": "甶丶がクジラメイドをもとに V4.1-Flash を描き直し、V4 Pro を追加しました。透過立ち絵2点、3000 × 2160 の比較図、旧版 Flash を確認できます。各名称は作者の二次創作の設定名です。"
+      },
+      "rights": {
+        "zh": "原设上善无形，女仆版设计 ZipZipPipe，改版绘制甶丶。甶丶对其有权许可的衍生图注明 CC BY-NC-SA 4.0 与禁止商用。上游两张原作按各自出处的署名及许可说明核对。图鉴提供固定版链接。",
+        "en": "Credit 上善无形 for the original, ZipZipPipe for the maid design, and 甶丶 for these variants. 甶丶 states CC BY-NC-SA 4.0 and prohibits commercial use for the derivative artwork they can license. The two upstream designs have their own attribution and terms. The atlas links to the pinned release.",
+        "ja": "原案は上善无形、メイド版は ZipZipPipe、派生版は甶丶。甶丶が許諾できる派生画像は CC BY-NC-SA 4.0 で、商用利用は不可。元の2枚のクレジットと条件は各掲載元をご確認ください。図鑑は固定版へのリンクを掲載します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T07:44:45.688Z",
+        "scope": "Verified the pinned artwork against the Git tree, author inventory and SHA-256 list. Read the edition-specific credits and rights separately from the upstream work. Version names are fan-design labels. The atlas links to the creator archive."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/fuh-deepseek-v167-two-forms-comparison-provenance.json",
+        "sha256": "251cd3552c5c5546088d6d27e5374ffad24d339541bc59c5e17cee65f74d2fde",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化 · #1, 2",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L12"
+        },
+        {
+          "role": "source-changelog",
+          "title": "v1.67",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/913fbcd265e5f40dfe272360096fc30c66f4ee2e"
+        },
+        {
+          "role": "design-notes",
+          "title": "DeepSeek 娘（鲸鱼女仆 · 双档）衍生改版说明",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/deepseek/%E8%AF%B4%E6%98%8E.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "甶丶 · V4.1-Flash",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/deepseek/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/deepseek_flash_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "甶丶 · V4 Pro",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/deepseek/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/deepseek_v4_pro_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "earlier-design-edition",
+          "title": "甶丶 · Flash · 11-25 archive",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/deepseek/03_%E6%97%A7%E7%89%88Flash%E5%BD%92%E6%A1%A3_1230/deepseek_flash_%E7%AB%8B%E7%BB%98_%E6%97%A7%E7%89%88_1125.png"
+        },
+        {
+          "role": "original-character",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "original-artwork-terms",
+          "title": "ZipZipPipe · 鲸鱼娘素材来源与使用声明",
+          "url": "https://www.bilibili.com/opus/1231980045693616162"
+        }
+      ]
+    },
+    {
+      "id": "fuh-grok-v166-two-forms-comparison",
+      "category": "sources",
+      "title": {
+        "zh": "Grok 娘 · 甶丶的日蚀双形态",
+        "en": "Grok Girl · Two eclipse designs by 甶丶",
+        "ja": "Grok 娘 · 甶丶の日食モチーフ2形態"
+      },
+      "sourceTitle": "Grok 娘（黑洞与日蚀 · Grok 4.8 / Grok 5 预判双档）衍生改版说明",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/grok/02_%E5%AE%B6%E6%97%8F%E5%AF%B9%E6%AF%94%E5%9B%BE/%E9%A2%84%E8%A7%88_Grok%E5%8F%8C%E6%A1%A3%E5%B9%B6%E6%8E%92%E5%AF%B9%E6%AF%94.png",
+      "publisher": "甶丶",
+      "summary": {
+        "zh": "甶丶以 ZipZipPipe 的 Grok 原设为基础，绘制两张透明立绘和 2750 × 2050 并排图。Grok 4.8 与 Grok 5 是作者的前瞻设计名。ZipZipPipe 原图见《AI娘化》第 8 张。",
+        "en": "甶丶 based two transparent portraits and a 2750 × 2050 lineup on ZipZipPipe’s Grok design. Grok 4.8 and Grok 5 are speculative designs named by the artist. See page 8 of AI娘化 for ZipZipPipe’s original.",
+        "ja": "甶丶が ZipZipPipe の Grok 原案をもとに、透過立ち絵2点と 2750 × 2050 の比較図を制作。Grok 4.8 と Grok 5 は作者の先行イメージの名称です。ZipZipPipe の原画は「AI娘化」の8枚目にあります。"
+      },
+      "rights": {
+        "zh": "原设 ZipZipPipe，改版绘制甶丶。甶丶对其有权许可的衍生图注明 CC BY-NC-SA 4.0，禁止商用。ZipZipPipe 原作按作者的署名和非商用条件使用，改绘许可仍待核。本站提供固定版链接。",
+        "en": "Original design by ZipZipPipe and variants by 甶丶. 甶丶 states CC BY-NC-SA 4.0 for derivative artwork they can license and prohibits commercial use. ZipZipPipe’s original terms require credit and noncommercial use. Broader adaptation permission remains unverified. The atlas links to the pinned release.",
+        "ja": "原案は ZipZipPipe、派生版は甶丶。甶丶が許諾できる派生画像は CC BY-NC-SA 4.0 で、商用利用は不可。ZipZipPipe の原画は著作者名の明記と非商用利用が条件で、改変許可は未確認です。図鑑は固定版へのリンクを掲載します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "publicationDateBasis": "creator-changelog",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T07:44:45.688Z",
+        "scope": "Verified the pinned artwork against the Git tree, author inventory and SHA-256 list. Read the edition-specific credits and rights separately from the upstream work. Version names are fan-design labels. The atlas links to the creator archive."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/fuh-grok-v166-two-forms-comparison-provenance.json",
+        "sha256": "6308d3f6cae6d36a167c383364907d48841f5410107c52d54fa06b438602a2b4",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化 · #8",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L12"
+        },
+        {
+          "role": "source-changelog",
+          "title": "v1.66",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/214c66de8c60ba0cf7961e6d02257fecc0b10042"
+        },
+        {
+          "role": "design-notes",
+          "title": "Grok 娘（黑洞与日蚀 · Grok 4.8 / Grok 5 预判双档）衍生改版说明",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/grok/%E8%AF%B4%E6%98%8E.md"
+        },
+        {
+          "role": "creator-file",
+          "title": "甶丶 · Grok 4.8",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/grok/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/grok_4_8_%E7%AB%8B%E7%BB%98.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "甶丶 · Grok 5",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/grok/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/grok_5_%E7%AB%8B%E7%BB%98.png"
         }
       ]
     }

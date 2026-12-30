@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · GLM 旗艦版の出典を訂正し、クジラメイドと Grok の派生設定を収録
+
+甶丶は旧版の GLM 旗艦立ち絵が ZipZipPipe の原画だと確認し、v1.65 で派生作品フォルダから削除しました。図鑑の原画リンクは「AI娘化」の7枚目を案内します。現行比較図は甶丶による GLM-Flash、GLM-5.4、GLM-5.5 の3形態です。 [GLM 比較図とクレジット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)
+
+甶丶のクジラメイド Flash・Pro と、日食をモチーフにした Grok の2形態を追加しました。比較図3点と旧版 Flash 1点を含む計11点を照合し、固定版、寸法、SHA-256 を記録しています。Grok 4.8、Grok 5、GLM-5.5 は先行イメージです。各項目から原案と派生版の著作者、利用条件を確認できます。 [クジラメイドの2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-deepseek-v167-two-forms-comparison) · [Grok の日食モチーフ2形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-grok-v166-two-forms-comparison)
+
 ### 2026-12-30 · Ant Ling の新版原画、LingGuang の原設定、NotebookLM 関連記事4本のカバー
 
 甶丶の v1.69 版から、Ant Ling 13点と LingGuang 11点、計24点の原画を確認しました。Ant Ling の新版立ち絵や三面図、LingGuang の原設定、4050 × 1960 の姉妹の集合絵にリンクしました。画像ごとに固定版、寸法、SHA-256 を記録しています。作者が許諾できる部分には CC BY-NC-SA 4.0 が適用されます。ブランド標章には個別の条件があります。アーカイブの配布物は確認済みの旧版4点です。 [Ant Ling 原画一覧](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [LingGuang 原設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-lingguang-v169-original)
@@ -1456,7 +1462,7 @@ IceLeach の大肥魚の口調設定に、作者が参照した ZipZipPipe の�
 
 IceLeach の大肥魚の口調設定、キャラクターノート、場面別の台詞例を収録。固定版原文へのリンクを掲載し、転載条件は確認中です。 [IceLeach · 大肥魚の口調](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
-甶丶による Gemini の集合絵と単体の立ち絵13点を収録。Argon、Carbon、Hydrogen の派生版は ZipZipPipe の各原案と相互に参照できます。GLM の比較図には、集合絵に含まれないクラシック旗艦版を含む単体の立ち絵4点を追加しました。 [Gemini の13形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM の比較図と立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)
+甶丶による Gemini の集合絵と単体の立ち絵13点を収録。Argon、Carbon、Hydrogen の派生版は ZipZipPipe の各原案と相互に参照できます。GLM の比較図には派生版の単体立ち絵3点があります。旧アーカイブに併記された旗艦版については、12月29日に甶丶が ZipZipPipe の原画であると確認しました。 [Gemini の13形態](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM の比較図と立ち絵](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 Gemini Pro の制服を投稿した2件の PNG が一致。1つの項目に両方の投稿と藍色大肥魚の掲載先を案内。 [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#qinv-gemini-school-uniform-source) · [確認記録](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 

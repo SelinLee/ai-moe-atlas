@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · GLM flagship attribution corrected and Whale Maid and Grok variants documented
+
+甶丶 confirmed that the older GLM flagship illustration was by ZipZipPipe and removed it from the derivative folder in v1.65. The atlas now points to page 7 of AI娘化 for the original. The current lineup shows 甶丶’s GLM-Flash, GLM-5.4, and GLM-5.5 variants. [GLM lineup and credits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)
+
+Added source links for 甶丶’s Flash and Pro Whale Maid designs and two eclipse-themed Grok designs. The review covers 11 images, including three lineup covers and an earlier Flash portrait, with pinned revisions, dimensions, and SHA-256. Grok 4.8, Grok 5, and GLM-5.5 are labeled speculative fan designs. Each entry credits the original and derivative artists and links their respective terms. [Whale Maid designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-deepseek-v167-two-forms-comparison) · [Grok eclipse designs](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-grok-v166-two-forms-comparison)
+
 ### December 30, 2026 · Updated Ant Ling artwork, original LingGuang designs, and four NotebookLM article covers
 
 Verified 24 original images in FUZHU’s v1.69 release, 13 for Ant Ling and 11 for LingGuang. The atlas links to Ant Ling’s updated standees and turnarounds, LingGuang’s original design notes, and the 4050 × 1960 portrait of the sisters. Each image has a pinned revision, dimensions, and SHA-256. CC BY-NC-SA 4.0 covers the parts the artist can license. Brand marks have separate terms. The archive download contains four previously reviewed images. [Ant Ling gallery](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [LingGuang design notes](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-lingguang-v169-original)
@@ -1456,7 +1462,7 @@ IceLeach’s Fat Fish voice guide links a Whale Girl illustration from the ZipZi
 
 Added links to IceLeach’s pinned Fat Fish voice guide, character notes and sample dialogue. The text’s redistribution terms remain unconfirmed. [IceLeach’s Fat Fish voice guide](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#iceleach-fat-fish-persona-reference)
 
-Added 甶丶’s Gemini lineup and all 13 individual portraits. The Argon, Carbon and Hydrogen derivatives link back to ZipZipPipe’s respective designs. The GLM comparison now links all four individual portraits, including the classic flagship design outside the lineup. [Gemini lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM comparison and portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)
+Added 甶丶’s Gemini lineup and all 13 individual portraits. The Argon, Carbon and Hydrogen derivatives link back to ZipZipPipe’s respective designs. The GLM comparison links three individual variants. The older archive also listed the classic flagship portrait, which 甶丶 identified as ZipZipPipe’s original on December 29. [Gemini lineup](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-gemini-thirteen-forms-comparison) · [GLM comparison and portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)
 
 The two Gemini Pro school uniform submissions contain an identical PNG. A single catalog entry links both submissions and the Blue Fat Fish archive entry. [Qinv · Gemini Pro](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#qinv-gemini-school-uniform-source) · [Verification](../content/research/2026-12-15/qinv-school-uniform-submission-dedup.json)
 
