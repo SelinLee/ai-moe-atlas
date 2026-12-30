@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV141sB6pEDs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV141sB6pEDs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:45.218Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "50be3467bfbadc4ec44b7d9a0ee656a2b5ac88bc782dc9cc00065782bd862b80",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV141sB6pEDs",
+    "title": "【第十一集】人类消失后，深度思考三百年的大肥鱼能够拯救世界吗？",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1794916230,
+    "duration": 516
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/61bd079468617df71cdfd2d9457b472d8a51f076.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:45.273Z",
+    "bytes": 163389,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "71cdc6a999f22d396228708e254ee8341af23234c7bb8f12cf163cb41d270d2d",
+    "sha1": "61bd079468617df71cdfd2d9457b472d8a51f076",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 11
+  }
+}

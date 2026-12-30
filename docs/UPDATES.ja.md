@@ -4,6 +4,10 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · 期限を迎えた高評価の再確認
+
+確認時期を迎えた103件のうち100件で公式の累計高評価数を更新しました。取得制限の応答があった3件は直近の有効値を保持し、今回の応答も記録しています。GitHub の README には上位10件、サイトには全3,294件を掲載しています。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [高評価の確認記録](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)
+
 ### 2026-12-29 · NotebookLM の挿絵を追加し、画像別に利用条件を申告できるようにしました
 
 HIRO3 は Gemini Notebook を「自分だけの資料室」にたとえています。1400 × 934 の挿絵2点と1983 × 793 の表紙9点へのリンクを追加しました。各話の縮小画像と表紙は合わせて1点としています。既存の23点のハッシュは変わらず、3記事の公開コメントと返信29件にも許諾は見当たりませんでした。 [HIRO3・机の向こうの小さな司書](https://selinlee.github.io/ai-moe-atlas/ja/characters/hiro3-gemini-notebook/#creator-gallery) · [画像ごとの確認記録](../content/research/2026-12-29/notebooklm-image-rights.json)
@@ -17,6 +21,14 @@ HIRO3 は Gemini Notebook を「自分だけの資料室」にたとえていま
 商湯日日新娘のちびキャラから 464 × 464 ピクセルを透明度ごと保ち、下に作者名を添えました。CC BY-NC-SA 4.0 で非営利掲載し、素材集には含めません。代表画像の掲載は61組になりました。 [商湯日日新娘・ファンタジー版ちびキャラ](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-sensenova/#avatar-detail) · [作者の許諾とクレジット条件](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
 
 キャラクター14件と原画20点の出典を追加。NotebookLM は新たに5種類10点と MeiMei の挿絵1点を追加し、既存12点の SHA-256 は一致しました。残り9点は YG の司書と同じ記事の挿絵です。木村一樹の「AI生徒会」から12月17日〜28日の4コマ10本を投稿順に収録し、第2話と「大掃除」を会計の NotebookLM に関連付けました。話数は作者が明記した3本だけに付けています。 [NotebookLM の9種類を比較](https://selinlee.github.io/ai-moe-atlas/ja/models/?q=NotebookLM) · [YG の10人図鑑](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#yg-ten-ai-portraits) · [AI生徒会の4コマ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics&q=prince-council) · [原画と再確認の記録](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
+### 2026-12-29 · 作者の合集3組と個別投稿26本
+
+织-梦-机の「哦，鲸鲸」、奶糕兽の「おかえり」、VKmich16 の「大きな魚の小劇場」から、計35本を作者の掲載順で案内します。既収録9本に合集へのリンクを追加し、新規26本の元投稿カバーと公式の累計高評価数を確認しました。全ランキングは3,294本です。 [「哦，鲸鲸」](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-zhi-meng-ji-oh-whale-playlist) · [「おかえり」](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-naigaoshou-welcome-home-playlist) · [「大きな魚の小劇場」](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-vkmich16-fat-fish-skits-playlist) · [高評価の記録](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-creator-series.json)
+
+「おかえり」と「大きな魚の小劇場」は作者の合集カバーを確認しました。「哦，鲸鲸」の合集カバーはプラットフォームの既定画像で、一覧の最初の投稿から画像を案内しています。「人類が消えた後」の長編総集編は現在1パートです。本編、最終話、番外編は作者の合集から個別に開けます。 [カバーの出典](../content/research/2026-12-29/december-29-creator-collection-cover-observations.json) · [総集編の確認記録](../content/research/2026-12-29/naigaoshou-welcome-home-compilation-and-parts.json)
+
+「蓝色奇迹」のカバーは既定画像、MiMo うさぎ娘のランキング解説は空白画像のままです。確認済みの最初のフレームを引き続き案内しています。今回は既収録の定期再確認対象がありません。 [カバーの再確認](../content/research/2026-12-29/december-29-two-upload-cover-gap-rechecks.json)
 
 ### 2026-12-29 · 商湯日日新娘の原画と既収録25件のカバー確認
 

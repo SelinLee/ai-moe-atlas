@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ub4g6EEnY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ub4g6EEnY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:42.915Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "0827de7d764909ace099c79dc3531101e0cb3626aacc9816c72e719a25ce2a2e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1ub4g6EEnY",
+    "title": "【第七集】人类消失后，被遗忘的旧版本",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793699051,
+    "duration": 996
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/befb5cf1fc8987b6c0bf55d6e9101b36cb9121ff.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:42.967Z",
+    "bytes": 231160,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "314fe73bb77f993f18b79828d4567c9889359e12621485714aa2c82f543f1062",
+    "sha1": "befb5cf1fc8987b6c0bf55d6e9101b36cb9121ff",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 7
+  }
+}

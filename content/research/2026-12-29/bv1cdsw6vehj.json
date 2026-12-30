@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CDsw6VEhj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CDsw6VEhj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:38.183Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "0355da0262db3150e7e4fbded588ca5632ac24420a4b6858fadd76170de0352d",
+  "descriptionSha256": "30dc7a281497c692a8c8a48e606837f2f9b7e759c15ddad7bb9c0aab48b8c1f9",
+  "metadata": {
+    "bvid": "BV1CDsw6VEhj",
+    "title": "肥鱼：“来来来，队友把麦开开”（和善）",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1794802009,
+    "duration": 32
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c6337496649fcf9128718bed999ad0dc7607fa5d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:38.256Z",
+    "bytes": 127309,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "466abbef788e95ce15ea5381ebd5f9e932204c43c573d935d361a6714668f9fe",
+    "sha1": "c6337496649fcf9128718bed999ad0dc7607fa5d",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 4
+  }
+}

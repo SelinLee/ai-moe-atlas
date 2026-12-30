@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1NkWt6QEvd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NkWt6QEvd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:43.937Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "3088a1ceaccf7104a6064defde203f0c74a0d4b52893feb70f9a92711f5f88ad",
+  "descriptionSha256": "e9befe41b44c9c8cf9202fb26a674e3cc864bf794020c32520000c95529c9aea",
+  "metadata": {
+    "bvid": "BV1NkWt6QEvd",
+    "title": "【第九集】人类消失后，来自宇宙的回响",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1794216406,
+    "duration": 810
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/23d5521df9e95d26ba2a63fce9f31b2dc44c1f5d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:44.039Z",
+    "bytes": 240352,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "07e377dc0ea37eda000a15c4019aab42d966a9ca421b6339cbb6f2d786fd8a72",
+    "sha1": "23d5521df9e95d26ba2a63fce9f31b2dc44c1f5d",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 9
+  }
+}

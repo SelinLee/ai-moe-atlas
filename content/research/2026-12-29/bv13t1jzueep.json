@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV13T1JzuEep/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13T1JzuEep",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:46.275Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "ec238099aa7fcba619090c44f49816397bedd0724ebca215ed1711756a02942e",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV13T1JzuEep",
+    "title": "【肥鱼小剧场】计划通大肥鱼",
+    "owner": {
+      "name": "VKmich16",
+      "mid": 1836020534
+    },
+    "pubdate": 1795708190,
+    "duration": 23
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/71bc3b599acfdab942da47c84e743e5fa8353de5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:46.518Z",
+    "bytes": 276609,
+    "width": 1440,
+    "height": 810,
+    "format": "jpeg",
+    "sha256": "0119d43b41d8f7b847b4d47500079deb1c1a3da40f71296438c6b63444f7ee54",
+    "sha1": "71bc3b599acfdab942da47c84e743e5fa8353de5",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425478,
+    "url": "https://space.bilibili.com/1836020534/lists/9425478?type=season",
+    "position": 2
+  }
+}

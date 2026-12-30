@@ -4,6 +4,10 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 到期点赞复查
+
+复查 103 条到期投稿，更新 100 条官方累计点赞。另 3 条投稿因平台返回受限状态，保留上次有效快照并记录本次响应。GitHub 首页展示前十名，网站完整榜单共 3,294 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [点赞快照](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)
+
 ### 2026-12-29 · NotebookLM 新增一组插画和逐图用途确认入口
 
 HIRO3 的图鉴把 Gemini Notebook 比作一间私人资料室。新增两张 1400 × 934 的插画和九张 1983 × 793 的封面。每期封面与网页缩图按同一作品记录。原有 23 张图的校验值未变，三篇文章下的 29 条评论和回复中也未见授权。 [HIRO3 · 书桌后的小司书](https://selinlee.github.io/ai-moe-atlas/zh/characters/hiro3-gemini-notebook/#creator-gallery) · [逐图核验记录](../content/research/2026-12-29/notebooklm-image-rights.json)
@@ -17,6 +21,14 @@ HIRO3 的图鉴把 Gemini Notebook 比作一间私人资料室。新增两张 14
 商汤日日新娘采用 464 × 464 的玄幻 Q 版局部，保留原透明像素，另在画面下排印作者名。按 CC BY-NC-SA 4.0 非商业展示，不进下载包。现有 61 个家族可直接查看代表形象。 [商汤日日新娘 · 玄幻 Q 版](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-sensenova/#avatar-detail) · [作者许可与署名要求](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
 
 新增 14 个角色条目，核对 20 张作者原图。NotebookLM 新增 5 个版本的 10 张图，另补一张 MeiMei 的读书插图。已有 12 张的 SHA-256 未变。另 9 张是 YG 同篇图鉴中的其他 AI，均按作者原文的图位分别链接。木村一樹的《AI 生徒会》收录 12 月 17 日至 28 日间的 10 篇四格，其中第 2 话和《大扫除》关联到会计版 NotebookLM。仅给作者明确编号的三篇标话数。 [比较 NotebookLM 的 9 个版本](https://selinlee.github.io/ai-moe-atlas/zh/models/?q=NotebookLM) · [YG 的十人图鉴](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#yg-ten-ai-portraits) · [AI 生徒会四格](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics&q=prince-council) · [原图与复核记录](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
+### 2026-12-29 · 三套作者合集与 26 条分集
+
+按作者顺序接入织-梦-机《哦，鲸鲸》、奶糕兽《欢迎回家》和 VKmich16《大肥鱼小剧场》，共 35 条投稿。9 条已收录作品补上合集回链。新增 26 条作品，逐条核对原投稿封面和官方累计点赞，全榜增至 3,294 条。 [《哦，鲸鲸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-zhi-meng-ji-oh-whale-playlist) · [《欢迎回家》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-naigaoshou-welcome-home-playlist) · [《大肥鱼小剧场》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-vkmich16-fat-fish-skits-playlist) · [点赞快照](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-creator-series.json)
+
+《欢迎回家》和《大肥鱼小剧场》已核对作者合集封面。《哦，鲸鲸》的合集封面为平台占位图，目录标明配图来自合集首条投稿。更正《人类消失后》的长篇合辑说明，原投稿当前为单 P，正篇、大结局与番外可从作者合集中分别打开。 [封面来源](../content/research/2026-12-29/december-29-creator-collection-cover-observations.json) · [长篇合辑核验](../content/research/2026-12-29/naigaoshou-welcome-home-compilation-and-parts.json)
+
+《蓝色奇迹》与 MiMo 兔娘的榜单解说仍分别返回占位图和空白图，可通过此前核验的首帧入口查看配图。已有榜单按期复查，本轮无到期项。 [封面复查](../content/research/2026-12-29/december-29-two-upload-cover-gap-rechecks.json)
 
 ### 2026-12-29 · 商汤日日新娘原设与 25 条既有封面的出处复核
 

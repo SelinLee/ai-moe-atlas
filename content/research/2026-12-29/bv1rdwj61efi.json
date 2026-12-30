@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rDWj61EFi/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rDWj61EFi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:36.345Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "21aa8ca1dd667ce1ad175e2dce1f88cef86f487ff01420be74f04c33cde1b477",
+  "descriptionSha256": "74d20f138da82c835ed6277f2b6454153870a5dad7fc7b4af6ed68d10671d0f4",
+  "metadata": {
+    "bvid": "BV1rDWj61EFi",
+    "title": "突然喊你生物爹的叛逆鲸鲸一定是为了...",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1794362934,
+    "duration": 22
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a858e32ef302ed967cc02c542e19f48ea07227ed.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:36.456Z",
+    "bytes": 144493,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "19f920a31dc930476b3b3d10fcf27b3281089f2d839cbb04b4aa477ae2394432",
+    "sha1": "a858e32ef302ed967cc02c542e19f48ea07227ed",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 1
+  }
+}

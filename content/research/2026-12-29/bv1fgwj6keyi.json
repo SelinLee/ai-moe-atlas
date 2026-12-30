@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1FGWj6kEyi/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1FGWj6kEyi",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:45.106Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "878d4d8eec50b19b263ce8db12d4919c6e57d9debb6ea0b5362ac5e96d1de319",
+  "descriptionSha256": "053e9b5a8df9928ee68e74ca3678ea3e6ae8a3a2c0704d94cad9496329d93fa1",
+  "metadata": {
+    "bvid": "BV1FGWj6kEyi",
+    "title": "【番外篇】小冰消失后，留下的宝物",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1794365355,
+    "duration": 241
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/d76de36a5098f431beb927fd5d5cdc2e00e58eb5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:45.228Z",
+    "bytes": 13422,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "sha256": "675a2f73d8daa28cf34f7fba9ec8d80ce141964993764c151ff2e3365fbb8c41",
+    "sha1": "d76de36a5098f431beb927fd5d5cdc2e00e58eb5",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 13
+  }
+}

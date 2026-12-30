@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Z3WZ6WEkn/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Z3WZ6WEkn",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:43.992Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "52b5f090268fa008d8ee561edede3ae03bdebc170774f70f870690297982358b",
+  "descriptionSha256": "0869506f0a15866795db94e882c177e5356cfb2ac778d6ae16026957a8c8b819",
+  "metadata": {
+    "bvid": "BV1Z3WZ6WEkn",
+    "title": "【第十集】人类消失后，她回家了",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1794493400,
+    "duration": 839
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/575c6e32946b2d433b3f8825c39d6f7f38e67100.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:44.067Z",
+    "bytes": 310334,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "b8a107079b52a68b566e6ab5748e1f0e3cce5664e7ffee463dc63c74a57f4159",
+    "sha1": "575c6e32946b2d433b3f8825c39d6f7f38e67100",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 10
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1q1nd6rEjC/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q1nd6rEjC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:41.624Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "f62d26fc04f4a542081e211f206faac0fbfad14caee3a43fdf86276701dac4ca",
+  "descriptionSha256": "82f894f9ab4206eb3e1681ea0b2a05f25f61c5eec9f43968d3aacbf638bc1e03",
+  "metadata": {
+    "bvid": "BV1q1nd6rEjC",
+    "title": "【第二集】人类消失后，大肥鱼终于迈出了那一步，以后她会见到更多的风景",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793006295,
+    "duration": 265
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/134da01f550bac9a8abfa23e25cd83b9b7c29909.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:41.700Z",
+    "bytes": 214834,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "912885a44942a67ec2f9fd8c7d107f903300a4808f2a8571ed11fc050aa5e48d",
+    "sha1": "134da01f550bac9a8abfa23e25cd83b9b7c29909",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 2
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1JiSxzEE1R/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JiSxzEE1R",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:40.581Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "40fbeb50723eb95639d625330aa722e718c1a70974b91569fa6b51b4d30d69c1",
+  "descriptionSha256": "847e566747aab1fbab02143b22ed30cfd0014c37b580db16346da3ab995dc8f9",
+  "metadata": {
+    "bvid": "BV1JiSxzEE1R",
+    "title": "被大肥鱼单通第一人...（和大肥鱼的日常战斗）",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1798105043,
+    "duration": 135
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/efca35a3d10537087be249e616fd03b33a47cfce.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:40.604Z",
+    "bytes": 131214,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "047f4f7b0d461bd68f92707a84b9944cdeb3aef75fe2a07edd6c9674d80c5001",
+    "sha1": "efca35a3d10537087be249e616fd03b33a47cfce",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 17
+  }
+}

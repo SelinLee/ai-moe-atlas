@@ -36,7 +36,7 @@
 <table>
 <tr><th width="255">分类 · 数量</th><th width="645">代表作品与出处</th></tr>
 <tr><td><a id="characters"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=characters">🎨 角色</a></strong> 208</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-chatgpt/">ZipZipPipe 的 GPT</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qinv-gemini-pro/">Gemini Pro 立绘与表情</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/qibai-codex-dragon-girl/">绮白 · Codex 龙女</a></td></tr>
-<tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation">🎬 视频</a></strong> 3285</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">如果聊天窗口就是她的整个世界</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">大肥鱼的合租日常 S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">不情愿的龙</a></td></tr>
+<tr><td><a id="animations"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=animation">🎬 视频</a></strong> 3311</td><td><a href="https://www.bilibili.com/video/BV1xCai6aE9g/">如果聊天窗口就是她的整个世界</a> · <a href="https://www.bilibili.com/video/BV14F1uzPEPH/">大肥鱼的合租日常 S2</a> · <a href="https://www.bilibili.com/video/BV1B51XzkEVV/">不情愿的龙</a></td></tr>
 <tr><td><a id="personas"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=personas">💬 提示词</a></strong> 26</td><td><a href="https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/persona-modes/modes/glm_chan.md">GLM 狐娘</a> · <a href="https://note.com/links_lt/n/n601a51725cf0#8b424ee3-a095-4d6d-8294-6691d56f8d25">Namazu 日文设定</a> · <a href="https://github.com/whyever77/dafeiyu-astrbot/blob/64274354c4331591620a925b3df498725df4564f/persona/%E5%A4%A7%E8%82%A5%E9%B1%BC-%E4%BA%BA%E6%A0%BC.md">大肥鱼 QQ 聊天版</a></td></tr>
 <tr><td><a id="songs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=songs">🎵 歌曲</a></strong> 361</td><td><a href="https://www.bilibili.com/video/BV1fYpn6SEk9/">人是猫</a> · <a href="https://www.bilibili.com/video/BV14Cnu64ErL/">我的悲伤是水做的</a> · <a href="https://www.bilibili.com/video/BV1a84G6sEu6/">催眠师</a></td></tr>
 <tr><td><a id="stickers"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=stickers">💌 表情包</a></strong> 36</td><td><a href="https://www.bilibili.com/video/BV13xnt6QE6s/">雾雪的大肥鱼与 GPT 娘</a> · <a href="https://www.bilibili.com/opus/1264669110489317411">Gemini 猫娘</a> · <a href="https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/60091ab3050776d353af56223a97dc3b65451d73/README.md">MiniMax 娘 · 9 张群聊表情</a></td></tr>
@@ -44,7 +44,7 @@
 <tr><td><a id="rigs"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=rigs">🧩 模型</a></strong> 53</td><td><a href="https://www.bilibili.com/video/BV1djx46iEuH/">欧鲸鲸 Live2D</a> · <a href="https://www.aplaybox.com/details/model/j9z4quaACJV1">蓝色大肥鱼 MMD</a> · <a href="https://www.aplaybox.com/details/model/ayXkRzVflmnd">蓝色小肥鱼 VRM</a></td></tr>
 <tr><td><a id="desktop-pets"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=interactive">🐾 桌宠</a></strong> 342</td><td><a href="https://github.com/ccch1mneyyy/dsh-TUI/blob/bf8a23c717c7b066190ceb39420cb80614fbc184/README_ZH.md">Deepy 像素鲸鱼</a> · <a href="https://github.com/Panzer-Jack/Copiwaifu/blob/ce56b4cdae67e6a31e02ba4cb2e0159121664bd5/README.zh-CN.md">Copiwaifu</a> · <a href="https://github.com/izayoi-sanson/Kimi-musume-pet/blob/c38e55efb8a4d31a75997600d31f7e9f14a82fea/README.md">Kimi 娘任务提醒</a></td></tr>
 <tr><td><a id="references"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=references">🧸 本项目</a></strong> 46</td><td><a href="https://selinlee.github.io/ai-moe-atlas/zh/chibi/">三视图</a> · <a href="docs/DOODLE.zh.md">涂鸦头像</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/emotes/">表情包</a> · <a href="https://selinlee.github.io/ai-moe-atlas/zh/douyin/">抖音作品</a> · <a href="https://www.douyin.com/user/MS4wLjABAAAAa3lc_FI5WmPENMLwdN7Ij4r5iNxAM09Ny0rPcB2Ow4E">抖音主页</a> · <a href="https://space.bilibili.com/3706970263521942">B 站主页</a></td></tr>
-<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=sources">🔎 出处</a></strong> 693</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形的鲸鱼娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe 的 Gemini 家族</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラ的ヨシコ</a></td></tr>
+<tr><td><a id="sources"></a><strong><a href="https://selinlee.github.io/ai-moe-atlas/zh/collection/?category=sources">🔎 出处</a></strong> 696</td><td><a href="https://www.bilibili.com/opus/1231977657712771073">上善无形的鲸鱼娘</a> · <a href="https://www.bilibili.com/opus/1273349110528737288">ZipZipPipe 的 Gemini 家族</a> · <a href="https://note.com/chatgpt_ysd/n/n8f944ccfc36e">カワムラ的ヨシコ</a></td></tr>
 </table>
 
 <p><a id="contributors"></a>💗 <strong>社区贡献者</strong>　<a href="https://github.com/YukiTojo">@YukiTojo</a> <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/reiyuki-gemini-chan/">Gemini 酱</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/5">#5</a>　·　<a href="https://github.com/Me109K4C3">@Me109K4C3</a> <a href="https://selinlee.github.io/ai-moe-atlas/zh/characters/mk21-muse-miemie/">咩咩 · Meta Muse</a> <a href="https://github.com/SelinLee/ai-moe-atlas/issues/4">#4</a></p>
@@ -68,18 +68,18 @@
 
 | 排名 | 作品 | 发布者 | 累计点赞（北京时间） |
 | ---: | --- | --- | ---: |
-| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [478,316](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-29 13:04:14 |
-| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,595](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-29 13:04:14 |
-| 3 | [大肥鱼吃完白饭胜利结算 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [354,452](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-29 13:04:16 |
-| 4 | [大肥鱼喝大了](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [340,937](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-29 13:04:17 |
-| 5 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [339,019](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-29 13:04:16 |
-| 6 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [337,176](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-29 13:04:17 |
-| 7 | [小睦遇到一只跟她很像的大肥鱼](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,493](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-29 13:04:19 |
-| 8 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [275,583](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-29 13:04:18 |
+| 1 | [大肥鱼翻唱《人是猫》真完整版](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [478,623](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-30 15:04:43 |
+| 2 | [大肥鱼翻唱《人是猫》完整版](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,655](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-30 15:04:43 |
+| 3 | [大肥鱼吃完白饭胜利结算 · Minecraft 版](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [354,823](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-30 15:04:44 |
+| 4 | [大肥鱼喝大了](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [344,621](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-30 15:04:44 |
+| 5 | [大肥鱼，你怎么穿着 Claude 的衣服](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [339,142](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-30 15:04:46 |
+| 6 | [饿了好几个小时的大肥鱼](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [337,364](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-30 15:04:46 |
+| 7 | [小睦遇到一只跟她很像的大肥鱼](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,654](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-30 15:04:47 |
+| 8 | [DeepSeek 娘 Cos · 说不痛苦那是假的](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [275,833](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-30 15:04:47 |
 | 9 | [大肥鱼翻唱《One Last Kiss》](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 10 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [267,505](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-29 13:04:20 |
+| 10 | [雨爱 · 司凤版 · 大鲸鱼翻唱](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [267,892](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-30 15:04:48 |
 
-[#9](content/research/2026-12-29/bilibili-cumulative-likes-december-29-due-catalog.json) · 复查未取得新数据，沿用表中标注日期的点赞数
+[#9](content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json) · 复查未取得新数据，沿用表中标注日期的点赞数
 
 <!-- animation-ranking:end -->
 
@@ -94,10 +94,10 @@
 
 | 曲目 | 原曲 / 原唱 | 二创代表 | B 站点赞 |
 | --- | --- | --- | ---: |
-| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 478,316 |
+| [人是猫](https://selinlee.github.io/ai-moe-atlas/zh/songs/#humans-are-cats) | 张卡斯 · 洛天依 | 大肥鱼翻唱《人是猫》真完整版 | 478,623 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/zh/songs/#one-last-kiss) | 宇多田ヒカル | 大肥鱼翻唱《One Last Kiss》 | 271,357 |
-| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 267,505 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 251,856 |
+| [雨爱](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rainie-love) | 楊丞琳 · Rainie Yang | 雨爱 · 司凤版 · 大鲸鱼翻唱 | 267,892 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/zh/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | 奶龙与豆包《Trouble Maker》· Token 没啦 | 251,968 |
 | [Let Me Go · 大肥鱼摸鱼歌](https://selinlee.github.io/ai-moe-atlas/zh/songs/#let-me-go) | 星落落_oi | 大肥鱼单曲《Let Me Go》动画 PV | 140,686 |
 | [说谎的马卡龙](https://selinlee.github.io/ai-moe-atlas/zh/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | 大肥鱼翻唱《说谎的马卡龙》 | 125,358 |
 | [烂奇迹](https://selinlee.github.io/ai-moe-atlas/zh/songs/#rotting-miracle) | 杨羊烊Koi | 大肥鱼翻唱《烂奇迹》 | 116,565 |

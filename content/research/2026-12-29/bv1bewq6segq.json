@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bEWQ6sEGq/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bEWQ6sEGq",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:36.410Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "f18859c721d2f066da6fef4376874411f49fe0746a4a670d1b8e3fe849f7d3c0",
+  "descriptionSha256": "88a500a651453458ed9f70721298cbdd5534a4512ca90b4a22d2e6dbbd0356f2",
+  "metadata": {
+    "bvid": "BV1bEWQ6sEGq",
+    "title": "“多谢款待❤~”假装睡着后，平日里嚣张的鲸鲸终于露出了真面目。",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1794452996,
+    "duration": 21
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/324c36708b358834ec619a00dc12ad6dec794979.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:36.636Z",
+    "bytes": 113120,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "9878d3be19bbcd64c6e0174ff35c6dbfa7ff231bf04091992019d3fc260bafbc",
+    "sha1": "324c36708b358834ec619a00dc12ad6dec794979",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 2
+  }
+}

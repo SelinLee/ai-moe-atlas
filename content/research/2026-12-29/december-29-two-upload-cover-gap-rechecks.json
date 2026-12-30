@@ -1,0 +1,64 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Both exact uploads are public. Bilibili continues to declare a placeholder for Blue Miracle and a flat, blank image for the MiMo model-ranking commentary. The earlier documented first-frame alternatives remain in the catalog.",
+  "videos": [
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+      "observedAt": "2026-12-29T06:03:32.172Z",
+      "responseSha256": "200ff46cbcb1d885f45ee00f41bfabdda1d45fe4e6c40184331aae1fb94b502d",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "鲸昭｜蓝色奇迹（大肥鱼原创·AI声音合成）",
+      "cover": "https://i0.hdslb.com/bfs/archive/transparent.png",
+      "previous": {
+        "bvid": "BV1h8yxz9ENV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "observedAt": "2026-12-27T05:44:07.851Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "11eec53e7597b354d5557401d58e210cfa5f25fbd2e99b3da23a74bf114579ac",
+        "reason": "platform-placeholder",
+        "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      }
+    },
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+      "observedAt": "2026-12-29T06:03:31.386Z",
+      "responseSha256": "f79fd43b58552e4b833a5284f2dc3ae204be7c0a88a7885b0afc329a188e2039",
+      "httpStatus": 200,
+      "code": 0,
+      "title": "小米 MiMo 打不过 GPT 和 Claude？本兔把榜单数据摊开说",
+      "cover": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T06:04:47.503Z",
+        "bytes": 269,
+        "width": 1080,
+        "height": 1440,
+        "format": "png",
+        "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "sha1": "7cd6c51b27546774ec9e1be2de766921a4abddae",
+        "blank": true
+      },
+      "previous": {
+        "bvid": "BV1Pcsn68EJQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "observedAt": "2026-12-27T05:44:07.850Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "8ad35efd3156325c35909062ef7d01495280aa3b42fa53393fe0fa780d0620ec",
+        "reason": "blank-cdn-image",
+        "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "imageObservedAt": "2026-12-27T05:44:07.996Z",
+        "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "bytes": 269,
+        "width": 1080,
+        "height": 1440
+      }
+    }
+  ]
+}

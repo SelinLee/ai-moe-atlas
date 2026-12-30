@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17ysq6NEsh/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17ysq6NEsh",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:45.216Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "b56d3d07ddb236af51a5612c6777b43afc4251e8c9f1de5d059dcc5d73970f4f",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV17ysq6NEsh",
+    "title": "【大结局】老位置，两位",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1795151816,
+    "duration": 451
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/6ff0c5a3aa883e91158f042c737fcb89d659ce51.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:45.252Z",
+    "bytes": 198217,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "0ce40b7b4a1da1a434c6611cc86e1993c07ed67141fa475989c3974020c2b492",
+    "sha1": "6ff0c5a3aa883e91158f042c737fcb89d659ce51",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 12
+  }
+}

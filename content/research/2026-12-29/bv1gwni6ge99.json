@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gwni6gE99/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gwni6gE99",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:40.625Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "c93a7cdebf76d7d460bdf7b756331222a2b64452b9ae343d7ff6dec4651fff4e",
+  "descriptionSha256": "46153f9474d9db35750024702909a141af143dc228e5cf834f6c31c827239baf",
+  "metadata": {
+    "bvid": "BV1gwni6gE99",
+    "title": "【第一集】人类消失后，大肥鱼还在等",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1792548547,
+    "duration": 117
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/421ea60178b04712a6a6f4f71e9eba9fec5cb732.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:40.702Z",
+    "bytes": 197333,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "a8fa6e63f97bf94114cef7d001b863b5a39f303403ae73faf945642ca935aa6f",
+    "sha1": "421ea60178b04712a6a6f4f71e9eba9fec5cb732",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 1
+  }
+}

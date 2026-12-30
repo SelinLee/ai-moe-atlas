@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Kq2wzUEVB/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Kq2wzUEVB",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:40.609Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "7dafa85c419acf074d14a0af0957a1c0555121ef4ceca41cf51cab47809ed618",
+  "descriptionSha256": "47ec7c30ee49093ee2f4c8d2ee8d8bef78627270dc30718a1a293d43568e3920",
+  "metadata": {
+    "bvid": "BV1Kq2wzUEVB",
+    "title": "大肥鱼：”您在羞辱我。“——当期末的时候找大肥鱼帮忙刷课",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1798513200,
+    "duration": 79
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/79edbf4b151bcf1e4a4e332841fe8b23bc86dab2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:40.640Z",
+    "bytes": 101863,
+    "width": 1745,
+    "height": 981,
+    "format": "jpeg",
+    "sha256": "78f84ce87372663ac15d63ecb8b8410b73febdc58ee88d6c4750970b0fc08c72",
+    "sha1": "79edbf4b151bcf1e4a4e332841fe8b23bc86dab2",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 18
+  }
+}

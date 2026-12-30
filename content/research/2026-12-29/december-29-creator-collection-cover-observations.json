@@ -1,0 +1,153 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Two author collections declare qualifying cover images. The third declares the platform default and links to its first member’s verified upload poster.",
+  "sources": [
+    {
+      "id": "bilibili-zhi-meng-ji-oh-whale-playlist",
+      "publication": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+      "sourceUrl": "https://www.bilibili.com/video/BV1rDWj61EFi/",
+      "publisher": "织-梦-机",
+      "kind": "collection-video-cover",
+      "sourceRole": "ordered-playlist-entry",
+      "bvid": "BV1rDWj61EFi",
+      "title": "哦，鲸鲸",
+      "publisherId": 325822449,
+      "seasonId": 9554104,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-29/bilibili-zhi-meng-ji-oh-whale-playlist.json",
+        "sha256": "0783e1d1c9028573df109dd1a40510666b7faa2fbcd05796992a9433598eb939",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+        "sha256": "0783e1d1c9028573df109dd1a40510666b7faa2fbcd05796992a9433598eb939",
+        "observedAt": "2026-12-29T06:03:25.851Z",
+        "httpStatus": 200
+      },
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/a858e32ef302ed967cc02c542e19f48ea07227ed.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T06:04:36.456Z",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 144493,
+        "sha256": "19f920a31dc930476b3b3d10fcf27b3281089f2d839cbb04b4aa477ae2394432"
+      },
+      "declaredCover": "https://i0.hdslb.com/bfs/templar/york-static/viedeo_material_default.png"
+    },
+    {
+      "id": "bilibili-naigaoshou-welcome-home-playlist",
+      "publication": "https://space.bilibili.com/128013/lists/9425457?type=season",
+      "sourceUrl": "https://space.bilibili.com/128013/lists/9425457?type=season",
+      "publisher": "奶糕兽",
+      "kind": "bilibili-season-cover",
+      "sourceRole": "source-publication",
+      "title": "欢迎回家",
+      "publisherId": 128013,
+      "seasonId": 9425457,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-29/bilibili-naigaoshou-welcome-home-playlist.json",
+        "sha256": "44a09d180dd27759564fa04261f643aa4bd4519cbabb607932df30b3387d885b",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV1Poyaz8Ep4",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Poyaz8Ep4",
+        "observedAt": "2026-12-29T06:03:27.443Z",
+        "sha256": "57a595c3df7eaa143658dfe8f460b1b3870b2176004e250e60e623de7e460835",
+        "title": "欢迎回家",
+        "seasonId": 9425457,
+        "publisherId": 128013,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 128013,
+          "season_id": 9425457,
+          "title": "欢迎回家",
+          "cover": "https://archive.biliimg.com/bfs/archive/a7b987fb295bf8c9e988888bec49fd40f6fef0e4.jpg",
+          "total": 15
+        },
+        "members": [
+          "BV1gwni6gE99",
+          "BV1q1nd6rEjC",
+          "BV1scx76dExC",
+          "BV1nesZ6aEmS",
+          "BV1e9xe6sEk8",
+          "BV1Ssxs6pEM2",
+          "BV1ub4g6EEnY",
+          "BV11b4b6FEnY",
+          "BV1NkWt6QEvd",
+          "BV1Z3WZ6WEkn",
+          "BV141sB6pEDs",
+          "BV17ysq6NEsh",
+          "BV1FGWj6kEyi",
+          "BV1Poyaz8Ep4",
+          "BV1cxy3zcEPK"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/a7b987fb295bf8c9e988888bec49fd40f6fef0e4.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T06:04:47.203Z",
+        "bytes": 198591,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "sha256": "0b1b7a81e8fe6d8824949b31063fe93fdc4ad3ea93a1ac4cfe0aa700ddadf026",
+        "sha1": "a7b987fb295bf8c9e988888bec49fd40f6fef0e4",
+        "blank": false
+      }
+    },
+    {
+      "id": "bilibili-vkmich16-fat-fish-skits-playlist",
+      "publication": "https://space.bilibili.com/1836020534/lists/9425478?type=season",
+      "sourceUrl": "https://space.bilibili.com/1836020534/lists/9425478?type=season",
+      "publisher": "VKmich16",
+      "kind": "bilibili-season-cover",
+      "sourceRole": "source-publication",
+      "title": "大肥鱼小剧场",
+      "publisherId": 1836020534,
+      "seasonId": 9425478,
+      "earlierEvidence": {
+        "path": "content/research/2026-12-29/bilibili-vkmich16-fat-fish-skits-playlist.json",
+        "sha256": "2f62d64e932f1fd7ff5b265dfab760990682e0424d219f3e555ab4a537c60f91",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "bvid": "BV16VxM6dEeb",
+        "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16VxM6dEeb",
+        "observedAt": "2026-12-29T06:03:28.245Z",
+        "sha256": "ae54bad3e66a98d3ce4547d8f0f3606ed55f750d075dbddc8b198b02c1442bd4",
+        "title": "大肥鱼小剧场",
+        "seasonId": 9425478,
+        "publisherId": 1836020534,
+        "httpStatus": 200,
+        "code": 0,
+        "meta": {
+          "mid": 1836020534,
+          "season_id": 9425478,
+          "title": "大肥鱼小剧场",
+          "cover": "https://archive.biliimg.com/bfs/archive/de3d4a725ad97f63f2d7b58746ac05e3e7da02bf.jpg",
+          "total": 2
+        },
+        "members": [
+          "BV16VxM6dEeb",
+          "BV13T1JzuEep"
+        ]
+      },
+      "image": {
+        "url": "https://archive.biliimg.com/bfs/archive/de3d4a725ad97f63f2d7b58746ac05e3e7da02bf.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-29T06:04:47.478Z",
+        "bytes": 189041,
+        "width": 1137,
+        "height": 639,
+        "format": "jpeg",
+        "sha256": "e18e0d64516bbe50ece1ced4059c0a052fe0eda0c65f8d48f22143a2b163c219",
+        "sha1": "de3d4a725ad97f63f2d7b58746ac05e3e7da02bf",
+        "blank": false
+      }
+    }
+  ]
+}

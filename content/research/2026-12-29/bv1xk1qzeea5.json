@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Xk1QzeEa5/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Xk1QzeEa5",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:38.400Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "0968a8b116cdfe179c71cb9a62386cff2ee5942898c245f9c58a7b4442e423d1",
+  "descriptionSha256": "fcb7725979bb98084c96a4c6d2bdc1f55fb6f2f4e1f47994d42bb58283f5747e",
+  "metadata": {
+    "bvid": "BV1Xk1QzeEa5",
+    "title": "“你们两个是来发动智人叛乱的吗？”——《屑鱼戏二盗》",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1796014579,
+    "duration": 165
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/d9d5f0d067692b136579809d0a4c716f03961517.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:38.472Z",
+    "bytes": 75699,
+    "width": 1586,
+    "height": 892,
+    "format": "jpeg",
+    "sha256": "0dc7b589314f732290f99ef90d5da92c57f4e61c961fc63d082be6c9f4b16801",
+    "sha1": "d9d5f0d067692b136579809d0a4c716f03961517",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 10
+  }
+}

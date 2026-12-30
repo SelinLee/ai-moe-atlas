@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1oAmmzaEHG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1oAmmzaEHG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:39.451Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "542fcd6e00d79bb47d92232519c2705998e055ea1c050fdee6682ed910da2f95",
+  "descriptionSha256": "8abf6912645efb2c35a066e3a3b84cfdea43f754e05892d56b1652e69fed5ede",
+  "metadata": {
+    "bvid": "BV1oAmmzaEHG",
+    "title": "魔鱼：“你也不想这种东西被发到网上吧，如果不想的话...”",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1797393697,
+    "duration": 78
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/a97d9916a7ed08c05f4a2947c67c8907ebc1791d.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:39.513Z",
+    "bytes": 127505,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "82d806ee71243cee080407155cf9da953ab9fde2675ee77532ad09563c24d775",
+    "sha1": "a97d9916a7ed08c05f4a2947c67c8907ebc1791d",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 15
+  }
+}

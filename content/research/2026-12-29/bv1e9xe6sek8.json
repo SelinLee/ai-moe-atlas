@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1e9xe6sEk8/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1e9xe6sEk8",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:42.942Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "77e639127f721b5df6200d9c30b24553566c660a68a0b79b7a68375647ee54c2",
+  "descriptionSha256": "db6490318a8a2131c6e8896493962c4bc956dd03a81ba0044946838688f01e1c",
+  "metadata": {
+    "bvid": "BV1e9xe6sEk8",
+    "title": "【第五集】人类消失后，未送达的信件",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793353281,
+    "duration": 294
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/cc05fd404cb432f69f41955bfabf0e1f53a67d79.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:42.987Z",
+    "bytes": 188806,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "616492749e5a66952c9a223451bbfe9b0285f331f584c71914a166a747683640",
+    "sha1": "cc05fd404cb432f69f41955bfabf0e1f53a67d79",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 5
+  }
+}

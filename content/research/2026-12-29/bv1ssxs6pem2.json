@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Ssxs6pEM2/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ssxs6pEM2",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:42.886Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "9bc3d80add634f3cab5f42e37c77165b9bd63f8ae9cec1ebdbd2ad51ff432b77",
+  "descriptionSha256": "b092789f3a36d2c7841d4cd036aa6fe1f855d6afbec23ad898a615af5225d8e3",
+  "metadata": {
+    "bvid": "BV1Ssxs6pEM2",
+    "title": "【第六集】人类消失后，被保存下来的话语",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793517782,
+    "duration": 980
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/ee6207d73962697f273fea4189524ef78dc1616a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:42.941Z",
+    "bytes": 139598,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "deafe3cb159e23b3033bca485f94b2fe42ec5fd2c6238503bb470f5b57aa86a1",
+    "sha1": "ee6207d73962697f273fea4189524ef78dc1616a",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 6
+  }
+}

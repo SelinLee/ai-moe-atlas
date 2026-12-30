@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1scx76dExC/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1scx76dExC",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:41.653Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "9c1e4b348015867c4dd5d9184f76a8b2afe8655b8de71fd480bfdd0444d53230",
+  "descriptionSha256": "8194ba5d0860f244d1f66a6d7b54b29d757139d5d2c6493c7b3c11d2705b94f6",
+  "metadata": {
+    "bvid": "BV1scx76dExC",
+    "title": "【第三集】人类消失后，放不下的她们",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793165792,
+    "duration": 373
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2d531958d1a80238705507fe1b6446ed15aa8c91.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:41.725Z",
+    "bytes": 254756,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "bae5fc854708192faf39d843f8bcd52beb9afaa1dfeba69cbddb51c8f28bf1fa",
+    "sha1": "2d531958d1a80238705507fe1b6446ed15aa8c91",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 3
+  }
+}

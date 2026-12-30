@@ -4,6 +4,10 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · Scheduled like-count refresh
+
+Checked 103 scheduled uploads and refreshed 100 official cumulative counts. Three uploads returned unavailable status codes, so their entries retain the last valid counts and link to the latest responses. The GitHub README lists the top ten, and the site includes all 3,294 ranked uploads. [Full chart](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Like observations](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json)
+
 ### 2026-12-29 · NotebookLM illustrations and a way to confirm rights for individual images
 
 HIRO3 presents Gemini Notebook as a private reading room. We added links to two 1400 × 934 illustrations and nine 1983 × 793 covers. Each web thumbnail and its larger cover count once. All 23 earlier files matched their hashes. We found no permission in the 29 comments and replies across three posts. [HIRO3 · The little librarian](https://selinlee.github.io/ai-moe-atlas/en/characters/hiro3-gemini-notebook/#creator-gallery) · [Image-by-image review](../content/research/2026-12-29/notebooklm-image-rights.json)
@@ -17,6 +21,14 @@ Choose “Confirm rights for this image” to review its post, full title, dimen
 The 464 × 464 SenseNova detail preserves the original RGBA pixels and adds the artist’s name below. The site displays it noncommercially under CC BY-NC-SA 4.0 and excludes it from download packs. 61 families now have a design on display. [SenseNova · Fantasy chibi](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-sensenova/#avatar-detail) · [Artist’s terms and attribution](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/b7be22275193617787c808b651fc9a1e0196987e/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L63-L92)
 
 Added 14 character entries and checked 20 originals. Five new NotebookLM designs account for ten images. A follow-up by MeiMei adds another librarian illustration. The 12 earlier files still match their hashes. The other nine additions are YG’s companions to the librarian, each linked to its own figure. Ten AI Student Council comics by 木村一樹 from December 17–28 now appear in posting order. Episode 2 and Cleanup Day link to the treasurer. Only three posts carry episode numbers from the author. [Compare nine NotebookLM designs](https://selinlee.github.io/ai-moe-atlas/en/models/?q=NotebookLM) · [YG’s ten portraits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#yg-ten-ai-portraits) · [AI Student Council comics](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics&q=prince-council) · [Originals and rechecks](../content/research/2026-12-29/illustrated-ai-portraits.json)
+
+### December 29, 2026 · Three creator collections and 26 individual uploads
+
+Indexed 35 uploads in the creator order of Oh, Whale Girl by 织-梦-机, Welcome Home by 奶糕兽 and Fat Fish’s Little Theater by VKmich16. Added collection links to nine existing records. Verified the original cover and official cumulative likes for each of the 26 added uploads, bringing the full chart to 3,294. [Oh, Whale Girl](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-zhi-meng-ji-oh-whale-playlist) · [Welcome Home](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-naigaoshou-welcome-home-playlist) · [Fat Fish’s Little Theater](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-vkmich16-fat-fish-skits-playlist) · [Like observations](../content/research/2026-12-29/bilibili-cumulative-likes-december-29-creator-series.json)
+
+Verified the creator covers of Welcome Home and Fat Fish’s Little Theater. The Oh, Whale Girl collection has a platform placeholder, so its preview identifies the first upload as the cover source. The feature-length After Humanity Vanishes compilation currently has one part. Individual episodes, the finale and the bonus story are linked from the creator collection. [Cover evidence](../content/research/2026-12-29/december-29-creator-collection-cover-observations.json) · [Compilation verification](../content/research/2026-12-29/naigaoshou-welcome-home-compilation-and-parts.json)
+
+Blue Miracle still declares a placeholder cover, and MiMo’s model-ranking commentary still declares a blank image. Their previously verified first frames remain available. No existing ranks were due for review. [Cover recheck](../content/research/2026-12-29/december-29-two-upload-cover-gap-rechecks.json)
 
 ### 2026-12-29 · SenseNova Girl originals and 25 existing cover checks
 

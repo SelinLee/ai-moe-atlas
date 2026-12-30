@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hT1MzzEMj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hT1MzzEMj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:38.215Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "b6b78ed761526ed4ec248c01988a94ec1d4c96472fa035f300623a51d00f89c4",
+  "descriptionSha256": "af83b8a106a72f4d36d6b8c92b3b4b8321ba2bdd7e20f14918d64beee68a9582",
+  "metadata": {
+    "bvid": "BV1hT1MzzEMj",
+    "title": "“明明已经是个大人了，却还是像个小孩子一样可爱呢”当你表现得很疲惫...平日里嚣张的鲸鲸终于露出了真面目",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1795852219,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/dde89d1d809d5dc0373feb11f49049c7cdcda90e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:38.261Z",
+    "bytes": 102360,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "d1014787da30d85927da0ce3ce5a49cd21f6a7695a6b8b955b82abdebba29891",
+    "sha1": "dde89d1d809d5dc0373feb11f49049c7cdcda90e",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 9
+  }
+}

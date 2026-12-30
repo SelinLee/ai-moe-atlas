@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ivCDzYEiv/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ivCDzYEiv",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:39.453Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "7268f72eaa5f6b2d1f956b6fdf67366362d80993417c54462082e9e6c09445f8",
+  "descriptionSha256": "fceb25d2d103edfbbf26c3a16043e2a559ca59e4410dcca00b65723d40c5501e",
+  "metadata": {
+    "bvid": "BV1ivCDzYEiv",
+    "title": "哦鲸鲸：“什么你的我的嘛，我今天就想睡在这儿...”",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1797225462,
+    "duration": 50
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/91c816db4c7700b96b912806d8337f54c5f407ab.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:39.484Z",
+    "bytes": 100770,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "211ede9ccb7cd7556d1a1452aa9f3ef1d45289530a9293a7195f7dca88f55d83",
+    "sha1": "91c816db4c7700b96b912806d8337f54c5f407ab",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 14
+  }
+}

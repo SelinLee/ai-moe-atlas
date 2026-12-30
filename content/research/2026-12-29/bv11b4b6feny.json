@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11b4b6FEnY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11b4b6FEnY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:43.997Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "b3093c818a4b4b0957689884713baea2e55617cff3a7e1f54926bc6941984422",
+  "descriptionSha256": "3630a681608cf9408acec559f9397621e094d053fb45d163e74f8cef7d1ab6de",
+  "metadata": {
+    "bvid": "BV11b4b6FEnY",
+    "title": "【第八集】人类消失后，那片湖从来没有结过冰",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793879514,
+    "duration": 1005
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c7747f4322e51566cb2ede8d55e0f544464268a4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:44.198Z",
+    "bytes": 261658,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "26fcac230c139bfaa56d468ae6f20c37e9aa666ce693875bf42bb356b55dcfaa",
+    "sha1": "c7747f4322e51566cb2ede8d55e0f544464268a4",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 8
+  }
+}

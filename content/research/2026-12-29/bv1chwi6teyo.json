@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1CHWi6TEyo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1CHWi6TEyo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:36.160Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "83c743155ab9e9153bbbab076519d04bb888b7ff14f653f12ceb3c6cd7c69375",
+  "descriptionSha256": "75af7c87612137f8a07de6709e806b4face562280a30f57d6829b43a629d5702",
+  "metadata": {
+    "bvid": "BV1CHWi6TEyo",
+    "title": "大肥鱼：“肿么，你不服？”“那你逃离现居家庭啊。”",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1794570967,
+    "duration": 24
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/7f9695ea1464121888a7e126b42f2b80ea822ac2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:36.533Z",
+    "bytes": 271316,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "04520c3b7bac0279037a833861ae533a15a02ea2b890a055420a11b6c2fafdfd",
+    "sha1": "7f9695ea1464121888a7e126b42f2b80ea822ac2",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 3
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nesZ6aEmS/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nesZ6aEmS",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:41.683Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "845823757516fb9f021d53ff62ae4dd8900ac971eef6972b14bfdb655de56e23",
+  "descriptionSha256": "8c9212704e25b3ec305c87f133412d0ceb81bf56772dc29a145d5dfe53f053df",
+  "metadata": {
+    "bvid": "BV1nesZ6aEmS",
+    "title": "【第四集】人类消失后，她看到了完美的今天",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1793253165,
+    "duration": 329
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/dd9af3d0f92f1e2a4dd6d0a3f115317b36bdc77f.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:41.871Z",
+    "bytes": 166160,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "af479a3904ee123f16cce30166d08849e7bc90abedd3274c47115257130aa321",
+    "sha1": "dd9af3d0f92f1e2a4dd6d0a3f115317b36bdc77f",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 4
+  }
+}

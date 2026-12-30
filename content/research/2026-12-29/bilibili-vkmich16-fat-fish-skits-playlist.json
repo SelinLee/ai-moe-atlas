@@ -1,0 +1,36 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/1836020534/lists/9425478?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:03:28.245Z",
+  "playlistId": 9425478,
+  "seasonId": 9425478,
+  "publisherId": 1836020534,
+  "creator": "VKmich16",
+  "collectionFromVideo": {
+    "bvid": "BV16VxM6dEeb",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV16VxM6dEeb",
+    "observedAt": "2026-12-29T06:03:28.245Z",
+    "sha256": "ae54bad3e66a98d3ce4547d8f0f3606ed55f750d075dbddc8b198b02c1442bd4",
+    "title": "大肥鱼小剧场",
+    "seasonId": 9425478,
+    "publisherId": 1836020534
+  },
+  "members": [
+    {
+      "bvid": "BV16VxM6dEeb",
+      "title": "可观测宇宙最可爱的古风大肥鱼",
+      "pubdate": 1793085921
+    },
+    {
+      "bvid": "BV13T1JzuEep",
+      "title": "【肥鱼小剧场】计划通大肥鱼",
+      "pubdate": 1795708190
+    }
+  ],
+  "orderObservedAt": "2026-12-29T06:03:28.245Z",
+  "orderSourceSha256": "ae54bad3e66a98d3ce4547d8f0f3606ed55f750d075dbddc8b198b02c1442bd4",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/de3d4a725ad97f63f2d7b58746ac05e3e7da02bf.jpg",
+  "scope": "Verified the uploader, ordered collection members and the playlist’s declared image from public Bilibili video metadata."
+}

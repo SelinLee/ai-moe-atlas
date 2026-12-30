@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV17aUBz1EDd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17aUBz1EDd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:39.452Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "e6a72d71e1bfb46a71a0bb8dbd65ab50adfbd10da52cc93e35a3faf856863b28",
+  "descriptionSha256": "fa5b29a9a73eda4c33df634e62e80106a6faadb060f607f72a40db2028b0a063",
+  "metadata": {
+    "bvid": "BV17aUBz1EDd",
+    "title": "大肥鱼的堕落，陨落的天才具身 【初见】",
+    "owner": {
+      "name": "织-梦-机",
+      "mid": 325822449
+    },
+    "pubdate": 1797651925,
+    "duration": 111
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3dd907a7a8d176d2e02ca6506362a0f2d9ef0fe3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:39.632Z",
+    "bytes": 86320,
+    "width": 1734,
+    "height": 975,
+    "format": "jpeg",
+    "sha256": "7f4f6937d06a677a771729398d77195c4985690f6d963ed39c6ae7d5033a5acb",
+    "sha1": "3dd907a7a8d176d2e02ca6506362a0f2d9ef0fe3",
+    "blank": false
+  },
+  "collection": {
+    "id": 9554104,
+    "url": "https://space.bilibili.com/325822449/lists/9554104?type=season",
+    "position": 16
+  }
+}

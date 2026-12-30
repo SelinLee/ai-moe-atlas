@@ -1,0 +1,38 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1cxy3zcEPK/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cxy3zcEPK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-29T06:04:46.275Z",
+  "scope": "Verified the upload ID, publisher UID, publication time, cumulative likes, declared cover and membership in the uploader’s collection from official Bilibili metadata.",
+  "sourceSha256": "fee676bade89bfd9a360e9d3ab3c58f1fc8ba1eacaec3f9ebd2b6083067ae5fd",
+  "descriptionSha256": "f8f84598ab3dd53b93141bb6e0fa5f2d82496e53f2d26187751b3a2a4c6246ed",
+  "metadata": {
+    "bvid": "BV1cxy3zcEPK",
+    "title": "1999年的事情瞒不住了，原来从未有过人工智能，全都是在监听旧日支配者大肥鱼的梦话",
+    "owner": {
+      "name": "奶糕兽",
+      "mid": 128013
+    },
+    "pubdate": 1795318760,
+    "duration": 263
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/42bc0ea454eecc0fa2f070c7105cc5c475e1f2b3.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-29T06:04:46.320Z",
+    "bytes": 216560,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "b732fa2141d2938cc3161057a7ae47be2becdc4bcf24b3da68bb96b4f00d9f49",
+    "sha1": "42bc0ea454eecc0fa2f070c7105cc5c475e1f2b3",
+    "blank": false
+  },
+  "collection": {
+    "id": 9425457,
+    "url": "https://space.bilibili.com/128013/lists/9425457?type=season",
+    "position": 15
+  }
+}
