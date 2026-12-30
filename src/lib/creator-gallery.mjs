@@ -7,8 +7,8 @@ function identify(filename) {
   }
   const icon = filename.match(/^(Q版|头像) ([ab])$/);
   if (icon) return { kind: icon[1] === 'Q版' ? 'chibi' : 'avatar', variant: icon[2] === 'a' ? 'fantasy' : 'tech' };
-  if (/^三视图 (?:拼接版 )?(奇幻|玄幻)$/.test(filename)) return { kind: 'views', variant: 'fantasy' };
-  if (/^三视图 (?:拼接版 )?(科技|科幻|全息)$/.test(filename)) return { kind: 'views', variant: 'tech' };
+  if (/^三视图 (?:拼接版 )?(奇幻|玄幻|a)$/.test(filename)) return { kind: 'views', variant: 'fantasy' };
+  if (/^三视图 (?:拼接版 )?(科技|科幻|全息|b)$/.test(filename)) return { kind: 'views', variant: 'tech' };
   if (filename === '补充设定') return { kind: 'notes', variant: null };
   if (filename === '双线三档成长对照') return { kind: 'comparison', variant: null };
   throw new Error('Unknown gallery artwork: ' + filename);

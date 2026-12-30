@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "This exact PNG is listed in the pinned artist design document.",
+  "sources": [
+    {
+      "id": "fuh-mimo-v171-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/mimo/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/fuh-mimo-v171-original.json",
+        "sha256": "903132f57b43dced9384be881aba7723e4c0e5e0b3101a75ef7be53b0deccc97",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/mimo/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/mimo/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/mimo/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "65df04a3dd510afa1ba1155076449b56859f2ea48bbc785e2ea09ac107f70f15",
+        "gitBlobSha": "e1726a7a7d658a237156a8470a51c57c5558ca9e",
+        "commit": "d553262aec3955521d9faa1fc7cc8adc39d7d90e",
+        "bytes": 1060,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T09:01:33.441Z"
+      },
+      "image": {
+        "path": "角色/mimo/01_立绘/mimo b 中.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/mimo/01_%E7%AB%8B%E7%BB%98/mimo%20b%20%E4%B8%AD.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/d553262aec3955521d9faa1fc7cc8adc39d7d90e/%E8%A7%92%E8%89%B2/mimo/01_%E7%AB%8B%E7%BB%98/mimo%20b%20%E4%B8%AD.png",
+        "sourceSha256": "e090c290c8cf35ed8ec857910643fe22acc05a0e67f1f07668228461aa94eccb",
+        "gitBlobSha": "0ca514bd47bf95645dd4a72788acb87601af9660",
+        "commit": "d553262aec3955521d9faa1fc7cc8adc39d7d90e",
+        "bytes": 1787936,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-30T09:01:56.348Z",
+        "width": 1344,
+        "height": 1792,
+        "format": "png",
+        "hasAlpha": true
+      },
+      "artworkRoster": {
+        "line": 27,
+        "text": "- `01_立绘/mimo b 中.png`"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      }
+    }
+  ]
+}

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · MiMo と点点の原画を補完し、百灵と Claude 娘ウィジェットの出典を更新
+
+MiMo うさぎ娘の画像14点と小紅書 点点娘の画像13点を、作者の完全な図集として追加しました。蚂蚁百灵 v1.71 の13点と合わせて40点の固定版出典・寸法・SHA-256・利用条件を個別に確認し、表紙リンクを3件追加しました。百灵の透過画像3点は、画素比較で平行移動を確認し、幻想版の中型立ち絵では残留画素123個の除去も確認しました。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。 [MiMo](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-mimo/#creator-gallery) · [点点](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-dots-note/#creator-gallery) · [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery)
+
+Claude 娘の Windows 利用枠ウィジェットに、移管後の v2.1.3 配布先と画像の利用条件を追加しました。コミュニティ版は12月16日に元のリポジトリへ移り、同日からメンテナンス休止中です。両方のリリースにある添付ファイル3件の公開ハッシュ値が一致し、現行 README のスクリーンショットは従来の表紙リンクとバイト単位で一致しました。立ち絵、派生アイコン、スクリーンショット内のキャラクター画はプロジェクト内で利用でき、それ以外の用途には作者の許可が必要です。 [Claude 娘ウィジェット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#claude-niang-quota-widget) · [出典と照合記録](../content/research/2026-12-30/claude-niang-v213-release-migration-and-artwork.json)
+
 ### 2026-12-30 · 蚂蚁百灵など収録済み4キャラクターの原画出典を補完
 
 甶丶の v1.70 固定版の画像57点について、出典・寸法・SHA-256・作者の利用条件を個別に確認しました。百灵は三面図、ちびキャラ、アイコン、補足設定の計6点が更新され、4件の出典ページに表紙画像へのリンクを追加しました。WorkBuddy では現行版と以前の Pixiv 版を参照できます。MOSS はコミュニティ公募への応募作4点を明記し、Codex はテクノロジー側の小・中・大3形態の比較図を追加しました。作者が権利を持つ部分は CC BY-NC-SA 4.0 です。ブランドマークなど第三者の権利には個別の条件があります。 [蚂蚁百灵](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-workbuddy-dual-forms/#creator-gallery) · [MOSS](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-moss/#creator-gallery) · [Codex](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-codex-mechanical-dragon/#creator-gallery)

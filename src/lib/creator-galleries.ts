@@ -17,7 +17,9 @@ import qoderFiles from '../../content/research/2026-12-15/fuzhu-qoder-character-
 import nanoBananaFiles from '../../content/research/2026-12-16/fuh-nano-banana-complete-original-set.json';
 import klingFiles from '../../content/research/2026-12-17/fuh-kling-complete-original-set.json';
 import hunyuanFiles from '../../content/research/2026-12-27/fuh-hunyuan-dual-forms-current-and-archived-gallery.json';
-import lingFiles from '../../content/research/2026-12-30/fuh-ant-ling-v170-original.json';
+import lingFiles from '../../content/research/2026-12-30/fuh-ant-ling-v171-original.json';
+import mimoFiles from '../../content/research/2026-12-30/fuh-mimo-v171-original.json';
+import diandianFiles from '../../content/research/2026-12-30/fuh-diandian-v171-original.json';
 import unisoundFiles from '../../content/research/2026-12-19/fuh-unisound-dual-forms-pinned-gallery.json';
 import gemmaFiles from '../../content/research/2026-12-19/fuh-gemma-dual-forms-pinned-gallery.json';
 import stepfunFiles from '../../content/research/2026-12-19/fuh-stepfun-dual-forms-pinned-gallery.json';
@@ -82,6 +84,8 @@ export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery
   ['fuh-kling', pinnedCreatorGallery('kling', klingFiles)],
   ['fuh-hunyuan-dual-forms', pinnedCreatorGallery('hunyuan', hunyuanFiles)],
   ['fuh-ant-ling-dual-forms', pinnedCreatorGallery('ling', lingFiles)],
+  ['fuh-mimo', pinnedCreatorGallery('mimo', mimoFiles, new Map(Object.entries(mimoFiles.artworkNames)))],
+  ['fuh-dots-note', pinnedCreatorGallery('diandian', diandianFiles, new Map(Object.entries(diandianFiles.artworkNames)))],
   ['fuh-unisound-dual-forms', pinnedCreatorGallery('unisound', unisoundFiles)],
   ['fuh-gemma-dual-forms', pinnedCreatorGallery('gemma', gemmaFiles)],
   ['fuh-stepfun-dual-forms', pinnedCreatorGallery('step', stepfunFiles)],

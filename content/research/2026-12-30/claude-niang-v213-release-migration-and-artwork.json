@@ -1,0 +1,204 @@
+{
+  "method": "github-rest-release-and-isolated-headless-google-chrome",
+  "publisher": "Gryphus-Triune",
+  "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/README.md",
+  "httpStatus": 200,
+  "accessedAt": "2026-12-30T09:07:20.057Z",
+  "scope": "Checked the pinned current README, draft and prerelease status, release metadata, migration notice, linked screenshot bytes and separate character-artwork terms. Compared the migrated release’s published asset checksums with the archived fork’s metadata.",
+  "permanentRepository": "https://github.com/The-Scales-of-Themis/Claude-Niang",
+  "currentMain": {
+    "date": "2026-12-16T12:03:27Z",
+    "message": "Merge pull request #7 from The-Scales-of-Themis/migration/upstream-paused\n\n迁移社区版回原仓库并标注暂停维护",
+    "sha": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+    "tree": "8dc697529148e837c80a2f88dad7b08f4a85fed7"
+  },
+  "archivedFork": {
+    "url": "https://github.com/Cottins-Vanilla/Claude-Niang-Community",
+    "archived": true
+  },
+  "currentRelease": {
+    "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/releases/tag/v2.1.3",
+    "tag": "v2.1.3",
+    "publishedAt": "2026-12-16T12:06:15Z",
+    "bodySha256": "100c31888cc424c626200d2e305d8a88ca1f4d6655a47edc022cb2445b15f4dc",
+    "assets": [
+      {
+        "name": "claude-niang-usage.mcpb",
+        "digest": "sha256:9ef23fb9adbedf56a4bdc704d703129b095a58f429bc5728955eb9b05135767c",
+        "bytes": 440211,
+        "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/releases/download/v2.1.3/claude-niang-usage.mcpb"
+      },
+      {
+        "name": "claude-niang-v2.1.3-windows.zip",
+        "digest": "sha256:223732401e6bdc317582d6d4aac5b1868ef019a9b0c8c4c6667365016761dc65",
+        "bytes": 3996972,
+        "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/releases/download/v2.1.3/claude-niang-v2.1.3-windows.zip"
+      },
+      {
+        "name": "claude-niang-v2.1.3-windows.zip.sha256",
+        "digest": "sha256:6f36139715e8ea733e4a4dffc7cbce6c0b80ef7db378fd6fb56b1e6e890690d2",
+        "bytes": 98,
+        "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/releases/download/v2.1.3/claude-niang-v2.1.3-windows.zip.sha256"
+      }
+    ]
+  },
+  "archivedRelease": {
+    "url": "https://github.com/Cottins-Vanilla/Claude-Niang-Community/releases/tag/v2.1.3",
+    "tag": "v2.1.3",
+    "publishedAt": "2026-12-06T06:24:05Z",
+    "bodySha256": "e0ce62ac6f6c64d5f31b44033b55277876f3170a9f40c4295e01bef50fa1c2e0",
+    "assets": [
+      {
+        "name": "claude-niang-usage.mcpb",
+        "digest": "sha256:9ef23fb9adbedf56a4bdc704d703129b095a58f429bc5728955eb9b05135767c",
+        "bytes": 440211,
+        "url": "https://github.com/Cottins-Vanilla/Claude-Niang-Community/releases/download/v2.1.3/claude-niang-usage.mcpb"
+      },
+      {
+        "name": "claude-niang-v2.1.3-windows.zip",
+        "digest": "sha256:223732401e6bdc317582d6d4aac5b1868ef019a9b0c8c4c6667365016761dc65",
+        "bytes": 3996972,
+        "url": "https://github.com/Cottins-Vanilla/Claude-Niang-Community/releases/download/v2.1.3/claude-niang-v2.1.3-windows.zip"
+      },
+      {
+        "name": "claude-niang-v2.1.3-windows.zip.sha256",
+        "digest": "sha256:6f36139715e8ea733e4a4dffc7cbce6c0b80ef7db378fd6fb56b1e6e890690d2",
+        "bytes": 98,
+        "url": "https://github.com/Cottins-Vanilla/Claude-Niang-Community/releases/download/v2.1.3/claude-niang-v2.1.3-windows.zip.sha256"
+      }
+    ]
+  },
+  "migration": {
+    "line": 256,
+    "text": "- **迁回**：2026-12-16，社区版仓库的 `main`、`v2.0.0`–`v2.1.3` 标签与 Releases 已迁回本仓库，原社区版仓库归档。"
+  },
+  "maintenance": {
+    "line": 17,
+    "text": "> 因维护者账号受限及外部条件等特殊原因，项目自 2026-12-16 起暂停维护。现有版本、源码、标签和发布记录继续保留，但不再保证功能更新、接口适配或问题修复；Claude 接口或桌面端变化可能使现有版本失效。有意接手者请查看[维护状态与交接说明](MAINTENANCE.md)，并在 Issues 中留言。"
+  },
+  "artworkCredit": {
+    "line": 307,
+    "text": "默认角色图由 Gryphus-Triune 原创，桌面扩展图标由该图制作。角色图及衍生图标不在 MIT 许可范围内，使用范围见 [角色图片使用说明](CHARACTER-NOTICE.txt)。"
+  },
+  "declaration": {
+    "line": 23,
+    "text": "<a href=\"docs/screenshot.png\"><img src=\"docs/screenshot.png\" alt=\"Claude 娘原生界面：角色上方的气泡显示 5 小时、每周剩余额度和重置时间；图中为示例数据\" width=\"378\"></a>"
+  },
+  "originalRights": {
+    "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/CHARACTER-NOTICE.txt",
+    "includesProjectScreenshots": true,
+    "projectUseOnly": true,
+    "otherUseRequiresPermission": true
+  },
+  "earlier": {
+    "url": "https://github.com/Gryphus-Triune/Claude-Niang/blob/2987949fb1afd3ce02f1ee4300e22315cbcab73d/README.md",
+    "evidence": {
+      "path": "content/research/2026-11-07/claude-niang-quota-widget.json",
+      "sha256": "e2ee6986756a425a8be34b10d4bd62b8535741977c75e6ae5820046ea7aba2dc",
+      "kind": "browser-metadata-extract"
+    },
+    "coverSha256": "c86b295759f1e6b7523051eefd9288013f7e3e8c08e6d457fc0b40e9434ee556"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/LICENSE",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/LICENSE",
+      "sourceSha256": "58b448e6f9f7ec684f642d17e4d1c64252de1920613d15b25850b8a2d22418eb",
+      "gitBlobSha": "ef517887fea00028676a85f61471b68704577f88",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 1672,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:20.046Z"
+    },
+    {
+      "path": "CHARACTER-NOTICE.txt",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/CHARACTER-NOTICE.txt",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/CHARACTER-NOTICE.txt",
+      "sourceSha256": "201262dbc89946fd614a5197502ca9723311ef1575d54454493fde8df1d69f24",
+      "gitBlobSha": "a4c9ab7c5942da0852ea3025fe9ea6fb70f1981e",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 740,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:20.051Z"
+    },
+    {
+      "path": "README.md",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/README.md",
+      "sourceSha256": "16d42061347182f23049f49caa69f3c667a0b3be50c778cc65b05678f3b08ece",
+      "gitBlobSha": "e3bebd593d656b81ae3fbcf86b421ad1983e2913",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 30794,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:20.057Z"
+    },
+    {
+      "path": "claude-niang/extension/icon.png",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/claude-niang/extension/icon.png",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/claude-niang/extension/icon.png",
+      "sourceSha256": "9ea7f4da9e66a712c841d82e726f36bf8ee0d787783e4e3adc8a1d01e2204d35",
+      "gitBlobSha": "09909db1faa32a878238d663b69da12fd8e8f54c",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 434738,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:21.011Z",
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "hasAlpha": true
+    },
+    {
+      "path": "claude-niang/assets/claude-niang.png",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/claude-niang/assets/claude-niang.png",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/claude-niang/assets/claude-niang.png",
+      "sourceSha256": "51170174c4350fd1c93463bbb17c36d332ec9728929f2c4f0b0dd6f38fe75990",
+      "gitBlobSha": "665654f6e1281a22844bd0750b1c1c1cdf8af9e0",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 2046114,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:23.046Z",
+      "width": 1254,
+      "height": 1254,
+      "format": "png",
+      "hasAlpha": true
+    },
+    {
+      "path": "docs/images/quota-preview.png",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/docs/images/quota-preview.png",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/docs/images/quota-preview.png",
+      "sourceSha256": "216bb752c50239e2c94791ce9c6a213caa11605718849dfa6855de421ccccb25",
+      "gitBlobSha": "cca28e8364f5617c10e5ca9f85dce0cdcf8cb40a",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 105119,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:23.531Z",
+      "width": 378,
+      "height": 378,
+      "format": "png",
+      "hasAlpha": true
+    },
+    {
+      "path": "docs/screenshot.png",
+      "url": "https://github.com/The-Scales-of-Themis/Claude-Niang/blob/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/docs/screenshot.png",
+      "rawUrl": "https://raw.githubusercontent.com/The-Scales-of-Themis/Claude-Niang/6c1c463efa4bd892f85b3940f5d9bb0b60382e1d/docs/screenshot.png",
+      "sourceSha256": "c86b295759f1e6b7523051eefd9288013f7e3e8c08e6d457fc0b40e9434ee556",
+      "gitBlobSha": "dbf0b73523c245e5768a6ede1e126d4ce6ec42bb",
+      "commit": "6c1c463efa4bd892f85b3940f5d9bb0b60382e1d",
+      "bytes": 249893,
+      "httpStatus": 200,
+      "transport": "headless-chrome-raw",
+      "accessedAt": "2026-12-30T09:07:23.706Z",
+      "width": 756,
+      "height": 756,
+      "format": "png",
+      "hasAlpha": true
+    }
+  ]
+}

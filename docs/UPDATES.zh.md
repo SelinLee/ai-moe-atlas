@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 补齐 MiMo 与点点原画，更新百灵和 Claude 娘挂件出处
+
+新增 MiMo 兔娘和小红书点点娘的完整作者图集，各为 14 张和 13 张。连同蚂蚁百灵 v1.71 的 13 张共核对 40 张，逐图保留固定版出处、尺寸、SHA-256 和授权依据，并新增 3 个封面入口。百灵的三张透明图经像素对照确认只做平移，另在奇幻中档立绘清除 123 个残留像素。作者有权许可的部分采用 CC BY-NC-SA 4.0。 [MiMo](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-mimo/#creator-gallery) · [点点](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-dots-note/#creator-gallery) · [百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery)
+
+为 Claude 娘 Windows 额度挂件补充 v2.1.3 的迁回发行入口和角色图条款。维护方于 12 月 16 日将社区版迁回原仓库并暂停维护。两个发行页公布的三个附件校验值一致，现行 README 中的截图也与本站已有封面链接逐字节一致。角色原画、衍生图标及截图中的角色图可随项目使用，其他使用须另获作者许可。 [Claude 娘挂件](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#claude-niang-quota-widget) · [出处与校验记录](../content/research/2026-12-30/claude-niang-v213-release-migration-and-artwork.json)
+
 ### 2026-12-30 · 补齐百灵等四个已收录角色的原图出处
 
 核对甶丶仓库 v1.70 固定版的 57 张原图，逐张记录来源、尺寸、SHA-256 和作者授权。百灵的两张三视图、Q 版、双头像和补充设定共 6 张换稿，新增 4 张来源封面的入口。WorkBuddy 可从同一角色页查看新版及早期 Pixiv 版，MOSS 的 4 张社区征集稿单独标注，Codex 补上科技侧小、中、大三档对照。作者有权许可的部分采用 CC BY-NC-SA 4.0，品牌标识等第三方权利另计。 [百灵](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-ant-ling-dual-forms/#creator-gallery) · [WorkBuddy](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-workbuddy-dual-forms/#creator-gallery) · [MOSS](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-moss/#creator-gallery) · [Codex](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-codex-mechanical-dragon/#creator-gallery)
