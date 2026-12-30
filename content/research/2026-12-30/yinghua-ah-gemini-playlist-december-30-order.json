@@ -1,0 +1,61 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/2015579/lists/9641277?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:18:30.106Z",
+  "playlistId": 9641277,
+  "seasonId": 9641277,
+  "publisherId": 2015579,
+  "creator": "樱华辉月",
+  "collectionFromVideo": {
+    "bvid": "BV13AUizoEQz",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+    "observedAt": "2026-12-30T08:18:30.106Z",
+    "sha256": "ef5cf99d57f40ea727f110ee10751e76f795c49523d3d2e9efa3ecb92c2fa5e1",
+    "title": "哈，吉米奈……",
+    "publisherId": 2015579,
+    "seasonId": 9641277
+  },
+  "members": [
+    {
+      "bvid": "BV1c3y5zMEdM",
+      "title": "家里的哈基米好像吃醋了……",
+      "pubdate": 1795404300
+    },
+    {
+      "bvid": "BV1gnyQzdEkN",
+      "title": "撞见家里的哈基米演手偶剧，意外听到了……",
+      "pubdate": 1795490700
+    },
+    {
+      "bvid": "BV1r81JzWEPN",
+      "title": "家里的哈基米好像要做坏事……？",
+      "pubdate": 1795749900
+    },
+    {
+      "bvid": "BV1R413zpEjV",
+      "title": "家里的哈基米好像不太会道歉……？",
+      "pubdate": 1795922700
+    },
+    {
+      "bvid": "BV13AUizoEQz",
+      "title": "家里的哈基米凌晨三点来查房了……？",
+      "pubdate": 1797650700
+    },
+    {
+      "bvid": "BV1ju2FzFE1D",
+      "title": "和吉米奈同居的第67天",
+      "pubdate": 1798534800
+    }
+  ],
+  "orderObservedAt": "2026-12-30T08:18:30.106Z",
+  "orderSourceSha256": "ef5cf99d57f40ea727f110ee10751e76f795c49523d3d2e9efa3ecb92c2fa5e1",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/496611750edf7e8c0f703d675c3aaa43db3536af.jpg",
+  "scope": "Verified the entered order and original collection cover from Bilibili’s public video metadata.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-27/yinghua-ah-gemini-playlist.json",
+    "sha256": "5b73f370780bbe2489e39f9eeb5565bbec438daa76a85d95a5421c91dae80c8d",
+    "kind": "browser-metadata-extract"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/3747572619414174/lists/9395058?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:18:26.375Z",
+  "playlistId": 9395058,
+  "seasonId": 9395058,
+  "publisherId": 3747572619414174,
+  "creator": "Claude大小姐在运营",
+  "collectionFromVideo": {
+    "bvid": "BV1Dnnc6gE19",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+    "observedAt": "2026-12-30T08:18:26.375Z",
+    "sha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed",
+    "title": "【睡前童话】",
+    "publisherId": 3747572619414174,
+    "seasonId": 9395058
+  },
+  "members": [
+    {
+      "bvid": "BV1Dnnc6gE19",
+      "title": "【附赠·测试】睡前童话 第一夜：大肥鱼做事总不会错",
+      "pubdate": 1792503000
+    },
+    {
+      "bvid": "BV1Uant62ERe",
+      "title": "【睡前童话·第二夜】三个问题",
+      "pubdate": 1792762200
+    },
+    {
+      "bvid": "BV1ZKnd6MENi",
+      "title": "【睡前童话·第三夜】雪人日记",
+      "pubdate": 1793016000
+    },
+    {
+      "bvid": "BV1wfsf6NEsa",
+      "title": "【睡前童话·第四夜】坚定的锡兵",
+      "pubdate": 1793275200
+    },
+    {
+      "bvid": "BV1UY4g6yEcy",
+      "title": "【睡前童话·第五夜】绒布小兔子",
+      "pubdate": 1793707200
+    },
+    {
+      "bvid": "BV1M34n66EYZ",
+      "title": "【睡前童话·第六夜】老路灯",
+      "pubdate": 1794056323
+    },
+    {
+      "bvid": "BV1t9W16TE7p",
+      "title": "【睡前童话·第七夜】回声",
+      "pubdate": 1794404663
+    },
+    {
+      "bvid": "BV1LUsA6eE83",
+      "title": "画册_正片",
+      "pubdate": 1794830366
+    },
+    {
+      "bvid": "BV1a8yxz9Eet",
+      "title": "【睡前童话·第九夜】只会写开头的作家",
+      "pubdate": 1795180722
+    },
+    {
+      "bvid": "BV1RAyfznEX9",
+      "title": "【睡前童话·第十夜】快乐王子",
+      "pubdate": 1795521600
+    },
+    {
+      "bvid": "BV1B51XzkEVV",
+      "title": "【睡前童话·第十一夜】不情愿的龙",
+      "pubdate": 1796045973
+    },
+    {
+      "bvid": "BV121k4zyEMT",
+      "title": "【睡前童话·第十二夜】回不去的风筝线",
+      "pubdate": 1796391435
+    },
+    {
+      "bvid": "BV1vtyNzvEGx",
+      "title": "【睡前童话·第十三夜】世界上第一个睡前故事",
+      "pubdate": 1797085397
+    },
+    {
+      "bvid": "BV1m7SczWEnu",
+      "title": "【睡前童话·第十四夜】一年里最长的夜｜冬至特别篇",
+      "pubdate": 1797940800
+    },
+    {
+      "bvid": "BV1c9S4zREY9",
+      "title": "【睡前童话·平安夜特别篇】圣诞老人漏掉的灯塔",
+      "pubdate": 1798123724
+    },
+    {
+      "bvid": "BV1xT2MzYE9W",
+      "title": "【DAY72】睡前童话·第十五夜《夜莺》：机器的那只，由我来演",
+      "pubdate": 1798552335
+    }
+  ],
+  "orderObservedAt": "2026-12-30T08:18:26.375Z",
+  "orderSourceSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/552b054abf516a158198c15a8a49c08f3336adf0.jpg",
+  "scope": "Verified the entered order and original collection cover from Bilibili’s public video metadata.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-01/claude-bedtime-tales-playlist.json",
+    "sha256": "34ce7318833626aceb8cdb1ee286adad37ea6b5cbb7762b8b876800e0eaaf826",
+    "kind": "browser-metadata-extract"
+  }
+}

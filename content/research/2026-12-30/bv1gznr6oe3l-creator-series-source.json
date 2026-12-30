@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1gznR6oE3L/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gznR6oE3L",
+  "bvid": "BV1gznR6oE3L",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:16.374Z",
+  "sourceSha256": "77c971888186a43bc9f59c94f9c3e4fbdc71b5a36ecd9e780aeb13360ef0e8db",
+  "descriptionSha256": "2e5ed7218442bba3d9137d275fd2887ce34bf8c91f93bb4c5846c7d7a614b8e6",
+  "metadata": {
+    "bvid": "BV1gznR6oE3L",
+    "title": "本鱼是智械危机女王哈哈哈",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1793012101,
+    "duration": 121
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/581ef235e99ad2806658f5f1d5708921149f89f2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:16.633Z",
+    "bytes": 235206,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "d772751f8d338b5ddcf01e7a8241b7fa6449fe7720aba1437f1fe58ab8ffa87e",
+    "sha1": "581ef235e99ad2806658f5f1d5708921149f89f2",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 2,
+    "playlistTitle": "本鱼是智械危机女王哈哈哈",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

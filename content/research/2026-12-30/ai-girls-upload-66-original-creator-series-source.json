@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV16J2MzsEAg/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV16J2MzsEAg",
+  "bvid": "BV16J2MzsEAg",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:14.318Z",
+  "sourceSha256": "96665ecfea447ca27a13681f71874f6698b0d72be8b5b7ac9dea353a9ccc0350",
+  "descriptionSha256": "5249401ddb18a31e11512a788b6c28c23c1d478f73f73b1fcb81fda6525df5a8",
+  "metadata": {
+    "bvid": "BV16J2MzsEAg",
+    "title": "《丑照》",
+    "owner": {
+      "name": "萤火之森QWQ",
+      "mid": 482116663
+    },
+    "pubdate": 1798546252,
+    "duration": 126
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/a8117b83b499fa9c6a6175e09d25fd40be2520b6.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:14.607Z",
+    "bytes": 600621,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "b43910df57de999d1e92044e1012528f129cc2741083e7728a66dc77f3a034bc",
+    "sha1": "a8117b83b499fa9c6a6175e09d25fd40be2520b6",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9320273,
+    "title": "《AI GIRLS》",
+    "index": 66,
+    "playlistTitle": "《丑照》",
+    "seed": {
+      "bvid": "BV1bwCdzhE3M",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bwCdzhE3M",
+      "observedAt": "2026-12-30T08:18:35.884Z",
+      "responseSha256": "ecd907249022293194bf6aeb6227dde8b9b1a72264da8cfaa8ee0054fd86050c"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

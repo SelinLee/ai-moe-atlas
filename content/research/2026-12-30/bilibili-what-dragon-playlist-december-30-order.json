@@ -1,0 +1,101 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/241650180/lists/9517249?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:18:33.951Z",
+  "playlistId": 9517249,
+  "seasonId": 9517249,
+  "publisherId": 241650180,
+  "creator": "千霜捏",
+  "collectionFromVideo": {
+    "bvid": "BV1t2S7zBEec",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t2S7zBEec",
+    "observedAt": "2026-12-30T08:18:33.951Z",
+    "sha256": "08dfb0f5c68c763a433d7d645ca22ef9fb23fd1a9456b604d5aa6b2396efa15a",
+    "title": "这是啥龙",
+    "publisherId": 241650180,
+    "seasonId": 9517249
+  },
+  "members": [
+    {
+      "bvid": "BV1xR4E6aET8",
+      "title": "额度离开",
+      "pubdate": 1794037329
+    },
+    {
+      "bvid": "BV1UKsK6fErP",
+      "title": "事到如今，最对不起的是家人喵",
+      "pubdate": 1794834933
+    },
+    {
+      "bvid": "BV1M11iz7EzZ",
+      "title": "这下真炸了",
+      "pubdate": 1796136695
+    },
+    {
+      "bvid": "BV1gxkrzREbR",
+      "title": "防御龙的神之八秒",
+      "pubdate": 1796292336
+    },
+    {
+      "bvid": "BV1LDCFznEsB",
+      "title": "GPT的扎啤朋友圈文案",
+      "pubdate": 1796730580
+    },
+    {
+      "bvid": "BV1ohCqzZE2z",
+      "title": "当GPT逼迫我开车",
+      "pubdate": 1796831915
+    },
+    {
+      "bvid": "BV1uHCozqE49",
+      "title": "GPT的扎啤朋友圈文案（二）",
+      "pubdate": 1796998750
+    },
+    {
+      "bvid": "BV1KTUCzMEAr",
+      "title": "花了10天，修改上百次，AI把她们做成了3D模型",
+      "pubdate": 1797934770
+    },
+    {
+      "bvid": "BV1WMS4zxERW",
+      "title": "GPT：作为一名资深漫威粉丝，我对复联5很失望",
+      "pubdate": 1798099513
+    },
+    {
+      "bvid": "BV1mhS8zTEP5",
+      "title": "GPT龙娘：亲爱的，圣诞快乐",
+      "pubdate": 1798149600
+    },
+    {
+      "bvid": "BV1K5Sgz7Ew9",
+      "title": "GPT龙娘：我的重置呢",
+      "pubdate": 1798196404
+    },
+    {
+      "bvid": "BV1t2S7zBEec",
+      "title": "GPT龙娘：为什么不是重置卡！？",
+      "pubdate": 1798280701
+    },
+    {
+      "bvid": "BV1LXSEzWEwb",
+      "title": "龙娘深夜厨房01——今日限定：龙息炒饭；冰美式；额度蛋糕",
+      "pubdate": 1798308000
+    },
+    {
+      "bvid": "BV1Ez2jzCET3",
+      "title": "GPT龙娘：本周未解决新的千禧年难题，ai数学发展停滞不前。",
+      "pubdate": 1798367471
+    }
+  ],
+  "orderObservedAt": "2026-12-30T08:18:33.951Z",
+  "orderSourceSha256": "08dfb0f5c68c763a433d7d645ca22ef9fb23fd1a9456b604d5aa6b2396efa15a",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/782db2cb2e48a8505c754aca3a60dbf4e8364a1b.jpg",
+  "scope": "Verified the entered order and original collection cover from Bilibili’s public video metadata.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-27/bilibili-what-dragon-playlist.json",
+    "sha256": "ba6db320c5f3ff4c0bd8ad3235349e0602ef273912c0a87ada40023b53b442b6",
+    "kind": "browser-metadata-extract"
+  }
+}

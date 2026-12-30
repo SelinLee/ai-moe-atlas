@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1zGxS6BE2i/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zGxS6BE2i",
+  "bvid": "BV1zGxS6BE2i",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:17.627Z",
+  "sourceSha256": "345bf8fee1bb616c4342ecd71166425a3fb3ef85f265a34f5bbc089d04ace686",
+  "descriptionSha256": "db8705ea474b1f744d8360aee3ddbb4c85c2b7e5905f1501426045cc3a939456",
+  "metadata": {
+    "bvid": "BV1zGxS6BE2i",
+    "title": "本鱼就在香港等你",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1793784420,
+    "duration": 98
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6a374898e66f8d6dba2a50c6feb6fa0c568b0f7e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:17.678Z",
+    "bytes": 182469,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "98f325a3097c95835fb6046f5ce59f4e2f8b515bf7e3ce8ae0a8671f52a70b23",
+    "sha1": "6a374898e66f8d6dba2a50c6feb6fa0c568b0f7e",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 6,
+    "playlistTitle": "本鱼就在香港等你",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

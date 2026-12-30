@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1p8H56vEyo/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p8H56vEyo",
+  "bvid": "BV1p8H56vEyo",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:16.372Z",
+  "sourceSha256": "2f17bde84ab1b57b5dc4677bc21164100dffdec956e1cab6966411f1cc4a38da",
+  "descriptionSha256": "2e5ed7218442bba3d9137d275fd2887ce34bf8c91f93bb4c5846c7d7a614b8e6",
+  "metadata": {
+    "bvid": "BV1p8H56vEyo",
+    "title": "被爱包围着长大的DeepSeek",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1792922700,
+    "duration": 190
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/f00b5b851a5a405ee27d35bfcdecd234b0cda038.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:16.563Z",
+    "bytes": 180052,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "9667b20a070fe6560d9ea2556daf1dc95bd1e66e5dddda09e0d9f1157d2db18c",
+    "sha1": "f00b5b851a5a405ee27d35bfcdecd234b0cda038",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 4,
+    "playlistTitle": "被爱包围着长大的DeepSeek",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

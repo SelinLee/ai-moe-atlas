@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1LMsq6fEyT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1LMsq6fEyT",
+  "bvid": "BV1LMsq6fEyT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:18.986Z",
+  "sourceSha256": "28a1bf721ddcc3d5bff75633fb1ef87a24502a883d6bb186c53b9dffa1aa11b9",
+  "descriptionSha256": "db8705ea474b1f744d8360aee3ddbb4c85c2b7e5905f1501426045cc3a939456",
+  "metadata": {
+    "bvid": "BV1LMsq6fEyT",
+    "title": "美国人过节都这么炸的吗",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1795161802,
+    "duration": 142
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/2f4c4ce93915ec5efadfd648acdad690e5fcaadb.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:19.231Z",
+    "bytes": 125179,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "e37d9325b036250668d92c918f8677192cfe427986d4643b68bcd6f8da978889",
+    "sha1": "2f4c4ce93915ec5efadfd648acdad690e5fcaadb",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 9,
+    "playlistTitle": "大肥鱼：老 城 鲸 路",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1iASAzrEJs/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iASAzrEJs",
+  "bvid": "BV1iASAzrEJs",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:23.932Z",
+  "sourceSha256": "01ed59f23d55e2f268e0a2363aa5dc41ff77f9255776fd38e3c20d8d0100c671",
+  "descriptionSha256": "0592c726ea6effad0c5126a780bda674164f73f7d17910962a6456609f056c25",
+  "metadata": {
+    "bvid": "BV1iASAzrEJs",
+    "title": "冬至回家吃饭，女儿死活不让我吃汤圆？【AI整活放映厅】",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1797926400,
+    "duration": 195
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/099c491d9aec4d1ff799aa22e7a2cefdd0b83939.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:23.957Z",
+    "bytes": 109681,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "946088b649cc5bb723acc4c396b967d0a79e7d46abbaa4998ef7f428019b1368",
+    "sha1": "099c491d9aec4d1ff799aa22e7a2cefdd0b83939",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 26,
+    "playlistTitle": "冬至回家吃饭，女儿死活不让我吃汤圆？【AI整活放映厅】",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

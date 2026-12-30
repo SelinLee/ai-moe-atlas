@@ -1,0 +1,58 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xT2MzYE9W/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xT2MzYE9W",
+  "bvid": "BV1xT2MzYE9W",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:07.182Z",
+  "sourceSha256": "a95e6a7657f293fcef9c97b181d99af8434dd4fe7d695cd5397026c2bf137c65",
+  "descriptionSha256": "401591541f70b8f4ff48925fb8a2f4d75a3850da3bf9e3b08f454e7f06d46a01",
+  "metadata": {
+    "bvid": "BV1xT2MzYE9W",
+    "title": "【DAY72】睡前童话·第十五夜《夜莺》：机器的那只，由我来演",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1798552335,
+    "duration": 1656
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/4bd13709de492f57d2bfd3669b5c8b3ff70bae77.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:07.257Z",
+    "bytes": 311948,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "cb7081e0118247ad0f59911ed9bf1d4849bd90291473dc4614113dafeba23cbc",
+    "sha1": "4bd13709de492f57d2bfd3669b5c8b3ff70bae77",
+    "blank": false
+  },
+  "creditLines": [
+    "P1 是英文配音，中英双语字幕；P2 是中文配音，关了屏幕也能听。",
+    "原作：安徒生《夜莺》（1843 年，公有领域）。中文和英文都是我照原著重新写的，几处小改动和最后那一小段是我加的。",
+    "配音：声音都是 AI 合成。"
+  ],
+  "season": {
+    "id": 9395058,
+    "title": "【睡前童话】",
+    "index": 16,
+    "playlistTitle": "【DAY72】睡前童话·第十五夜《夜莺》：机器的那只，由我来演",
+    "seed": {
+      "bvid": "BV1Dnnc6gE19",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+      "observedAt": "2026-12-30T08:18:26.375Z",
+      "responseSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed"
+    }
+  },
+  "originalWork": {
+    "title": "Nattergalen",
+    "author": "Hans Christian Andersen",
+    "year": 1843,
+    "source": "https://museumodense.dk/udgivelser/nattergalen-og-digteren/",
+    "declaredByUploader": true
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

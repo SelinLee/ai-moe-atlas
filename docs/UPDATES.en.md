@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · Eleven playlists updated, 57 ranked uploads added, and AI GIRLS upload 66 indexed
+
+Updated eleven creator playlists, including Bedtime Tales, Home AI, and AI GIRLS. Added My Fat Fish Universe by 真誠最高 and Divine Whale Dad by Dariean in the creators’ order. We verified all 58 upload covers and recorded official cumulative likes for 57 videos, bringing the full chart to 3,351. Unflattering Photo joins the comics directory as AI GIRLS upload 66. The Divine Whale Dad entry identifies its cover as the first upload’s image. [Bedtime Tales](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#claude-bedtime-tales-playlist) · [My Fat Fish Universe](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-my-fat-fish-universe-playlist) · [Divine Whale Dad](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#bilibili-dariean-divine-whale-dad-playlist) · [AI GIRLS · Unflattering Photo](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#ai-girls-upload-66-original)
+
+Added the original literary source for Bedtime Tales night 15, Hans Christian Andersen’s The Nightingale. Rechecked 25 missing upload covers. The declared first frames for Blue Miracle and MiMo’s ranking commentary matched the previous bytes and remain labeled as first frames. [Official like counts](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-creator-collection-extensions.json) · [Cover recheck](../content/research/2026-12-30/december-30-pending-upload-cover-and-title-recheck.json)
+
 ### December 30, 2026 · CrossPet Hunyuan and three outfits, plus Coopanion Christmas artwork
 
 CrossPet v1.4.6 adds Hunyuan’s scholarly companion, Qwen’s office outfit, Kimi’s streetwear hoodie and Gemini’s festive winter outfit. We verified 16 images across the four sets, including four 512 × 768 portrait covers. Baizhi-Angelica and Gemini500 are credited for the Gemini outfit. Its portrait and idle image match the contributor’s pinned files byte for byte. The creator of Kimi’s meme reference remains unconfirmed. [CrossPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#crosspet) · [Gemini winter outfit](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#crosspet-v146-gemini-winter-artwork)

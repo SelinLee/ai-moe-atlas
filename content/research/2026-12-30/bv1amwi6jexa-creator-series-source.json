@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1amWi6JEXa/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1amWi6JEXa",
+  "bvid": "BV1amWi6JEXa",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:17.630Z",
+  "sourceSha256": "7d13949fbce821022a87da81be8acdbbda9fa3d12567f11e502fc65e1790ced7",
+  "descriptionSha256": "db8705ea474b1f744d8360aee3ddbb4c85c2b7e5905f1501426045cc3a939456",
+  "metadata": {
+    "bvid": "BV1amWi6JEXa",
+    "title": "大肥鱼：鲸 马 假 日",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1794561581,
+    "duration": 139
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b6a10675425c3de515e4bcd2d99a4396fef6ce40.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:17.694Z",
+    "bytes": 145528,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "7160d1d72b2166f7f8502b9e9414e7e519145fa066642f13c4508789c466f64e",
+    "sha1": "b6a10675425c3de515e4bcd2d99a4396fef6ce40",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 8,
+    "playlistTitle": "大肥鱼：鲸 马 假 日",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

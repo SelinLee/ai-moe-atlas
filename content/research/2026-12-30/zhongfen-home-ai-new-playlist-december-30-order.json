@@ -1,0 +1,56 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/3706939525564443/lists/9867245?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:18:29.224Z",
+  "playlistId": 9867245,
+  "seasonId": 9867245,
+  "publisherId": 3706939525564443,
+  "creator": "中分_背带裤",
+  "collectionFromVideo": {
+    "bvid": "BV1HpSYzgEQ6",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpSYzgEQ6",
+    "observedAt": "2026-12-30T08:18:29.224Z",
+    "sha256": "a0ab00cbcfc31bd52a242521c4cbc08c798c1888ed38cfc73c33067932ac4f82",
+    "title": "家养ai（新）",
+    "publisherId": 3706939525564443,
+    "seasonId": 9867245
+  },
+  "members": [
+    {
+      "bvid": "BV1SzSKzCEUb",
+      "title": "家养AI｜一手摸龙，一手摸鱼，谁来打游戏？【AI整活放映厅】",
+      "pubdate": 1797904641
+    },
+    {
+      "bvid": "BV1GpSpz8EoM",
+      "title": "与霜绒龙的冬日约会",
+      "pubdate": 1798070555
+    },
+    {
+      "bvid": "BV1HpSYzgEQ6",
+      "title": "圣诞节谨防破坏愿望的圣诞女巫claude",
+      "pubdate": 1798172325
+    },
+    {
+      "bvid": "BV14v2PzZEz4",
+      "title": "冬天的claude是焦糖味的",
+      "pubdate": 1798516790
+    },
+    {
+      "bvid": "BV1et26zuEe2",
+      "title": "家养ai:哈基米被迫开源了?看我肥鱼侦探，在线破案!（没积分了，求大伙投投币吧）【AI整活放映厅】",
+      "pubdate": 1798597863
+    }
+  ],
+  "orderObservedAt": "2026-12-30T08:18:29.224Z",
+  "orderSourceSha256": "a0ab00cbcfc31bd52a242521c4cbc08c798c1888ed38cfc73c33067932ac4f82",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/173a7ff346ccb7fd91071adcf5a2cf4a6baf3b35.jpg",
+  "scope": "Verified the entered order and original collection cover from Bilibili’s public video metadata.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-27/zhongfen-home-ai-new-playlist.json",
+    "sha256": "979e7d1537922f17dc6abc93110be45563541c2f7fdaf41fab524290574853b2",
+    "kind": "browser-metadata-extract"
+  }
+}

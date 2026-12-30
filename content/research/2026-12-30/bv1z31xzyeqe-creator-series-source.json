@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1z31XzyEqE/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1z31XzyEqE",
+  "bvid": "BV1z31XzyEqE",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:22.668Z",
+  "sourceSha256": "1c64ce88324ac8e2797c207a50569f20cbb052c01ff7063c27ab76892ba8e19b",
+  "descriptionSha256": "c9075b0324bb3c5a029f8369dafed4b72e141d1e32fc9efb39a01922d8e8bb4c",
+  "metadata": {
+    "bvid": "BV1z31XzyEqE",
+    "title": "我等这一刻，等了十五个版本了，Claude！",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1796043600,
+    "duration": 122
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/02f89c86849db297f01c5850bb632cc45909ce9e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:22.825Z",
+    "bytes": 120578,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "c581189e8909d8a6d70910370696822082e5d91b46ff16ea3db8795ceed807b6",
+    "sha1": "02f89c86849db297f01c5850bb632cc45909ce9e",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 21,
+    "playlistTitle": "我等这一刻，等了十五个版本了，Claude！",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

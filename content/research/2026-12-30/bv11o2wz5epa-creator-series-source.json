@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV11o2Wz5EpA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV11o2Wz5EpA",
+  "bvid": "BV11o2Wz5EpA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:08.685Z",
+  "sourceSha256": "0ec04e3941d203ab66350362999bbcdfda8e9793d5b040cca47467f00f8190ed",
+  "descriptionSha256": "95ffcd2e6398c1b396c17347c9372340f3e4eccca2820156dfa241c9476c9295",
+  "metadata": {
+    "bvid": "BV11o2Wz5EpA",
+    "title": "家养ai:16-20合集",
+    "owner": {
+      "name": "中分_背带裤",
+      "mid": 3706939525564443
+    },
+    "pubdate": 1798426571,
+    "duration": 619
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/dccb361f5534e9430444b946e97f0a22863487b4.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:08.778Z",
+    "bytes": 423694,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "df5677f223c5de5c28f72a4ea992937083c4abf402e767f2e3428d780d3f2897",
+    "sha1": "dccb361f5534e9430444b946e97f0a22863487b4",
+    "blank": false
+  },
+  "creditLines": [
+    "ai娘形象来源@ZipZipPipe ，@这个刀子真甜"
+  ],
+  "season": {
+    "id": 9514388,
+    "title": "家养ai",
+    "index": 37,
+    "playlistTitle": "家养ai:16-20合集",
+    "seed": {
+      "bvid": "BV1ojmdzREQQ",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ojmdzREQQ",
+      "observedAt": "2026-12-30T08:18:27.352Z",
+      "responseSha256": "1922cf366c4474e96be294d90818af7693497f7a850580a79bd20e13bee8ca0e"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

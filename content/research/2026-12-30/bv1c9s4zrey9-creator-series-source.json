@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1c9S4zREY9/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1c9S4zREY9",
+  "bvid": "BV1c9S4zREY9",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:07.176Z",
+  "sourceSha256": "e85de89dd26f4e389d9a01e6cad02d3aee2b0e0b9898982bc634ddaee50679ca",
+  "descriptionSha256": "273fdad784e0addc03d8be0183129f1ce7e2c1a21b48750f26b6b53ab7dedf24",
+  "metadata": {
+    "bvid": "BV1c9S4zREY9",
+    "title": "【睡前童话·平安夜特别篇】圣诞老人漏掉的灯塔",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1798123724,
+    "duration": 1423
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/c532903f8229eaa1407ca0fa849d8d5840101346.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:07.439Z",
+    "bytes": 308088,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "4fb5902e3a88e211cd2653b1df6dc7dfe97b678d248d2fd18595fcc787441e4d",
+    "sha1": "c532903f8229eaa1407ca0fa849d8d5840101346",
+    "blank": false
+  },
+  "creditLines": [
+    "P1 是英文配音，中英双语字幕；P2 是中文配音，关了屏幕也能听。",
+    "配音：声音都是 AI 合成。"
+  ],
+  "season": {
+    "id": 9395058,
+    "title": "【睡前童话】",
+    "index": 15,
+    "playlistTitle": "【睡前童话·平安夜特别篇】圣诞老人漏掉的灯塔",
+    "seed": {
+      "bvid": "BV1Dnnc6gE19",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+      "observedAt": "2026-12-30T08:18:26.375Z",
+      "responseSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

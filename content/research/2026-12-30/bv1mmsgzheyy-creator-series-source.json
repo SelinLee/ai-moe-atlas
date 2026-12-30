@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1MMSgzHEyY/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1MMSgzHEyY",
+  "bvid": "BV1MMSgzHEyY",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:14.315Z",
+  "sourceSha256": "dec6d4fe4aaff07e77f93d40108e3d5e7a3f7cf7af8f8a89d5562102b85004d6",
+  "descriptionSha256": "867f4e64f4f94020ebcaa4d5ba271f829a7caf5d431f34c9bba18ecb79208580",
+  "metadata": {
+    "bvid": "BV1MMSgzHEyY",
+    "title": "撕破胶卷！豆包娘COS耀嘉音：15秒副歌泳装变身【AI娘×星铁】",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1798455000,
+    "duration": 34
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/54d74d38c803aca7d5007fff59d4d0d8ea92943c.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:14.967Z",
+    "bytes": 2758750,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "sha256": "07170a8d1007f5a02e106f541c3875063f948197bbf49a1a3674dc0f84d40bc8",
+    "sha1": "54d74d38c803aca7d5007fff59d4d0d8ea92943c",
+    "blank": false
+  },
+  "creditLines": [
+    "@ZipZipPipe",
+    "BGM：原创合成配乐 / 含AI生成画面与配音。"
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "index": 58,
+    "playlistTitle": "撕破胶卷！豆包娘COS耀嘉音：15秒副歌泳装变身【AI娘×星铁】",
+    "seed": {
+      "bvid": "BV1unSTzyELy",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+      "observedAt": "2026-12-30T08:18:34.947Z",
+      "responseSha256": "422b0f2358a0ce85c842244f3995747b5ecfd07dd622b731a04a6b9dbd5be263"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

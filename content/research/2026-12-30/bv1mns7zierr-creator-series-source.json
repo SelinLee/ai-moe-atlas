@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1mNS7ziErr/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1mNS7ziErr",
+  "bvid": "BV1mNS7ziErr",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:08.670Z",
+  "sourceSha256": "696ba4728f892104db00ae4de605ee8a53958d8fc8b6c4096b7270019b03699b",
+  "descriptionSha256": "e1238ccc8eb4ba7f96ef653598435d3e34c75ad42fdcfa0f28187c96637a9324",
+  "metadata": {
+    "bvid": "BV1mNS7ziErr",
+    "title": "以防你不知道Codex加了xQc语录彩蛋",
+    "owner": {
+      "name": "海拉鲁刺客兄弟会成员",
+      "mid": 500998488
+    },
+    "pubdate": 1798287574,
+    "duration": 17
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/fe4d9d366c5ed494f0aeb4c9ebd1abcf787b90e2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:08.704Z",
+    "bytes": 31284,
+    "width": 706,
+    "height": 397,
+    "format": "jpeg",
+    "sha256": "c8c8c80edef582f92ada638511f0553f31eb7b5c81f4ba71158eedfddb3658c1",
+    "sha1": "fe4d9d366c5ed494f0aeb4c9ebd1abcf787b90e2",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9316068,
+    "title": "！？Deep？！",
+    "index": 10,
+    "playlistTitle": "以防你不知道Codex加了xQc语录彩蛋",
+    "seed": {
+      "bvid": "BV1WAWA63EHb",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WAWA63EHb",
+      "observedAt": "2026-12-30T08:18:26.406Z",
+      "responseSha256": "b17ce6c1857708c91d6beafe1bb5ba7833d5b312e2a187677ff82c897d504963"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

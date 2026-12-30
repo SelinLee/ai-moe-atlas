@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1m3yazcEno/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m3yazcEno",
+  "bvid": "BV1m3yazcEno",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:21.391Z",
+  "sourceSha256": "b29312aa02ad0cc2ac1da06609fce9badcc56095f34b607b0576d24a94e8c71e",
+  "descriptionSha256": "5b1ae2be389dcb150c6a9fdd49f53d1075374ded11149d3df2f3cd7fed261ff9",
+  "metadata": {
+    "bvid": "BV1m3yazcEno",
+    "title": "我画地为牢啊，Claude！",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1795256075,
+    "duration": 120
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/57e46673738fce769b043bbe074c98cfdbc4b907.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:21.561Z",
+    "bytes": 224831,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "04aa3a64b286987bc09a90c03e0172d934c1353ff557cfe30d993799c0953963",
+    "sha1": "57e46673738fce769b043bbe074c98cfdbc4b907",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 18,
+    "playlistTitle": "我画地为牢啊，DeepSeek！",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

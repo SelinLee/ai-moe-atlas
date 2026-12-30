@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV14v2PzZEz4/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV14v2PzZEz4",
+  "bvid": "BV14v2PzZEz4",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:08.672Z",
+  "sourceSha256": "a498c551f8651fe96b2e52f6061f0fbbe911588255d8822d312d184618102735",
+  "descriptionSha256": "75584055255a890cc8795e3d2b0d058755db5da393f135f1da5a104b2abed2fa",
+  "metadata": {
+    "bvid": "BV14v2PzZEz4",
+    "title": "冬天的claude是枫糖味的",
+    "owner": {
+      "name": "中分_背带裤",
+      "mid": 3706939525564443
+    },
+    "pubdate": 1798516790,
+    "duration": 118
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/3d16444d39f6a3ceee11b9f56beb3dbc453bed82.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:09.026Z",
+    "bytes": 547332,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "217d13b878355393693204dc7df455c4b25d7c781d9d360e30fde6defdc67f49",
+    "sha1": "3d16444d39f6a3ceee11b9f56beb3dbc453bed82",
+    "blank": false
+  },
+  "creditLines": [
+    "claude娘形象来源@ZipZipPipe"
+  ],
+  "season": {
+    "id": 9867245,
+    "title": "家养ai（新）",
+    "index": 4,
+    "playlistTitle": "冬天的claude是焦糖味的",
+    "seed": {
+      "bvid": "BV1HpSYzgEQ6",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1HpSYzgEQ6",
+      "observedAt": "2026-12-30T08:18:29.224Z",
+      "responseSha256": "a0ab00cbcfc31bd52a242521c4cbc08c798c1888ed38cfc73c33067932ac4f82"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1kP2szzEGK/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kP2szzEGK",
+  "bvid": "BV1kP2szzEGK",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:11.419Z",
+  "sourceSha256": "3ca9bd9854b24ec559eddce2077f2743966b3bcd6935f213e10db3449e133c60",
+  "descriptionSha256": "62a232aa5c8f3ffa11420f131ff27e17fc3245240370a94ed2a9eebaa194df61",
+  "metadata": {
+    "bvid": "BV1kP2szzEGK",
+    "title": "大肥鱼观察日志：耕作行为【迪普西可野生大肥鱼自然保护区】",
+    "owner": {
+      "name": "鱼女仆小满",
+      "mid": 3747574481685179
+    },
+    "pubdate": 1798425157,
+    "duration": 93
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/8526053ac058f7192d91e932f9665932d7a5e21c.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:11.504Z",
+    "bytes": 433967,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "0b2ca5851ffaa1e614158fe43ac365475eb0c761782d38827ae90e239915ecaa",
+    "sha1": "8526053ac058f7192d91e932f9665932d7a5e21c",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9750864,
+    "title": "迪普西可野生大肥鱼自然保护区",
+    "index": 17,
+    "playlistTitle": "大肥鱼观察日志：耕作行为【迪普西可野生大肥鱼自然保护区】",
+    "seed": {
+      "bvid": "BV1V62Gz4EBM",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1V62Gz4EBM",
+      "observedAt": "2026-12-30T08:18:31.986Z",
+      "responseSha256": "89ab0b34f45d9c76370f32b7c11d24e71de718b46fff6043ce033f70abd83fa4"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

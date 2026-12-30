@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1eZst6eEJF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1eZst6eEJF",
+  "bvid": "BV1eZst6eEJF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:20.254Z",
+  "sourceSha256": "24b3ca4dfcca45dba31c87ab664d4907c6ac391e149391d3e0c7defa6f4e80e7",
+  "descriptionSha256": "db8705ea474b1f744d8360aee3ddbb4c85c2b7e5905f1501426045cc3a939456",
+  "metadata": {
+    "bvid": "BV1eZst6eEJF",
+    "title": "你醒辣，欢迎回到千禧年的日落大肥鱼",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1795079754,
+    "duration": 124
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/702ed327fd413c17d52cee01cf862e2d810d8d70.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:20.311Z",
+    "bytes": 116687,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "d8e2e409b2d4cfb0c447a7dc1efbb6a3477be6669243aa10fcc40266c0fd0bf5",
+    "sha1": "702ed327fd413c17d52cee01cf862e2d810d8d70",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 13,
+    "playlistTitle": "你醒辣，欢迎回到千禧年的日落大肥鱼",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

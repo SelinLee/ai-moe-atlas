@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV19f2wzYEHG/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19f2wzYEHG",
+  "bvid": "BV19f2wzYEHG",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:10.087Z",
+  "sourceSha256": "e7abaa07496f8b16324ab77d1c0d937bbadb259b9e85bbdedf82463ecb61bece",
+  "descriptionSha256": "ca8eaea2b9717fc155b316780d65b72e05be97ab198d6e78b24461fad998cddc",
+  "metadata": {
+    "bvid": "BV19f2wzYEHG",
+    "title": "大肥鱼：“哇鲸鲸！今天吃冰淇淋和雪糕~”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1798501378,
+    "duration": 94
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/3ce5b98f08c1f4e1d84ad0e492d19d05e4d91ac8.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:10.122Z",
+    "bytes": 132520,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "a8f4d9c441b464ba67cee9672238615aefe50522cd31ca71bd7d3846ff5e8eec",
+    "sha1": "3ce5b98f08c1f4e1d84ad0e492d19d05e4d91ac8",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "index": 13,
+    "playlistTitle": "大肥鱼：“哇鲸鲸！今天吃冰淇淋和雪糕~”",
+    "seed": {
+      "bvid": "BV1WYSTzqEMU",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+      "observedAt": "2026-12-30T08:18:31.984Z",
+      "responseSha256": "07028cea040ad9d3bd1d5f730ddc90334893e5229aab2202dd68172b407312ed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

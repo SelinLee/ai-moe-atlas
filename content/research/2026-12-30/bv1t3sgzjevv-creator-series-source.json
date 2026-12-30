@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1T3SgzJEVV/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1T3SgzJEVV",
+  "bvid": "BV1T3SgzJEVV",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:14.312Z",
+  "sourceSha256": "dfc4f6d2be187ee0bd8ab4499c0c2e7d1a9af6214e13f8d4f0fc2633fef28927",
+  "descriptionSha256": "e7ae2d2ed607b91b56776a32471e59ec24c0287da2cc1bbcdc11db75d476363e",
+  "metadata": {
+    "bvid": "BV1T3SgzJEVV",
+    "title": "128K过载！Kimi娘踹碎弹窗：摘眼镜秒切隐藏缓存【AI娘】",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1798541400,
+    "duration": 34
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/bf59ebdec0706af0d6e4fdb01c9e546e4b657822.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:15.302Z",
+    "bytes": 2729369,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "sha256": "ed8844375fbb7d2064711cb9dd13f7f1a3967002fae2aa21cf009f716bd6eff2",
+    "sha1": "bf59ebdec0706af0d6e4fdb01c9e546e4b657822",
+    "blank": false
+  },
+  "creditLines": [
+    "@ZipZipPipe",
+    "BGM：原创合成配乐 / 含AI生成画面与配音。"
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "index": 59,
+    "playlistTitle": "128K过载！Kimi娘踹碎弹窗：摘眼镜秒切隐藏缓存【AI娘】",
+    "seed": {
+      "bvid": "BV1unSTzyELy",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+      "observedAt": "2026-12-30T08:18:34.947Z",
+      "responseSha256": "422b0f2358a0ce85c842244f3995747b5ecfd07dd622b731a04a6b9dbd5be263"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

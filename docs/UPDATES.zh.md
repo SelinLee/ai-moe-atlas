@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · 更新 11 组合集，补齐 57 条二创与《AI GIRLS》第 66 条
+
+按作者顺序更新《睡前童话》《家养 AI》《AI GIRLS》等 11 组合集，并新接入真誠最高《我的大肥鱼宇宙》和 Dariean《神鲸奶爸》。58 条新增投稿均核对原封面，57 条二创记录官方累计点赞，全榜增至 3,351 条。《丑照》作为《AI GIRLS》第 66 条投稿接入漫画目录。《神鲸奶爸》的合集配图来自第一条投稿，目录标明了出处。 [《睡前童话》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#claude-bedtime-tales-playlist) · [《我的大肥鱼宇宙》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-my-fat-fish-universe-playlist) · [《神鲸奶爸》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#bilibili-dariean-divine-whale-dad-playlist) · [《AI GIRLS · 丑照》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#ai-girls-upload-66-original)
+
+《睡前童话》第十五夜补上安徒生《夜莺》的文学出处。另复查 25 条已收录视频的原封面，发布方仍未提供可用封面。《蓝色奇迹》与 MiMo 兔娘榜单解说的首帧与此前留档一致，继续标注为视频首帧。 [官方点赞快照](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-creator-collection-extensions.json) · [封面复查](../content/research/2026-12-30/december-30-pending-upload-cover-and-title-recheck.json)
+
 ### 2026-12-30 · CrossPet 混元娘与三套换装、Coopanion 圣诞装图件
 
 CrossPet v1.4.6 更新混元书香小姐、千问职场正装、Kimi 装酷卫衣和 Gemini 贺岁冬装。四组各核对立绘、卡图、待机图和迷你图集，共 16 张，四张 512 × 768 立绘作为封面入口。Gemini 冬装署名 Baizhi-Angelica 和 Gemini500，立绘与待机图均和投稿者固定版逐字节一致。Kimi 穿搭参考梗图的作者仍待核。 [CrossPet 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#crosspet) · [Gemini 贺岁冬装](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#crosspet-v146-gemini-winter-artwork)

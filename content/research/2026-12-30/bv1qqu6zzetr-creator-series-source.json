@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1QQU6zzETR/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1QQU6zzETR",
+  "bvid": "BV1QQU6zzETR",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:30.204Z",
+  "sourceSha256": "91d54b7f738338d6da31da2e3548df7f0ef953498e6a0cf90e9e02f99b990005",
+  "descriptionSha256": "8718793ab4bc6ea69531aedcd254aaab1eec7ac967afd7f5f13a1b2c16571138",
+  "metadata": {
+    "bvid": "BV1QQU6zzETR",
+    "title": "神奶鲸爸12.0",
+    "owner": {
+      "name": "Dariean",
+      "mid": 1316205051
+    },
+    "pubdate": 1797920490,
+    "duration": 30
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/45923a5f5b3e83ca7c5d47519075de6008ae33c9.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:30.324Z",
+    "bytes": 177631,
+    "width": 1918,
+    "height": 1079,
+    "format": "jpeg",
+    "sha256": "d6b8b707147c69ae214ce8c59505140eb87fb0745bfaf6680d021765a77408a3",
+    "sha1": "45923a5f5b3e83ca7c5d47519075de6008ae33c9",
+    "blank": false
+  },
+  "creditLines": [
+    "本视频含 AI 辅助创作及二次剪辑内容，非官方作品。原作角色、画面、音乐等素材的相关权利归各自权利人所有。感谢原作者的创作，如权利人对本视频内容有异议，请通过站内私信联系，我会及时核实并配合修改或下架。"
+  ],
+  "season": {
+    "id": 9507682,
+    "title": "神鲸奶爸",
+    "index": 16,
+    "playlistTitle": "神鲸奶爸12.0",
+    "seed": {
+      "bvid": "BV12xxX6xE5h",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12xxX6xE5h",
+      "observedAt": "2026-12-30T08:18:57.449Z",
+      "responseSha256": "f35e6c4e2ea3157b31e201ef066b1f4e026515572c5a1a5aa44c3b1dbad53910"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Ez2jzCET3/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Ez2jzCET3",
+  "bvid": "BV1Ez2jzCET3",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:12.530Z",
+  "sourceSha256": "d9047d6a535563cc4938b2a2337aee126385f42274fb6d690b92b9d7aa511882",
+  "descriptionSha256": "bbf996df632bd1beb6dcb829789d7230a4fc87f2d1ad8c6624ff0e3140f871ac",
+  "metadata": {
+    "bvid": "BV1Ez2jzCET3",
+    "title": "GPT龙娘：本周未解决新的千禧年难题，ai数学发展停滞不前。",
+    "owner": {
+      "name": "千霜捏",
+      "mid": 241650180
+    },
+    "pubdate": 1798367471,
+    "duration": 183
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/d57dea2dbae984fd675e8beefc2c10f1081fca34.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:12.651Z",
+    "bytes": 108339,
+    "width": 1080,
+    "height": 607,
+    "format": "jpeg",
+    "sha256": "f764027022a7d6824b7990532ce310ed40571195600436a8c961366e2ad06d19",
+    "sha1": "d57dea2dbae984fd675e8beefc2c10f1081fca34",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9517249,
+    "title": "这是啥龙",
+    "index": 14,
+    "playlistTitle": "GPT龙娘：本周未解决新的千禧年难题，ai数学发展停滞不前。",
+    "seed": {
+      "bvid": "BV1t2S7zBEec",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1t2S7zBEec",
+      "observedAt": "2026-12-30T08:18:33.951Z",
+      "responseSha256": "08dfb0f5c68c763a433d7d645ca22ef9fb23fd1a9456b604d5aa6b2396efa15a"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

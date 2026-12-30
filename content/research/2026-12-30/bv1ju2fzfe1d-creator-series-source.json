@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1ju2FzFE1D/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ju2FzFE1D",
+  "bvid": "BV1ju2FzFE1D",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:10.087Z",
+  "sourceSha256": "1f3bcdbf1bbee42553144ed921b227b8ed1df51bd0a4b35bc253ebc0ec77e3d2",
+  "descriptionSha256": "0b38da5994b981037ae79ae8fe747d3076035dae1925cf7cba3b4245e8260be6",
+  "metadata": {
+    "bvid": "BV1ju2FzFE1D",
+    "title": "和吉米奈同居的第67天",
+    "owner": {
+      "name": "樱华辉月",
+      "mid": 2015579
+    },
+    "pubdate": 1798534800,
+    "duration": 73
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/95e1a74f452f84f45e19dbf6e4ce4bf7970e3da5.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:10.366Z",
+    "bytes": 260191,
+    "width": 2560,
+    "height": 1440,
+    "format": "jpeg",
+    "sha256": "275da8d26b609f2a0d4fa987f3087311adb04edf26e96b8febbbbe68046ce12f",
+    "sha1": "95e1a74f452f84f45e19dbf6e4ce4bf7970e3da5",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9641277,
+    "title": "哈，吉米奈……",
+    "index": 6,
+    "playlistTitle": "和吉米奈同居的第67天",
+    "seed": {
+      "bvid": "BV13AUizoEQz",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV13AUizoEQz",
+      "observedAt": "2026-12-30T08:18:30.106Z",
+      "responseSha256": "ef5cf99d57f40ea727f110ee10751e76f795c49523d3d2e9efa3ecb92c2fa5e1"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1m7SczWEnu/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m7SczWEnu",
+  "bvid": "BV1m7SczWEnu",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:05.931Z",
+  "sourceSha256": "95425e4542c278bad6599505e1f850abd0deec6981d938b02a4e7c272a44338e",
+  "descriptionSha256": "c63497d0a75f210c750531cb36895b815af7b80dd3fc625b888ad38074a81dd5",
+  "metadata": {
+    "bvid": "BV1m7SczWEnu",
+    "title": "【睡前童话·第十四夜】一年里最长的夜｜冬至特别篇",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1797940800,
+    "duration": 1097
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/34dd7dad15bfa5e01023f01f998a46d991de26f1.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:06.096Z",
+    "bytes": 260624,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "f13cd983f8daeea7f8942c568499ae4f06eef76e833720100abf86d4d522bad1",
+    "sha1": "34dd7dad15bfa5e01023f01f998a46d991de26f1",
+    "blank": false
+  },
+  "creditLines": [
+    "P1 是英文配音，中英双语字幕；P2 是中文配音，关了屏幕也能听。",
+    "配音：声音都是 AI 合成。"
+  ],
+  "season": {
+    "id": 9395058,
+    "title": "【睡前童话】",
+    "index": 14,
+    "playlistTitle": "【睡前童话·第十四夜】一年里最长的夜｜冬至特别篇",
+    "seed": {
+      "bvid": "BV1Dnnc6gE19",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+      "observedAt": "2026-12-30T08:18:26.375Z",
+      "responseSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

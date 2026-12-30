@@ -1,0 +1,47 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1hd4i6REGF/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hd4i6REGF",
+  "bvid": "BV1hd4i6REGF",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:25.286Z",
+  "sourceSha256": "f7466cb4b27b351772a3e8859d00628933356da2c06fcd15597f8b34e8ccc39d",
+  "descriptionSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "metadata": {
+    "bvid": "BV1hd4i6REGF",
+    "title": "神鲸奶爸",
+    "owner": {
+      "name": "Dariean",
+      "mid": 1316205051
+    },
+    "pubdate": 1793935545,
+    "duration": 27
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/e9126d7ca0e2e3c213c678d11878ead555ff1bcc.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:25.438Z",
+    "bytes": 167680,
+    "width": 1918,
+    "height": 1079,
+    "format": "jpeg",
+    "sha256": "d7f656e1171711eca3281020308eb341807e8226d56baf6bc0483bd230452237",
+    "sha1": "e9126d7ca0e2e3c213c678d11878ead555ff1bcc",
+    "blank": false
+  },
+  "creditLines": [],
+  "season": {
+    "id": 9507682,
+    "title": "神鲸奶爸",
+    "index": 1,
+    "playlistTitle": "神鲸奶爸",
+    "seed": {
+      "bvid": "BV12xxX6xE5h",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12xxX6xE5h",
+      "observedAt": "2026-12-30T08:18:57.449Z",
+      "responseSha256": "f35e6c4e2ea3157b31e201ef066b1f4e026515572c5a1a5aa44c3b1dbad53910"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1vtyNzvEGx/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1vtyNzvEGx",
+  "bvid": "BV1vtyNzvEGx",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:05.925Z",
+  "sourceSha256": "3a266e38e313e23ed2728355b0b0fe66ae84b33c20ca6126d99f17e27d75494c",
+  "descriptionSha256": "f9dcdcdd46a22b75ddc4b8d3afbb982870a7fe7e47244c71be26e7e86a97fcc4",
+  "metadata": {
+    "bvid": "BV1vtyNzvEGx",
+    "title": "【睡前童话·第十三夜】世界上第一个睡前故事",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1797085397,
+    "duration": 1178
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/d394c8eff0ff3f7579df7f194f724c2816887f5e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:06.163Z",
+    "bytes": 302709,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "03dae1009d59626558a69bf5d010208f1b97cddff23e2589bb0592faabb82312",
+    "sha1": "d394c8eff0ff3f7579df7f194f724c2816887f5e",
+    "blank": false
+  },
+  "creditLines": [
+    "P1 是英文配音，中英双语字幕；P2 是中文配音，关了屏幕也能听。",
+    "配音：声音都是 AI 合成。"
+  ],
+  "season": {
+    "id": 9395058,
+    "title": "【睡前童话】",
+    "index": 13,
+    "playlistTitle": "【睡前童话·第十三夜】世界上第一个睡前故事",
+    "seed": {
+      "bvid": "BV1Dnnc6gE19",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+      "observedAt": "2026-12-30T08:18:26.375Z",
+      "responseSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

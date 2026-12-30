@@ -1,0 +1,535 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "Rechecked exact upload IDs with previously missing covers. Where the author’s collection and view endpoint use different titles, each title is retained at its source.",
+  "videos": [
+    {
+      "bvid": "BV1h8yxz9ENV",
+      "previous": {
+        "bvid": "BV1h8yxz9ENV",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "observedAt": "2026-12-27T05:44:07.851Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "11eec53e7597b354d5557401d58e210cfa5f25fbd2e99b3da23a74bf114579ac",
+        "reason": "platform-placeholder",
+        "returnedImageUrl": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1h8yxz9ENV",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:39.871Z",
+        "code": 0,
+        "responseSha256": "200ff46cbcb1d885f45ee00f41bfabdda1d45fe4e6c40184331aae1fb94b502d",
+        "cover": "https://i0.hdslb.com/bfs/archive/transparent.png"
+      }
+    },
+    {
+      "bvid": "BV1iR1TzmEis",
+      "previous": {
+        "bvid": "BV1iR1TzmEis",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "observedAt": "2026-12-27T05:27:53.152Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:39.871Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1tV1MzvEuq",
+      "previous": {
+        "bvid": "BV1tV1MzvEuq",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "observedAt": "2026-12-27T05:27:53.137Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1tV1MzvEuq",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:40.953Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1ei4865Ewc",
+      "previous": {
+        "bvid": "BV1ei4865Ewc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+        "observedAt": "2026-12-27T05:27:55.097Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1ei4865Ewc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:40.953Z",
+        "code": -404,
+        "responseSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+      }
+    },
+    {
+      "bvid": "BV1zpx967EKJ",
+      "previous": {
+        "bvid": "BV1zpx967EKJ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+        "observedAt": "2026-12-27T05:27:55.060Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zpx967EKJ",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:42.238Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1gBHb6xEnQ",
+      "previous": {
+        "bvid": "BV1gBHb6xEnQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+        "observedAt": "2026-12-27T05:27:56.244Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1gBHb6xEnQ",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:42.238Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1nqWh6QEXZ",
+      "previous": {
+        "bvid": "BV1nqWh6QEXZ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "observedAt": "2026-12-27T05:27:56.233Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nqWh6QEXZ",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:43.203Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1q8HM63ES4",
+      "previous": {
+        "bvid": "BV1q8HM63ES4",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+        "observedAt": "2026-12-27T05:27:57.333Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q8HM63ES4",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:43.202Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1o5sR6mE6F",
+      "previous": {
+        "bvid": "BV1o5sR6mE6F",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "observedAt": "2026-12-27T05:27:57.345Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1o5sR6mE6F",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:44.183Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1yAWq6uEzU",
+      "previous": {
+        "bvid": "BV1yAWq6uEzU",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "observedAt": "2026-12-27T05:27:58.531Z",
+        "httpStatus": 200,
+        "code": -404,
+        "sourceSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yAWq6uEzU",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:44.183Z",
+        "code": -404,
+        "responseSha256": "d3203fce9682ddaa957f9c31204f2158bd81c8fac979247d50e4dcbb629d269a"
+      }
+    },
+    {
+      "bvid": "BV1q4px6FE9u",
+      "previous": {
+        "bvid": "BV1q4px6FE9u",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+        "observedAt": "2026-12-27T05:27:59.651Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1q4px6FE9u",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:45.089Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV131s66wEgg",
+      "previous": {
+        "bvid": "BV131s66wEgg",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "observedAt": "2026-12-27T05:27:59.631Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV131s66wEgg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:45.089Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV19t1pzHEzK",
+      "previous": {
+        "bvid": "BV19t1pzHEzK",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+        "observedAt": "2026-12-27T05:28:00.772Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV19t1pzHEzK",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:45.998Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1hdpC6PETf",
+      "previous": {
+        "bvid": "BV1hdpC6PETf",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "observedAt": "2026-12-27T05:28:00.773Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1hdpC6PETf",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:45.987Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1AAnt6qEek",
+      "previous": {
+        "bvid": "BV1AAnt6qEek",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+        "observedAt": "2026-12-27T05:28:01.853Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AAnt6qEek",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:46.868Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1Q24p6WERi",
+      "previous": {
+        "bvid": "BV1Q24p6WERi",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+        "observedAt": "2026-12-27T05:28:01.865Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q24p6WERi",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:46.867Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1Dw4n61EsW",
+      "previous": {
+        "bvid": "BV1Dw4n61EsW",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+        "observedAt": "2026-12-27T05:28:02.983Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dw4n61EsW",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:47.857Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1fasg6tEfp",
+      "previous": {
+        "bvid": "BV1fasg6tEfp",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+        "observedAt": "2026-12-27T05:28:02.967Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fasg6tEfp",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:47.803Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1p1yGzKEBt",
+      "previous": {
+        "bvid": "BV1p1yGzKEBt",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+        "observedAt": "2026-12-27T05:28:04.084Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1p1yGzKEBt",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:48.760Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1Pcsn68EJQ",
+      "previous": {
+        "bvid": "BV1Pcsn68EJQ",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "observedAt": "2026-12-27T05:44:07.850Z",
+        "httpStatus": 200,
+        "code": 0,
+        "sourceSha256": "8ad35efd3156325c35909062ef7d01495280aa3b42fa53393fe0fa780d0620ec",
+        "reason": "blank-cdn-image",
+        "returnedImageUrl": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "imageObservedAt": "2026-12-27T05:44:07.996Z",
+        "imageSha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+        "bytes": 269,
+        "width": 1080,
+        "height": 1440
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Pcsn68EJQ",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:48.781Z",
+        "code": 0,
+        "responseSha256": "dac6dffeebc2a7d617f94c73e79ec2fc4275eccde55dc11559827d9f7bf2510e",
+        "cover": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+        "image": {
+          "url": "https://i2.hdslb.com/bfs/archive/5fca5ed87d7e6670b00a1271a19bed4c3e8d9984.png",
+          "httpStatus": 200,
+          "observedAt": "2026-12-30T08:20:35.720Z",
+          "bytes": 269,
+          "width": 1080,
+          "height": 1440,
+          "format": "png",
+          "sha256": "b5b177cacf2d49f19009c7edccf85d7676017673ff8011238ddd1af0a9717c34",
+          "sha1": "7cd6c51b27546774ec9e1be2de766921a4abddae",
+          "blank": true
+        }
+      }
+    },
+    {
+      "bvid": "BV1m64q69EnP",
+      "previous": {
+        "bvid": "BV1m64q69EnP",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "observedAt": "2026-12-27T05:28:04.107Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1m64q69EnP",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:49.667Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV1EuydzSEuE",
+      "previous": {
+        "bvid": "BV1EuydzSEuE",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+        "observedAt": "2026-12-27T05:28:05.283Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1EuydzSEuE",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:49.650Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1fU4H6AERh",
+      "previous": {
+        "bvid": "BV1fU4H6AERh",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+        "observedAt": "2026-12-27T05:28:05.235Z",
+        "httpStatus": 200,
+        "code": 62012,
+        "sourceSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1fU4H6AERh",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:50.548Z",
+        "code": 62012,
+        "responseSha256": "2bfa33b8c029a368a67fcdd803d4db3d24fd9989ea949d4952cb83a90c8b9c34"
+      }
+    },
+    {
+      "bvid": "BV17csA6iE6k",
+      "previous": {
+        "bvid": "BV17csA6iE6k",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+        "observedAt": "2026-12-27T05:28:06.736Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV17csA6iE6k",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:50.570Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    },
+    {
+      "bvid": "BV1JN1tzkEbc",
+      "previous": {
+        "bvid": "BV1JN1tzkEbc",
+        "snapshotUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+        "observedAt": "2026-12-27T05:28:06.771Z",
+        "httpStatus": 200,
+        "code": 62002,
+        "sourceSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26",
+        "reason": "source-unavailable"
+      },
+      "observation": {
+        "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1JN1tzkEbc",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:18:51.468Z",
+        "code": 62002,
+        "responseSha256": "d5f52d0ed5214be59d867416b9ef07d2a13d4ac918a53962175fc1431810ee26"
+      }
+    }
+  ],
+  "collectionTitleDifferences": [
+    {
+      "bvid": "BV14v2PzZEz4",
+      "collectionTitle": "冬天的claude是焦糖味的",
+      "uploadTitle": "冬天的claude是枫糖味的"
+    },
+    {
+      "bvid": "BV1LMsq6fEyT",
+      "collectionTitle": "大肥鱼：老 城 鲸 路",
+      "uploadTitle": "美国人过节都这么炸的吗"
+    },
+    {
+      "bvid": "BV1aVkxzmEwu",
+      "collectionTitle": "女儿写作文，一下午只写了一句：好稳，我认【AI整活放映厅】",
+      "uploadTitle": "女儿作文里写我好靓仔，我认了【AI整活放映厅】"
+    },
+    {
+      "bvid": "BV1m3yazcEno",
+      "collectionTitle": "我画地为牢啊，DeepSeek！",
+      "uploadTitle": "我画地为牢啊，Claude！"
+    },
+    {
+      "bvid": "BV1QQU6zzETR",
+      "collectionTitle": "神鲸奶爸12.0",
+      "uploadTitle": "神奶鲸爸12.0"
+    }
+  ],
+  "firstFrameEvidence": {
+    "path": "content/research/2026-12-30/december-30-placeholder-cover-first-frame-verification.json",
+    "sha256": "22badbd229aaaf81111b3ecc311cc521d1741a80d42cc552f5a923451e30c7e9",
+    "kind": "browser-metadata-extract"
+  }
+}

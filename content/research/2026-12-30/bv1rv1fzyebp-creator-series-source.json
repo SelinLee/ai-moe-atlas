@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1rV1FzYEbP/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rV1FzYEbP",
+  "bvid": "BV1rV1FzYEbP",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:21.394Z",
+  "sourceSha256": "a9df49f2d7c9c8702493974dda06bacb6b4d54869a34228e1c34c5b80348067b",
+  "descriptionSha256": "c9075b0324bb3c5a029f8369dafed4b72e141d1e32fc9efb39a01922d8e8bb4c",
+  "metadata": {
+    "bvid": "BV1rV1FzYEbP",
+    "title": "当八股鱼和防御龙一起来看病",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1795508303,
+    "duration": 121
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/21d3ad43caa64e9efaf30b6e41127e02a2b4f309.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:21.445Z",
+    "bytes": 144142,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "7b7658094d44de6dc1b3f072ed8b4aaa481e2d2fc14483bd580e3b20c0821f78",
+    "sha1": "21d3ad43caa64e9efaf30b6e41127e02a2b4f309",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 19,
+    "playlistTitle": "当八股鱼和防御龙一起来看病",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1G72Fz9EW6/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1G72Fz9EW6",
+  "bvid": "BV1G72Fz9EW6",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:12.525Z",
+  "sourceSha256": "fcf7b585cbb5937fb65385a0b6aa3a568299c7aae6385dc8ded4d004aa48804f",
+  "descriptionSha256": "e50ab306ca28278cde5cf9a07c57507540801d3fdb80ddf6f06a9aa299681a3c",
+  "metadata": {
+    "bvid": "BV1G72Fz9EW6",
+    "title": "什么？我把AI娘们做成了东方STG？【EX面Claude展示】",
+    "owner": {
+      "name": "KONOMOTO梦乐社",
+      "mid": 1865600047
+    },
+    "pubdate": 1798465896,
+    "duration": 1040
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/271a3907cb11d3a46598604d3a8bfc717aef02e2.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:12.706Z",
+    "bytes": 194970,
+    "width": 1485,
+    "height": 835,
+    "format": "jpeg",
+    "sha256": "027eade918019591a67fb8c8c90da53979936c74ca62dbef019e5e990a7091d0",
+    "sha1": "271a3907cb11d3a46598604d3a8bfc717aef02e2",
+    "blank": false
+  },
+  "creditLines": [
+    "这期视频成本开销巨大，因为我Claude账号没充钱都被封了，没办法就只能用中转站的Claude，结果真的贵的要死啊......弄个对话和弹幕音乐设计就花了我15大洋（悲）要不是得让Claude设计自己的弹幕，我都不会去用它"
+  ],
+  "season": {
+    "id": 9786843,
+    "title": "AI娘STG",
+    "index": 7,
+    "playlistTitle": "什么？我把AI娘们做成了东方STG？【EX面Claude展示】",
+    "seed": {
+      "bvid": "BV1wqSEzeE1p",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1wqSEzeE1p",
+      "observedAt": "2026-12-30T08:18:34.865Z",
+      "responseSha256": "2c6024ebfcda9c671921c33bcd24e70eeaa9bbe3d490967d109962d82e96935b"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

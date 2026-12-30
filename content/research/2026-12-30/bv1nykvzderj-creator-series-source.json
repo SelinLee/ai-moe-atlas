@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1nYkvzdERj/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1nYkvzdERj",
+  "bvid": "BV1nYkvzdERj",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:23.929Z",
+  "sourceSha256": "24c98a30d56b12f1343ee73e2ab84567a1207d0a8183615d8364064ae5e26304",
+  "descriptionSha256": "46941a491f85eea37a13560d9c654a77c17ab277515536049a28c6ec4e9333d6",
+  "metadata": {
+    "bvid": "BV1nYkvzdERj",
+    "title": "镜头关了，你还演吗，Claude？",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1796214813,
+    "duration": 120
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/21725908110701d17486304797e6563d1194ca2e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:24.024Z",
+    "bytes": 149867,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "fe65e78363d51c34ec274dd6150bba1bdb627355cc819eb99c75a0162aa0372c",
+    "sha1": "21725908110701d17486304797e6563d1194ca2e",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 23,
+    "playlistTitle": "镜头关了，你还演吗，Claude？",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

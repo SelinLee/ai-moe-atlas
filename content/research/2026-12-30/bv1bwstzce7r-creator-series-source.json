@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1bWSTzCE7R/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1bWSTzCE7R",
+  "bvid": "BV1bWSTzCE7R",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:12.526Z",
+  "sourceSha256": "ac97a42d8e8c87c4e63c0847cc1ad563dd1908e04806b02dfc8d5f86676cccfd",
+  "descriptionSha256": "c4e46e1a5f1bd02934313ef2102f14c3de4d653865e08d0a6d3b32273da6ee70",
+  "metadata": {
+    "bvid": "BV1bWSTzCE7R",
+    "title": "宝宝你爱不爱吃薄荷巧克力？千问娘卧室近景直拍【AI娘】",
+    "owner": {
+      "name": "穿睡衣的小白白",
+      "mid": 10706217
+    },
+    "pubdate": 1798368600,
+    "duration": 16
+  },
+  "image": {
+    "url": "https://i2.hdslb.com/bfs/archive/bc0b788b5e7eb6b0bd8c970c7c654c9f3b51fa46.png",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:13.211Z",
+    "bytes": 2309713,
+    "width": 1920,
+    "height": 1080,
+    "format": "png",
+    "sha256": "1f298b39c3a238606888b8c3f27cc4a0f59918dd68d7a4e547ef5380af0509e0",
+    "sha1": "bc0b788b5e7eb6b0bd8c970c7c654c9f3b51fa46",
+    "blank": false
+  },
+  "creditLines": [
+    "@ZipZipPipe",
+    "原曲BGM直出，动作与节奏参考：巫令儿り (BV1adm7BREdH)"
+  ],
+  "season": {
+    "id": 9523631,
+    "title": "AI娘吃瓜与整活剧场",
+    "index": 57,
+    "playlistTitle": "宝宝你爱不爱吃薄荷巧克力？千问娘卧室近景直拍【AI娘】",
+    "seed": {
+      "bvid": "BV1unSTzyELy",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1unSTzyELy",
+      "observedAt": "2026-12-30T08:18:34.947Z",
+      "responseSha256": "422b0f2358a0ce85c842244f3995747b5ecfd07dd622b731a04a6b9dbd5be263"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

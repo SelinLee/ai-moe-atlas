@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · 合集11組を更新し、動画57本と「AI GIRLS」第66投稿を追加
+
+「寝る前の童話」「家の AI」「AI GIRLS」など11組を作者順に更新し、真誠最高の「私の大きな魚ユニバース」と Dariean の「神クジラパパ」も収録しました。追加した58本は元のカバーを照合し、うち動画57本は公式の累計高評価数を記録。全ランキングは3,351件です。「写りの悪い写真」は「AI GIRLS」第66投稿として漫画一覧に追加。「神クジラパパ」のカバーには先頭の投稿の画像を使い、出典を明記しています。 [寝る前の童話](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#claude-bedtime-tales-playlist) · [私の大きな魚ユニバース](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-my-fat-fish-universe-playlist) · [神クジラパパ](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#bilibili-dariean-divine-whale-dad-playlist) · [AI GIRLS · 写りの悪い写真](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#ai-girls-upload-66-original)
+
+「寝る前の童話」第15夜にアンデルセンの原作「ナイチンゲール」へのリンクを追加しました。カバー確認待ちの25本も再確認。「青い奇跡」と MiMo のランキング解説は案内済みの先頭フレームと画像データが一致し、引き続き先頭フレームとして表示します。 [公式高評価の確認記録](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-creator-collection-extensions.json) · [カバー再確認](../content/research/2026-12-30/december-30-pending-upload-cover-and-title-recheck.json)
+
 ### 2026-12-30 · CrossPet の混元と衣装3種、Coopanion のクリスマス衣装
 
 CrossPet v1.4.6 の混元の読書家、千問のオフィス衣装、Kimi のパーカー、Gemini の冬の祝い衣装を確認。立ち絵、カード、待機画像、ミニアトラスの計16点を照合し、512 × 768 の立ち絵4点にカバーとしてリンクしました。Gemini の冬衣装は Baizhi-Angelica と Gemini500 のクレジットを確認し、立ち絵と待機画像は投稿者の固定版とバイト単位で一致しました。Kimi の衣装が参照したミームの作者は未確認です。 [CrossPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#crosspet) · [Gemini の冬の祝い衣装](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#crosspet-v146-gemini-winter-artwork)

@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Gg2TzkEMm/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gg2TzkEMm",
+  "bvid": "BV1Gg2TzkEMm",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:11.374Z",
+  "sourceSha256": "9c192ca001a0327d932290bfa9832684c0301bbb327e6d400086a6fe1a2e5d74",
+  "descriptionSha256": "ee0cfded3df719b298b540341392426d91580c8adaee89da60155bc586de2a4e",
+  "metadata": {
+    "bvid": "BV1Gg2TzkEMm",
+    "title": "大肥鱼：“这一半给雅雅，这一半给我～”",
+    "owner": {
+      "name": "Yukyra",
+      "mid": 3747582195011300
+    },
+    "pubdate": 1798528927,
+    "duration": 90
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/b51da14be6dc8a2c3632b5368d2bc1b952e7d3be.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:11.416Z",
+    "bytes": 173542,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "d71ccb6ae144264367240915e6a440b580ed5494a7386196707fa3832d1d2abf",
+    "sha1": "b51da14be6dc8a2c3632b5368d2bc1b952e7d3be",
+    "blank": false
+  },
+  "creditLines": [
+    "大肥鱼形象来源于： @这个刀子真甜 @上善无形 @ZipZipPipe"
+  ],
+  "season": {
+    "id": 9672298,
+    "title": "大肥鱼",
+    "index": 14,
+    "playlistTitle": "大肥鱼：“这一半给雅雅，这一半给我～”",
+    "seed": {
+      "bvid": "BV1WYSTzqEMU",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WYSTzqEMU",
+      "observedAt": "2026-12-30T08:18:31.984Z",
+      "responseSha256": "07028cea040ad9d3bd1d5f730ddc90334893e5229aab2202dd68172b407312ed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

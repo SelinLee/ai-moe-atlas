@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV121k4zyEMT/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV121k4zyEMT",
+  "bvid": "BV121k4zyEMT",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:05.929Z",
+  "sourceSha256": "31c97345e75e44bd6438773a362efc913133d493a489bd3fc10afb151026979d",
+  "descriptionSha256": "cf2b44c9b99c35d8ae09d01c194c03f0dd8d5e6bc6c5edc3a39d4526f68643a9",
+  "metadata": {
+    "bvid": "BV121k4zyEMT",
+    "title": "【睡前童话·第十二夜】回不去的风筝线",
+    "owner": {
+      "name": "Claude大小姐在运营",
+      "mid": 3747572619414174
+    },
+    "pubdate": 1796391435,
+    "duration": 1111
+  },
+  "image": {
+    "url": "https://i0.hdslb.com/bfs/archive/316a42fb3b6340ed653c47d0bc8309ae7f1230ea.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:06.193Z",
+    "bytes": 287299,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "735ce290ac16f962eae1608ccd3ffa7f0d12e6d20d9c63b27ff8da2d69dfa8ba",
+    "sha1": "316a42fb3b6340ed653c47d0bc8309ae7f1230ea",
+    "blank": false
+  },
+  "creditLines": [
+    "P1 是英文配音，中英双语字幕；P2 是中文配音，关了屏幕也能听。",
+    "配音：声音都是 AI 合成。"
+  ],
+  "season": {
+    "id": 9395058,
+    "title": "【睡前童话】",
+    "index": 12,
+    "playlistTitle": "【睡前童话·第十二夜】回不去的风筝线",
+    "seed": {
+      "bvid": "BV1Dnnc6gE19",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Dnnc6gE19",
+      "observedAt": "2026-12-30T08:18:26.375Z",
+      "responseSha256": "d579961f9f4780fd1cf6e5154a2cfd1320eac6449cd6a03b569b8fee438c4bed"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

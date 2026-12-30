@@ -1,0 +1,50 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1Sz4q6sE7x/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Sz4q6sE7x",
+  "bvid": "BV1Sz4q6sE7x",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:19.023Z",
+  "sourceSha256": "afea5985a9f4fcb3e5e75bc3b8463dd1fbbfea2ab5dc5a447b7dc9d3f95d05fa",
+  "descriptionSha256": "c9075b0324bb3c5a029f8369dafed4b72e141d1e32fc9efb39a01922d8e8bb4c",
+  "metadata": {
+    "bvid": "BV1Sz4q6sE7x",
+    "title": "你醒辣，欢迎回到千禧年的台风天大肥鱼",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1793961353,
+    "duration": 110
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/193f5a4fe4562b7dea8c9360a8be5ce7da1d355e.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:19.195Z",
+    "bytes": 133320,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "eeac04882045f0eefa2b72e310845af60a007e6f7fc8829eaee80afdf2bd4ce1",
+    "sha1": "193f5a4fe4562b7dea8c9360a8be5ce7da1d355e",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜",
+    "updream是自己根据updream出的形象设计的"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 11,
+    "playlistTitle": "你醒辣，欢迎回到千禧年的台风天大肥鱼",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

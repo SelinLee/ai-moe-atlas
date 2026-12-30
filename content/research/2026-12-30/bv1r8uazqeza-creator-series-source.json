@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1R8UazQEzA/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R8UazQEzA",
+  "bvid": "BV1R8UazQEzA",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:23.927Z",
+  "sourceSha256": "1651f64e8864ef7f03c299f001a254b364cd0e7981a06e99a8e6b5a20db938ed",
+  "descriptionSha256": "ce21fb296e6b1b228625d3f4fed1f6d72adb205bc7bd38cdf73e40c0c9308f50",
+  "metadata": {
+    "bvid": "BV1R8UazQEzA",
+    "title": "酒鬼ai的酒诡",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1797581096,
+    "duration": 66
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/6ed1074779feddf736b8df95d239215e3b147b2a.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:24.218Z",
+    "bytes": 194278,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "7a3a7facdad03264151a29496eb9974672f6099bdd882a6a8ad736a346803a1d",
+    "sha1": "6ed1074779feddf736b8df95d239215e3b147b2a",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 25,
+    "playlistTitle": "酒鬼ai的酒诡",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

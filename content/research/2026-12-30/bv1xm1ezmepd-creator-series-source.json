@@ -1,0 +1,49 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://www.bilibili.com/video/BV1xm1ezMEPd/",
+  "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1xm1ezMEPd",
+  "bvid": "BV1xm1ezMEPd",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:20:22.671Z",
+  "sourceSha256": "0a0a2bf15497dbf70876bc5548caa5710627075d8432ae6840e287ee145c427c",
+  "descriptionSha256": "46941a491f85eea37a13560d9c654a77c17ab277515536049a28c6ec4e9333d6",
+  "metadata": {
+    "bvid": "BV1xm1ezMEPd",
+    "title": "那你就没抄过我吗，Claude？",
+    "owner": {
+      "name": "真誠最高",
+      "mid": 570592
+    },
+    "pubdate": 1796123603,
+    "duration": 121
+  },
+  "image": {
+    "url": "https://i1.hdslb.com/bfs/archive/7567d4f1054d90d07d9be9a2b0fd14b1dc3ff9db.jpg",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:20:22.946Z",
+    "bytes": 152958,
+    "width": 1920,
+    "height": 1080,
+    "format": "jpeg",
+    "sha256": "21e4e249a7379ae3327aa8640edaefc0751a895b3003eade41aad59162a77f8d",
+    "sha1": "7567d4f1054d90d07d9be9a2b0fd14b1dc3ff9db",
+    "blank": false
+  },
+  "creditLines": [
+    "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up：@ZipZipPipe @这个刀子真甜"
+  ],
+  "season": {
+    "id": 9413072,
+    "title": "我的大肥鱼宇宙",
+    "index": 22,
+    "playlistTitle": "那你就没抄过我吗，Claude？",
+    "seed": {
+      "bvid": "BV1YdxR6CE79",
+      "requestUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1YdxR6CE79",
+      "observedAt": "2026-12-30T08:18:54.536Z",
+      "responseSha256": "8b7bef2ef69ed7573b457d015d1c706300e7d699e3613204ca69f9f99a06cee3"
+    }
+  },
+  "scope": "Unofficial artwork and rights are recorded at source. Verified the uploader and publication time, the exact upload cover, and the position in the author’s collection from official Bilibili metadata."
+}

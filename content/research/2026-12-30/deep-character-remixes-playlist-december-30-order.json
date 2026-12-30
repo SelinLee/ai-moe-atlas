@@ -1,0 +1,81 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "url": "https://space.bilibili.com/500998488/lists/9316068?type=season",
+  "httpStatus": 200,
+  "code": 0,
+  "accessedAt": "2026-12-30T08:18:26.406Z",
+  "playlistId": 9316068,
+  "seasonId": 9316068,
+  "publisherId": 500998488,
+  "creator": "海拉鲁刺客兄弟会成员",
+  "collectionFromVideo": {
+    "bvid": "BV1WAWA63EHb",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1WAWA63EHb",
+    "observedAt": "2026-12-30T08:18:26.406Z",
+    "sha256": "b17ce6c1857708c91d6beafe1bb5ba7833d5b312e2a187677ff82c897d504963",
+    "title": "！？Deep？！",
+    "publisherId": 500998488,
+    "seasonId": 9316068
+  },
+  "members": [
+    {
+      "bvid": "BV1WAWA63EHb",
+      "title": "这照片是你吗",
+      "pubdate": 1791879950
+    },
+    {
+      "bvid": "BV1brpd6wEhg",
+      "title": "大肥鱼给GPT卡崩了？",
+      "pubdate": 1791808419
+    },
+    {
+      "bvid": "BV1f5pM65EnE",
+      "title": "圈地自萌，但是跑马圈地？DeepSeek形象之争×《圈》",
+      "pubdate": 1791359109
+    },
+    {
+      "bvid": "BV1PCJy6nEm3",
+      "title": "GPT娘表情包",
+      "pubdate": 1792055139
+    },
+    {
+      "bvid": "BV1s2Jv64EMb",
+      "title": "Token is Mine——鲸鱼娘的Time is Mine",
+      "pubdate": 1792242069
+    },
+    {
+      "bvid": "BV1KRsQ69EBb",
+      "title": "DeepDeepSeekSeek肥鱼肥鱼",
+      "pubdate": 1793210506
+    },
+    {
+      "bvid": "BV1j8xy6QEjG",
+      "title": "【强风飞机耳】Gemini的强风大背头",
+      "pubdate": 1793457674
+    },
+    {
+      "bvid": "BV1a84G6sEu6",
+      "title": "【上下文催眠师】DeepSeek和ChatGPT的Mesmerizer",
+      "pubdate": 1793711448
+    },
+    {
+      "bvid": "BV1jPSxzgEvi",
+      "title": "GPT对你的期末复习进度表示💀🤡🤣",
+      "pubdate": 1798080619
+    },
+    {
+      "bvid": "BV1mNS7ziErr",
+      "title": "以防你不知道Codex加了xQc语录彩蛋",
+      "pubdate": 1798287574
+    }
+  ],
+  "orderObservedAt": "2026-12-30T08:18:26.406Z",
+  "orderSourceSha256": "b17ce6c1857708c91d6beafe1bb5ba7833d5b312e2a187677ff82c897d504963",
+  "declaredCover": "https://archive.biliimg.com/bfs/archive/c5adb0d7f4872c05ee53d82e92486d210afb5733.jpg",
+  "scope": "Verified the entered order and original collection cover from Bilibili’s public video metadata.",
+  "previousEvidence": {
+    "path": "content/research/2026-12-01/deep-character-remixes-playlist.json",
+    "sha256": "8e8fdc09e61a9a7910e094ac7ab21be019914013f71cea075eeb51ef665f5a41",
+    "kind": "browser-metadata-extract"
+  }
+}
