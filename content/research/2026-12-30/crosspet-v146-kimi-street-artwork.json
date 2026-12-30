@@ -1,0 +1,142 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "lokicorvus / CrossPet contributors",
+  "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+  "accessedAt": "2026-12-30T08:02:49.347Z",
+  "httpStatus": 200,
+  "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "characters/kimi-street/portrait.webp",
+    "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+    "sha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b",
+    "gitBlobSha": "74f18aaff4f62750e1761b3c091885d7493f6674",
+    "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+    "bytes": 108352,
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:02:49.347Z",
+    "width": 512,
+    "height": 768,
+    "format": "webp",
+    "hasAlpha": false,
+    "sourceSha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b"
+  },
+  "repository": "lokicorvus/crosspet",
+  "revision": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+  "release": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6",
+  "publishedAt": "2026-12-28T15:30:56Z",
+  "artworkTerms": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 4,
+    "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+  },
+  "credit": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 34,
+    "text": "| Kimi · 装酷卫衣（皮肤） | 基于以上 Kimi 娘的二创皮肤；黑卫衣、口罩的街头穿搭参考一张网络梗图（作者不详） |"
+  },
+  "files": [
+    {
+      "path": "characters/kimi-street/character.json",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/character.json",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/character.json",
+      "sha256": "256e62dccd131dfaad2ac20e9def8d57597f32940d089c184b27b5b854c29adf",
+      "gitBlobSha": "47fc657f3ea0697673a3bb14aee6312ece107d74",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 8123,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.261Z",
+      "sourceSha256": "256e62dccd131dfaad2ac20e9def8d57597f32940d089c184b27b5b854c29adf"
+    },
+    {
+      "path": "characters/kimi-street/idle.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/idle.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/idle.webp",
+      "sha256": "1e4e5ed06384da8f5f20784f0956294265aef2a1d75f6a2db498ef592cd2dcd9",
+      "gitBlobSha": "c6e21f7b5e1501392a5aacc8a6fc5ff578f6336f",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 54484,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.346Z",
+      "width": 383,
+      "height": 640,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "1e4e5ed06384da8f5f20784f0956294265aef2a1d75f6a2db498ef592cd2dcd9"
+    },
+    {
+      "path": "characters/kimi-street/mini.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/mini.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/mini.webp",
+      "sha256": "9454fe13f8b22ff79bdd686ea236aae16de5288fbb5c93c84665248ccc5dc5aa",
+      "gitBlobSha": "c3f1ff8662e6c9c481a4efd625c8bca45acb87ac",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 133998,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.494Z",
+      "width": 2720,
+      "height": 148,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "9454fe13f8b22ff79bdd686ea236aae16de5288fbb5c93c84665248ccc5dc5aa"
+    },
+    {
+      "path": "characters/kimi-street/portrait-card.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait-card.webp",
+      "sha256": "f5f49ba6932d93295beac209d7e829021da939d757cf27885640c1f409221e13",
+      "gitBlobSha": "05e3d919cd0f9ecc881d44ef78969cb0fdac6713",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 35748,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.303Z",
+      "width": 256,
+      "height": 384,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "f5f49ba6932d93295beac209d7e829021da939d757cf27885640c1f409221e13"
+    },
+    {
+      "path": "characters/kimi-street/portrait.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+      "sha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b",
+      "gitBlobSha": "74f18aaff4f62750e1761b3c091885d7493f6674",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 108352,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.347Z",
+      "width": 512,
+      "height": 768,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b"
+    }
+  ],
+  "manifest": {
+    "name": "Kimi",
+    "skinOf": "kimi",
+    "skinName": "装酷卫衣"
+  }
+}

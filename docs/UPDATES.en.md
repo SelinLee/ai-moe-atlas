@@ -4,6 +4,14 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 30, 2026 · CrossPet Hunyuan and three outfits, plus Coopanion Christmas artwork
+
+CrossPet v1.4.6 adds Hunyuan’s scholarly companion, Qwen’s office outfit, Kimi’s streetwear hoodie and Gemini’s festive winter outfit. We verified 16 images across the four sets, including four 512 × 768 portrait covers. Baizhi-Angelica and Gemini500 are credited for the Gemini outfit. Its portrait and idle image match the contributor’s pinned files byte for byte. The creator of Kimi’s meme reference remains unconfirmed. [CrossPet](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#crosspet) · [Gemini winter outfit](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#crosspet-v146-gemini-winter-artwork)
+
+The Coopanion v0.2.31 Christmas outfit has six color palettes. We checked 127 texture layers, including the shared reindeer nose, and recorded the pinned paths, model manifest and SHA-256. The project excludes the character textures from its AGPL code license. [Coopanion Christmas outfit](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#coopanion-v0231-whale-christmas-textures)
+
+Added the two icons declared by the JMCAI Comfypet v1.2.6 companion skill, including a link to the 1024 × 1024 icon. Five projects still await a standalone desktop cover after review. Two pending videos still returned no official like counts. [JMCAI skill icon](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#jmcai-comfypet-v126-skill-icon) · [Cover review](../content/research/2026-12-30/december-30-five-uncataloged-project-cover-recheck.json) · [Pending like observations](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-tracked-candidates.json)
+
 ### December 30, 2026 · GLM flagship attribution corrected and Whale Maid and Grok variants documented
 
 甶丶 confirmed that the older GLM flagship illustration was by ZipZipPipe and removed it from the derivative folder in v1.65. The atlas now points to page 7 of AI娘化 for the original. The current lineup shows 甶丶’s GLM-Flash, GLM-5.4, and GLM-5.5 variants. [GLM lineup and credits](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#fuh-glm-three-forms-comparison)

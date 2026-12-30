@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "crosspet-v146-qwen-office-artwork",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+      "sourceUrl": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-qwen-office-artwork.json",
+        "sha256": "1fa6bb0cf2fe29401d90421751dfb490887475e57800fcf119cb261480ea70f4",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+        "title": "CrossPet · 千问职场正装",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:49.891Z",
+        "sha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+        "sha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f",
+        "gitBlobSha": "cdb2d38a6d2c53f89cbadfb9efb2be74b440fb66",
+        "bytes": 80402,
+        "width": 512,
+        "height": 768,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:49.891Z"
+      }
+    }
+  ]
+}

@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-30",
   "scope": "source-metadata-only",
   "pendingAnimationEvidence": {
-    "path": "content/research/2026-12-28/bilibili-cumulative-likes-december-28-tracked-candidates.json",
-    "sha256": "de08f49ca0272c7867691782a63350138b9be6bcf950230041312e161404a306",
+    "path": "content/research/2026-12-30/bilibili-cumulative-likes-december-30-tracked-candidates.json",
+    "sha256": "d5f7f009694a28a79ce74144eeebeac7740e27f6b17c2999bc49caa24037d363",
     "kind": "browser-metadata-extract"
   },
   "records": [
@@ -1519,9 +1519,9 @@
       "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/README.md",
       "publisher": "lokicorvus / CrossPet contributors",
       "summary": {
-        "zh": "按 AI 产品及工作状态切换角色与动作。v1.4.5 新增两套节日皮肤「送礼小鲸 DeepSeek」和「圣诞领航员 Gemini」。",
-        "en": "Switches characters and actions with AI products and work states. v1.4.5 adds two holiday skins: DeepSeek the Gift Whale and Gemini the Christmas Navigator.",
-        "ja": "AI製品と作業状態に合わせて姿と動作を変更。v1.4.5 で DeepSeek の「送礼小鯨」と Gemini の「クリスマス航法士」の衣装を追加。"
+        "zh": "按 AI 产品和工作状态切换角色与动作。v1.4.6 新增混元娘及千问职场正装、Kimi 装酷卫衣、Gemini 贺岁冬装，角色图件可逐件查看。",
+        "en": "Switches characters and poses with the AI product and working state. v1.4.6 adds Hunyuan and three costumes for Qwen, Kimi and Gemini, with links to the individual artwork.",
+        "ja": "AI製品や作業状態に応じてキャラクターと動作を切り替えます。v1.4.6 で混元と Qwen、Kimi、Gemini の衣装3種が加わりました。画像は個別に参照できます。"
       },
       "addedAt": "2026-11-06",
       "publicationDate": null,
@@ -1529,14 +1529,44 @@
       "usage": "source-only",
       "downloadable": false,
       "rights": {
-        "zh": "代码为 MIT。项目对有权许可的美术采用 CC BY-NC-SA 4.0，并分别列出两套皮肤的来源。社区角色及第三方权利以各自来源为准。",
-        "en": "The code is MIT. CrossPet declares CC BY-NC-SA 4.0 for artwork it can license and names the sources for each skin. Community designs and third-party elements follow their respective terms.",
-        "ja": "コードは MIT。CrossPet は許諾できる美術に CC BY-NC-SA 4.0 を指定し、各衣装の出典を明記。コミュニティーの設定と第三者の素材はそれぞれの条件に従います。"
+        "zh": "代码为 MIT。项目对有权许可的美术注明 CC BY-NC-SA 4.0。角色设定、社区换装与第三方参考图的署名和使用条件见各图件。",
+        "en": "The code is MIT. CrossPet states CC BY-NC-SA 4.0 for artwork it can license. See the individual artwork records for the underlying designs, community outfits and third-party references.",
+        "ja": "コードは MIT。CrossPet が許諾できる美術は CC BY-NC-SA 4.0。キャラクター原案、コミュニティー衣装、第三者の参考画像のクレジットと条件は各項目を参照。"
       },
       "relations": [
         {
           "role": "current-artwork-terms",
-          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "title": "CrossPet v1.4.6 · Artwork terms",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md"
+        },
+        {
+          "role": "current-creator-release",
+          "title": "CrossPet · v1.4.6",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · Gemini 贺岁冬装",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · Kimi 装酷卫衣",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 千问职场正装",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · 混元书香小姐",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp"
+        },
+        {
+          "role": "earlier-artwork-terms",
+          "title": "CrossPet v1.4.5 · CC BY-NC-SA 4.0",
           "url": "https://github.com/lokicorvus/crosspet/blob/ad2280637dc377845117fcb163a6df9158bed8ea/characters/LICENSE.md"
         },
         {
@@ -10398,6 +10428,11 @@
         "ja": "コードは AGPL。クジラ娘テクスチャーの原案と商標の条件は第三者素材の説明を参照。"
       },
       "relations": [
+        {
+          "role": "current-creator-release",
+          "title": "Coopanion · v0.2.31 Christmas outfit",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/tag/v0.2.31"
+        },
         {
           "role": "character-original",
           "title": "上善无形 · 鲸鱼娘原作",
@@ -248596,6 +248631,11 @@
       },
       "relations": [
         {
+          "role": "publisher-skill-icon",
+          "title": "JMCAI · v1.2.6 companion skill icon",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png"
+        },
+        {
           "role": "project-release",
           "title": "JMCAI Comfypet · v1.3.1",
           "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/releases/tag/v1.3.1"
@@ -292414,6 +292454,492 @@
           "role": "creator-file",
           "title": "甶丶 · Grok 5",
           "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/1949ead7978b59562da5d06385e78068f0df112b/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA/grok/01_%E5%B7%AE%E5%88%86%E7%AB%8B%E7%BB%98/grok_5_%E7%AB%8B%E7%BB%98.png"
+        }
+      ]
+    },
+    {
+      "id": "crosspet-v146-hunyuan-artwork",
+      "category": "sources",
+      "title": {
+        "zh": "CrossPet · 混元书香小姐",
+        "en": "CrossPet · Hunyuan’s scholarly companion",
+        "ja": "CrossPet · 混元の読書家"
+      },
+      "sourceTitle": "CrossPet · 混元书香小姐",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "summary": {
+        "zh": "v1.4.6 新增的混元桌宠。红围巾、算盘和慢性子的书香小姐设定，可查看立绘、卡图、待机图和迷你图集。",
+        "en": "The Hunyuan companion added in v1.4.6 is a leisurely scholar with a red scarf and an abacus. The pinned release includes the portrait, card, idle pose and mini atlas.",
+        "ja": "v1.4.6 で加わった混元のデスクトップペット。赤いマフラーとそろばんが目印ののんびりした読書家です。固定版の立ち絵、カード、待機画像、ミニアトラスを確認できます。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，CrossPet 制作桌宠版本。项目的 CC BY-NC-SA 4.0 说明适用于其有权许可的美术。上游原画与品牌标识另依各自条件。",
+        "en": "Original design by ZipZipPipe and desktop adaptation by CrossPet. CrossPet states CC BY-NC-SA 4.0 for artwork it can license. The upstream artwork and marks have their own terms.",
+        "ja": "原案は ZipZipPipe、デスクトップ向けの派生作品は CrossPet。CrossPet は許諾できる美術に CC BY-NC-SA 4.0 を記載。原画と商標には個別の条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:02:48.761Z",
+        "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-hunyuan-artwork.json",
+        "sha256": "a062da4606ee458e8f7ec0707e5fc339fd21a553ffd90538888bff706cab5360",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "CrossPet · v1.4.6",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md?plain=1#L27"
+        },
+        {
+          "role": "character-manifest",
+          "title": "CrossPet · 混元 · character.json",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/character.json"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · idle.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/idle.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · mini.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/mini.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · portrait-card.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait-card.webp"
+        },
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · 腾讯混元娘",
+          "url": "https://www.bilibili.com/opus/1242184338245681157"
+        }
+      ]
+    },
+    {
+      "id": "crosspet-v146-qwen-office-artwork",
+      "category": "sources",
+      "title": {
+        "zh": "CrossPet · 千问职场正装",
+        "en": "CrossPet · Qwen’s office outfit",
+        "ja": "CrossPet · Qwen のオフィス衣装"
+      },
+      "sourceTitle": "CrossPet · 千问职场正装",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "summary": {
+        "zh": "CrossPet 为千问娘设计的职场正装。v1.4.6 角色清单将它登记为千问的换装，并附立绘、卡图、待机图和迷你图集。",
+        "en": "An office outfit by CrossPet based on the Qwen character. The v1.4.6 manifest registers it as a Qwen skin and the release includes four artwork views.",
+        "ja": "CrossPet が千問のキャラクター向けに作ったオフィス衣装。v1.4.6 のマニフェストで着せ替えとして登録され、4点の画像を参照できます。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，CrossPet 制作桌宠版本。项目的 CC BY-NC-SA 4.0 说明适用于其有权许可的美术。上游原画与品牌标识另依各自条件。",
+        "en": "Original design by ZipZipPipe and desktop adaptation by CrossPet. CrossPet states CC BY-NC-SA 4.0 for artwork it can license. The upstream artwork and marks have their own terms.",
+        "ja": "原案は ZipZipPipe、デスクトップ向けの派生作品は CrossPet。CrossPet は許諾できる美術に CC BY-NC-SA 4.0 を記載。原画と商標には個別の条件が適用されます。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:02:49.891Z",
+        "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-qwen-office-artwork.json",
+        "sha256": "1fa6bb0cf2fe29401d90421751dfb490887475e57800fcf119cb261480ea70f4",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "CrossPet · v1.4.6",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md?plain=1#L32"
+        },
+        {
+          "role": "character-manifest",
+          "title": "CrossPet · 千问 · character.json",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/character.json"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · idle.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/idle.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · mini.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/mini.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · portrait-card.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait-card.webp"
+        },
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化 · #13",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "crosspet-v146-kimi-street-artwork",
+      "category": "sources",
+      "title": {
+        "zh": "CrossPet · Kimi 装酷卫衣",
+        "en": "CrossPet · Kimi’s streetwear hoodie",
+        "ja": "CrossPet · Kimi のストリートパーカー"
+      },
+      "sourceTitle": "CrossPet · Kimi 装酷卫衣",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "summary": {
+        "zh": "v1.4.6 的 Kimi 换装，穿黑卫衣和口罩。项目注明街头穿搭参考自作者不详的网络梗图。可查看固定版立绘、卡图、待机图和迷你图集。",
+        "en": "A black hoodie and mask outfit for Kimi in v1.4.6. The project credits an unidentified internet meme as the streetwear reference. View the pinned portrait, card, idle pose and mini atlas.",
+        "ja": "v1.4.6 の Kimi 用衣装。黒いパーカーとマスクの参考は作者不詳のネットミームとされています。固定版の立ち絵、カード、待機画像、ミニアトラスを参照できます。"
+      },
+      "rights": {
+        "zh": "ZipZipPipe 原设，CrossPet 制作桌宠版本。项目的 CC BY-NC-SA 4.0 说明适用于其有权许可的美术。穿搭参考梗图的作者与使用条件待核。",
+        "en": "Original design by ZipZipPipe and desktop adaptation by CrossPet. CrossPet states CC BY-NC-SA 4.0 for artwork it can license. The meme reference’s creator and usage terms are unconfirmed.",
+        "ja": "原案は ZipZipPipe、デスクトップ向けの派生作品は CrossPet。CrossPet は許諾できる美術に CC BY-NC-SA 4.0 を記載。衣装の参考にしたミームの作者と利用条件は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:02:49.347Z",
+        "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-kimi-street-artwork.json",
+        "sha256": "07588464390ddcf36102178ce64c2ebcc4b79c22ea9807c0dec7847eb90d0ac8",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "CrossPet · v1.4.6",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md?plain=1#L34"
+        },
+        {
+          "role": "character-manifest",
+          "title": "CrossPet · Kimi · character.json",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/character.json"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · idle.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/idle.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · mini.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/mini.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · portrait-card.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait-card.webp"
+        },
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · AI娘化 · #6",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        }
+      ]
+    },
+    {
+      "id": "crosspet-v146-gemini-winter-artwork",
+      "category": "sources",
+      "title": {
+        "zh": "CrossPet · Gemini 贺岁冬装",
+        "en": "CrossPet · Gemini’s festive winter outfit",
+        "ja": "CrossPet · Gemini の冬の祝い衣装"
+      },
+      "sourceTitle": "CrossPet · Gemini 贺岁冬装",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "summary": {
+        "zh": "Baizhi-Angelica 设计冬装，Gemini500 后续重绘并适配 CrossPet。v1.4.6 的立绘和待机图与投稿者固定版本逐字节相同。",
+        "en": "Baizhi-Angelica designed the winter outfit, and Gemini500 redrew it and adapted it for CrossPet. The v1.4.6 portrait and idle image match the contributor’s pinned files byte for byte.",
+        "ja": "冬衣装のデザインは Baizhi-Angelica、描き直しと CrossPet への移植は Gemini500。v1.4.6 の立ち絵と待機画像は投稿者の固定版とバイト単位で一致しています。"
+      },
+      "rights": {
+        "zh": "冬装设计署名 Baizhi-Angelica，重绘和适配署名 Gemini500。项目对该版立绘和小帮手列出 CC BY-NC-SA 4.0。图鉴提供原址链接。",
+        "en": "Credit Baizhi-Angelica for the winter clothing design and Gemini500 for the redraw and adaptation. The project states CC BY-NC-SA 4.0 for this artwork and mini atlas. The atlas links to the source files.",
+        "ja": "冬衣装のデザインは Baizhi-Angelica、描き直しと移植は Gemini500。プロジェクトはこの版の画像とミニアトラスに CC BY-NC-SA 4.0 を記載。図鑑は掲載元へ案内します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-28",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:02:48.550Z",
+        "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-gemini-winter-artwork.json",
+        "sha256": "25f745c755c670d0c942b897ab4da503b58cb4564e4e04a3701374655cbb6164",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-release",
+          "title": "CrossPet · v1.4.6",
+          "url": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "CrossPet · CC BY-NC-SA 4.0",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md?plain=1#L36"
+        },
+        {
+          "role": "character-manifest",
+          "title": "CrossPet · Gemini · character.json",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/character.json"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · idle.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/idle.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · mini.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/mini.webp"
+        },
+        {
+          "role": "creator-costume-image",
+          "title": "CrossPet · portrait-card.webp",
+          "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait-card.webp"
+        },
+        {
+          "role": "upstream-costume-design",
+          "title": "Baizhi-Angelica · Original winter outfit",
+          "url": "https://github.com/lokicorvus/crosspet/pull/93"
+        },
+        {
+          "role": "upstream-costume-redraw",
+          "title": "Gemini500 · Published redraw",
+          "url": "https://github.com/lokicorvus/crosspet/pull/114"
+        },
+        {
+          "role": "upstream-costume-design",
+          "title": "Hagemi · Winter design",
+          "url": "https://github.com/KCFindstr/hagemi-pet-agy/pull/9"
+        },
+        {
+          "role": "upstream-costume-redraw",
+          "title": "Hagemi · Redraw",
+          "url": "https://github.com/KCFindstr/hagemi-pet-agy/pull/26"
+        }
+      ]
+    },
+    {
+      "id": "coopanion-v0231-whale-christmas-textures",
+      "category": "sources",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/tag/v0.2.31",
+      "title": {
+        "zh": "Coopanion · 大肥鱼圣诞装分层贴图",
+        "en": "Coopanion · Whale Girl Christmas costume layers",
+        "ja": "Coopanion · クジラ娘のクリスマス衣装差分"
+      },
+      "publisher": "Pal-AI-Lab",
+      "sourceTitle": "Coopanion v0.2.31",
+      "summary": {
+        "zh": "v0.2.31 加入六种圣诞装配色。每种含 21 张配件图，另共享一张 96 × 96 红鼻子贴图，共 127 张。图鉴提供固定版部件和装扮清单入口。",
+        "en": "v0.2.31 adds six Christmas palettes with 21 pieces apiece and a shared 96 × 96 red nose, totaling 127 textures. The atlas links to the pinned parts and outfit manifest.",
+        "ja": "v0.2.31 のクリスマス衣装は6配色。各21点のパーツと共有の96 × 96の赤鼻1点、計127点です。固定版の素材と設定へリンクしています。"
+      },
+      "rights": {
+        "zh": "原设上善无形，女仆设计参考 ZipZipPipe。维护者说明本批由 ChatGPT 生成并拆件。第三方说明单独列出美术和品牌标识的使用条件，鲸鱼娘贴图不在代码 AGPL 授权范围内，逐件再使用条件待核。",
+        "en": "Credit 上善无形 for the original character, with the maid design referenced from ZipZipPipe. The maintainer identifies the new layers as ChatGPT-generated. The notices exclude Whale Girl textures from the AGPL code license. Reuse terms for individual artwork and marks remain unconfirmed.",
+        "ja": "原案は上善无形、メイド姿は ZipZipPipe を参照。メンテナーは ChatGPT 生成素材を分割したと明記。クジラ娘の画像はコードの AGPL の対象外で、個別の再利用条件は未確認です。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-12-26",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:03:00.706Z",
+        "scope": "Verified six 21-file color sets and a shared nose overlay against the tagged renderer manifest and Git objects. The author supplied the artwork as individual AI-generated texture layers. Credit and AGPL boundaries come from the maintainer note and the pinned third-party notices."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/coopanion-v0231-whale-christmas-textures.json",
+        "sha256": "85150deebc02a4d5ad2f706809de2f02a02cd60ae0d4254cebf0ce37d72acbee",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "creator-pull-request",
+          "title": "Phantivia · Christmas outfit and red nose",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/pull/1003"
+        },
+        {
+          "role": "character-manifest",
+          "title": "Coopanion · Whale Girl model.json",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/model.json"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "Coopanion · Texture and code terms",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/THIRD_PARTY_NOTICES.md?plain=1#L33"
+        },
+        {
+          "role": "original-character",
+          "title": "上善无形 · 鲸鱼娘",
+          "url": "https://www.bilibili.com/opus/1231977657712771073"
+        },
+        {
+          "role": "original-character",
+          "title": "ZipZipPipe · 鲸鱼娘女仆版",
+          "url": "https://www.pixiv.net/artworks/148186519"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · Red nose",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/nose.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · candy · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/candy/hood_front.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · classic · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/classic/hood_front.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · eve · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/eve/hood_front.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · frost · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/frost/hood_front.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · ginger · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/ginger/hood_front.png"
+        },
+        {
+          "role": "creator-texture",
+          "title": "Coopanion · pine · Hood layer",
+          "url": "https://github.com/Pal-AI-Lab/Coopanion/blob/69cf192e01925ef830343c55ac7a77dcc3aee13b/packages/cortico-world-desktop-pet/web/whale/outfits/xmas/pine/hood_front.png"
+        }
+      ]
+    },
+    {
+      "id": "jmcai-comfypet-v126-skill-icon",
+      "category": "sources",
+      "title": {
+        "zh": "JMCAI Comfypet · 配套技能图标",
+        "en": "JMCAI Comfypet · Companion skill icon",
+        "ja": "JMCAI Comfypet · 連携スキルのアイコン"
+      },
+      "sourceTitle": "JMCAI Comfypet · 配套技能图标",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+      "publisher": "allen-Jmc",
+      "summary": {
+        "zh": "发行号 v1.2.6 的配套技能声明两张 PNG 图标，并将自身关联到 JMCAI 桌面端。可查看 1024 × 1024 原图、较小图标和发布清单。",
+        "en": "The v1.2.6 companion skill declares two PNG icons and links to the JMCAI desktop app. See the original 1024 × 1024 icon, the smaller icon and the release manifest.",
+        "ja": "v1.2.6 の連携スキルは2点の PNG アイコンを指定し、JMCAI デスクトップ版にリンクしています。1024 × 1024 の原画、小さいアイコン、公開時の設定を確認できます。"
+      },
+      "rights": {
+        "zh": "ClawHub 将技能标为 MIT-0。图标的逐件转载条件和桌宠角色美术的使用条件仍待核，图鉴保留作者固定版本入口。",
+        "en": "ClawHub lists the skill as MIT-0. Reuse terms for the individual icons and desktop character art remain unconfirmed. The atlas links to the publisher’s pinned files.",
+        "ja": "ClawHub のスキル表記は MIT-0。アイコン個別の転載条件と、デスクトップ側のキャラクター美術の条件は未確認です。公開元の固定版へ案内します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-30",
+      "publicationDate": "2026-10-21",
+      "publicationDateBasis": "creator-release",
+      "verification": {
+        "result": "metadata-verified",
+        "method": "isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-30T08:03:01.336Z",
+        "scope": "The publisher’s pinned companion skill manifest declares two icon PNGs. The skill documentation links to the desktop distribution and the marketplace labels the skill MIT-0. Icon-specific reuse and desktop mascot reuse remain unconfirmed."
+      },
+      "evidence": {
+        "path": "content/research/2026-12-30/jmcai-comfypet-v126-skill-icon.json",
+        "sha256": "b180b8f4597d61d11409e26232398d99953252a3bd06c1b8e30df9511efe024a",
+        "kind": "browser-metadata-extract"
+      },
+      "relations": [
+        {
+          "role": "skill-icon",
+          "title": "JMCAI · Small skill icon",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-small.png"
+        },
+        {
+          "role": "skill-manifest",
+          "title": "JMCAI · Icon declaration",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/agents/openai.yaml?plain=1#L5"
+        },
+        {
+          "role": "creator-release",
+          "title": "JMCAI skill · v1.2.6",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/releases/tag/v1.2.6"
+        },
+        {
+          "role": "publisher-skill",
+          "title": "JMCAI Comfypet · ClawHub",
+          "url": "https://clawhub.ai/allen-jmc/skills/comfypet-jmcai-skill"
+        },
+        {
+          "role": "desktop-project",
+          "title": "JMCAI Comfypet · Desktop distribution",
+          "url": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md"
         }
       ]
     }

@@ -4,6 +4,14 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-30 · CrossPet の混元と衣装3種、Coopanion のクリスマス衣装
+
+CrossPet v1.4.6 の混元の読書家、千問のオフィス衣装、Kimi のパーカー、Gemini の冬の祝い衣装を確認。立ち絵、カード、待機画像、ミニアトラスの計16点を照合し、512 × 768 の立ち絵4点にカバーとしてリンクしました。Gemini の冬衣装は Baizhi-Angelica と Gemini500 のクレジットを確認し、立ち絵と待機画像は投稿者の固定版とバイト単位で一致しました。Kimi の衣装が参照したミームの作者は未確認です。 [CrossPet](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#crosspet) · [Gemini の冬の祝い衣装](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#crosspet-v146-gemini-winter-artwork)
+
+Coopanion v0.2.31 のクリスマス衣装は6配色。共有のトナカイの赤鼻を含むレイヤー画像127点を照合し、固定版のパス、モデル設定、SHA-256 を記録しました。キャラクター画像はコードの AGPL の対象外です。 [Coopanion のクリスマス衣装](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#coopanion-v0231-whale-christmas-textures)
+
+JMCAI Comfypet の連携スキル v1.2.6 に記載されたアイコン2点を収録し、1024 × 1024 の画像にリンクしました。5件の既収録プロジェクトも再確認し、単独のカバーは引き続き確認待ちです。確認中の動画2件からは公式の累計いいね数を取得できませんでした。 [JMCAI スキルアイコン](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#jmcai-comfypet-v126-skill-icon) · [カバー確認](../content/research/2026-12-30/december-30-five-uncataloged-project-cover-recheck.json) · [高評価の確認待ち](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-tracked-candidates.json)
+
 ### 2026-12-30 · GLM 旗艦版の出典を訂正し、クジラメイドと Grok の派生設定を収録
 
 甶丶は旧版の GLM 旗艦立ち絵が ZipZipPipe の原画だと確認し、v1.65 で派生作品フォルダから削除しました。図鑑の原画リンクは「AI娘化」の7枚目を案内します。現行比較図は甶丶による GLM-Flash、GLM-5.4、GLM-5.5 の3形態です。 [GLM 比較図とクレジット](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#fuh-glm-three-forms-comparison)

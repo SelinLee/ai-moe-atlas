@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "crosspet-v146-gemini-winter-artwork",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+      "sourceUrl": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-gemini-winter-artwork.json",
+        "sha256": "25f745c755c670d0c942b897ab4da503b58cb4564e4e04a3701374655cbb6164",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+        "title": "CrossPet · Gemini 贺岁冬装",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:48.550Z",
+        "sha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+        "sha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8",
+        "gitBlobSha": "97eb21898fc0814d60a851da8b0c51a8efea72df",
+        "bytes": 169518,
+        "width": 512,
+        "height": 768,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:48.550Z"
+      }
+    }
+  ]
+}

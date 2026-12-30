@@ -1,0 +1,84 @@
+{
+  "method": "GitHub public repository metadata and isolated headless Google Chrome",
+  "observedAt": "2026-12-30T08:06:58.058Z",
+  "scope": "Rechecked the latest public Git tree and releases of each entry. Findings are limited to the checked paths and published archives. The desktop application icon and artwork are distinct from its companion skill.",
+  "projects": [
+    {
+      "id": "zcode-persona-modes-gijinka",
+      "publication": "https://github.com/tzzzzzzzx/zcode-persona-modes/blob/084fce319f06847b2e62a118ba1906604bc8821c/README.md",
+      "repository": "tzzzzzzzx/zcode-persona-modes",
+      "commit": "084fce319f06847b2e62a118ba1906604bc8821c",
+      "tree": "facc64120c314f30f547a0aff04b3e160ebc72e4",
+      "checkedPaths": 28,
+      "priorEvidence": {
+        "path": "content/research/2026-12-16/zcode-persona-modes-browseable-character-files.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "1cfffd357d2ff290a19c00c8dd5450563993ccb3310390f808f84df6d6c83f8a"
+      },
+      "releaseMedia": [],
+      "status": "no-standalone-preview-found"
+    },
+    {
+      "id": "c-ling-dsh-plugin-pet",
+      "publication": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md",
+      "repository": "c-ling/dsh-plugin-pet",
+      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
+      "tree": "f7d38b764d3733686281079e1cdff2bbe3799eb9",
+      "checkedPaths": 22,
+      "priorEvidence": {
+        "path": "content/research/2026-12-27/c-ling-dsh-built-in-appearance-sources.json",
+        "sha256": "995236dd8c59075a168643851f151a48194fe34a8151e9ae25a702f8a6f384da",
+        "kind": "browser-metadata-extract"
+      },
+      "releaseMedia": [],
+      "status": "no-standalone-preview-found"
+    },
+    {
+      "id": "polaris-codex-pet",
+      "publication": "https://github.com/POLARIS0824/Codex-Pet/blob/84ab60c1595f5f11d0f70541d134e0d67226540e/README.md",
+      "repository": "POLARIS0824/Codex-Pet",
+      "commit": "84ab60c1595f5f11d0f70541d134e0d67226540e",
+      "tree": "d2c45e307cee17f1f71c14f6fd7b46c749f43439",
+      "checkedPaths": 60,
+      "priorEvidence": {
+        "path": "content/research/2026-12-27/polaris-codex-pet-nine-state-source-files.json",
+        "sha256": "78e83442c1ce3fb20845c1b80db49a5eb221ee4dabc755208db1c70b0976835e",
+        "kind": "browser-metadata-extract"
+      },
+      "releaseMedia": [],
+      "status": "no-standalone-preview-found"
+    },
+    {
+      "id": "ikentrock-deskpet-cross-platform",
+      "publication": "https://github.com/ikentrock/deskpet/blob/12722887a45a57677f429c9eb1b2fd4ea4bed4bf/README.md",
+      "repository": "ikentrock/deskpet",
+      "commit": "12722887a45a57677f429c9eb1b2fd4ea4bed4bf",
+      "tree": "25651cda272e2dfc41e5f39a1d193b46a7c836d3",
+      "checkedPaths": 30,
+      "priorEvidence": {
+        "path": "content/research/2026-12-15/ikentrock-deskpet-ibera-atlas-source.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "629af93caeefc5739b00b4c76e60e0d0612cd136d7291c848140fd39b72bfe2d"
+      },
+      "releaseMedia": [],
+      "status": "no-standalone-preview-found"
+    },
+    {
+      "id": "allen-jmc-comfypet",
+      "publication": "https://github.com/allen-Jmc/comfypet-jmcai-Dist/blob/3e7233a592e4c4649be5f4f27fb8606f2759e56d/README.md",
+      "repository": "allen-Jmc/comfypet-jmcai-Dist",
+      "commit": "3e7233a592e4c4649be5f4f27fb8606f2759e56d",
+      "tree": "07396ad86572004dd3d7691741c05704653e2b1c",
+      "checkedPaths": 1,
+      "priorEvidence": {
+        "path": "content/research/2026-12-19/allen-jmc-comfypet.json",
+        "kind": "browser-metadata-extract",
+        "sha256": "774198e7247f20006f2355ab0ec52ea216bc011f2f94ee58b5a6cdfb0ba73a2f"
+      },
+      "releaseMedia": [],
+      "status": "no-standalone-preview-found",
+      "relatedPublication": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+      "scope": "Separate published skill icon."
+    }
+  ]
+}

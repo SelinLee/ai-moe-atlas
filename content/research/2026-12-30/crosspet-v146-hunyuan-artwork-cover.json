@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "crosspet-v146-hunyuan-artwork",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+      "sourceUrl": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-hunyuan-artwork.json",
+        "sha256": "a062da4606ee458e8f7ec0707e5fc339fd21a553ffd90538888bff706cab5360",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+        "title": "CrossPet · 混元书香小姐",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:48.761Z",
+        "sha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+        "sha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883",
+        "gitBlobSha": "3763565eca3cb64f4a58f64476cb957e54799301",
+        "bytes": 94820,
+        "width": 512,
+        "height": 768,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:48.761Z"
+      }
+    }
+  ]
+}

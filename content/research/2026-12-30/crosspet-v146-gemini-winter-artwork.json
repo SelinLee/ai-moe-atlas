@@ -1,0 +1,162 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "lokicorvus / CrossPet contributors",
+  "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+  "accessedAt": "2026-12-30T08:02:48.550Z",
+  "httpStatus": 200,
+  "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "characters/gemini-winter/portrait.webp",
+    "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+    "sha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8",
+    "gitBlobSha": "97eb21898fc0814d60a851da8b0c51a8efea72df",
+    "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+    "bytes": 169518,
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:02:48.550Z",
+    "width": 512,
+    "height": 768,
+    "format": "webp",
+    "hasAlpha": false,
+    "sourceSha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8"
+  },
+  "repository": "lokicorvus/crosspet",
+  "revision": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+  "release": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6",
+  "publishedAt": "2026-12-28T15:30:56Z",
+  "artworkTerms": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 4,
+    "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+  },
+  "credit": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 36,
+    "text": "| Gemini（贺岁冬装） | 基于社区 Gemini 娘设定的贺岁冬装二创皮肤，冬装设计来自 [@Baizhi-Angelica](https://github.com/Baizhi-Angelica) 在 hagemi-pet-agy 的 [#9](https://github.com/KCFindstr/hagemi-pet-agy/pull/9) 和 [#18](https://github.com/KCFindstr/hagemi-pet-agy/pull/18)。[@Gemini500](https://github.com/Gemini500) 基于 [#26](https://github.com/KCFindstr/hagemi-pet-agy/pull/26) 的重绘及 CrossPet 原版 Gemini 立绘，用 gpt-image-2.6-sunburst 辅助制作本版立绘和小帮手，按 CC BY-NC-SA 4.0 授权 |"
+  },
+  "files": [
+    {
+      "path": "characters/gemini-winter/character.json",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/character.json",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/character.json",
+      "sha256": "686d0c46acfc71ed485dc1875f51f515ec9d4d42c8d16bc77de4cbaf9140ce74",
+      "gitBlobSha": "490b12e20e9093971fb51e9677df5663e3863ff0",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 3022,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:45.008Z",
+      "sourceSha256": "686d0c46acfc71ed485dc1875f51f515ec9d4d42c8d16bc77de4cbaf9140ce74"
+    },
+    {
+      "path": "characters/gemini-winter/idle.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/idle.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/idle.webp",
+      "sha256": "353e29e93416922b703ce3b49d9d15cdd763fbd3199e77feb39c2029df3b3f06",
+      "gitBlobSha": "9e182b4d94ebec51dcd45e59e25b8bd2fc83e94f",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 338080,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:46.322Z",
+      "width": 488,
+      "height": 640,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "353e29e93416922b703ce3b49d9d15cdd763fbd3199e77feb39c2029df3b3f06"
+    },
+    {
+      "path": "characters/gemini-winter/mini.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/mini.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/mini.webp",
+      "sha256": "c6d00cd0fbae75e5d5fa0ec429708fc723558a4b955587c3a7f0f85fdd80b5fe",
+      "gitBlobSha": "67d06808db640f301d1908fc48685b48051c1727",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 212014,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.908Z",
+      "width": 2720,
+      "height": 148,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "c6d00cd0fbae75e5d5fa0ec429708fc723558a4b955587c3a7f0f85fdd80b5fe"
+    },
+    {
+      "path": "characters/gemini-winter/portrait-card.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait-card.webp",
+      "sha256": "9ac117cbf223ccfeae2954305e8dc9d7dfcd20b72a0045c1c33609b83d463f19",
+      "gitBlobSha": "856a13c622c8332283b0f0ca0f6c9b204e905c34",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 52718,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.665Z",
+      "width": 256,
+      "height": 384,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "9ac117cbf223ccfeae2954305e8dc9d7dfcd20b72a0045c1c33609b83d463f19"
+    },
+    {
+      "path": "characters/gemini-winter/portrait.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/gemini-winter/portrait.webp",
+      "sha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8",
+      "gitBlobSha": "97eb21898fc0814d60a851da8b0c51a8efea72df",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 169518,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.550Z",
+      "width": 512,
+      "height": 768,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8"
+    }
+  ],
+  "manifest": {
+    "name": "Gemini",
+    "skinOf": "gemini",
+    "skinName": "贺岁冬装（社区创作：Baizhi-Angelica、Gemini500）"
+  },
+  "upstreamComparison": [
+    {
+      "url": "https://raw.githubusercontent.com/Gemini500/crosspet/5e54568fd27a8270e2e4d77ce845a37a054c4cbd/characters/gemini-winter/idle.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:04:26.290Z",
+      "sha256": "353e29e93416922b703ce3b49d9d15cdd763fbd3199e77feb39c2029df3b3f06",
+      "bytes": 338080,
+      "path": "characters/gemini-winter/idle.webp",
+      "identical": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Gemini500/crosspet/5e54568fd27a8270e2e4d77ce845a37a054c4cbd/characters/gemini-winter/portrait.webp",
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:04:23.382Z",
+      "sha256": "b016d20c499200adfe25ab42f0d832c6ab7c6c673977c59f7c0be887ca0594c8",
+      "bytes": 169518,
+      "path": "characters/gemini-winter/portrait.webp",
+      "identical": true
+    }
+  ]
+}

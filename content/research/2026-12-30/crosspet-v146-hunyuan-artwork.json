@@ -1,0 +1,142 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "lokicorvus / CrossPet contributors",
+  "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+  "accessedAt": "2026-12-30T08:02:48.761Z",
+  "httpStatus": 200,
+  "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "characters/hunyuan/portrait.webp",
+    "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+    "sha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883",
+    "gitBlobSha": "3763565eca3cb64f4a58f64476cb957e54799301",
+    "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+    "bytes": 94820,
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:02:48.761Z",
+    "width": 512,
+    "height": 768,
+    "format": "webp",
+    "hasAlpha": false,
+    "sourceSha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883"
+  },
+  "repository": "lokicorvus/crosspet",
+  "revision": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+  "release": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6",
+  "publishedAt": "2026-12-28T15:30:56Z",
+  "artworkTerms": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 4,
+    "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+  },
+  "credit": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 27,
+    "text": "| 混元 | 书香小姐：B 站 **ZipZipPipe** 的设定稿（Q 版造型、「慢性子的书香小姐」的性格和专属动作是 CrossPet 的二创） |"
+  },
+  "files": [
+    {
+      "path": "characters/hunyuan/character.json",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/character.json",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/character.json",
+      "sha256": "507199a7638c4a373d1c2d53d10b256294ee6d1d282730ba2a0700a6075d0b18",
+      "gitBlobSha": "b4c49daa533c57b1a405eb84853db955a6f6f29e",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 8326,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.380Z",
+      "sourceSha256": "507199a7638c4a373d1c2d53d10b256294ee6d1d282730ba2a0700a6075d0b18"
+    },
+    {
+      "path": "characters/hunyuan/idle.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/idle.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/idle.webp",
+      "sha256": "1ed3f22b0a1809575e40bf5b7664ae26e1d8e3b4eb20527289c7e9827bddd626",
+      "gitBlobSha": "a7824a6d7da6e4e03b5381ae2811eb8c944b4865",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 109110,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.671Z",
+      "width": 635,
+      "height": 640,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "1ed3f22b0a1809575e40bf5b7664ae26e1d8e3b4eb20527289c7e9827bddd626"
+    },
+    {
+      "path": "characters/hunyuan/mini.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/mini.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/mini.webp",
+      "sha256": "e80e78b460c5d6afde50537b706f93e82fcaa0b17fc8d89d3e876e4e77c37443",
+      "gitBlobSha": "6fcf3e2e2942d47100f1c797a238a5c3962e8e56",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 184058,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.916Z",
+      "width": 2720,
+      "height": 148,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "e80e78b460c5d6afde50537b706f93e82fcaa0b17fc8d89d3e876e4e77c37443"
+    },
+    {
+      "path": "characters/hunyuan/portrait-card.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait-card.webp",
+      "sha256": "cded3129ad99e022ac83a8c82a1b4892168c5234af2531d00212b12c186ba0b9",
+      "gitBlobSha": "2140250061b73e9f8be9dffa25c635608f09967a",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 34556,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.416Z",
+      "width": 256,
+      "height": 384,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "cded3129ad99e022ac83a8c82a1b4892168c5234af2531d00212b12c186ba0b9"
+    },
+    {
+      "path": "characters/hunyuan/portrait.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/hunyuan/portrait.webp",
+      "sha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883",
+      "gitBlobSha": "3763565eca3cb64f4a58f64476cb957e54799301",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 94820,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:48.761Z",
+      "width": 512,
+      "height": 768,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "8156f0f5bd81ab0f9a41f5c75ecc6ecf6153cd06cb5544fca5e4ecdc9fc74883"
+    }
+  ],
+  "manifest": {
+    "name": "混元",
+    "skinOf": null,
+    "skinName": null
+  }
+}

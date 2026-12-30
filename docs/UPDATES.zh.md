@@ -4,6 +4,14 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-30 · CrossPet 混元娘与三套换装、Coopanion 圣诞装图件
+
+CrossPet v1.4.6 更新混元书香小姐、千问职场正装、Kimi 装酷卫衣和 Gemini 贺岁冬装。四组各核对立绘、卡图、待机图和迷你图集，共 16 张，四张 512 × 768 立绘作为封面入口。Gemini 冬装署名 Baizhi-Angelica 和 Gemini500，立绘与待机图均和投稿者固定版逐字节一致。Kimi 穿搭参考梗图的作者仍待核。 [CrossPet 桌宠](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#crosspet) · [Gemini 贺岁冬装](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#crosspet-v146-gemini-winter-artwork)
+
+Coopanion v0.2.31 的大肥鱼圣诞装按六种配色整理。核对 127 张分层贴图，包括共享的驯鹿红鼻子，记录目录、模型清单和 SHA-256。项目说明将角色贴图排除在代码的 AGPL 许可之外。 [Coopanion 圣诞装](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#coopanion-v0231-whale-christmas-textures)
+
+JMCAI Comfypet 补录配套技能 v1.2.6 声明的两张图标，包括 1024 × 1024 的封面入口。另查五个尚缺独立封面的项目，桌宠本体的配图仍待核。两条待核视频复查时仍未返回官方累计点赞。 [JMCAI 技能图标](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#jmcai-comfypet-v126-skill-icon) · [封面复查](../content/research/2026-12-30/december-30-five-uncataloged-project-cover-recheck.json) · [点赞待核记录](../content/research/2026-12-30/bilibili-cumulative-likes-december-30-tracked-candidates.json)
+
 ### 2026-12-30 · 更正 GLM 旗舰原画署名，补齐鲸鱼女仆与 Grok 的改版设定
 
 甶丶确认旧档案中的 GLM 旗舰图出自 ZipZipPipe，并在 v1.65 将它从衍生区撤下。图鉴更正署名，原画入口回到《AI娘化》第 7 张，现行对照列出甶丶重绘的 GLM-Flash、GLM-5.4 和 GLM-5.5。 [GLM 对照与署名](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#fuh-glm-three-forms-comparison)

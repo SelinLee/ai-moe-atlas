@@ -1,0 +1,101 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "allen-Jmc",
+  "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+  "accessedAt": "2026-12-30T08:03:01.336Z",
+  "httpStatus": 200,
+  "scope": "The publisher’s pinned companion skill manifest declares two icon PNGs. The skill documentation links to the desktop distribution and the marketplace labels the skill MIT-0. Icon-specific reuse and desktop mascot reuse remain unconfirmed.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "skills/comfypet-jmcai-skill/assets/icon-large.png",
+    "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+    "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-skill-pack/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+    "sha256": "4521c44d03e0c25eda6dd5d26d57a9062aec9245c25718f9bff608d1c828c065",
+    "gitBlobSha": "c80efe770fc4ad66d2a6bd8fff6aa858950e8123",
+    "commit": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+    "bytes": 313501,
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:03:01.336Z",
+    "width": 1024,
+    "height": 1024,
+    "format": "png",
+    "hasAlpha": true,
+    "sourceSha256": "4521c44d03e0c25eda6dd5d26d57a9062aec9245c25718f9bff608d1c828c065"
+  },
+  "repository": "allen-Jmc/comfypet-jmcai-skill-pack",
+  "revision": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+  "release": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/releases/tag/v1.2.6",
+  "releaseTime": "2026-10-20T20:28:48Z",
+  "iconDeclaration": {
+    "document": {
+      "path": "skills/comfypet-jmcai-skill/agents/openai.yaml",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/agents/openai.yaml",
+      "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-skill-pack/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/agents/openai.yaml",
+      "sha256": "1200d50330e7de5f36c53e9ad72a1a07e17afdc3a7bd4f3b3a931159b5f631e4",
+      "gitBlobSha": "28da18443eb18c9f1fb854be72d1b57af773d766",
+      "commit": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+      "bytes": 429,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:03:01.092Z"
+    },
+    "line": 5,
+    "text": "  icon_large: \"./assets/icon-large.png\""
+  },
+  "desktopDeclaration": {
+    "document": {
+      "path": "README.md",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/README.md",
+      "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-skill-pack/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/README.md",
+      "sha256": "d59c169e0f3e45e9bf204538ac60079c317ade7fc62cc5db79d1f9642919ec71",
+      "gitBlobSha": "9d6fc5c01ac0d747b391bcd109b3779325b65e29",
+      "commit": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+      "bytes": 4315,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:03:01.099Z"
+    },
+    "line": 14,
+    "text": "> - 桌面端下载：[allen-Jmc/comfypet-jmcai-Dist](https://github.com/allen-Jmc/comfypet-jmcai-Dist)"
+  },
+  "companionSkill": {
+    "url": "https://clawhub.ai/allen-jmc/skills/comfypet-jmcai-skill",
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T07:59:12.638Z",
+    "title": "JMCAI Comfypet — ClawHub",
+    "htmlSha256": "fdf58edf4f2d5375fe9d40e04c046ad5870d2e32d2aa30e6c83c034fc786ff50",
+    "listingTerms": "MIT-0"
+  },
+  "files": [
+    {
+      "path": "skills/comfypet-jmcai-skill/assets/icon-large.png",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+      "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-skill-pack/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-large.png",
+      "sha256": "4521c44d03e0c25eda6dd5d26d57a9062aec9245c25718f9bff608d1c828c065",
+      "gitBlobSha": "c80efe770fc4ad66d2a6bd8fff6aa858950e8123",
+      "commit": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+      "bytes": 313501,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:03:01.336Z",
+      "width": 1024,
+      "height": 1024,
+      "format": "png",
+      "hasAlpha": true,
+      "sourceSha256": "4521c44d03e0c25eda6dd5d26d57a9062aec9245c25718f9bff608d1c828c065"
+    },
+    {
+      "path": "skills/comfypet-jmcai-skill/assets/icon-small.png",
+      "url": "https://github.com/allen-Jmc/comfypet-jmcai-skill-pack/blob/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-small.png",
+      "rawUrl": "https://raw.githubusercontent.com/allen-Jmc/comfypet-jmcai-skill-pack/8f6936766ceb68ba8b4beb12a157d8dfdb9480f7/skills/comfypet-jmcai-skill/assets/icon-small.png",
+      "sha256": "df4e9c55aa62b2b9b0506e25f12b985522bedda61d6cdef2a7edb082e445b103",
+      "gitBlobSha": "3f8aa3a64e98d328e2cbaa2f499dae6f68b7692a",
+      "commit": "8f6936766ceb68ba8b4beb12a157d8dfdb9480f7",
+      "bytes": 14578,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:03:01.081Z",
+      "width": 128,
+      "height": 128,
+      "format": "png",
+      "hasAlpha": true,
+      "sourceSha256": "df4e9c55aa62b2b9b0506e25f12b985522bedda61d6cdef2a7edb082e445b103"
+    }
+  ]
+}

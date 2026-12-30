@@ -1,0 +1,35 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sources": [
+    {
+      "id": "crosspet-v146-kimi-street-artwork",
+      "publisher": "lokicorvus / CrossPet contributors",
+      "kind": "direct-artwork-file",
+      "publication": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+      "sourceUrl": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-30/crosspet-v146-kimi-street-artwork.json",
+        "sha256": "07588464390ddcf36102178ce64c2ebcc4b79c22ea9807c0dec7847eb90d0ac8",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+        "title": "CrossPet · Kimi 装酷卫衣",
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:49.347Z",
+        "sha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b"
+      },
+      "image": {
+        "url": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/kimi-street/portrait.webp",
+        "sha256": "f6a8ce7c72242b2c481172bb8049b81fe9451e05bda3e20efe03f97514917c1b",
+        "gitBlobSha": "74f18aaff4f62750e1761b3c091885d7493f6674",
+        "bytes": 108352,
+        "width": 512,
+        "height": 768,
+        "httpStatus": 200,
+        "observedAt": "2026-12-30T08:02:49.347Z"
+      }
+    }
+  ]
+}

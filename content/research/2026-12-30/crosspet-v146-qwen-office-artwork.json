@@ -1,0 +1,142 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "publisher": "lokicorvus / CrossPet contributors",
+  "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+  "accessedAt": "2026-12-30T08:02:49.891Z",
+  "httpStatus": 200,
+  "scope": "Verified the pinned portrait, card, idle image and mini atlas against the release Git tree and character manifest. Attribution and artwork terms were read in the same tagged revision.",
+  "usage": "external-link-only",
+  "pinnedDocument": {
+    "path": "characters/qwen-office/portrait.webp",
+    "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+    "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+    "sha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f",
+    "gitBlobSha": "cdb2d38a6d2c53f89cbadfb9efb2be74b440fb66",
+    "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+    "bytes": 80402,
+    "httpStatus": 200,
+    "observedAt": "2026-12-30T08:02:49.891Z",
+    "width": 512,
+    "height": 768,
+    "format": "webp",
+    "hasAlpha": false,
+    "sourceSha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f"
+  },
+  "repository": "lokicorvus/crosspet",
+  "revision": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+  "release": "https://github.com/lokicorvus/crosspet/releases/tag/v1.4.6",
+  "publishedAt": "2026-12-28T15:30:56Z",
+  "artworkTerms": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 4,
+    "text": "**[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)**。"
+  },
+  "credit": {
+    "document": {
+      "path": "characters/LICENSE.md",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/LICENSE.md",
+      "sha256": "f78690e51b732c875eba398e0125b6f2f011cd4b2c86ab78e1f9e1b85e72d145",
+      "gitBlobSha": "1a927254206cc262749e322c54c0603a369d9b72",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 4749,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:47.427Z"
+    },
+    "line": 32,
+    "text": "| 千问 · 职场正装（皮肤） | 基于以上千问娘的二创皮肤（CrossPet 设计） |"
+  },
+  "files": [
+    {
+      "path": "characters/qwen-office/character.json",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/character.json",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/character.json",
+      "sha256": "dd5baf975112862411b9da9c18837f11bef03bd172077e3c9a51c060490b4ba1",
+      "gitBlobSha": "b24cfb1cce292019d1120adda9b68f3994efee4d",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 7197,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.276Z",
+      "sourceSha256": "dd5baf975112862411b9da9c18837f11bef03bd172077e3c9a51c060490b4ba1"
+    },
+    {
+      "path": "characters/qwen-office/idle.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/idle.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/idle.webp",
+      "sha256": "82e487f5accc121b34a5887ae17ea99a7a610b7d34939b0565a30bfca36f1011",
+      "gitBlobSha": "5bc54c92e5839dcca3314ab3790618fa3b1952ec",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 72732,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.908Z",
+      "width": 389,
+      "height": 640,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "82e487f5accc121b34a5887ae17ea99a7a610b7d34939b0565a30bfca36f1011"
+    },
+    {
+      "path": "characters/qwen-office/mini.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/mini.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/mini.webp",
+      "sha256": "ac45b38eb5049122cff2ae549f6fa368c39d4c808a1a612627097e1cd728521e",
+      "gitBlobSha": "cc5849bbb740014e16ff71f803b2e96237065139",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 188156,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.934Z",
+      "width": 2720,
+      "height": 148,
+      "format": "webp",
+      "hasAlpha": true,
+      "sourceSha256": "ac45b38eb5049122cff2ae549f6fa368c39d4c808a1a612627097e1cd728521e"
+    },
+    {
+      "path": "characters/qwen-office/portrait-card.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait-card.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait-card.webp",
+      "sha256": "fc6db321aa8860a2d7cab3bc2105cc784cef913463fcc1c3278d0f0ab07baa83",
+      "gitBlobSha": "121329f0e285c77bf8d3156ea815ca180c0c9251",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 30924,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.879Z",
+      "width": 256,
+      "height": 384,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "fc6db321aa8860a2d7cab3bc2105cc784cef913463fcc1c3278d0f0ab07baa83"
+    },
+    {
+      "path": "characters/qwen-office/portrait.webp",
+      "url": "https://github.com/lokicorvus/crosspet/blob/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+      "rawUrl": "https://raw.githubusercontent.com/lokicorvus/crosspet/397864f8b1d9b20f15181ad26bc5e738cddf3fe6/characters/qwen-office/portrait.webp",
+      "sha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f",
+      "gitBlobSha": "cdb2d38a6d2c53f89cbadfb9efb2be74b440fb66",
+      "commit": "397864f8b1d9b20f15181ad26bc5e738cddf3fe6",
+      "bytes": 80402,
+      "httpStatus": 200,
+      "observedAt": "2026-12-30T08:02:49.891Z",
+      "width": 512,
+      "height": 768,
+      "format": "webp",
+      "hasAlpha": false,
+      "sourceSha256": "3246374e86ef228f23ae93fa5834eee0e4ee87fc603ca941d9692ef93dd5cd5f"
+    }
+  ],
+  "manifest": {
+    "name": "Qwen",
+    "skinOf": "qwen",
+    "skinName": "职场正装"
+  }
+}
