@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 31, 2026 · Eleven AI Student Council post images and 79 scheduled like checks
+
+Checked 木村一樹’s NotebookLM treasurer design sheet and ten AI Student Council four-panel comics. X’s official embed and oEmbed confirmed the post IDs, creator and attachments. All eleven images match their earlier SHA-256 digests. The atlas links the original post images. Republication and adaptation permissions are still pending for each work. [NotebookLM treasurer](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#prince-council-treasurer) · [Year-End Cleaning](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#prince-council-clean) · [Image evidence](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)
+
+Rechecked 79 scheduled posts and refreshed 77 official Bilibili like totals. The One Last Kiss cover and the Qwen dance retain their last successful snapshots because the platform did not return current data. Two unpublished candidates still lack comparable data. The three GitHub READMEs show the top ten, and the website ranks all 3,351 posts. [Full ranking](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=animation) · [Scheduled snapshot](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-due-catalog.json) · [Candidate recheck](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-tracked-candidates.json)
+
 ### December 30, 2026 · Codex Pet Atlas and six community submissions
 
 The pinned Awesome Codex Pet catalogue lists 416 submissions. This batch checks the original WebP sprite sheets, runtime manifests, credits and individual terms for eight AI-character pets. Seven cover links lead to the catalogue sample and six separate submissions. Each GitHub README now links to the catalogue from its desktop-pet section. The Codex lounge-outfit version and two GPT Dragon Girl editions retain their separate maker credits. The community request credits ZipZipPipe, and verification of the exact reference image’s source and terms remains open. [Codex Pet Atlas](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=interactive#legeling-awesome-codex-pet) · [Item-by-item evidence](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)

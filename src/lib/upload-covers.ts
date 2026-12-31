@@ -87,6 +87,7 @@ const projectPreviewLabels = {
   'indexed-archive-sticker': 'archiveImage',
   'pinned-project-artwork': 'sourceArtwork',
   'pinned-interactive-artwork': 'sourceArtwork',
+  'x-official-post-image': 'postAttachment',
   'generated-project-artwork': 'generatedArt',
 } as const;
 

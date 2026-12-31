@@ -68,18 +68,18 @@ The top ten by Bilibili’s official cumulative likes. Ties use publication date
 
 | Rank | Work | Uploader | Total likes (Beijing time) |
 | ---: | --- | --- | ---: |
-| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [478,623](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-30 15:04:43 |
-| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,655](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-30 15:04:43 |
-| 3 | [Big Fat Fish’s Rice Victory · Minecraft Edition](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [354,823](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-30 15:04:44 |
-| 4 | [Big Fat Fish Had Too Much to Drink](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [344,621](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-30 15:04:44 |
-| 5 | [Fat Fish, why are you wearing Claude’s clothes?](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [339,142](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-30 15:04:46 |
-| 6 | [Whale Girl After Hours Without Food](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [337,364](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-30 15:04:46 |
-| 7 | [Mutsumi Meets a Big Fat Fish Who Looks Like Her](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,654](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-30 15:04:47 |
-| 8 | [DeepSeek Girl Cosplay Short](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [275,833](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-30 15:04:47 |
+| 1 | [Fat Fish Covers “Humans Are Cats” — Extended Edition](https://www.bilibili.com/video/BV1fYpn6SEk9/) | 星落落_oi | [478,896](https://api.bilibili.com/x/web-interface/view?bvid=BV1fYpn6SEk9) · 2026-12-31 14:59:10 |
+| 2 | [Fat Fish Covers “Humans Are Cats”](https://www.bilibili.com/video/BV1XXHD6sEe7/) | 星落落_oi | [382,724](https://api.bilibili.com/x/web-interface/view?bvid=BV1XXHD6sEe7) · 2026-12-31 14:59:10 |
+| 3 | [Big Fat Fish’s Rice Victory · Minecraft Edition](https://www.bilibili.com/video/BV1J91nzdEqA/) | AeXiaohu | [355,292](https://api.bilibili.com/x/web-interface/view?bvid=BV1J91nzdEqA) · 2026-12-31 14:59:11 |
+| 4 | [Big Fat Fish Had Too Much to Drink](https://www.bilibili.com/video/BV1NvCLz2EnJ/) | 织-梦-机 | [347,412](https://api.bilibili.com/x/web-interface/view?bvid=BV1NvCLz2EnJ) · 2026-12-31 14:59:11 |
+| 5 | [Fat Fish, why are you wearing Claude’s clothes?](https://www.bilibili.com/video/BV1LBnb6aERV/) | 以尘动画 | [339,243](https://api.bilibili.com/x/web-interface/view?bvid=BV1LBnb6aERV) · 2026-12-31 14:59:12 |
+| 6 | [Whale Girl After Hours Without Food](https://www.bilibili.com/video/BV1GsWv6jErZ/) | 东洋雪莲 | [337,565](https://api.bilibili.com/x/web-interface/view?bvid=BV1GsWv6jErZ) · 2026-12-31 14:59:12 |
+| 7 | [Mutsumi Meets a Big Fat Fish Who Looks Like Her](https://www.bilibili.com/video/BV1Yg4i6xEEt/) | 东洋雪莲 | [311,830](https://api.bilibili.com/x/web-interface/view?bvid=BV1Yg4i6xEEt) · 2026-12-31 14:59:13 |
+| 8 | [DeepSeek Girl Cosplay Short](https://www.bilibili.com/video/BV1izsg6XEG6/) | 婉O呐 | [276,131](https://api.bilibili.com/x/web-interface/view?bvid=BV1izsg6XEG6) · 2026-12-31 14:59:13 |
 | 9 | [Fat Fish Covers One Last Kiss](https://www.bilibili.com/video/BV1iR1TzmEis/) | 星落落_oi | [271,357](https://api.bilibili.com/x/web-interface/view?bvid=BV1iR1TzmEis) · 2026-12-01 02:41:37 |
-| 10 | [Rainie Love · Sifeng Version · Big Whale Cover](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [267,892](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-30 15:04:48 |
+| 10 | [Rainie Love · Sifeng Version · Big Whale Cover](https://www.bilibili.com/video/BV1Baxj61ESa/) | 美味的肥鱼饭团 | [268,353](https://api.bilibili.com/x/web-interface/view?bvid=BV1Baxj61ESa) · 2026-12-31 14:59:15 |
 
-[#9](content/research/2026-12-30/bilibili-cumulative-likes-december-30-due-catalog.json) · Using the last confirmed counts after an unsuccessful recheck
+[#9](content/research/2026-12-31/bilibili-cumulative-likes-december-31-due-catalog.json) · Using the last confirmed counts after an unsuccessful recheck
 
 <!-- animation-ranking:end -->
 
@@ -94,10 +94,10 @@ The top ten tracks by the highest total likes on a listed version. Observation t
 
 | Track | Original | Featured fan version | Bilibili likes |
 | --- | --- | --- | ---: |
-| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 478,623 |
+| [Humans Are Cats](https://selinlee.github.io/ai-moe-atlas/en/songs/#humans-are-cats) | 张卡斯 · 洛天依 | Fat Fish Covers “Humans Are Cats” — Extended Edition | 478,896 |
 | [One Last Kiss](https://selinlee.github.io/ai-moe-atlas/en/songs/#one-last-kiss) | 宇多田ヒカル | Fat Fish Covers One Last Kiss | 271,357 |
-| [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 267,892 |
-| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 251,968 |
+| [Rainie Love](https://selinlee.github.io/ai-moe-atlas/en/songs/#rainie-love) | 楊丞琳 · Rainie Yang | Rainie Love · Sifeng Version · Big Whale Cover | 268,353 |
+| [Trouble Maker](https://selinlee.github.io/ai-moe-atlas/en/songs/#trouble-maker-duo) | Trouble Maker · HyunA &amp; Jang Hyun-seung | Nailo and Doubao “Trouble Maker” · Out of Tokens | 252,077 |
 | [Let Me Go · Fat Fish’s Slacking Song](https://selinlee.github.io/ai-moe-atlas/en/songs/#let-me-go) | 星落落_oi | Fat Fish Single “Let Me Go” · Animated PV | 140,686 |
 | [Usotsuki Macaron](https://selinlee.github.io/ai-moe-atlas/en/songs/#usotsuki-macaron) | 暴飲暴食P feat. 重音テト | Fat Fish Covers Usotsuki Macaron | 125,358 |
 | [Rotten Miracle](https://selinlee.github.io/ai-moe-atlas/en/songs/#rotting-miracle) | 杨羊烊Koi | Fat Fish Covers Rotten Miracle | 116,565 |

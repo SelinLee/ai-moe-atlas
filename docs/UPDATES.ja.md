@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-31 · 『AI 生徒会』の投稿画像11点と、いいね数79件を確認
+
+木村一樹の NotebookLM 会計の設定画と『AI 生徒会』の4コマ10本を確認しました。X 公式の埋め込みと oEmbed で投稿ID・作者・添付画像を照合し、11点の SHA-256 が以前の記録と一致しました。図鑑から元投稿の画像へリンクします。転載と改変の利用条件は作品ごとに確認中です。 [会計 NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#prince-council-treasurer) · [『大掃除』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#prince-council-clean) · [画像の照合記録](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)
+
+再確認の期限を迎えた79件のうち、77件の Bilibili 公式累計いいね数を更新しました。『One Last Kiss』のカバーと千問のダンス動画は、現在のデータを取得できなかったため前回の値を掲載しています。候補2件も比較できる数値の確認待ちです。GitHub の3言語 README に上位10件、ウェブサイトに全3,351件のランキングを掲載しています。 [全ランキング](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=animation) · [再確認記録](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-due-catalog.json) · [候補の確認記録](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-tracked-candidates.json)
+
 ### 2026-12-30 · Codex ペット図集とコミュニティ投稿6件を収録
 
 Awesome Codex Pet の固定版には416件の投稿があります。今回は AI キャラクターのペット8種について、WebP 原画、実行用マニフェスト、クレジット、個別の利用条件を確認しました。図集サンプルと個別投稿6件に表紙リンクを追加し、3言語の GitHub README のデスクトップペット欄から図集へ案内します。Codex 龍娘の部屋着版と GPT 龍娘の2版は制作担当者を明記。ZipZipPipe のクレジットはコミュニティのリクエストに基づき、参照画像の出典と利用条件は確認中です。 [Codex ペット図集](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=interactive#legeling-awesome-codex-pet) · [個別の照合記録](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)

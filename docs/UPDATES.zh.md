@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-31 · 补齐《AI 生徒会》11 个原帖配图入口，复查 79 条到期点赞
+
+逐一核对木村一樹的会计版 NotebookLM 设定卡和《AI 生徒会》10 篇四格。X 官方嵌入与 oEmbed 确认原帖编号、作者和配图，11 张图的 SHA-256 与此前核验一致。目录提供原帖附图链接，逐件转载及改编许可仍待确认。 [会计 NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#prince-council-treasurer) · [《大扫除》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#prince-council-clean) · [配图核验](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)
+
+复查 79 条到期作品，77 条更新 B 站官方累计点赞。《One Last Kiss》翻唱及《千问小姐也要摇》因平台暂未返回数据，沿用上次有效快照。另有两条候选复查后仍缺可比数据。三语 GitHub 首页列前十名，网站完整榜单共 3,351 条。 [完整榜单](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=animation) · [到期快照](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-due-catalog.json) · [候选复查](../content/research/2026-12-31/bilibili-cumulative-likes-december-31-tracked-candidates.json)
+
 ### 2026-12-30 · 收录 Codex 社区桌宠图集与 6 个投稿版本
 
 Awesome Codex Pet 的固定目录有 416 份投稿。本批逐件核对其中 8 套 AI 角色桌宠的 WebP 原图、运行时清单、署名和使用条件，为项目入口及 6 个独立版本接入封面链接，并在三语 GitHub 首页的桌宠分类增加直达链接。Codex 居家龙娘与两款 GPT 龙娘分别保留制作人署名，ZipZipPipe 的角色署名来自社区请求，参考图出处和许可仍待确认。 [Codex 桌宠图集](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=interactive#legeling-awesome-codex-pet) · [逐件核验记录](../content/research/2026-12-30/legeling-awesome-codex-pet-december-30-source.json)

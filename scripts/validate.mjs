@@ -1096,6 +1096,46 @@ async function matchesPinnedInteractiveArtwork(cover, record, source, evidence) 
     image.width === cover.width && image.height === cover.height;
 }
 
+async function matchesXOfficialPostImage(cover, record, source, evidence) {
+  const identity = /^https:\/\/x\.com\/([A-Za-z0-9_]{1,15})\/status\/([1-9][0-9]{0,19})$/.exec(record.url);
+  const { document, image, earlierEvidence } = source;
+  if (!identity || cover.sourceRole !== 'official-embed' || source.id !== record.id ||
+      evidence.method !== 'isolated-headless-google-chrome' || evidence.usage !== 'external-link-only' ||
+      earlierEvidence?.path !== record.evidence.path || earlierEvidence.sha256 !== record.evidence.sha256) return false;
+
+  const [, handle, postId] = identity;
+  const profile = `https://x.com/${handle}`;
+  const embed = URL.parse(document.url);
+  const { widget, oEmbed } = document;
+  const captionEndpoint = URL.parse(oEmbed?.url ?? '');
+  if (source.postId !== postId || source.creatorProfile !== profile ||
+      document.url !== cover.sourceUrl || embed?.origin !== 'https://platform.twitter.com' ||
+      embed.pathname !== '/embed/Tweet.html' || embed.searchParams.get('id') !== postId ||
+      document.httpStatus !== cover.httpStatus || document.observedAt !== cover.observedAt ||
+      widget?.endpoint !== 'https://cdn.syndication.twimg.com/tweet-result' || !digestPattern.test(widget.sha256) ||
+      widget.postId !== postId || widget.authorHandle !== handle || widget.authorName !== record.publisher ||
+      oEmbed?.status !== 200 || !digestPattern.test(oEmbed.sha256) || oEmbed.publication !== record.url ||
+      oEmbed.authorUrl !== profile || oEmbed.authorName !== record.publisher ||
+      captionEndpoint?.origin !== 'https://publish.twitter.com' || captionEndpoint.pathname !== '/oembed' ||
+      captionEndpoint.searchParams.get('url') !== `https://twitter.com/${handle}/status/${postId}`) return false;
+
+  const originalUrl = /^https:\/\/pbs\.twimg\.com\/media\/[A-Za-z0-9_-]+\.(jpg|png)\?name=orig$/.exec(image.url);
+  if (!originalUrl || !Array.isArray(widget.media) || !widget.media.includes(image.url.slice(0, -'?name=orig'.length)) ||
+      image.format !== (originalUrl[1] === 'jpg' ? 'jpeg' : 'png') ||
+      image.httpStatus !== cover.imageHttpStatus || image.observedAt !== cover.imageObservedAt ||
+      image.width !== cover.width || image.height !== cover.height ||
+      !record.relations.some(link => link.role === 'creator-original-file' && link.url === image.url)) return false;
+
+  const retained = await readEvidence(record.evidence, resourceRoot);
+  const original = retained.originals?.find(file => file.position === 1 && file.source === image.url);
+  return retained.url === record.url && retained.publisher === record.publisher && retained.creatorProfile === profile &&
+    retained.source?.url === document.url && retained.captionCheck?.url === oEmbed.url &&
+    Date.parse(retained.publishedAt) === Date.parse(widget.publishedAt) &&
+    original?.post === record.url && original.author === record.publisher && original.status === 200 && original.originalUse === 'link-only' &&
+    original.sha256 === image.sha256 && original.bytes === image.bytes && original.format === image.format &&
+    original.width === image.width && original.height === image.height;
+}
+
 async function matchesProjectPublication(cover, record) {
   const evidence=await readEvidence(cover.previewEvidence,resourceRoot);
   const source=evidence.sources.find(row=>row.publication===record.url);
@@ -1105,6 +1145,7 @@ async function matchesProjectPublication(cover, record) {
 
   if (cover.sourceKind==='pinned-gallery-image') return matchesPinnedGalleryImage(cover,record,source);
   if (cover.sourceKind==='direct-artwork-file') return matchesDirectArtworkFile(cover,record,source);
+  if (cover.sourceKind==='x-official-post-image') return matchesXOfficialPostImage(cover,record,source,evidence);
   if (cover.sourceKind==='booth-model-listing-image') {
     const item=/^https:\/\/booth\.pm\/(?:en|ja)\/items\/([1-9]\d*)$/.exec(record.url)?.[1];
     const {document,image}=source;
@@ -1773,7 +1814,7 @@ for (const cover of uploadCovers.projectExternalPreviews) {
   const record=recordsByUrl.get(cover.publication);
   const distributionDemo=cover.sourceKind==='bilibili-demo' && cover.sourceRole==='distribution-video' &&
     record?.category==='sources' && resourceCollections.rigs.some(rig=>rig.id===record.id);
-  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview','booth-model-listing-image'].includes(cover.sourceKind);
+  const sourceArtwork=['publisher-article-image','publisher-release-cover','publisher-model-preview','model-card-example','pixiv-publisher-preview','creator-video-cover','collection-video-cover','bilibili-season-cover','archive-publication-image','pinned-gallery-image','direct-artwork-file','line-store-cover','langcore-source-artwork','itch-artwork-preview','booth-model-listing-image','x-official-post-image'].includes(cover.sourceKind);
   const personaAvatar=cover.sourceKind==='pinned-persona-avatar';
   const archivedVideoCover=['weekly-editorial-image','author-index-video-image'].includes(cover.sourceKind);
   const matchingCategory=sourceArtwork ? record?.category==='sources' && record.usage==='source-only' :
