@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 31, 2026 · Winter Ice prompt covers and ジンさん’s cast illustrations
+
+Added links to Winter Ice’s episode covers for the GPT, Gemini, Qwen and Doubao desktop pet prompts. Each cover was checked against leto0309’s pinned observation index, the original Bilibili upload and its retained SHA-256. Character design references and usage terms are available in the entry details. [Persona directory](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=personas#persona-leto-winter-ice-gpt) · [Four cover checks](../content/research/2026-12-31/winter-ice-four-prompt-episode-covers.json)
+
+Added illustration links to sections 4 through 6 of ジンさん’s cast guide for Jemmy (Gemini), Note-kun (NotebookLM) and Chappy (ChatGPT). Each original is 1,672 pixels wide and was checked for placement and SHA-256. The author permits links to the blog, so the links open the corresponding sections. Coopanion’s pinned Christmas costume layers remain available. The release and pull request contain no assembled preview. This batch had no scheduled like checks. [Cast guide entry](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#jinsan-digital-spirits) · [Three illustration checks](../content/research/2026-12-31/jinsan-three-blog-cast-illustrations.json)
+
 ### December 31, 2026 · MAGI Fennec Girl by 甶丶
 
 Added the fantasy and sci-fi forms from 甶丶’s v1.72 release. The 14 originals include six portraits, two turnarounds, two design sheets, two chibis and two avatars. Each has a pinned source, dimensions, credit, terms and SHA-256. The cover link opens the 3,960 × 3,420 comparison sheet. [MAGI originals](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-magi/#creator-gallery) · [Image evidence](../content/research/2026-12-31/fuh-magi-v172-originals.json)

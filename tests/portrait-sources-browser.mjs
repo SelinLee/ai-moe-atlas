@@ -15,6 +15,8 @@ const latest = new Map([...illust.rechecks, ...rights.rechecks].flatMap(x => x.i
 const reviews = await json('reviews/artwork-uses');
 export const portraitSubjects = [...data.subjects, ...notebook.subjects, ...illust.subjects, ...rights.subjects];
 export const portraitFiles = new Map([...data.files, ...notebook.files, ...illust.files, ...rights.files].map(f => [f.key, f]));
+export const articleFiguresByPost = new Map([...portraitFiles.values()].filter(file => file.articleOnly)
+  .map(file => [file.post, file.post + '#' + file.anchor]));
 
 export async function checkPortraitSources(browser, root, lang, width) {
   const page = await browser.newPage({viewport:{width,height:844}, colorScheme:lang === 'ja' ? 'dark' : 'light'});

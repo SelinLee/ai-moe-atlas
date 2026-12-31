@@ -11,6 +11,7 @@ import {byPublicationTime,beijingTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
 import {unlistedSourceLeads} from '../src/lib/source-leads.mjs';
 import {galleryGrants} from '../src/lib/usage-policy.mjs';
+import {articleFiguresByPost} from './portrait-sources-browser.mjs';
 const registry=JSON.parse(await readFile('content/resources.json','utf8'));
 const signed=JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json','utf8'));
 const leads=JSON.parse(await readFile('content/leads.json','utf8'));
@@ -24,6 +25,9 @@ const registeredSourceCovers=new Map([...uploadEvidence.covers,...uploadEvidence
 for(const link of uploadEvidence.linkedSourcePreviews){
   const cover=registeredSourceCovers.get(link.referencedPublication);
   uploadCoverTargets.set(link.publication,cover.linkUrl??cover.imageUrl);
+}
+for (const [publication, section] of articleFiguresByPost) {
+  if (!uploadCoverTargets.has(publication)) uploadCoverTargets.set(publication,section);
 }
 const songCoverSources=new Map([...uploadEvidence.musicPageCovers,...uploadEvidence.youtubeCovers]
  .filter(cover=>cover.documentUrl && cover.documentUrl!==cover.publication)
@@ -488,12 +492,15 @@ try{
       assert.ok(!row.image);
     }
   }
+  const previewLabels = {
+    'verified-creator-publication': {zh:'同一投稿人的另一版封面',en:'Cover from the same uploader’s other version',ja:'同じ投稿者による別バージョンのカバー'},
+    'original-video': {zh:'作者投稿封面',en:'Creator’s video cover',ja:'作者の動画カバー'},
+  };
+  const sourcePreview = {zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'};
   for(const link of uploadEvidence.linkedSourcePreviews){
     const registered=registeredSourceCovers.get(link.referencedPublication);
     const card=details.get(registry.records.find(record=>record.url===link.publication).id);
-    const label=link.relationRole==='verified-creator-publication'
-      ? {zh:'同一投稿人的另一版封面',en:'Cover from the same uploader’s other version',ja:'同じ投稿者による別バージョンのカバー'}[lang]
-      : {zh:'出处预览',en:'Source preview',ja:'出典のプレビュー'}[lang];
+    const label=(previewLabels[link.relationRole] ?? sourcePreview)[lang];
     const source=registered.sourceUrl??link.referencedPublication;
     const href=registered.linkUrl??registered.imageUrl;
     assert.equal(card.label,label+' ↗');

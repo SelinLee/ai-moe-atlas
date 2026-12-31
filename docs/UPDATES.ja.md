@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-31 · 冬冰シリーズの投稿カバーとジンさんの登場人物イラスト
+
+GPT、Gemini、Qwen、Doubao のデスクトップペット用プロンプトに、冬冰の元動画のカバーへのリンクを追加しました。leto0309 の固定版観察索引、Bilibili の投稿番号、カバーの SHA-256 を個別に照合しました。設定の参考画像や利用条件は各項目の詳細から確認できます。 [キャラクター設定](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=personas#persona-leto-winter-ice-gpt) · [カバー4点の照合](../content/research/2026-12-31/winter-ice-four-prompt-episode-covers.json)
+
+ジンさんの登場人物紹介の4〜6番にある、ジェミー（Gemini）、noteくん（NotebookLM）、チャッピー（ChatGPT）のイラストへ案内します。幅1672ピクセルの原画3点について、記事内の位置と SHA-256 を確認しました。作者の案内に沿い、記事内の該当箇所へリンクします。Coopanion のクリスマス衣装は固定版の各パーツを閲覧でき、リリースと変更提案に完成図はありませんでした。今回、いいね数の再確認期限を迎えた投稿はありませんでした。 [登場人物紹介](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#jinsan-digital-spirits) · [原画3点の照合](../content/research/2026-12-31/jinsan-three-blog-cast-illustrations.json)
+
 ### 2026-12-31 · 甶丶の MAGI フェネック娘を収録
 
 甶丶の v1.72 から、幻想版とSF版の MAGI フェネック娘を追加しました。原画14点の内訳は立ち絵6点、三面図2点、設定画2点、ちびキャラ2点、アイコン2点です。固定版の出典、寸法、クレジット、利用条件と SHA-256 を個別に確認しました。表紙リンクは 3960 × 3420 の2系統・3段階比較図です。 [MAGI 原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-magi/#creator-gallery) · [照合記録](../content/research/2026-12-31/fuh-magi-v172-originals.json)

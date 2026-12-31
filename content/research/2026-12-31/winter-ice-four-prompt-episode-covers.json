@@ -1,0 +1,160 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "sourceList": {
+    "url": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "rawUrl": "https://raw.githubusercontent.com/leto0309/ai-girl-desktop-pet-prompts/b3e6caffe1d1059b03a49924371997e0a51f2db9/SOURCES.md",
+    "commit": "b3e6caffe1d1059b03a49924371997e0a51f2db9",
+    "gitBlobSha": "949104a2689bec7c20e21f8e59b36a03063b6ed2",
+    "sha256": "edeb6a8863c09ca7d5b158d4523039970bb72560d529130b164608c8fe714828",
+    "httpStatus": 200,
+    "observedAt": "2026-12-31T07:36:38.231Z"
+  },
+  "scope": "Four published episode cover files matched the pinned editor’s source index, the original video publisher and the previously retained cover bytes. Each link accompanies a prompt as a source episode cover. Character reference artwork and source episode cover are recorded separately.",
+  "previews": [
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/03-gpt.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1H9am6WEbs/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gpt.json",
+        "sha256": "a1f922f5fc7ee33db152888d912995a2510b359feafc2babbba8d2260b8fda83",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1h9am6webs.json",
+        "sha256": "e0008ea67ee02e7280844bc8e2cbd9909b5fe7110abe45fc9c18f2bb8987c415",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V2",
+        "bvid": "BV1H9am6WEbs",
+        "line": 14
+      },
+      "character": "GPT",
+      "characterLine": 47,
+      "scene": "Opening; 01:10",
+      "sourceUrl": "https://www.bilibili.com/video/BV1H9am6WEbs/",
+      "image": {
+        "url": "https://i1.hdslb.com/bfs/archive/0d7ab6b750b5f1fe73e1b045f708cae0d946c0c6.jpg",
+        "finalUrl": "https://i1.hdslb.com/bfs/archive/0d7ab6b750b5f1fe73e1b045f708cae0d946c0c6.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-31T07:36:38.672Z",
+        "sha256": "770111578960f499ed2a3ec5bc80eaf696a0889b75f02a6a29431462e9df4694",
+        "bytes": 189355,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/04-gemini.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV12HHq6uEeq/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-gemini.json",
+        "sha256": "5b421c447213ed1c3f54046e05717d7ed39a4d63707519a11a79de3301f4de57",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv12hhq6ueeq.json",
+        "sha256": "cf92de951658f7b9b5b68184dd90db5de233cb4e73760061eaab66f3fb32cb03",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V3",
+        "bvid": "BV12HHq6uEeq",
+        "line": 15
+      },
+      "character": "Gemini",
+      "characterLine": 48,
+      "scene": "Creeper scene",
+      "sourceUrl": "https://www.bilibili.com/video/BV12HHq6uEeq/",
+      "image": {
+        "url": "https://i0.hdslb.com/bfs/archive/f5e42959e17478ca87e3f8d1d9ab879419bdaacb.jpg",
+        "finalUrl": "https://i0.hdslb.com/bfs/archive/f5e42959e17478ca87e3f8d1d9ab879419bdaacb.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-31T07:36:38.847Z",
+        "sha256": "d79ccb8145fcf4ffec12b1b08ff50dab84c9fb79e1924b60e0145b4236b4752e",
+        "bytes": 187044,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/05-qwen.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-qwen.json",
+        "sha256": "e4ed88871ec9fbea7ed94b2a8df87a7ad9ab70ec357c7a22462ccca131aabcd7",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1pphs6pevz.json",
+        "sha256": "c65d8d29b38e8073bbb2ed79b561bb566ec19e0425665ceee2c6de32f08fb309",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V5",
+        "bvid": "BV1PPHs6PEvZ",
+        "line": 17
+      },
+      "character": "通义千问",
+      "characterLine": 49,
+      "scene": "Opening; 00:50; after 03:10",
+      "sourceUrl": "https://www.bilibili.com/video/BV1PPHs6PEvZ/",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/c9e7f6b44d0eed99688762c50ef9556f503b5187.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/c9e7f6b44d0eed99688762c50ef9556f503b5187.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-31T07:36:38.458Z",
+        "sha256": "57d7ef34369f19d5203fc474dedf8a35f43c638c418930082bd93550fc6eb16d",
+        "bytes": 252365,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "mime": "image/jpeg"
+      }
+    },
+    {
+      "publication": "https://github.com/leto0309/ai-girl-desktop-pet-prompts/blob/b3e6caffe1d1059b03a49924371997e0a51f2db9/prompts/07-doubao.txt",
+      "referencedPublication": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "relationRole": "original-video",
+      "previousEvidence": {
+        "path": "content/research/2026-12-15/persona-leto-winter-ice-doubao.json",
+        "sha256": "8ca3c996a87383af5c7ca89be79e90f9792f98f398adf5a1dcbe3d198ed3c5b6",
+        "kind": "browser-metadata-extract"
+      },
+      "referencedEvidence": {
+        "path": "content/research/2026-11-21/bv1r3hl6iexz.json",
+        "sha256": "4822d7f69a77370467c52936a7f607043ad309b1fa943a1c878a67efd5575230",
+        "kind": "browser-metadata-extract"
+      },
+      "episode": {
+        "number": "V4",
+        "bvid": "BV1r3HL6iEXZ",
+        "line": 16
+      },
+      "character": "豆包",
+      "characterLine": 51,
+      "scene": "02:53",
+      "sourceUrl": "https://www.bilibili.com/video/BV1r3HL6iEXZ/",
+      "image": {
+        "url": "https://i2.hdslb.com/bfs/archive/e537b9a46509f660871aafb6c711ce406d3ac0cd.jpg",
+        "finalUrl": "https://i2.hdslb.com/bfs/archive/e537b9a46509f660871aafb6c711ce406d3ac0cd.jpg",
+        "httpStatus": 200,
+        "observedAt": "2026-12-31T07:36:38.456Z",
+        "sha256": "0f78e25f43cfdaa3aee81576181580dce4b915d7743f6ae2d29ca6f7e2c5da6c",
+        "bytes": 230612,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "mime": "image/jpeg"
+      }
+    }
+  ]
+}

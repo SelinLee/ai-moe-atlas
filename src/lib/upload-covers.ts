@@ -29,13 +29,18 @@ const linkedSourcePreviews = evidence.linkedSourcePreviews.flatMap(link => {
   return [{ publication: link.publication, linkUrl, sourceUrl, role: link.relationRole }];
 });
 
+// Some artists permit links to the article, with the image kept on that page.
+const articleFigureLinks = new Map([...portraitSources.values()].flatMap(gallery => gallery.images
+  .filter(file => 'articleOnly' in file && file.articleOnly && file.publication !== file.post)
+  .map(file => [file.post, file.publication] as const)));
+
 // A later upload can illustrate a directory entry without filling the earlier upload's own cover slot.
 export const alternateUploadPreviews = new Set(linkedSourcePreviews
   .filter(cover => cover.role === 'verified-creator-publication').map(cover => cover.publication));
 
 export const uploadCoverByPublication = new Map(
-  [...evidence.covers, ...evidence.bilibiliFirstFrames, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
-    .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const),
+  [...articleFigureLinks, ...[...evidence.covers, ...evidence.bilibiliFirstFrames, ...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages, ...evidence.noteCovers, ...evidence.githubCovers, ...evidence.projectExternalPreviews, ...evidence.steamCovers, ...evidence.youtubeCovers, ...evidence.appleMusicCovers, ...evidence.niconicoCovers, ...evidence.musicPageCovers, ...evidence.characterCovers, ...linkedSourcePreviews]
+    .map(cover => [cover.publication, 'linkUrl' in cover ? cover.linkUrl : cover.imageUrl] as const)],
 );
 
 export const pendingUploadCovers = new Map(evidence.pending.map(row => [row.bvid, row]));
@@ -103,7 +108,13 @@ type CoverLabel = (typeof projectPreviewLabels)[keyof typeof projectPreviewLabel
   (typeof characterCoverLabels)[keyof typeof characterCoverLabels] |
   'videoFirstFrame' | 'postAttachment' | 'releaseCover' | 'projectIcon' | 'characterSheet' | 'sourceArtwork' | 'linkedSourcePreview' | 'alternateUploadCover';
 
+const linkedPreviewLabels = new Map<string, CoverLabel>([
+  ['original-video', 'creatorVideoCover'],
+  ['verified-creator-publication', 'alternateUploadCover'],
+]);
+
 const coverLabels = new Map<string, CoverLabel>([
+  ...[...articleFigureLinks.keys()].map(publication => [publication, 'sourceArtwork'] as const),
   ...[...evidence.bilibiliPostImages, ...evidence.githubIssueImages, ...evidence.hatenaPostImages].map(cover => [cover.publication, 'postAttachment'] as const),
   ...evidence.noteCovers.filter(cover => 'kind' in cover && cover.kind === 'article-figure')
     .map(cover => [cover.publication, cover.publication.includes('#') ? 'characterSheet' : 'postAttachment'] as const),
@@ -121,8 +132,7 @@ const coverLabels = new Map<string, CoverLabel>([
   ...[...evidence.appleMusicCovers, ...evidence.musicPageCovers.filter(cover => cover.coverKind === 'release')]
     .map(cover => [cover.publication, 'releaseCover'] as const),
   ...evidence.bilibiliFirstFrames.map(frame => [frame.publication, 'videoFirstFrame'] as const),
-  ...linkedSourcePreviews.map(cover => [cover.publication,
-    alternateUploadPreviews.has(cover.publication) ? 'alternateUploadCover' : 'linkedSourcePreview'] as const),
+  ...linkedSourcePreviews.map(cover => [cover.publication, linkedPreviewLabels.get(cover.role) ?? 'linkedSourcePreview'] as const),
 ]);
 
 export function uploadCoverLabelFor(publication: string, lang: Locale) {
@@ -132,7 +142,9 @@ export function uploadCoverLabelFor(publication: string, lang: Locale) {
 
 export function characterCoverLinks(id: string, publication: string, lang: Locale) {
   const href = uploadCoverByPublication.get(publication);
-  if (href) return { href, source: projectCoverSources.get(publication), label: uploadCoverLabelFor(publication, lang) };
+  if (href && href !== articleFigureLinks.get(publication)) {
+    return { href, source: projectCoverSources.get(publication), label: uploadCoverLabelFor(publication, lang) };
+  }
   const gallery = portraitSources.get(id);
   if (!gallery || gallery.detail) return;
   const original = gallery.images.find(file => file.decision === 'link-only' && file.originalUse === 'link-only');

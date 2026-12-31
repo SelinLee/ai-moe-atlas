@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { checkQuickResults } from './quick-results-browser.mjs';
-import { portraitFiles, portraitSubjects } from './portrait-sources-browser.mjs';
+import { articleFiguresByPost, portraitFiles, portraitSubjects } from './portrait-sources-browser.mjs';
 import { chromium } from 'playwright';
 import { readFile } from 'node:fs/promises';
 import { allowsUse, hasApprovedAvatar, isCreatorDetail } from '../src/lib/usage-policy.mjs';
@@ -228,8 +228,9 @@ try {
     const indexUrl = new URL(await page.locator('#directory-results').getAttribute('data-index'), root);
     assert.equal(indexUrl.searchParams.get('v'), createHash('sha256').update(JSON.stringify(index)).digest('hex').slice(0,16));
     for (const row of index) {
-      const registered = coversByPublication.get(row.sourceHref);
       const id = row.categories[0] === 'characters' ? row.href.split('/').filter(Boolean).at(-1) : null;
+      const registered = coversByPublication.get(row.sourceHref)
+        ?? (id === null ? articleFiguresByPost.get(row.sourceHref) : undefined);
       const subject = portraitSubjects.find(subject => subject.characterId === id);
       const binding = subject?.images.every(file => file.decision === 'link-only') && subject.images[0];
       const original = !registered && binding && portraitFiles.get(binding.key);

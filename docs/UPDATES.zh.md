@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-31 · 补齐冬冰系列提示词封面与ジンさん的角色插图入口
+
+为 GPT、Gemini、千问和豆包的四份冬冰系列桌宠提示词补上作者投稿封面。逐一核对 leto0309 固定版观察索引、冬冰的原投稿 BV 号和封面 SHA-256。详情中仍可查看原设参考和各自的使用说明。 [角色设定目录](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=personas#persona-leto-winter-ice-gpt) · [四张封面核验](../content/research/2026-12-31/winter-ice-four-prompt-episode-covers.json)
+
+ジンさん的角色介绍补上第 4 至第 6 节的插图入口，分别对应 Gemini 的ジェミー、NotebookLM 的 noteくん 和 ChatGPT 的チャッピー。逐张核对 1672 像素宽的原图、图位和 SHA-256。作者允许链接文章，图鉴通过原文章节提供查看入口。Coopanion 圣诞装仍可查看固定版分层贴图，已查的发行页和提交说明未附完整造型预览。本轮点赞没有到期项。 [角色介绍](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#jinsan-digital-spirits) · [三张插图核验](../content/research/2026-12-31/jinsan-three-blog-cast-illustrations.json)
+
 ### 2026-12-31 · 收录甶丶的 MAGI 耳廓狐娘
 
 接入甶丶 v1.72 的两套 MAGI 耳廓狐娘设定。六张立绘、两张三视图、两张设定图、两张 Q 版和两张头像，共 14 张原图逐件核对固定版本、尺寸、署名、授权依据和 SHA-256。目录封面入口链接 3960 × 3420 的双线三档对照图。 [MAGI 原作](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-magi/#creator-gallery) · [原图核验](../content/research/2026-12-31/fuh-magi-v172-originals.json)
