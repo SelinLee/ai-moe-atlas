@@ -72,9 +72,15 @@ try {
     const namazu = visible.locator('[data-avatar-excerpt="makita-namazu"]');
     assert.match(await namazu.innerText(), /牧田.*@NKBR990/);
     assert.equal(await namazu.locator('[data-avatar-grant]').getAttribute('href'), portraits.artworkStatement.url);
-    assert.equal(await visible.count(), 14);
+    const portraitFamilies = new Set(await page.locator('[data-state=portrait]').evaluateAll(rows =>
+      rows.map(row => row.dataset.baseline)));
+    const externalPortraitFamilies = new Set(links.filter(row =>
+      row.type === 'external' && portraitFamilies.has(row.family)).map(row => row.family));
+    assert.equal(await visible.count(), externalPortraitFamilies.size);
     assert.equal(await page.locator('[data-baseline]:visible:not([data-state=portrait])').count(), 0);
-    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), 14);
+    assert.equal(await page.locator('[data-baseline]:visible [data-avatar-excerpt] img').count(), externalPortraitFamilies.size);
+    const magi = visible.locator('[data-sheet=external][href*="/characters/fuh-magi/"]');
+    assert.equal(await magi.count(), 2);
     const saved = page.url();
     assert.ok((await page.locator('.language-switch a').first().getAttribute('href')).includes(new URL(saved).search));
     await page.reload();

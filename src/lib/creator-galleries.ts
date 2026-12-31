@@ -32,6 +32,7 @@ import cyberAngels from '../../content/research/2026-12-27/godmew-cyber-angels-c
 import seedFiles from '../../content/research/2026-12-27/fuh-bytedance-seed-v163-original.json';
 import shizhiMuse from '../../content/research/2026-12-28/shizhi-muse-seven-archive-originals.json';
 import senseNovaFiles from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json';
+import magiFiles from '../../content/research/2026-12-31/fuh-magi-v172-originals.json';
 
 type GalleryPage = {
   page: number; kind: string; variant: string | null; url: string;
@@ -59,6 +60,7 @@ export const creatorGalleries = new Map<string, ReturnType<typeof creatorGallery
   }],
   ['fuh-bytedance-seed', pinnedCreatorGallery('seed', seedFiles)],
   ['fuh-sensenova', pinnedCreatorGallery('sensenova', senseNovaFiles)],
+  ['fuh-magi', pinnedCreatorGallery('magi', magiFiles)],
   ['godmew-cyber-angels-jipiti', {
     source: 'github',
     url: cyberAngels.publication,

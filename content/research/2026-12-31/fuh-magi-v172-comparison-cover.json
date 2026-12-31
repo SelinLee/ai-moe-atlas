@@ -1,0 +1,53 @@
+{
+  "method": "isolated-headless-google-chrome",
+  "usage": "external-link-only",
+  "scope": "The pinned creator document lists this exact six-form comparison sheet.",
+  "sources": [
+    {
+      "id": "fuh-magi-original",
+      "publisher": "甶丶",
+      "publication": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/%E8%AE%BE%E5%AE%9A.md",
+      "earlierEvidence": {
+        "path": "content/research/2026-12-31/fuh-magi-v172-originals.json",
+        "sha256": "6bb7562311447776c2e02184573ed1bb3a6a303667898eb7d087d1340c277179",
+        "kind": "browser-metadata-extract"
+      },
+      "document": {
+        "path": "角色/magi/设定.md",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/%E8%AE%BE%E5%AE%9A.md",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/%E8%AE%BE%E5%AE%9A.md",
+        "sourceSha256": "a084a82a572373298dec4905d7a47298d1be97c0593ac01d745507b248848146",
+        "gitBlobSha": "b4ea2cdb17a86186c4f36528a329f5ca257f0d89",
+        "commit": "ea866f8ee58aef81a32f677dc70cca6ed6fb3e37",
+        "bytes": 6430,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-31T07:14:22.418Z"
+      },
+      "image": {
+        "path": "角色/magi/03_补充设定/magi 双线三档成长对照.png",
+        "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/magi%20%E5%8F%8C%E7%BA%BF%E4%B8%89%E6%A1%A3%E6%88%90%E9%95%BF%E5%AF%B9%E7%85%A7.png",
+        "rawUrl": "https://raw.githubusercontent.com/fuzhu-ai-chan/ai-chan-designs/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/magi%20%E5%8F%8C%E7%BA%BF%E4%B8%89%E6%A1%A3%E6%88%90%E9%95%BF%E5%AF%B9%E7%85%A7.png",
+        "sourceSha256": "10dccf333b5a77e37c17145eedadb5f3fcee1810cb7839000c429e2be8855cd7",
+        "gitBlobSha": "92aafb6c6015c5a81f7998fc98f91ed42e1031b0",
+        "commit": "ea866f8ee58aef81a32f677dc70cca6ed6fb3e37",
+        "bytes": 4705973,
+        "httpStatus": 200,
+        "transport": "headless-chrome-raw",
+        "accessedAt": "2026-12-31T07:14:30.222Z",
+        "width": 3960,
+        "height": 3420,
+        "format": "png",
+        "hasAlpha": false
+      },
+      "artworkRoster": {
+        "line": 55,
+        "text": "- `03_补充设定/magi 双线三档成长对照.png`"
+      },
+      "licenseEvidence": {
+        "line": 3,
+        "text": "> 角色设计与立绘：**@甶丶**　许可：**CC BY-NC-SA 4.0**（署名 — 非商业性使用 — 相同方式共享）"
+      }
+    }
+  ]
+}

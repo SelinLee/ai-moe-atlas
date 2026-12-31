@@ -2,15 +2,17 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import sharp from 'sharp';
-import { isCreatorDetail, matchesGalleryGrant, senseNova } from '../../src/lib/usage-policy.mjs';
+import { galleryGrants, isCreatorDetail, matchesGalleryGrant } from '../../src/lib/usage-policy.mjs';
 import { pinnedCreatorGallery } from '../../src/lib/creator-gallery.mjs';
 import { creditStrip } from './creator-details.mjs';
-import gallery from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json' with { type: 'json' };
+import senseNovaGallery from '../../content/research/2026-12-29/fuh-sensenova-v164-originals.json' with { type: 'json' };
+import magiGallery from '../../content/research/2026-12-31/fuh-magi-v172-originals.json' with { type: 'json' };
 import { blobUrl, linesUrl } from '../../src/lib/original-review.mjs';
 
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const license = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
 const creditWidth = 340, creditHeight = 60;
+const galleryArchives = new Map([['fuh-sensenova', senseNovaGallery], ['fuh-magi', magiGallery]]);
 
 // A review is for one region of one pinned avatar. It must never make the
 // original eligible for packs, social cards, other crops, or a canvas.
@@ -18,15 +20,18 @@ export function reviewedSource(snapshot, review) {
   const { characterId, avatarExcerpt: a } = review;
   if (a.basis === 'creator-gallery-license') {
     assert(matchesGalleryGrant(review), 'Unreviewed gallery artwork, attribution or region');
-    const page = pinnedCreatorGallery('sensenova', gallery).pages.find(p => p.page === a.sourcePage);
-    const file = gallery.files.find(f => f.path === senseNova.path);
+    const grant = galleryGrants.get(characterId);
+    const gallery = galleryArchives.get(characterId);
+    assert(gallery, 'Missing pinned gallery evidence');
+    const page = pinnedCreatorGallery(grant.entity, gallery).pages.find(p => p.page === a.sourcePage);
+    const file = gallery.files.find(f => f.path === grant.path);
     assert(page?.kind === 'chibi' && page.variant === 'fantasy' && file?.hasAlpha &&
       page.sha256 === a.sourceSha256 && file.sourceSha256 === page.sha256 &&
-      page.url === blobUrl(senseNova, senseNova.path) && gallery.publisher === senseNova.publisher);
-    assert.equal(gallery.licenseDocument.url, blobUrl(senseNova, '版权与授权.md'));
+      page.url === blobUrl(grant, grant.path) && gallery.publisher === grant.publisher);
+    assert.equal(gallery.licenseDocument.url, blobUrl(grant, '版权与授权.md'));
     assert.equal(gallery.licenseDocument.sourceSha256, a.termsSha256);
-    assert.equal(review.evidenceUrl, linesUrl(senseNova, '角色/sensenova/设定.md', 'L5-L7'));
-    return { publisher:senseNova, family:{entity:'sensenova'}, file:{...page, path:file.path}, signature:null };
+    assert.equal(review.evidenceUrl, linesUrl(grant, grant.notes, grant.notesLines));
+    return { publisher:grant, family:{entity:grant.entity}, file:{...page, path:file.path}, signature:null };
   }
   const publisher = snapshot.sources.primary;
   const family = snapshot.families.find(f => f.characterId === characterId);

@@ -4,6 +4,12 @@
 
 収録、修正、出典の確認記録をカテゴリ別にまとめています。現在の件数と順位はオンライン図鑑をご覧ください。
 
+### 2026-12-31 · 甶丶の MAGI フェネック娘を収録
+
+甶丶の v1.72 から、幻想版とSF版の MAGI フェネック娘を追加しました。原画14点の内訳は立ち絵6点、三面図2点、設定画2点、ちびキャラ2点、アイコン2点です。固定版の出典、寸法、クレジット、利用条件と SHA-256 を個別に確認しました。表紙リンクは 3960 × 3420 の2系統・3段階比較図です。 [MAGI 原画](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-magi/#creator-gallery) · [照合記録](../content/research/2026-12-31/fuh-magi-v172-originals.json)
+
+作者がアイコン作成を認めている幻想版ちびキャラから、ブランドマークを含まない顔の周囲を原寸で切り出し、甶丶のクレジットを添えました。全体図は作者の図集へリンクし、Sand.ai、MAGI、VidMuse の標章には個別の条件があります。63組のうち62組の代表画像を図鑑で閲覧できます。今回、いいね数の再確認期限を迎えた投稿はありませんでした。 [クレジット付きアイコン](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-magi/#avatar-detail) · [AI ファミリー](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
 ### 2026-12-31 · 『AI 生徒会』の投稿画像11点と、いいね数79件を確認
 
 木村一樹の NotebookLM 会計の設定画と『AI 生徒会』の4コマ10本を確認しました。X 公式の埋め込みと oEmbed で投稿ID・作者・添付画像を照合し、11点の SHA-256 が以前の記録と一致しました。図鑑から元投稿の画像へリンクします。転載と改変の利用条件は作品ごとに確認中です。 [会計 NotebookLM](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=sources#prince-council-treasurer) · [『大掃除』](https://selinlee.github.io/ai-moe-atlas/ja/resources/?category=comics#prince-council-clean) · [画像の照合記録](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)

@@ -6,7 +6,9 @@
 
 各 AI について、出典が明確で表示できる既存画像をまず一枚集めてから、素材を増やします。サイトの標準表示は公式・唯一・広く認定されたデザインという意味ではありません。
 
-**2026年12月29日 · 62組のうち61組の代表画像を掲載しています。35組は素材を配布、26組は作者名付きのアイコンの一部を掲載、残り1組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+**2026年12月31日 · 63組のうち62組の代表画像を掲載しています。35組は素材を配布、27組は作者名付きのアイコンの一部を掲載、残り1組は原作へのリンクのみです。** [現在の一覧](https://selinlee.github.io/ai-moe-atlas/ja/models/)
+
+[MAGI フェネック娘](https://selinlee.github.io/ai-moe-atlas/ja/characters/fuh-magi/#avatar-detail) は甶丶の幻想版ちびキャラから、作者名を添えた一部を掲載します。原画14点の出典、ハッシュ値、利用条件は[照合記録](../content/research/2026-12-31/fuh-magi-v172-originals.json)を参照できます。
 
 <a id="avatar-details"></a>
 ### 署名付きアイコンの一部

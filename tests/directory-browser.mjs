@@ -346,16 +346,19 @@ try {
     }
     const signedRows = index.filter(row=>row.avatarDetail);
     const creatorDetails = reviews.filter(isCreatorDetail);
-    const senseRows = signedRows.filter(row=>row.avatarDetail.characterId === 'fuh-sensenova');
-    assert.equal(senseRows.length, 2);
-    assert(senseRows.some(row=>row.href.endsWith('/characters/fuh-sensenova/')));
-    assert(senseRows.some(row=>row.href.endsWith('#fuh-sensenova-original')));
-    for (const row of senseRows) {
-      assert(!row.image && !row.externalCover && !row.action?.download);
-      assert(row.avatarDetail.credit.includes('@甶丶 · CC BY-NC-SA 4.0'));
-      assert(row.avatarDetail.src.endsWith('/avatar-excerpts/fuh-sensenova.png'));
+    const galleryDetails = reviews.filter(row=>row.avatarExcerpt?.basis === 'creator-gallery-license');
+    for (const {characterId, avatarExcerpt} of galleryDetails) {
+      const rows = signedRows.filter(row=>row.avatarDetail.characterId === characterId);
+      assert.equal(rows.length, 2);
+      assert(rows.some(row=>row.href.endsWith('/characters/' + characterId + '/')));
+      assert(rows.some(row=>row.href.endsWith('#' + characterId + '-original')));
+      for (const row of rows) {
+        assert(!row.image && !row.externalCover && !row.action?.download);
+        assert(row.avatarDetail.credit.includes('@甶丶 · CC BY-NC-SA 4.0'));
+        assert.equal(row.avatarDetail.src, new URL(origin + '/' + avatarExcerpt.output.path).pathname);
+      }
     }
-    assert.equal(signedRows.length, 2 * signed.bindings.length + creatorDetails.length + senseRows.length);
+    assert.equal(signedRows.length, 2 * (signed.bindings.length + galleryDetails.length) + creatorDetails.length);
     for (const {characterId, avatarExcerpt} of creatorDetails) {
       const matches = signedRows.filter(row => row.avatarDetail.characterId === characterId);
       assert.equal(matches.length, 1);

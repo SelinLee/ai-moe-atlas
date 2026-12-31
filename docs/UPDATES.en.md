@@ -4,6 +4,12 @@
 
 This archive groups additions, corrections and source checks by category. See the online atlas for current counts and rankings.
 
+### December 31, 2026 · MAGI Fennec Girl by 甶丶
+
+Added the fantasy and sci-fi forms from 甶丶’s v1.72 release. The 14 originals include six portraits, two turnarounds, two design sheets, two chibis and two avatars. Each has a pinned source, dimensions, credit, terms and SHA-256. The cover link opens the 3,960 × 3,420 comparison sheet. [MAGI originals](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-magi/#creator-gallery) · [Image evidence](../content/research/2026-12-31/fuh-magi-v172-originals.json)
+
+The artist permits avatar adaptations. The site displays a credited face detail from the fantasy chibi at native resolution, with the brand marks outside the crop. Full images link to the artist’s gallery, and Sand.ai, MAGI and VidMuse marks have separate terms. The site now displays representative designs for 62 of 63 families. This batch had no scheduled like checks. [Credited detail](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-magi/#avatar-detail) · [AI families](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
 ### December 31, 2026 · Eleven AI Student Council post images and 79 scheduled like checks
 
 Checked 木村一樹’s NotebookLM treasurer design sheet and ten AI Student Council four-panel comics. X’s official embed and oEmbed confirmed the post IDs, creator and attachments. All eleven images match their earlier SHA-256 digests. The atlas links the original post images. Republication and adaptation permissions are still pending for each work. [NotebookLM treasurer](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=sources#prince-council-treasurer) · [Year-End Cleaning](https://selinlee.github.io/ai-moe-atlas/en/resources/?category=comics#prince-council-clean) · [Image evidence](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)

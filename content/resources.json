@@ -299537,6 +299537,142 @@
         "attemptedAt": "2026-12-30T09:26:01.622Z",
         "scope": "The exact sprite bytes, manifest and contributor’s artwork terms were verified at a pinned repository revision. The sprite’s Git blob and SHA-256 were retained; no sprite files were redistributed by the atlas."
       }
+    },
+    {
+      "id": "fuh-magi-original",
+      "category": "sources",
+      "publisher": "甶丶",
+      "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/%E8%AE%BE%E5%AE%9A.md",
+      "title": {
+        "zh": "MAGI 耳廓狐娘 · 甶丶",
+        "en": "MAGI Fennec Girl · 甶丶",
+        "ja": "MAGI フェネック娘 · 甶丶"
+      },
+      "sourceTitle": "MAGI 娘（Sand.ai / 三呆科技）",
+      "summary": {
+        "zh": "甶丶以沙漠耳廓狐与沙漏为主题，为 Sand.ai 的 MAGI 创作奇幻和科幻两套设定。v1.72 首次公开六张立绘、两张三视图、两张设定图、两张 Q 版和两张头像。",
+        "en": "甶丶 designed a fennec girl with an hourglass motif for Sand.ai’s MAGI, in fantasy and sci-fi forms. The first publication in v1.72 includes six portraits, two turnarounds, two design sheets, two chibis and two avatars.",
+        "ja": "甶丶は Sand.ai の MAGI を題材に、フェネックと砂時計をモチーフにした幻想版とSF版を制作。初公開の v1.72 には立ち絵6点、三面図2点、設定画2点、ちびキャラ2点、アイコン2点があります。"
+      },
+      "rights": {
+        "zh": "角色设计和画作署名甶丶。作者有权许可的部分采用 CC BY-NC-SA 4.0。Sand.ai、MAGI、VidMuse 标识的使用条件另计。设定图、三视图和立绘通过作者固定版链接查看。",
+        "en": "Credit 甶丶 for the character design and artwork. CC BY-NC-SA 4.0 covers the rights the artist holds. The Sand.ai, MAGI and VidMuse marks have separate terms. Design sheets, turnarounds and portraits link to the artist’s pinned files.",
+        "ja": "キャラクターデザインと絵のクレジットは甶丶。作者が権利を持つ部分には CC BY-NC-SA 4.0 が適用されます。Sand.ai、MAGI、VidMuse の標章には個別の条件があり、設定画、三面図と立ち絵は作者の固定版へ案内します。"
+      },
+      "usage": "source-only",
+      "downloadable": false,
+      "addedAt": "2026-12-31",
+      "publicationDate": "2026-12-30",
+      "publicationDateBasis": "creator-changelog",
+      "evidence": {
+        "path": "content/research/2026-12-31/fuh-magi-v172-originals.json",
+        "sha256": "6bb7562311447776c2e02184573ed1bb3a6a303667898eb7d087d1340c277179",
+        "kind": "browser-metadata-extract"
+      },
+      "verification": {
+        "result": "metadata-verified",
+        "method": "github-rest-tree-and-isolated-headless-google-chrome",
+        "httpStatus": 200,
+        "attemptedAt": "2026-12-31T07:14:22.418Z",
+        "scope": "Verified all fourteen creator-published PNGs against the pinned Git tree, publisher inventory and SHA-256 list. Recorded the author’s artwork terms and the separate scope of third-party marks."
+      },
+      "relations": [
+        {
+          "role": "creator-profile",
+          "title": "甶丶 · Bilibili",
+          "url": "https://space.bilibili.com/1758596086"
+        },
+        {
+          "role": "creator-revision",
+          "title": "甶丶 · v1.72",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/commit/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37"
+        },
+        {
+          "role": "artwork-terms",
+          "title": "甶丶 · CC BY-NC-SA 4.0",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L65-L94"
+        },
+        {
+          "role": "license-scope",
+          "title": "甶丶 · Artwork license scope",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md?plain=1#L20"
+        },
+        {
+          "role": "original-product",
+          "title": "Sand.ai · MAGI-1",
+          "url": "https://github.com/SandAI-org/MAGI-1"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi a 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20a%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi a 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20a%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi a 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20a%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi b 大.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20b%20%E5%A4%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi b 小.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20b%20%E5%B0%8F.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi b 中.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/01_%E7%AB%8B%E7%BB%98/magi%20b%20%E4%B8%AD.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 三视图 科幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E7%A7%91%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 三视图 奇幻.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/02_%E4%B8%89%E8%A7%86%E5%9B%BE/magi%20%E4%B8%89%E8%A7%86%E5%9B%BE%20%E5%A5%87%E5%B9%BB.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 补充设定.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/magi%20%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 双线三档成长对照.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/03_%E8%A1%A5%E5%85%85%E8%AE%BE%E5%AE%9A/magi%20%E5%8F%8C%E7%BA%BF%E4%B8%89%E6%A1%A3%E6%88%90%E9%95%BF%E5%AF%B9%E7%85%A7.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi Q版 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/04_Q%E7%89%88/magi%20Q%E7%89%88%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi Q版 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/04_Q%E7%89%88/magi%20Q%E7%89%88%20b.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 头像 a.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/05_%E5%A4%B4%E5%83%8F/magi%20%E5%A4%B4%E5%83%8F%20a.png"
+        },
+        {
+          "role": "creator-file",
+          "title": "magi 头像 b.png",
+          "url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/ea866f8ee58aef81a32f677dc70cca6ed6fb3e37/%E8%A7%92%E8%89%B2/magi/05_%E5%A4%B4%E5%83%8F/magi%20%E5%A4%B4%E5%83%8F%20b.png"
+        }
+      ]
     }
   ],
   "interactiveStarEvidence": {

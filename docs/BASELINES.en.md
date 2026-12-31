@@ -6,7 +6,9 @@
 
 Collect one existing, traceable image that can be displayed for each AI before expanding asset variants. A site default is not an official, exclusive or universally accepted design.
 
-**December 29, 2026 · 61 of 62 families have a design on display. 35 have downloads, 26 have credited avatar details and one has source links only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+**December 31, 2026 · 62 of 63 families have a design on display. 35 have downloads, 27 have credited avatar details and one has source links only.** [Current coverage](https://selinlee.github.io/ai-moe-atlas/en/models/)
+
+The [MAGI Fennec Girl](https://selinlee.github.io/ai-moe-atlas/en/characters/fuh-magi/#avatar-detail) appears as a credited detail from 甶丶’s fantasy chibi. See the [evidence for all 14 originals](../content/research/2026-12-31/fuh-magi-v172-originals.json) for their sources, checksums and terms.
 
 <a id="avatar-details"></a>
 ### Credited avatar details

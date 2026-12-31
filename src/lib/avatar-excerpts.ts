@@ -1,4 +1,4 @@
-import { hasApprovedAvatar, isCreatorDetail, senseNova } from './usage-policy.mjs';
+import { galleryGrants, hasApprovedAvatar, isCreatorDetail } from './usage-policy.mjs';
 import { creatorGalleries } from './creator-galleries';
 import { blobUrl } from './original-review.mjs';
 import uses from '../../content/reviews/artwork-uses.json';
@@ -39,18 +39,20 @@ const details = new Map(uses.flatMap(review => {
 const galleryDetails = new Map(uses.flatMap(review => {
   const a = review.avatarExcerpt;
   if (a?.basis !== 'creator-gallery-license') return [];
+  const grant = galleryGrants.get(review.characterId);
   const gallery = creatorGalleries.get(review.characterId);
   const page = gallery?.pages.find((f:{page:number}) => f.page === a.sourcePage);
-  if (!hasApprovedAvatar(review) || !gallery || page?.kind !== 'chibi' ||
-      page.sha256 !== a.sourceSha256 || page.url !== blobUrl(senseNova, senseNova.path)) {
+  if (!grant || !hasApprovedAvatar(review) || !gallery || page?.kind !== 'chibi' || page.variant !== 'fantasy' ||
+      page.sha256 !== a.sourceSha256 || page.url !== blobUrl(grant, grant.path)) {
     throw new Error('Unverified gallery avatar for ' + review.characterId);
   }
   return [[review.characterId, {
-    ...a, kind:'gallery' as const, characterId: review.characterId, author:senseNova.publisher,
-    profile:senseNova.profile, publication:gallery.url, repository:'https://github.com/' + senseNova.repository,
+    ...a, kind:'gallery' as const, characterId: review.characterId, author:grant.publisher,
+    profile:grant.profile, publication:gallery.url, repository:'https://github.com/' + grant.repository,
     source:{...page, id:'creator-file-' + page.page, publication:page.url},
   }] as const];
 }));
+const galleryResources = new Map([...galleryDetails].map(([id, detail]) => [galleryGrants.get(id)!.resource, detail]));
 export type AvatarExcerpt = NonNullable<ReturnType<typeof signed.get> | ReturnType<typeof details.get> | ReturnType<typeof galleryDetails.get>>;
 export const avatarExcerpts = new Map<string, AvatarExcerpt>([...signed, ...details, ...galleryDetails]);
 
@@ -70,7 +72,7 @@ const directoryApprovals = new Map(review.bindings.flatMap(binding => {
 }));
 
 export function directoryAvatar(id: string, publication: string) {
-  const gallery = galleryDetails.get(id === 'fuh-sensenova-original' ? 'fuh-sensenova' : id);
+  const gallery = galleryDetails.get(id) ?? galleryResources.get(id);
   if (gallery?.publication === publication) return gallery;
   const approval = directoryApprovals.get(id);
   return approval?.url === publication ? approval.item : undefined;
@@ -94,7 +96,7 @@ export function avatarCard(id: string, publication: string, lang: Locale) {
 
 export const avatarText = {
   zh: {
-    galleryChanges: '从作者的 Q 版原图按原像素截取无标的脸部和衣领，在图下另排作者署名。保留透明度，未去标、重绘或放大。品牌标识须另核使用条件。',
+    galleryChanges: '从作者的 Q 版原图按原像素截取无标识的面部区域，保留透明度，并在图下排入作者署名。品牌标识的使用条件另计。',
     repository:'作者角色库',
     label: '头像局部', fantasy: '奇幻版', tech: '科技版', source: '原图', grant: '头像授权', open: '查看原尺寸局部',
     scope: '作者允许非商业转载和制作头像。本站仅展示署名局部，改编须沿用相同许可。完整原图和三视图请到作者页面查看。',
@@ -102,7 +104,7 @@ export const avatarText = {
     details: '取景与文件校验', original: '作者原图', excerpt: '本站头像局部', signature: '原署名', size: '像素', position: '左上角坐标', credit: '角色设计',
   },
   en: {
-    galleryChanges: 'We cropped the unmarked face and collar from the chibi at native resolution and added credit below. Transparency was preserved. No marks were removed and no pixels were painted over or enlarged. Brand marks require separate review.',
+    galleryChanges: 'The unmarked face detail uses native pixels from the artist’s chibi. It preserves transparency and adds the artist’s credit below. Brand marks have separate terms.',
     repository:'Artist’s collection',
     label: 'Avatar detail', fantasy: 'Fantasy', tech: 'Tech', source: 'Original', grant: 'Avatar permission', open: 'View the detail at native size',
     scope: 'The artist permits noncommercial sharing and avatar creation. This site shows a credited detail. Adaptations must use the same license. Follow the artist’s links for full images and turnarounds.',
@@ -110,7 +112,7 @@ export const avatarText = {
     details: 'Framing and file checks', original: 'Artist’s original', excerpt: 'Atlas avatar detail', signature: 'Original signature', size: 'px', position: 'Top left', credit: 'Character design',
   },
   ja: {
-    galleryChanges: 'ちびキャラの原画からマークのない顔と襟元を原寸で切り出し、下に作者名を添えました。透明度を保ち、マークの除去、描き直し、拡大は行っていません。ブランドのマークの利用条件は別途確認が必要です。',
+    galleryChanges: 'ちびキャラの原画からマークのない顔の周囲を原寸で切り出し、透明度を保って下に作者名を添えました。ブランドマークには個別の利用条件があります。',
     repository:'作者の作品集',
     label: 'アイコンの一部', fantasy: '幻想版', tech: '科技版', source: '原画', grant: 'アイコン利用条件', open: '切り出しを原寸で見る',
     scope: '作者は非営利での転載とアイコン作成を認めています。当サイトでは署名付きの一部を掲載しています。改変作は同じライセンスで共有してください。原画全体と三面図は作者のページでご覧ください。',

@@ -10,6 +10,7 @@ import {repo} from '../src/lib/repo.mjs';
 import {byPublicationTime,beijingTime} from '../src/lib/animation-ranking.mjs';
 import {rankSongsByLikes} from '../src/lib/song-ranking.mjs';
 import {unlistedSourceLeads} from '../src/lib/source-leads.mjs';
+import {galleryGrants} from '../src/lib/usage-policy.mjs';
 const registry=JSON.parse(await readFile('content/resources.json','utf8'));
 const signed=JSON.parse(await readFile('content/research/2026-12-26/signed-avatar-directory-review.json','utf8'));
 const leads=JSON.parse(await readFile('content/leads.json','utf8'));
@@ -505,7 +506,8 @@ try{
   }
   const approvedCovers = directory.filter(row=>row.image && row.href.includes('/resources/?category='))
     .map(row=>[row.href.split('#').pop(),row.image.src,row.image.credit,row.image.source]);
-  const approvedDetails = [...signed.bindings, {resource:'fuh-sensenova-original', characterId:'fuh-sensenova'}].map(({resource, characterId}) => {
+  const galleryDetails = [...galleryGrants].map(([characterId, grant]) => ({resource:grant.resource, characterId}));
+  const approvedDetails = [...signed.bindings, ...galleryDetails].map(({resource, characterId}) => {
     const row = directory.find(r => r.href.endsWith('#' + resource));
     assert.equal(row.avatarDetail.characterId, characterId);
     assert.deepEqual(details.get(resource).avatar, {character:characterId, license:signed.licenseUrl});

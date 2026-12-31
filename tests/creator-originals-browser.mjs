@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {blobUrl, linesUrl, originalUrl} from '../src/lib/original-review.mjs';
+import {galleryGrants} from '../src/lib/usage-policy.mjs';
 
 const related = JSON.parse(await readFile('content/research/2026-12-26/representative-sources.json', 'utf8'));
 const reviews = JSON.parse(await readFile('content/reviews/artwork-uses.json', 'utf8'));
@@ -32,7 +33,8 @@ export async function checkOriginals(browser, root, lang, width) {
     assert.equal(new URL(p.url()).searchParams.get('state'), 'portrait');
     const visibleFamilies = await p.locator('[data-avatar-excerpt]:visible').evaluateAll(avatars =>
       avatars.map(a => a.closest('[data-baseline]').dataset.baseline).sort());
-    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno', 'sakana-namazu', 'sensenova'].sort());
+    const galleryFamilies = [...galleryGrants.values()].map(grant => grant.entity);
+    assert.deepEqual(visibleFamilies, [...batch.families.map(f => f.entity), 'cursor', 'suno', 'sakana-namazu', ...galleryFamilies].sort());
     const sense = p.locator('[data-baseline="sensenova"]:visible');
     assert.equal(await sense.locator('[data-sheet="external"]').count(), 2);
     assert.equal(await sense.locator('[data-linked-count]').getAttribute('data-linked-count'), '14');

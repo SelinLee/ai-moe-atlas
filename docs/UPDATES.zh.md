@@ -4,6 +4,12 @@
 
 这里按类别保存历次收录、修订和来源核验记录。数量与排名以在线图鉴为准。
 
+### 2026-12-31 · 收录甶丶的 MAGI 耳廓狐娘
+
+接入甶丶 v1.72 的两套 MAGI 耳廓狐娘设定。六张立绘、两张三视图、两张设定图、两张 Q 版和两张头像，共 14 张原图逐件核对固定版本、尺寸、署名、授权依据和 SHA-256。目录封面入口链接 3960 × 3420 的双线三档对照图。 [MAGI 原作](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-magi/#creator-gallery) · [原图核验](../content/research/2026-12-31/fuh-magi-v172-originals.json)
+
+从作者允许制作头像的奇幻 Q 版中选取无品牌标识的原尺寸脸部局部，在图下排入甶丶署名。整幅图件链接作者原作，Sand.ai、MAGI 与 VidMuse 标识的使用条件另计。至此 63 个家族中有 62 个可在本站查看代表形象。本轮点赞没有到期复查项。 [署名头像局部](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-magi/#avatar-detail) · [AI 家族索引](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
 ### 2026-12-31 · 补齐《AI 生徒会》11 个原帖配图入口，复查 79 条到期点赞
 
 逐一核对木村一樹的会计版 NotebookLM 设定卡和《AI 生徒会》10 篇四格。X 官方嵌入与 oEmbed 确认原帖编号、作者和配图，11 张图的 SHA-256 与此前核验一致。目录提供原帖附图链接，逐件转载及改编许可仍待确认。 [会计 NotebookLM](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=sources#prince-council-treasurer) · [《大扫除》](https://selinlee.github.io/ai-moe-atlas/zh/resources/?category=comics#prince-council-clean) · [配图核验](../content/research/2026-12-31/x-ai-student-council-original-post-images.json)

@@ -6,7 +6,9 @@
 
 目标：先为索引内每个 AI 收集一张可展示、可溯源的已有形象，再扩充表情与素材。本站默认展示不表示官方、唯一或社区公认版本。
 
-**2026-12-29 · 62 个家族中，61 个可在本站查看代表形象。35 个有下载包，26 个展示署名头像局部，1 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+**2026-12-31 · 63 个家族中，62 个可在本站查看代表形象。35 个有下载包，27 个展示署名头像局部，1 个仅链接作者原作。** [实时覆盖表](https://selinlee.github.io/ai-moe-atlas/zh/models/)
+
+新增 [MAGI 耳廓狐娘](https://selinlee.github.io/ai-moe-atlas/zh/characters/fuh-magi/#avatar-detail) 的署名头像局部。取景来自甶丶奇幻 Q 版原图，14 张原件的出处、校验值和作者条款见[逐图核验](../content/research/2026-12-31/fuh-magi-v172-originals.json)。
 
 <a id="avatar-details"></a>
 ### 署名头像局部

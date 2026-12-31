@@ -14,7 +14,7 @@ const characters = await json('characters');
 const approved = reviews.filter(r => r.avatarExcerpt && !r.avatarExcerpt.basis);
 
 test('Each reviewed family has one signed native detail, independent of originals and packs', async () => {
-  assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 11);
+  assert.equal(await assertAvatarExcerpts(originals, reviews, selections), 12);
   assert.deepEqual(approved.map(r => r.characterId).sort(), originals.families.map(f => f.characterId).sort());
   for (const r of approved) {
     const c = characters.find(c => c.id === r.characterId);
@@ -28,14 +28,17 @@ test('Each reviewed family has one signed native detail, independent of original
   assert.equal(readFilters('?kind=portrait', []).kind, 'portrait');
 });
 
-test('The SenseNova grant covers one chibi detail with a separate credit and native alpha', async () => {
-  const row = reviews.find(r => r.characterId === 'fuh-sensenova');
+for (const [characterId, sourcePath, width] of [
+  ['fuh-sensenova', '角色/sensenova/04_Q版/sensenova Q版 a.png', 464],
+  ['fuh-magi', '角色/magi/04_Q版/magi Q版 a.png', 576],
+]) test(characterId + ' has a reviewed chibi detail with a separate credit and native alpha', async () => {
+  const row = reviews.find(r => r.characterId === characterId);
   const {file, signature} = reviewedSource(originals, row);
   assert.equal(signature, null);
   assert.equal(file.kind, 'chibi');
-  assert.equal(file.path, '角色/sensenova/04_Q版/sensenova Q版 a.png');
+  assert.equal(file.path, sourcePath);
   assert.equal(file.sha256, row.avatarExcerpt.sourceSha256);
-  assert.equal(row.avatarExcerpt.output.width, 464);
+  assert.equal(row.avatarExcerpt.output.width, width);
   assert(hasApprovedAvatar(row));
   assert(!purposes.some(p => allowsUse(reviews, row.characterId, p)));
   for (const change of [
